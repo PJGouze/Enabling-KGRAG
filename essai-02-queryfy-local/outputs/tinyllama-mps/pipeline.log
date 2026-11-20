@@ -1,0 +1,49 @@
+DatasetGenerator based on LLMs
+----------------------------------------------
+Model checkpoints: 1
+['TinyLlama/TinyLlama-1.1B-Chat-v1.0']
+----------------------------------------------
+Questions per Model:
+3
+----------------------------------------------
+TTL file:
+./org.ttl
+----------------------------------------------
+GPT versions for data enrichment:
+[]
+
+=================================
+  Generating questions
+=================================
+===============================================
+            TinyLlama/TinyLlama-1.1B-Chat-v1.0
+===============================================
+Modèle=TinyLlama/TinyLlama-1.1B-Chat-v1.0, révision=fe8a4ea1ffedaf415f4da2f062534de366a451e6, appareil=mps:0, précision=torch.float16
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Réponse brute (questions): '1. What is the role of the Chief Research Officer (CRO) in the Research Department at Wonder Org?'
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Réponse brute (questions): 'Sure, here are 2 additional questions:\n\n1. What is the role of the Marketing Department at Wonder Org, and who is the Marketing Manager?\n2. What is the role of the Research Department at Wonder Org, and who is the Chief Research Officer?'
+=================================
+  Generating answers
+=================================
+===============================================
+            TinyLlama/TinyLlama-1.1B-Chat-v1.0
+===============================================
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+=================================
+  Generating queries
+=================================
+===============================================
+            TinyLlama/TinyLlama-1.1B-Chat-v1.0
+===============================================
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+Setting `pad_token_id` to `eos_token_id`:2 for open-end generation.
+==========================================
+  Executing queries and saving the results
+==========================================
+real 66.85
+user 14.30
+sys 4.66

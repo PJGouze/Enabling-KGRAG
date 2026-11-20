@@ -1,0 +1,9 @@
+PREFIX : <https://abc.def/ghi/>
+PREFIX org: <http://www.w3.org/ns/org#>
+SELECT ?unite ?role ?organisation WHERE {
+  ?affectation a org:Membership ;
+    org:member :edward ;
+    org:organization ?unite ;
+    org:role ?role .
+  OPTIONAL { ?unite org:unitOf ?organisation }
+}

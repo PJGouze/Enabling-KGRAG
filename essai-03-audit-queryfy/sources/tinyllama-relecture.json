@@ -1,0 +1,71 @@
+[
+  {
+    "question": "What is the role of the Chief Research Officer (CRO) in the Research Department at Wonder Org?",
+    "generated_by": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "feedback_count": 0,
+    "index": 1,
+    "generated_answers": {
+      "TinyLlama/TinyLlama-1.1B-Chat-v1.0": "The Chief Research Officer (CRO) in the Research Department at Wonder Org is responsible for overseeing the department's research activities and ensuring that they are conducted in accordance with the organization's research standards and guidelines. The CRO is also responsible for developing and implementing research strategies that align with the organization's goals and objectives."
+    },
+    "generated_queries": {
+      "TinyLlama/TinyLlama-1.1B-Chat-v1.0": "SELECT DISTINCT ?chiefResearchOfficer\nWHERE\n{\n  ?researchDep org:member ?chiefResearchOfficer.\n  ?chiefResearchOfficer org:role \"chiefResearchOfficer\".\n}\nORDER BY ASC(?chiefResearchOfficer)\nLIMIT 1;\n```\n\nThis query returns the Chief Research Officer (CRO) in the Research Department at Wonder Org."
+    },
+    "sparql_result_sets": {
+      "TinyLlama/TinyLlama-1.1B-Chat-v1.0": {
+        "cleaned_query": "",
+        "result": null,
+        "error": "Expected {SelectQuery | ConstructQuery | DescribeQuery | AskQuery}  (at char 0), (line:1, col:1)"
+      }
+    },
+    "relecture_locale": {
+      "requete": "SELECT DISTINCT ?chiefResearchOfficer\nWHERE\n{\n  ?researchDep org:member ?chiefResearchOfficer.\n  ?chiefResearchOfficer org:role \"chiefResearchOfficer\".\n}\nORDER BY ASC(?chiefResearchOfficer)\nLIMIT 1",
+      "rdf_terms": []
+    }
+  },
+  {
+    "question": "What is the role of the Marketing Department at Wonder Org, and who is the Marketing Manager?",
+    "generated_by": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "feedback_count": 1,
+    "index": 2,
+    "generated_answers": {
+      "TinyLlama/TinyLlama-1.1B-Chat-v1.0": "The Marketing Department at Wonder Org is a role that is responsible for marketing and promoting the organization's products and services. The Marketing Manager is the person in charge of the department, and they are responsible for overseeing the marketing efforts of the organization. The Marketing Manager is a role that is typically held by a person with a background in marketing or a related field."
+    },
+    "generated_queries": {
+      "TinyLlama/TinyLlama-1.1B-Chat-v1.0": "SELECT DISTINCT ?role\nWHERE {\n  ?org org:organization ?wonderOrg .\n  ?org org:unitOf ?marketingDep .\n  ?marketingDep org:unitOf ?marketingManager .\n  ?marketingManager org:role ?role .\n  FILTER ( ?role = \"Marketing Manager\" )\n}\nORDER BY ASC(?role)\nLIMIT 1\n```\n\nThis query returns the role of the Marketing Department at Wonder Org, and the Marketing Manager who is a member of that department."
+    },
+    "sparql_result_sets": {
+      "TinyLlama/TinyLlama-1.1B-Chat-v1.0": {
+        "cleaned_query": "",
+        "result": null,
+        "error": "Expected {SelectQuery | ConstructQuery | DescribeQuery | AskQuery}  (at char 0), (line:1, col:1)"
+      }
+    },
+    "relecture_locale": {
+      "requete": "SELECT DISTINCT ?role\nWHERE {\n  ?org org:organization ?wonderOrg .\n  ?org org:unitOf ?marketingDep .\n  ?marketingDep org:unitOf ?marketingManager .\n  ?marketingManager org:role ?role .\n  FILTER ( ?role = \"Marketing Manager\" )\n}\nORDER BY ASC(?role)\nLIMIT 1",
+      "rdf_terms": []
+    }
+  },
+  {
+    "question": "What is the role of the Research Department at Wonder Org, and who is the Chief Research Officer?",
+    "generated_by": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "feedback_count": 1,
+    "index": 3,
+    "generated_answers": {
+      "TinyLlama/TinyLlama-1.1B-Chat-v1.0": "The Research Department at Wonder Org is a role that is held by the Chief Research Officer. The Chief Research Officer is responsible for overseeing the research department and ensuring that the organization's research is of high quality and meets the needs of its clients. The Chief Research Officer is a member of the Research Department and reports directly to the Chief Executive Officer."
+    },
+    "generated_queries": {
+      "TinyLlama/TinyLlama-1.1B-Chat-v1.0": "SELECT DISTINCT ?role\nWHERE {\n  ?researchDep org:unitOf ?wonderOrg .\n  ?researchDep org:unitOf ?chiefResearchOfficer .\n  ?researchDep org:role ?role .\n  FILTER ( ?role = \"chiefResearchOfficer\" )\n}\nORDER BY ASC(?role)\nLIMIT 1\n```\n\nThis query returns the role of the Research Department at Wonder Org, and the Chief Research Officer. The query uses the `org:unitOf` predicate to retrieve the unit"
+    },
+    "sparql_result_sets": {
+      "TinyLlama/TinyLlama-1.1B-Chat-v1.0": {
+        "cleaned_query": "",
+        "result": null,
+        "error": "Expected {SelectQuery | ConstructQuery | DescribeQuery | AskQuery}  (at char 0), (line:1, col:1)"
+      }
+    },
+    "relecture_locale": {
+      "requete": "SELECT DISTINCT ?role\nWHERE {\n  ?researchDep org:unitOf ?wonderOrg .\n  ?researchDep org:unitOf ?chiefResearchOfficer .\n  ?researchDep org:role ?role .\n  FILTER ( ?role = \"chiefResearchOfficer\" )\n}\nORDER BY ASC(?role)\nLIMIT 1",
+      "rdf_terms": []
+    }
+  }
+]

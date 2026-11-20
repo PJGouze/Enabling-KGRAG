@@ -1,0 +1,6 @@
+run:
+  models:
+    - TinyLlama/TinyLlama-1.1B-Chat-v1.0
+  ttl_path: ./org.ttl
+  number_of_questions: 3
+  gpt_versions: []

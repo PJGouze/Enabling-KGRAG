@@ -1,0 +1,244 @@
+{
+  "rdflib": "7.6.0",
+  "triplets": 71,
+  "sha256": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+  "sorties": {
+    "TL-01": {
+      "question": "What is the role of the Chief Research Officer (CRO) in the Research Department at Wonder Org?",
+      "modèle": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "réponse_proposée": "The Chief Research Officer (CRO) in the Research Department at Wonder Org is responsible for overseeing the department's research activities and ensuring that they are conducted in accordance with the organization's research standards and guidelines. The CRO is also responsible for developing and implementing research strategies that align with the organization's goals and objectives.",
+      "sortie_brute": "SELECT DISTINCT ?chiefResearchOfficer\nWHERE\n{\n  ?researchDep org:member ?chiefResearchOfficer.\n  ?chiefResearchOfficer org:role \"chiefResearchOfficer\".\n}\nORDER BY ASC(?chiefResearchOfficer)\nLIMIT 1;\n```\n\nThis query returns the Chief Research Officer (CRO) in the Research Department at Wonder Org.",
+      "effectivement_transmis_essai_02": {
+        "cleaned_query": "",
+        "result": null,
+        "error": "Expected {SelectQuery | ConstructQuery | DescribeQuery | AskQuery}  (at char 0), (line:1, col:1)"
+      },
+      "rejeu_du_texte_transmis": {
+        "exception": "ParseException",
+        "erreur": "Expected {SelectQuery | ConstructQuery | DescribeQuery | AskQuery}  (at char 0), (line:1, col:1)"
+      },
+      "rejeu_après_extraction": {
+        "requête": "SELECT DISTINCT ?chiefResearchOfficer\nWHERE\n{\n  ?researchDep org:member ?chiefResearchOfficer.\n  ?chiefResearchOfficer org:role \"chiefResearchOfficer\".\n}\nORDER BY ASC(?chiefResearchOfficer)\nLIMIT 1",
+        "variables": [
+          "chiefResearchOfficer"
+        ],
+        "lignes": []
+      }
+    },
+    "TL-02": {
+      "question": "What is the role of the Marketing Department at Wonder Org, and who is the Marketing Manager?",
+      "modèle": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "réponse_proposée": "The Marketing Department at Wonder Org is a role that is responsible for marketing and promoting the organization's products and services. The Marketing Manager is the person in charge of the department, and they are responsible for overseeing the marketing efforts of the organization. The Marketing Manager is a role that is typically held by a person with a background in marketing or a related field.",
+      "sortie_brute": "SELECT DISTINCT ?role\nWHERE {\n  ?org org:organization ?wonderOrg .\n  ?org org:unitOf ?marketingDep .\n  ?marketingDep org:unitOf ?marketingManager .\n  ?marketingManager org:role ?role .\n  FILTER ( ?role = \"Marketing Manager\" )\n}\nORDER BY ASC(?role)\nLIMIT 1\n```\n\nThis query returns the role of the Marketing Department at Wonder Org, and the Marketing Manager who is a member of that department.",
+      "effectivement_transmis_essai_02": {
+        "cleaned_query": "",
+        "result": null,
+        "error": "Expected {SelectQuery | ConstructQuery | DescribeQuery | AskQuery}  (at char 0), (line:1, col:1)"
+      },
+      "rejeu_du_texte_transmis": {
+        "exception": "ParseException",
+        "erreur": "Expected {SelectQuery | ConstructQuery | DescribeQuery | AskQuery}  (at char 0), (line:1, col:1)"
+      },
+      "rejeu_après_extraction": {
+        "requête": "SELECT DISTINCT ?role\nWHERE {\n  ?org org:organization ?wonderOrg .\n  ?org org:unitOf ?marketingDep .\n  ?marketingDep org:unitOf ?marketingManager .\n  ?marketingManager org:role ?role .\n  FILTER ( ?role = \"Marketing Manager\" )\n}\nORDER BY ASC(?role)\nLIMIT 1",
+        "variables": [
+          "role"
+        ],
+        "lignes": []
+      }
+    },
+    "TL-03": {
+      "question": "What is the role of the Research Department at Wonder Org, and who is the Chief Research Officer?",
+      "modèle": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "réponse_proposée": "The Research Department at Wonder Org is a role that is held by the Chief Research Officer. The Chief Research Officer is responsible for overseeing the research department and ensuring that the organization's research is of high quality and meets the needs of its clients. The Chief Research Officer is a member of the Research Department and reports directly to the Chief Executive Officer.",
+      "sortie_brute": "SELECT DISTINCT ?role\nWHERE {\n  ?researchDep org:unitOf ?wonderOrg .\n  ?researchDep org:unitOf ?chiefResearchOfficer .\n  ?researchDep org:role ?role .\n  FILTER ( ?role = \"chiefResearchOfficer\" )\n}\nORDER BY ASC(?role)\nLIMIT 1\n```\n\nThis query returns the role of the Research Department at Wonder Org, and the Chief Research Officer. The query uses the `org:unitOf` predicate to retrieve the unit",
+      "effectivement_transmis_essai_02": {
+        "cleaned_query": "",
+        "result": null,
+        "error": "Expected {SelectQuery | ConstructQuery | DescribeQuery | AskQuery}  (at char 0), (line:1, col:1)"
+      },
+      "rejeu_du_texte_transmis": {
+        "exception": "ParseException",
+        "erreur": "Expected {SelectQuery | ConstructQuery | DescribeQuery | AskQuery}  (at char 0), (line:1, col:1)"
+      },
+      "rejeu_après_extraction": {
+        "requête": "SELECT DISTINCT ?role\nWHERE {\n  ?researchDep org:unitOf ?wonderOrg .\n  ?researchDep org:unitOf ?chiefResearchOfficer .\n  ?researchDep org:role ?role .\n  FILTER ( ?role = \"chiefResearchOfficer\" )\n}\nORDER BY ASC(?role)\nLIMIT 1",
+        "variables": [
+          "role"
+        ],
+        "lignes": []
+      }
+    },
+    "QW-01": {
+      "question": "What is the address of Charles Turner's home?",
+      "modèle": "Qwen/Qwen2.5-0.5B-Instruct",
+      "réponse_proposée": "vcard:Home",
+      "sortie_brute": "```sparql\nSELECT ?address WHERE {\n  ?person vcard:hasAddress ?address .\n  FILTER (strstarts(?address,\"vcard:Home\"))\n}\n```",
+      "effectivement_transmis_essai_02": {
+        "cleaned_query": "SELECT ?address WHERE {\n  ?person vcard:hasAddress ?address .\n  FILTER (strstarts(?address,\"vcard:Home\"))\n}",
+        "rdf_terms": [],
+        "result": []
+      },
+      "rejeu_du_texte_transmis": {
+        "variables": [
+          "address"
+        ],
+        "lignes": []
+      }
+    },
+    "QW-02": {
+      "question": "Which organization has Edward Johnson as its chief research officer?",
+      "modèle": "Qwen/Qwen2.5-0.5B-Instruct",
+      "réponse_proposée": "The organization with Edward Johnson as its chief research officer is the Research Department.",
+      "sortie_brute": "```sparql\nSELECT ?org\nWHERE {\n  ?person a org:Person .\n  ?person foaf:firstName \"Edward\"^^xsd:string .\n  ?person foaf:surname \"Johnson\"^^xsd:string .\n  ?person org:membership ?org .\n}\nGROUP BY ?org\nHAVING COUNT(?org) = 1\n```",
+      "effectivement_transmis_essai_02": {
+        "cleaned_query": "SELECT ?org\nWHERE {\n  ?person a org:Person .\n  ?person foaf:firstName \"Edward\"^^xsd:string .\n  ?person foaf:surname \"Johnson\"^^xsd:string .\n  ?person org:membership ?org .\n}\nGROUP BY ?org\nHAVING COUNT(?org) = 1",
+        "result": null,
+        "error": "Expected end of text, found '='  (at char 207), (line:9, col:20)"
+      },
+      "rejeu_du_texte_transmis": {
+        "exception": "ParseException",
+        "erreur": "Expected end of text, found '='  (at char 207), (line:9, col:20)"
+      }
+    },
+    "QW-03": {
+      "question": "Who is the marketing manager for Deborah Jackson?",
+      "modèle": "Qwen/Qwen2.5-0.5B-Instruct",
+      "réponse_proposée": "The marketing manager for Deborah Jackson is Edward Johnson.",
+      "sortie_brute": "```sparql\nSELECT ?manager\nWHERE {\n  ?person a org:Person .\n  ?person org:membership org:member ?member .\n  FILTER (strstarts(?member,\"Deborah Jackson\") )\n  FILTER (strstarts(?member,\"Marketing\"))\n}\n```",
+      "effectivement_transmis_essai_02": {
+        "cleaned_query": "SELECT ?manager\nWHERE {\n  ?person a org:Person .\n  ?person org:membership org:member ?member .\n  FILTER (strstarts(?member,\"Deborah Jackson\") )\n  FILTER (strstarts(?member,\"Marketing\"))\n}",
+        "result": null,
+        "error": "Expected SelectQuery, found '?'  (at char 85), (line:4, col:37)"
+      },
+      "rejeu_du_texte_transmis": {
+        "exception": "ParseException",
+        "erreur": "Expected SelectQuery, found '?'  (at char 85), (line:4, col:37)"
+      }
+    }
+  },
+  "références": {
+    "QW-01": {
+      "requête": "PREFIX : <https://abc.def/ghi/>\nPREFIX vcard: <http://www.w3.org/2006/vcard/ns#>\nSELECT ?adresse ?type ?propriete ?valeur WHERE {\n  :charles vcard:hasAddress ?adresse .\n  ?adresse a ?type .\n  FILTER (?type = vcard:Home)\n  OPTIONAL {\n    ?adresse ?propriete ?valeur .\n    FILTER (?propriete != <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>)\n  }\n}\n",
+      "variables": [
+        "adresse",
+        "type",
+        "propriete",
+        "valeur"
+      ],
+      "lignes": [
+        [
+          {
+            "type": "BNode",
+            "n3": "_:cb747a1a4877cadf8c00922f0ce81ba6865dc28872d41880dd77525029f94376f8",
+            "portee": "graphe de l’audit"
+          },
+          {
+            "type": "URIRef",
+            "n3": "<http://www.w3.org/2006/vcard/ns#Home>"
+          },
+          {
+            "type": "URIRef",
+            "n3": "<http://www.w3.org/2006/vcard/ns#country-name>"
+          },
+          {
+            "type": "Literal",
+            "n3": "\"UK\"",
+            "lexical": "UK",
+            "langue": null,
+            "datatype_explicite": null,
+            "datatype_rdf": "http://www.w3.org/2001/XMLSchema#string"
+          }
+        ]
+      ]
+    },
+    "QW-02-premisse": {
+      "requête": "PREFIX : <https://abc.def/ghi/>\nPREFIX org: <http://www.w3.org/ns/org#>\nSELECT ?unite ?role ?organisation WHERE {\n  ?affectation a org:Membership ;\n    org:member :edward ;\n    org:organization ?unite ;\n    org:role ?role .\n  OPTIONAL { ?unite org:unitOf ?organisation }\n}\n",
+      "variables": [
+        "unite",
+        "role",
+        "organisation"
+      ],
+      "lignes": [
+        [
+          {
+            "type": "URIRef",
+            "n3": "<https://abc.def/ghi/researchDep>"
+          },
+          {
+            "type": "URIRef",
+            "n3": "<https://abc.def/ghi/researcher>"
+          },
+          {
+            "type": "URIRef",
+            "n3": "<https://abc.def/ghi/wonderOrg>"
+          }
+        ]
+      ]
+    },
+    "TL-02-partielle": {
+      "requête": "PREFIX : <https://abc.def/ghi/>\nPREFIX org: <http://www.w3.org/ns/org#>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nSELECT ?personne ?prenom ?nom WHERE {\n  :marketingDep org:unitOf :wonderOrg .\n  ?affectation a org:Membership ;\n    org:organization :marketingDep ;\n    org:role :marketingManager ;\n    org:member ?personne .\n  ?personne foaf:firstName ?prenom ; foaf:surname ?nom .\n}\n",
+      "variables": [
+        "personne",
+        "prenom",
+        "nom"
+      ],
+      "lignes": [
+        [
+          {
+            "type": "URIRef",
+            "n3": "<https://abc.def/ghi/francine>"
+          },
+          {
+            "type": "Literal",
+            "n3": "\"Francine\"",
+            "lexical": "Francine",
+            "langue": null,
+            "datatype_explicite": null,
+            "datatype_rdf": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          {
+            "type": "Literal",
+            "n3": "\"Brown\"",
+            "lexical": "Brown",
+            "langue": null,
+            "datatype_explicite": null,
+            "datatype_rdf": "http://www.w3.org/2001/XMLSchema#string"
+          }
+        ]
+      ]
+    },
+    "TL-03-partielle": {
+      "requête": "PREFIX : <https://abc.def/ghi/>\nPREFIX org: <http://www.w3.org/ns/org#>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nSELECT ?personne ?prenom ?nom WHERE {\n  :researchDep org:unitOf :wonderOrg .\n  ?affectation a org:Membership ;\n    org:organization :researchDep ;\n    org:role :chiefResearchOfficer ;\n    org:member ?personne .\n  ?personne foaf:firstName ?prenom ; foaf:surname ?nom .\n}\n",
+      "variables": [
+        "personne",
+        "prenom",
+        "nom"
+      ],
+      "lignes": [
+        [
+          {
+            "type": "URIRef",
+            "n3": "<https://abc.def/ghi/charles>"
+          },
+          {
+            "type": "Literal",
+            "n3": "\"Charles\"",
+            "lexical": "Charles",
+            "langue": null,
+            "datatype_explicite": null,
+            "datatype_rdf": "http://www.w3.org/2001/XMLSchema#string"
+          },
+          {
+            "type": "Literal",
+            "n3": "\"Turner\"",
+            "lexical": "Turner",
+            "langue": null,
+            "datatype_explicite": null,
+            "datatype_rdf": "http://www.w3.org/2001/XMLSchema#string"
+          }
+        ]
+      ]
+    }
+  }
+}

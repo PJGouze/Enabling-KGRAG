@@ -1,0 +1,11 @@
+PREFIX : <https://abc.def/ghi/>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+SELECT ?adresse ?type ?propriete ?valeur WHERE {
+  :charles vcard:hasAddress ?adresse .
+  ?adresse a ?type .
+  FILTER (?type = vcard:Home)
+  OPTIONAL {
+    ?adresse ?propriete ?valeur .
+    FILTER (?propriete != <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>)
+  }
+}

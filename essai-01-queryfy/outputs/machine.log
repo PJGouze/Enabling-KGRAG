@@ -1,0 +1,23 @@
+ProductName:		macOS
+ProductVersion:		15.0
+BuildVersion:		24A335
+arm64
+Python 3.12.6
+      Model Name: MacBook Air
+      Model Identifier: MacBookAir10,1
+      Chip: Apple M1
+      Total Number of Cores: 8 (4 performance and 4 efficiency)
+      Memory: 8 GB
+Graphics/Displays:
+
+    Apple M1:
+
+      Chipset Model: Apple M1
+      Type: GPU
+      Bus: Built-In
+      Total Number of Cores: 8
+      Vendor: Apple (0x106b)
+      Metal: Supported
+
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   460Gi   368Gi    58Gi    87%    3.0M  606M    0%   /System/Volumes/Data

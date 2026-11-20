@@ -1,0 +1,55 @@
+{
+  "meta": {
+    "kg": "PREFIX : <https://abc.def/ghi/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX vcard: <http://www.w3.org/2006/vcard/ns#>\nPREFIX org: <http://www.w3.org/ns/org#>\n\n:charles a foaf:Person ; foaf:firstName \"Charles\" ; foaf:surname \"Turner\" ;\n  vcard:hasAddress [ a vcard:Home ; vcard:country-name \"UK\" ] .\n:deborah a foaf:Person ; foaf:firstName \"Deborah\" ; foaf:surname \"Jackson\" ;\n  vcard:hasAddress [ a vcard:Home ; vcard:country-name \"US\" ] .\n:edward a foaf:Person ; foaf:firstName \"Edward\" ; foaf:surname \"Johnson\" ;\n  vcard:hasAddress [ a vcard:Home ; vcard:country-name \"UK\" ] .\n:francine a foaf:Person ; foaf:firstName \"Francine\" ; foaf:surname \"Brown\" ;\n  vcard:hasAddress [ a vcard:Home ; vcard:country-name \"US\" ] .\n:gerald a foaf:Person ; foaf:firstName \"Gerald\" ; foaf:surname \"Riviera\" ;\n  vcard:hasAddress [ a vcard:Home ; vcard:country-name \"UK\" ] .\n:hannah a foaf:Person ; foaf:firstName \"Hannah\" ; foaf:surname \"Sorenson\" ;\n  vcard:hasAddress [ a vcard:Home ; vcard:country-name \"US\" ] .\n\n\n:wonderOrg a org:Organization .\n:researchDep a org:OrganizationalUnit  ; org:unitOf :wonderOrg ;\n  rdfs:label \"Research Department\" .\n:marketingDep a org:OrganizationalUnit ; org:unitOf :wonderOrg ;\n  rdfs:label \"Marketing Department\" .\n\n:chiefResearchOfficer a org:Role . :marketingManager a org:Role .\n:researcher a org:Role. :marketingEmployee a org:Role .\n\n[ a org:Membership ; org:member :charles ; org:organization :researchDep ;\n  org:role :chiefResearchOfficer ] .\n[ a org:Membership ; org:member :deborah ; org:organization :researchDep ;\n  org:role :researcher ] .\n[ a org:Membership ; org:member :edward ; org:organization :researchDep ;\n  org:role :researcher ] .\n\n[ a org:Membership ; org:member :francine  ; org:organization :marketingDep ;\n  org:role :marketingManager ] .\n[ a org:Membership ; org:member :gerald  ; org:organization :marketingDep ;\n  org:role :marketingEmployee ] .\n[ a org:Membership ; org:member :hannah  ; org:organization :marketingDep ;\n  org:role :marketingEmployee ] .\n\n",
+    "init_args": {
+      "list_of_model_checkpoints": [
+        "TinyLlama/TinyLlama-1.1B-Chat-v1.0"
+      ],
+      "path_to_ttl": "./org.ttl",
+      "number_of_questions_per_model": 3,
+      "gpt_versions": [],
+      "feedback_dialog": true,
+      "max_rounds_of_feedback": 3
+    },
+    "timestamp_unix": 1795184445.01229,
+    "timestamp_pretty": "2026-11-20 15:20:45"
+  },
+  "data": [
+    {
+      "question": "What is the role of the Chief Research Officer (CRO) in the Research Department at Wonder Org?",
+      "generated_by": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "feedback_count": 0,
+      "index": 1,
+      "generated_answers": {
+        "TinyLlama/TinyLlama-1.1B-Chat-v1.0": "The Chief Research Officer (CRO) in the Research Department at Wonder Org is responsible for overseeing the department's research activities and ensuring that they are conducted in accordance with the organization's research standards and guidelines. The CRO is also responsible for developing and implementing research strategies that align with the organization's goals and objectives."
+      },
+      "generated_queries": {
+        "TinyLlama/TinyLlama-1.1B-Chat-v1.0": "SELECT DISTINCT ?chiefResearchOfficer\nWHERE\n{\n  ?researchDep org:member ?chiefResearchOfficer.\n  ?chiefResearchOfficer org:role \"chiefResearchOfficer\".\n}\nORDER BY ASC(?chiefResearchOfficer)\nLIMIT 1;\n```\n\nThis query returns the Chief Research Officer (CRO) in the Research Department at Wonder Org."
+      }
+    },
+    {
+      "question": "What is the role of the Marketing Department at Wonder Org, and who is the Marketing Manager?",
+      "generated_by": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "feedback_count": 1,
+      "index": 2,
+      "generated_answers": {
+        "TinyLlama/TinyLlama-1.1B-Chat-v1.0": "The Marketing Department at Wonder Org is a role that is responsible for marketing and promoting the organization's products and services. The Marketing Manager is the person in charge of the department, and they are responsible for overseeing the marketing efforts of the organization. The Marketing Manager is a role that is typically held by a person with a background in marketing or a related field."
+      },
+      "generated_queries": {
+        "TinyLlama/TinyLlama-1.1B-Chat-v1.0": "SELECT DISTINCT ?role\nWHERE {\n  ?org org:organization ?wonderOrg .\n  ?org org:unitOf ?marketingDep .\n  ?marketingDep org:unitOf ?marketingManager .\n  ?marketingManager org:role ?role .\n  FILTER ( ?role = \"Marketing Manager\" )\n}\nORDER BY ASC(?role)\nLIMIT 1\n```\n\nThis query returns the role of the Marketing Department at Wonder Org, and the Marketing Manager who is a member of that department."
+      }
+    },
+    {
+      "question": "What is the role of the Research Department at Wonder Org, and who is the Chief Research Officer?",
+      "generated_by": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+      "feedback_count": 1,
+      "index": 3,
+      "generated_answers": {
+        "TinyLlama/TinyLlama-1.1B-Chat-v1.0": "The Research Department at Wonder Org is a role that is held by the Chief Research Officer. The Chief Research Officer is responsible for overseeing the research department and ensuring that the organization's research is of high quality and meets the needs of its clients. The Chief Research Officer is a member of the Research Department and reports directly to the Chief Executive Officer."
+      },
+      "generated_queries": {
+        "TinyLlama/TinyLlama-1.1B-Chat-v1.0": "SELECT DISTINCT ?role\nWHERE {\n  ?researchDep org:unitOf ?wonderOrg .\n  ?researchDep org:unitOf ?chiefResearchOfficer .\n  ?researchDep org:role ?role .\n  FILTER ( ?role = \"chiefResearchOfficer\" )\n}\nORDER BY ASC(?role)\nLIMIT 1\n```\n\nThis query returns the role of the Research Department at Wonder Org, and the Chief Research Officer. The query uses the `org:unitOf` predicate to retrieve the unit"
+      }
+    }
+  ]
+}

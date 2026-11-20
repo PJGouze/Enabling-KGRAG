@@ -1,0 +1,46 @@
+{
+  "meta": {
+    "kg": "PREFIX : <https://abc.def/ghi/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX owl: <http://www.w3.org/2002/07/owl#>\nPREFIX foaf: <http://xmlns.com/foaf/0.1/>\nPREFIX vcard: <http://www.w3.org/2006/vcard/ns#>\nPREFIX org: <http://www.w3.org/ns/org#>\n\n:charles a foaf:Person ; foaf:firstName \"Charles\" ; foaf:surname \"Turner\" ;\n  vcard:hasAddress [ a vcard:Home ; vcard:country-name \"UK\" ] .\n:deborah a foaf:Person ; foaf:firstName \"Deborah\" ; foaf:surname \"Jackson\" ;\n  vcard:hasAddress [ a vcard:Home ; vcard:country-name \"US\" ] .\n:edward a foaf:Person ; foaf:firstName \"Edward\" ; foaf:surname \"Johnson\" ;\n  vcard:hasAddress [ a vcard:Home ; vcard:country-name \"UK\" ] .\n:francine a foaf:Person ; foaf:firstName \"Francine\" ; foaf:surname \"Brown\" ;\n  vcard:hasAddress [ a vcard:Home ; vcard:country-name \"US\" ] .\n:gerald a foaf:Person ; foaf:firstName \"Gerald\" ; foaf:surname \"Riviera\" ;\n  vcard:hasAddress [ a vcard:Home ; vcard:country-name \"UK\" ] .\n:hannah a foaf:Person ; foaf:firstName \"Hannah\" ; foaf:surname \"Sorenson\" ;\n  vcard:hasAddress [ a vcard:Home ; vcard:country-name \"US\" ] .\n\n\n:wonderOrg a org:Organization .\n:researchDep a org:OrganizationalUnit  ; org:unitOf :wonderOrg ;\n  rdfs:label \"Research Department\" .\n:marketingDep a org:OrganizationalUnit ; org:unitOf :wonderOrg ;\n  rdfs:label \"Marketing Department\" .\n\n:chiefResearchOfficer a org:Role . :marketingManager a org:Role .\n:researcher a org:Role. :marketingEmployee a org:Role .\n\n[ a org:Membership ; org:member :charles ; org:organization :researchDep ;\n  org:role :chiefResearchOfficer ] .\n[ a org:Membership ; org:member :deborah ; org:organization :researchDep ;\n  org:role :researcher ] .\n[ a org:Membership ; org:member :edward ; org:organization :researchDep ;\n  org:role :researcher ] .\n\n[ a org:Membership ; org:member :francine  ; org:organization :marketingDep ;\n  org:role :marketingManager ] .\n[ a org:Membership ; org:member :gerald  ; org:organization :marketingDep ;\n  org:role :marketingEmployee ] .\n[ a org:Membership ; org:member :hannah  ; org:organization :marketingDep ;\n  org:role :marketingEmployee ] .\n\n",
+    "init_args": {
+      "list_of_model_checkpoints": [
+        "Qwen/Qwen2.5-0.5B-Instruct"
+      ],
+      "path_to_ttl": "./org.ttl",
+      "number_of_questions_per_model": 3,
+      "gpt_versions": [],
+      "feedback_dialog": true,
+      "max_rounds_of_feedback": 3
+    },
+    "timestamp_unix": 1795184562.908957,
+    "timestamp_pretty": "2026-11-20 15:22:42"
+  },
+  "data": [
+    {
+      "question": "What is the address of Charles Turner's home?",
+      "generated_by": "Qwen/Qwen2.5-0.5B-Instruct",
+      "feedback_count": 0,
+      "index": 1,
+      "generated_answers": {
+        "Qwen/Qwen2.5-0.5B-Instruct": "vcard:Home"
+      }
+    },
+    {
+      "question": "Which organization has Edward Johnson as its chief research officer?",
+      "generated_by": "Qwen/Qwen2.5-0.5B-Instruct",
+      "feedback_count": 0,
+      "index": 2,
+      "generated_answers": {
+        "Qwen/Qwen2.5-0.5B-Instruct": "The organization with Edward Johnson as its chief research officer is the Research Department."
+      }
+    },
+    {
+      "question": "Who is the marketing manager for Deborah Jackson?",
+      "generated_by": "Qwen/Qwen2.5-0.5B-Instruct",
+      "feedback_count": 0,
+      "index": 3,
+      "generated_answers": {
+        "Qwen/Qwen2.5-0.5B-Instruct": "The marketing manager for Deborah Jackson is Edward Johnson."
+      }
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+PREFIX : <https://abc.def/ghi/>
+PREFIX org: <http://www.w3.org/ns/org#>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+SELECT ?personne ?prenom ?nom WHERE {
+  :researchDep org:unitOf :wonderOrg .
+  ?affectation a org:Membership ;
+    org:organization :researchDep ;
+    org:role :chiefResearchOfficer ;
+    org:member ?personne .
+  ?personne foaf:firstName ?prenom ; foaf:surname ?nom .
+}

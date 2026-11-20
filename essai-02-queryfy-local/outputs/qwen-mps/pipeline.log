@@ -1,0 +1,47 @@
+DatasetGenerator based on LLMs
+----------------------------------------------
+Model checkpoints: 1
+['Qwen/Qwen2.5-0.5B-Instruct']
+----------------------------------------------
+Questions per Model:
+3
+----------------------------------------------
+TTL file:
+./org.ttl
+----------------------------------------------
+GPT versions for data enrichment:
+[]
+
+=================================
+  Generating questions
+=================================
+===============================================
+            Qwen/Qwen2.5-0.5B-Instruct
+===============================================
+Sliding Window Attention is enabled but not implemented for `eager`; unexpected results may be encountered.
+Modèle=Qwen/Qwen2.5-0.5B-Instruct, révision=7ae557604adf67be50417f59c2c2f167def9a775, appareil=mps:0, précision=torch.float16
+/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-02-queryfy-local/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:631: UserWarning: `do_sample` is set to `False`. However, `temperature` is set to `0.7` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `temperature`.
+  warnings.warn(
+/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-02-queryfy-local/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:636: UserWarning: `do_sample` is set to `False`. However, `top_p` is set to `0.8` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_p`.
+  warnings.warn(
+/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-02-queryfy-local/.venv/lib/python3.12/site-packages/transformers/generation/configuration_utils.py:653: UserWarning: `do_sample` is set to `False`. However, `top_k` is set to `20` -- this flag is only used in sample-based generation modes. You should set `do_sample=True` or unset `top_k`.
+  warnings.warn(
+Réponse brute (questions): "1. What is the address of Charles Turner's home?\n2. Which organization has Edward Johnson as its chief research officer?\n3. Who is the marketing manager for Deborah Jackson?"
+=================================
+  Generating answers
+=================================
+===============================================
+            Qwen/Qwen2.5-0.5B-Instruct
+===============================================
+=================================
+  Generating queries
+=================================
+===============================================
+            Qwen/Qwen2.5-0.5B-Instruct
+===============================================
+==========================================
+  Executing queries and saving the results
+==========================================
+real 18.74
+user 6.74
+sys 1.96

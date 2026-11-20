@@ -1,0 +1,6 @@
+run:
+  models:
+    - Qwen/Qwen2.5-0.5B-Instruct
+  ttl_path: ./org.ttl
+  number_of_questions: 3
+  gpt_versions: []

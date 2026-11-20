@@ -1,0 +1,48 @@
+RDFLib 7.6.0 — 71 triplets
+_:n327a9aee928c41cd992bab3a6cdf5706b7 org:organization :researchDep
+_:n327a9aee928c41cd992bab3a6cdf5706b7 org:role :chiefResearchOfficer
+:charles rdf:type foaf:Person
+:charles vcard:hasAddress _:n327a9aee928c41cd992bab3a6cdf5706b1
+:charles foaf:firstName "Charles"
+:charles foaf:surname "Turner"
+:researchDep rdf:type org:OrganizationalUnit
+:researchDep rdfs:label "Research Department"
+:researchDep org:unitOf :wonderOrg
+
+Contrôle SPARQL écrit pour l’essai
+PREFIX : <https://abc.def/ghi/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+SELECT ?prenom WHERE {
+  :charles foaf:firstName ?prenom .
+}
+"Charles" — Literal, datatype explicite=None, langue=None
+
+Rejeu de paper/full_dataset.json
+{
+  "mode": "rejeu",
+  "index": 11,
+  "question": "What is the full name of the person who holds the role of chief research officer in the Research Department?",
+  "modele_question": "openchat/openchat-3.6-8b-20240522",
+  "modele_requete": "openchat/openchat-3.6-8b-20240522",
+  "reponse_textuelle_du_modele": "Charles Turner:charles",
+  "requete_brute": "``` \nSELECT?fullName WHERE {\n ?person foaf:firstName?firstName ; foaf:surname?surname.\n  [ a org:Membership ; org:member?person ; org:organization :researchDep ;\n    org:role :chiefResearchOfficer ].\n  BIND(concat(?firstName, \" \",?surname) as?fullName)\n}\n```",
+  "requete_executee": " \nSELECT ?fullName WHERE {\n  ?person foaf:firstName ?firstName ; foaf:surname ?surname.\n  [ a org:Membership ; org:member ?person ; org:organization :researchDep ;\n    org:role :chiefResearchOfficer ].\n  BIND(concat( ?firstName, ' ', ?surname) as ?fullName)\n}\n",
+  "resultat_publie": [
+    [
+      "Charles Turner"
+    ]
+  ],
+  "resultat_local": [
+    [
+      "Charles Turner"
+    ]
+  ],
+  "termes_rdf": [
+    [
+      {
+        "terme": "\"Charles Turner\"",
+        "type": "Literal"
+      }
+    ]
+  ]
+}

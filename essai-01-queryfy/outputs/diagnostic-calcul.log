@@ -1,0 +1,12 @@
+/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-01-queryfy/.venv/lib/python3.12/site-packages/torch/_subclasses/functional_tensor.py:377: UserWarning: Failed to initialize NumPy: No module named 'numpy' (Triggered internally at /Users/runner/work/pytorch/pytorch/torch/csrc/utils/tensor_numpy.cpp:82.)
+  cpu = _conversion_method_template(device=torch.device("cpu"))
+Python 3.12.6 (arm64)
+PyTorch 2.15.0
+CUDA compilé : False
+CUDA disponible : False
+MPS compilé : True
+MPS disponible : False
+cpu : calcul réussi, résultat=2.0
+mps : RuntimeError: MPS backend is unavailable: no supported Metal GPU was found. This can happen when running inside a virtual machine, sandbox or container without GPU access
+cuda : AssertionError: Torch not compiled with CUDA enabled
+.venv/bin/python diagnostic_calcul.py  0.75s user 0.18s system 16% cpu 5.680 total

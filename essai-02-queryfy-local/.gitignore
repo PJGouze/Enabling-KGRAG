@@ -1,0 +1,4 @@
+/.venv/
+/model-cache/
+/outputs/install.log
+__pycache__/

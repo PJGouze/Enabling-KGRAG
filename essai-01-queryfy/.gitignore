@@ -1,0 +1,4 @@
+/.venv/
+/upstream/
+/installation.log
+__pycache__/
