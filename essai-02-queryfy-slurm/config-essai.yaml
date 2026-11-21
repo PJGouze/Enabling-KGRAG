@@ -1,0 +1,6 @@
+run:
+  models:
+    - microsoft/Phi-3-mini-128k-instruct
+  ttl_path: ./org.ttl
+  number_of_questions: 3
+  gpt_versions: []
