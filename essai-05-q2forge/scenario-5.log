@@ -1,0 +1,48 @@
+{"evenement": "depart", "question": "Qui occupe le rôle chief research officer dans le département Research Department ?", "scenario": 5}
+app.scenarios.scenario_5.scenario_5 INFO - Constructing state graph for Scenario 5
+app.utils.config_manager INFO - Loading custom configuration file: /home/pjgouze/Documents/Enabling-KGRAG/essai-05-q2forge/params-org.yml
+app.scenarios.scenario_5.scenario_5 INFO - Running scenario: scenario_5
+{"evenement": "mise_a_jour", "donnees": {"init": {"scenario_id": "scenario_5"}}}
+app.utils.graph_nodes INFO - Validating the question ...
+app.utils.graph_nodes DEBUG - Validation question prompt created:
+
+You are a specialized assistant designed to help users validate questions related to the Graphe organisationnel Knowledge Graph.
+
+You are provided with a user's question in natural language.
+
+You are tasked with validating the question to ensure that it is clear, answerable, and relevant to the knowledge graph.
+
+Answer with a boolean value indicating whether the question is valid or not. Do not provide any additional information.
+
+Here is the Knowledge Graph's description:
+Graphe RDF d’organisations, de personnes et de leurs affectations professionnelles.
+
+The user's question is:
+Qui occupe le rôle chief research officer dans le département Research Department ?
+
+Answer with "true" if the question is valid, and "false" if it is not.
+.
+app.utils.config_manager DEBUG - Getting seq2seq model for scenario: scenario_5 and Node: validate_question
+app.utils.config_manager INFO - Seq2Seq model initialized for scenario_5 and Node: validate_question with config: model='llama3.2:1b' temperature=0.0 top_p=0.95
+app.utils.config_manager DEBUG - Current LLM config used: {'scenario_5': {'validate_question': ChatOllama(model='llama3.2:1b', temperature=0.0, top_p=0.95)}}
+app.utils.graph_nodes DEBUG - Validation of the question results: true
+app.utils.graph_routers INFO - Question validation passed.
+{"evenement": "mise_a_jour", "donnees": {"validate_question": {"messages": {"content": "true", "additional_kwargs": {}, "response_metadata": {"model": "llama3.2:1b", "created_at": "2026-11-25T10:36:38.184885133Z", "done": true, "done_reason": "stop", "total_duration": 3549570477, "load_duration": 1573477232, "prompt_eval_count": 173, "prompt_eval_duration": 1920085000, "eval_count": 2, "eval_duration": 49643000, "logprobs": null, "model_name": "llama3.2:1b"}, "type": "ai", "name": null, "id": "run--01a21247-55b3-764c-a89c-c7fd0dac1144-0", "example": false, "tool_calls": [], "invalid_tool_calls": [], "usage_metadata": {"input_tokens": 173, "output_tokens": 2, "total_tokens": 175}}, "question_validation_results": "true"}}}
+app.utils.graph_nodes DEBUG - Preprocessing the question...
+app.utils.graph_nodes INFO - Extracted following named entities: Qui occupe le rôle chief research officer, département Research Department
+{"evenement": "mise_a_jour", "donnees": {"preprocess_question": {"messages": {"content": "Qui occupe le rôle chief research officer, département Research Department", "additional_kwargs": {}, "response_metadata": {}, "type": "ai", "name": null, "id": "ebc539d0-1db1-4566-a871-e0dfe0747406", "example": false, "tool_calls": [], "invalid_tool_calls": [], "usage_metadata": null}, "question_relevant_entities": ["Qui occupe le rôle chief research officer", "département Research Department"], "number_of_tries": 0}}}
+app.utils.config_manager DEBUG - Embeddings directory: /tmp/enabling-kgrag-gen2kgbot/donnees-org/org/faiss_embeddings/classes_nomic
+app.utils.config_manager INFO - Text embedding model initialized: ollama-embeddings - nomic-embed-text 
+faiss.loader INFO - Loading faiss with AVX2 support.
+faiss.loader INFO - Could not load library with AVX2 support due to:
+ModuleNotFoundError("No module named 'faiss.swigfaiss_avx2'")
+faiss.loader INFO - Loading faiss.
+faiss.loader INFO - Successfully loaded faiss.
+app.utils.config_manager INFO - Classes context vector DB initialized.
+app.utils.graph_nodes INFO - Looking for classes related to the question's named entities: Qui occupe le rôle chief research officer, département Research Department
+app.utils.graph_nodes INFO - Found 0 classes related to the question.
+app.utils.graph_nodes DEBUG - Classes found: 
+app.utils.graph_nodes INFO - Keeping 0 classes after filtering.
+app.utils.graph_routers INFO - Looking for class contexts in the cache folder...
+{"evenement": "mise_a_jour", "donnees": {"select_similar_classes": {"selected_classes": []}}}
+{"evenement": "fin"}

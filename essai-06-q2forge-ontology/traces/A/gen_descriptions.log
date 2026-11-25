@@ -1,0 +1,14 @@
+/home/pjgouze/Documents/Enabling-KGRAG/essai-05-q2forge/.venv-backend/lib/python3.12/site-packages/langgraph/checkpoint/base/__init__.py:18: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+app.utils.config_manager INFO - Loading custom configuration file: /home/pjgouze/Documents/Enabling-KGRAG/essai-06-q2forge-ontology/configurations/A.yml
+app.preprocessing.gen_descriptions INFO - Retrieving property descriptions from the SPARQL endpoint
+app.preprocessing.gen_descriptions WARNING - Unexpected SPARQL result format: {}
+app.preprocessing.gen_descriptions INFO - Retrieved 0 (property,label,description) tuples.
+app.preprocessing.gen_descriptions INFO - Retrieving class descriptions from the SPARQL endpoint
+app.preprocessing.gen_descriptions WARNING - Unexpected SPARQL result format: {}
+app.preprocessing.gen_descriptions INFO - Retrieved 0 (class,label,description) tuples.
+app.preprocessing.gen_descriptions INFO - Retrieving classes with instances from the SPARQL endpoint
+app.preprocessing.gen_descriptions INFO - Saved classes with instances to /tmp/enabling-kgrag-gen2kgbot/tmp-A/org_classes_with_instances.txt.
+app.preprocessing.gen_descriptions INFO - Retrieved 6 classes with instances.
+app.preprocessing.gen_descriptions INFO - Keeping 0 classes after removing those with no instance.
+app.preprocessing.gen_descriptions INFO - Execution time: 113.0 ms

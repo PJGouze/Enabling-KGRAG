@@ -1,0 +1,4 @@
+@prefix org: <http://www.w3.org/ns/org#> .
+
+[] a org:Role .
+

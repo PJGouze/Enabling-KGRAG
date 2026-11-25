@@ -1,0 +1,1 @@
+{"results": {"bindings": [{"affectation": {"type": "bnode", "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"}, "personne": {"type": "uri", "value": "https://abc.def/ghi/charles"}}]}, "head": {"vars": ["personne", "affectation"]}}

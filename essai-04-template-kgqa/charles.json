@@ -1,0 +1,12 @@
+{
+  "rôle": {
+    "type": "uri",
+    "value": "https://abc.def/ghi/chiefResearchOfficer",
+    "libelle_si_absent": "chief research officer"
+  },
+  "département": {
+    "type": "uri",
+    "value": "https://abc.def/ghi/researchDep"
+  },
+  "cible_attendue": "https://abc.def/ghi/charles"
+}

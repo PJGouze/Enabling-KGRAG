@@ -1,0 +1,9 @@
+PREFIX org: <http://www.w3.org/ns/org#>
+SELECT ?personne ?affectation WHERE {
+  VALUES (?role ?departement) { (<https://abc.def/ghi/chiefResearchOfficer> <https://abc.def/ghi/researchDep>) }
+  ?affectation a org:Membership ;
+    org:member ?personne ;
+    org:role ?role ;
+    org:organization ?departement .
+}
+ORDER BY ?personne ?affectation

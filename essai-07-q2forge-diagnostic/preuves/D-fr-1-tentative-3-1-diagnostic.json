@@ -1,0 +1,144 @@
+{
+  "syntaxe": true,
+  "executable": true,
+  "resultat_sparql": {
+    "results": {
+      "bindings": []
+    },
+    "head": {
+      "vars": [
+        "r",
+        "o",
+        "m"
+      ]
+    }
+  },
+  "entite_exacte": false,
+  "reconstruction_stricte": {
+    "projection": [
+      "r",
+      "o",
+      "m"
+    ],
+    "motifs": [
+      [
+        {
+          "type": "variable",
+          "value": "o"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#Organization"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "o"
+        },
+        {
+          "type": "variable",
+          "value": "m"
+        },
+        {
+          "type": "variable",
+          "value": "o"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "o"
+        },
+        {
+          "type": "variable",
+          "value": "m"
+        },
+        {
+          "type": "variable",
+          "value": "r"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "m"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        {
+          "type": "uri",
+          "value": "http://xmlns.com/foaf/0.1/Person"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "r"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#Role"
+        }
+      ]
+    ],
+    "constantes": [
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#Organization"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#Role"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    "variables_partagees": [
+      "m",
+      "o",
+      "r"
+    ],
+    "values": [],
+    "solutions": []
+  },
+  "controles_par_solution": [],
+  "Answers_adaptes": [],
+  "adaptation_complete": false,
+  "verdict_ensembles": "Au moins une preuve manque ou diffère du motif exact",
+  "diagnostic_motif": {
+    "statut": "diagnostic partiel des motifs obligatoires",
+    "role_IRI_ou_libelle_exact": false,
+    "departement_IRI_ou_libelle_exact": false,
+    "jointure_des_deux_contraintes_avec_cible": false,
+    "type_org_Membership": false,
+    "type_sur_jointure": false,
+    "limite": "Ce relevé couvre les motifs obligatoires, les labels constants et les VALUES univoques. Les expressions FILTER et les prédicats variables restent à examiner."
+  },
+  "variable_cible": null,
+  "nombre_liaisons": 0,
+  "preuve_complete": false,
+  "couverture_reference": {
+    "reference_couverte": false,
+    "correspondances": []
+  },
+  "triplets_par_solution": [],
+  "fragment_supporte": true,
+  "semantiquement_correcte": false
+}

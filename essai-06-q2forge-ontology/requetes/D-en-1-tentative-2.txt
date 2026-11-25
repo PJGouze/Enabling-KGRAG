@@ -1,0 +1,32 @@
+La consulta SPARQL proporcionada no contiene una consulta válida. La consulta utiliza algunas clases y propiedades de la base de datos Graphe, pero no utiliza una consulta válida para obtener la información solicitada.
+
+Para generar una consulta válida, debemos utilizar las clases y propiedades de la base de datos Graphe para obtener la información solicitada. En este caso, la consulta se puede reformular de la siguiente manera:
+
+```sparql
+prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+SELECT ?role ?person ?unit
+WHERE {
+  ?unit a org:OrganizationalUnit ;
+    ?person a foaf:Person ;
+    ?unit vcard:unitOf ?unit ;
+    ?person vcard:hasAddress ?address ;
+    ?unit rdfs:label "OrganizationalUnit" ;
+    ?unit rdfs:label "Unité opérationnelle" ;
+    ?unit rdfs:label "Unità Organizzativa" ;
+    ?unit rdfs:label "unidad organizativa"
+  WHERE {
+    ?person foaf:firstName "John" ;
+    ?person foaf:surname "Doe" ;
+    ?unit org:unitOf ?person ;
+    ?unit org:unitOf ?person
+  }
+  AND ?unit rdfs:label "Research Department" ;
+  ?unit rdfs:label "Departamento de Investigación"
+}
+```
+
+Esta consulta utiliza las clases `org:OrganizationalUnit`, `org:Membership`, `org:Role`, `foaf:Person` y `vcard:Home` para obtener la información solicitada.

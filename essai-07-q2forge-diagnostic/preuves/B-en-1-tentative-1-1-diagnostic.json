@@ -1,0 +1,13 @@
+{
+  "syntaxe": false,
+  "executable": false,
+  "erreur": {
+    "phase": "syntaxe",
+    "type": "ParseException",
+    "message": "Expected SelectQuery, found '?'  (at char 349), (line:12, col:3)"
+  },
+  "variable_cible": null,
+  "preuve_complete": false,
+  "fragment_supporte": null,
+  "semantiquement_correcte": null
+}

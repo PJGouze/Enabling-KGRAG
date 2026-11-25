@@ -1,0 +1,13 @@
+{
+  "syntaxe": false,
+  "executable": false,
+  "erreur": {
+    "phase": "syntaxe",
+    "type": "ParseException",
+    "message": "Expected {SelectQuery | ConstructQuery | DescribeQuery | AskQuery}, found 'PREFIX'  (at char 1), (line:2, col:1)"
+  },
+  "variable_cible": null,
+  "preuve_complete": false,
+  "fragment_supporte": null,
+  "semantiquement_correcte": null
+}

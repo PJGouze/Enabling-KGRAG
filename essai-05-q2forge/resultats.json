@@ -1,0 +1,82 @@
+{
+  "audit": "audit-pilote.md",
+  "preuves_et_verdicts": "controles.json",
+  "reference": {
+    "requete": "requetes/reference.rq",
+    "evaluation": "evaluation-reference.json",
+    "triplets_graphe": 71,
+    "solutions": 1,
+    "triplets_preuve": 4,
+    "verdict": "équivalent au pilote"
+  },
+  "negatif": {
+    "graphe": "org-jointure-negative.ttl",
+    "triplets_graphe": 75,
+    "solutions": {
+      "reference": 0,
+      "role-seul": 1,
+      "departement-seul": 3
+    },
+    "branches_reelles": {
+      "appartenance": "confirmée",
+      "structure": "rejetée"
+    },
+    "jointure_inventee": {
+      "appartenance": "rejetée",
+      "structure": "acceptée"
+    }
+  },
+  "endpoint": {
+    "compte": "endpoint-compte.json",
+    "reference": "endpoint-reference.json"
+  },
+  "pretraitement": {
+    "classes_instanciees": 6,
+    "descriptions_classes": 0,
+    "descriptions_proprietes": 0,
+    "documents_faiss": 0,
+    "journal": "pretraitement.log",
+    "journal_embeddings": "embeddings.log"
+  },
+  "scenario_5": {
+    "question": "Qui occupe le rôle chief research officer dans le département Research Department ?",
+    "enrichissement": false,
+    "configuration": "params-org.yml",
+    "manifeste": "manifest.json",
+    "tentative_initiale": {
+      "sortie": "scenario-5-sans-ner.log",
+      "stderr": "scenario-5-sans-ner-erreur.log",
+      "code_sortie": 1,
+      "erreur": "[E050] Can't find model 'en_core_sci_lg'. It doesn't seem to be a Python package or a valid path to a data directory."
+    },
+    "rejeu": {
+      "sortie": "scenario-5.log",
+      "stderr": "scenario-5-erreur.log",
+      "code_sortie": 0,
+      "validation_question": "true",
+      "entites_ner": [
+        "Qui occupe le rôle chief research officer",
+        "département Research Department"
+      ],
+      "classes_selectionnees": [],
+      "contexte_validation": "Prompt capturé dans scenario-5.log",
+      "contexte_generation": null,
+      "noeud_generation_atteint": false,
+      "requete_brute": null,
+      "corrections": [],
+      "requete_finale": null,
+      "resultat_sparql": null,
+      "statut": "arrêt après sélection vide des classes"
+    },
+    "evaluation_generation": {
+      "syntaxe": "non évaluable sans requête générée",
+      "executable": "non évaluable sans requête générée",
+      "entite": "non évaluable sans requête générée",
+      "contraintes": "non évaluable sans requête générée",
+      "jointure": "non évaluable sans requête générée",
+      "type": "non évaluable sans requête générée",
+      "completude": "non évaluable sans requête générée",
+      "alternatives": "non évaluable sans requête générée"
+    }
+  }
+}

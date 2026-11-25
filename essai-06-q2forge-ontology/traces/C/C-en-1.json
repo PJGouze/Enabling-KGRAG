@@ -1,0 +1,87 @@
+{
+  "secondes": 20.723,
+  "code": 0,
+  "trace": "traces/C/C-en-1.log",
+  "question": "Who holds the role of chief research officer in the Research Department?",
+  "noeuds": [
+    {
+      "init": {
+        "scenario_id": "scenario_5"
+      }
+    },
+    {
+      "validate_question": {
+        "messages": {
+          "content": "true",
+          "additional_kwargs": {},
+          "response_metadata": {
+            "model": "llama3.2:1b",
+            "created_at": "2026-11-25T12:04:15.869198771Z",
+            "done": true,
+            "done_reason": "stop",
+            "total_duration": 3367743241,
+            "load_duration": 1372691053,
+            "prompt_eval_count": 170,
+            "prompt_eval_duration": 1940652000,
+            "eval_count": 2,
+            "eval_duration": 49749000,
+            "logprobs": null,
+            "model_name": "llama3.2:1b"
+          },
+          "type": "ai",
+          "name": null,
+          "id": "run--01a21297-9030-7704-8ebc-df8ba11131b3-0",
+          "example": false,
+          "tool_calls": [],
+          "invalid_tool_calls": [],
+          "usage_metadata": {
+            "input_tokens": 170,
+            "output_tokens": 2,
+            "total_tokens": 172
+          }
+        },
+        "question_validation_results": "true"
+      }
+    },
+    {
+      "preprocess_question": {
+        "messages": {
+          "content": "chief research officer, Research Department",
+          "additional_kwargs": {},
+          "response_metadata": {},
+          "type": "ai",
+          "name": null,
+          "id": "713455fb-d071-4576-ade9-c4ae145ddfb6",
+          "example": false,
+          "tool_calls": [],
+          "invalid_tool_calls": [],
+          "usage_metadata": null
+        },
+        "question_relevant_entities": [
+          "chief research officer",
+          "Research Department"
+        ],
+        "number_of_tries": 0
+      }
+    },
+    {
+      "select_similar_classes": {
+        "selected_classes": []
+      }
+    }
+  ],
+  "scores": [
+    {
+      "texte": "chief research officer",
+      "classe_distance": []
+    },
+    {
+      "texte": "Research Department",
+      "classe_distance": []
+    },
+    {
+      "texte": "chief research officer, Research Department",
+      "classe_distance": []
+    }
+  ]
+}

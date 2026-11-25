@@ -1,0 +1,92 @@
+/home/pjgouze/Documents/Enabling-KGRAG/essai-05-q2forge/.venv-backend/lib/python3.12/site-packages/langgraph/checkpoint/base/__init__.py:18: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+app.utils.config_manager INFO - Loading custom configuration file: /home/pjgouze/Documents/Enabling-KGRAG/essai-06-q2forge-ontology/configurations/B.yml
+app.preprocessing.gen_descriptions INFO - Retrieving property descriptions from the SPARQL endpoint
+app.preprocessing.gen_descriptions INFO - Retrieved 434 (property,label,description) tuples.
+app.preprocessing.gen_descriptions INFO - Retrieving class descriptions from the SPARQL endpoint
+app.preprocessing.gen_descriptions INFO - Retrieved 86 (class,label,description) tuples.
+app.preprocessing.gen_descriptions INFO - Retrieving classes with instances from the SPARQL endpoint
+app.preprocessing.gen_descriptions INFO - Saved classes with instances to /tmp/enabling-kgrag-gen2kgbot/tmp-B/org_classes_with_instances.txt.
+app.preprocessing.gen_descriptions INFO - Retrieved 6 classes with instances.
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class org:FormalOrganization
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class org:Site
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class org:OrganizationalCollaboration
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class org:ChangeEvent
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class org:Post
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class rdfs:Class
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class foaf:LabelProperty
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class foaf:Agent
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class http://www.w3.org/2003/01/geo/wgs84_pos#SpatialThing
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class foaf:Document
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class foaf:Organization
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class foaf:Group
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class foaf:Project
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class foaf:Image
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class foaf:PersonalProfileDocument
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class foaf:OnlineAccount
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class foaf:OnlineGamingAccount
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class foaf:OnlineEcommerceAccount
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class foaf:OnlineChatAccount
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Acquaintance
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Address
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Agent
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:BBS
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Car
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Cell
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Child
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Colleague
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Contact
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Coresident
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Coworker
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Crush
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Date
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Dom
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Email
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Emergency
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Fax
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Female
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Friend
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Gender
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Group
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:ISDN
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Individual
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Internet
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Intl
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Kin
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Kind
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Label
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Location
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Male
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Me
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Met
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Modem
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Msg
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Muse
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Name
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Neighbor
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:None
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Organization
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Other
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:PCS
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Pager
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Parcel
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Parent
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Postal
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Pref
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:RelatedType
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Sibling
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Spouse
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Sweetheart
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Tel
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:TelephoneType
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Text
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:TextPhone
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Type
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Unknown
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:VCard
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Video
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Voice
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:Work
+app.preprocessing.gen_descriptions DEBUG - Ignoring empty class vcard:X400
+app.preprocessing.gen_descriptions INFO - Keeping 6 classes after removing those with no instance.
+app.preprocessing.gen_descriptions INFO - Execution time: 1571.3 ms

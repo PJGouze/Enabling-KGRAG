@@ -1,0 +1,31 @@
+/home/pjgouze/Documents/Enabling-KGRAG/essai-05-q2forge/.venv-backend/lib/python3.12/site-packages/langgraph/checkpoint/base/__init__.py:18: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+Traceback (most recent call last):
+  File "/home/pjgouze/Documents/Enabling-KGRAG/essai-05-q2forge/scenario5.py", line 30, in main
+    asyncio.run(run(args.config))
+  File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+    return runner.run(main)
+           ^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+    return self._loop.run_until_complete(task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/asyncio/base_events.py", line 687, in run_until_complete
+    return future.result()
+           ^^^^^^^^^^^^^^^
+  File "/home/pjgouze/Documents/Enabling-KGRAG/essai-05-q2forge/scenario5.py", line 17, in run
+    async for update in graph.astream({"initial_question": QUESTION}, stream_mode="updates"):
+  File "/home/pjgouze/Documents/Enabling-KGRAG/essai-05-q2forge/.venv-backend/lib/python3.12/site-packages/langgraph/pregel/__init__.py", line 2732, in astream
+    async for _ in runner.atick(
+  File "/tmp/enabling-kgrag-gen2kgbot/app/utils/graph_nodes.py", line 47, in preprocess_question
+    relevant_entities_list = extract_relevant_entities_spacy(
+                             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/tmp/enabling-kgrag-gen2kgbot/app/utils/question_preprocessing.py", line 20, in extract_relevant_entities_spacy
+    nlp = spacy.load("en_core_sci_lg")  # YT works best
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pjgouze/Documents/Enabling-KGRAG/essai-05-q2forge/.venv-backend/lib/python3.12/site-packages/spacy/__init__.py", line 74, in load
+    return util.load_model(
+           ^^^^^^^^^^^^^^^^
+  File "/home/pjgouze/Documents/Enabling-KGRAG/essai-05-q2forge/.venv-backend/lib/python3.12/site-packages/spacy/util.py", line 531, in load_model
+    raise IOError(Errors.E050.format(name=name))
+OSError: [E050] Can't find model 'en_core_sci_lg'. It doesn't seem to be a Python package or a valid path to a data directory.
+During task with name 'preprocess_question' and id '3ad4605d-f478-5882-f803-771fa3d9f750'

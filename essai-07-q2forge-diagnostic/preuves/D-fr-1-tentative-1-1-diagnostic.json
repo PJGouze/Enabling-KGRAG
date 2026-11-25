@@ -1,0 +1,13 @@
+{
+  "syntaxe": false,
+  "executable": false,
+  "erreur": {
+    "phase": "syntaxe",
+    "type": "ParseException",
+    "message": "Expected end of text, found '`'  (at char 315), (line:15, col:1)"
+  },
+  "variable_cible": null,
+  "preuve_complete": false,
+  "fragment_supporte": null,
+  "semantiquement_correcte": null
+}

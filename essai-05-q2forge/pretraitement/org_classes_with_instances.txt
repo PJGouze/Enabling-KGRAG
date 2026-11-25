@@ -1,0 +1,6 @@
+foaf:Person
+vcard:Home
+org:Membership
+org:OrganizationalUnit
+org:Role
+org:Organization

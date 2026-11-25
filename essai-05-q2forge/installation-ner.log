@@ -1,0 +1,4 @@
+Collecting https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_core_sci_lg-0.5.4.tar.gz
+  Downloading https://s3-us-west-2.amazonaws.com/ai2-s2-scispacy/releases/v0.5.4/en_core_sci_lg-0.5.4.tar.gz (531.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━╸    483.3/531.2 MB 719.8 kB/s eta 0:01:07
+ERROR: Operation cancelled by user

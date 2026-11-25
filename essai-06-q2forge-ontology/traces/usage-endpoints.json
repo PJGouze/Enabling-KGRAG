@@ -1,0 +1,20 @@
+{
+  "original": {
+    "classes_instanciees": 2,
+    "descriptions_classes": 1,
+    "descriptions_proprietes": 1,
+    "autres": 8
+  },
+  "lexical": {
+    "classes_instanciees": 2,
+    "descriptions_classes": 1,
+    "descriptions_proprietes": 1,
+    "autres": 8
+  },
+  "schema": {
+    "classes_instanciees": 0,
+    "descriptions_classes": 2,
+    "descriptions_proprietes": 2,
+    "autres": 0
+  }
+}

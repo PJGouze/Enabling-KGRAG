@@ -1,0 +1,15 @@
+{
+  "question": "Qui occupe le rôle {rôle} dans le département {département} ?",
+  "parametres": {
+    "rôle": {"variable": "role", "type": "uri"},
+    "département": {"variable": "departement", "type": "uri"}
+  },
+  "prefixes": ["PREFIX org: <http://www.w3.org/ns/org#>"],
+  "projection": ["personne", "affectation"],
+  "motif": [
+    "?affectation a org:Membership ;",
+    "  org:member ?personne ;",
+    "  org:role ?role ;",
+    "  org:organization ?departement ."
+  ]
+}

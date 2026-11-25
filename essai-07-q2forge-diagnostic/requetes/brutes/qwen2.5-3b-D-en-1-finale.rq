@@ -1,0 +1,25 @@
+
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX org: <http://www.w3.org/ns/org#>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+
+SELECT ?person ?role ?unit
+WHERE {
+    ?person a foaf:Person ;
+            foaf:firstName ?firstName ;
+            foaf:surname ?lastName .
+    
+    ?unit a org:OrganizationalUnit ;
+           rdfs:label ?unitLabel ;
+           org:unitOf ?organization .
+    
+    ?membership a org:Membership ;
+                org:member ?person ;
+                org:organization ?unit ;
+                org:role ?role .
+    
+    ?role a org:Role ;
+           rdfs:label "chief research officer" .
+    
+    ?unit rdfs:label "Research Department" .
+}

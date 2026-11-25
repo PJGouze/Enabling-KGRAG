@@ -1,0 +1,437 @@
+{
+  "syntaxe": true,
+  "executable": true,
+  "resultat_sparql": {
+    "results": {
+      "bindings": []
+    },
+    "head": {
+      "vars": [
+        "r",
+        "o"
+      ]
+    }
+  },
+  "entite_exacte": false,
+  "reconstruction_stricte": {
+    "projection": [
+      "r",
+      "o"
+    ],
+    "motifs": [
+      [
+        {
+          "type": "variable",
+          "value": "o"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/2006/vcard/ns#Home"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "o"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#organization"
+        },
+        {
+          "type": "variable",
+          "value": "o"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "o"
+        },
+        {
+          "type": "uri",
+          "value": "http://xmlns.com/foaf/0.1/organization"
+        },
+        {
+          "type": "variable",
+          "value": "o"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "o"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#role"
+        },
+        {
+          "type": "variable",
+          "value": "r"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "r"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#Role"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "m"
+        },
+        {
+          "type": "uri",
+          "value": "http://xmlns.com/foaf/0.1/organization"
+        },
+        {
+          "type": "variable",
+          "value": "o"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "a"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/2006/vcard/ns#home"
+        },
+        {
+          "type": "variable",
+          "value": "o"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "a"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/2006/vcard/ns#home"
+        },
+        {
+          "type": "variable",
+          "value": "o"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "o"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/2001/XMLSchema#string"
+        },
+        {
+          "type": "variable",
+          "value": "l"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "o"
+        },
+        {
+          "type": "uri",
+          "value": "http://xmlns.com/foaf/0.1/prefLabel"
+        },
+        {
+          "type": "variable",
+          "value": "l"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "o"
+        },
+        {
+          "type": "uri",
+          "value": "http://xmlns.com/foaf/0.1/firstName"
+        },
+        {
+          "type": "variable",
+          "value": "f"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "o"
+        },
+        {
+          "type": "uri",
+          "value": "http://xmlns.com/foaf/0.1/surname"
+        },
+        {
+          "type": "variable",
+          "value": "s"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "o"
+        },
+        {
+          "type": "uri",
+          "value": "http://xmlns.com/foaf/0.1/unitOf"
+        },
+        {
+          "type": "variable",
+          "value": "u"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "u"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#unitOf"
+        },
+        {
+          "type": "variable",
+          "value": "o"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "o"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/2006/vcard/ns#country-name"
+        },
+        {
+          "type": "variable",
+          "value": "c"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "r"
+        },
+        {
+          "type": "uri",
+          "value": "http://xmlns.com/foaf/0.1/memberOf"
+        },
+        {
+          "type": "variable",
+          "value": "m"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "r"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        {
+          "type": "variable",
+          "value": "l"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "r"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/2001/XMLSchema#string"
+        },
+        {
+          "type": "variable",
+          "value": "l"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "r"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/2006/vcard/ns#hasAddress"
+        },
+        {
+          "type": "variable",
+          "value": "a"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "m"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/2006/vcard/ns#hasAddress"
+        },
+        {
+          "type": "variable",
+          "value": "a"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "m"
+        },
+        {
+          "type": "uri",
+          "value": "http://xmlns.com/foaf/0.1/firstName"
+        },
+        {
+          "type": "variable",
+          "value": "f"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "m"
+        },
+        {
+          "type": "uri",
+          "value": "http://xmlns.com/foaf/0.1/surname"
+        },
+        {
+          "type": "variable",
+          "value": "s"
+        }
+      ]
+    ],
+    "constantes": [
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2000/01/rdf-schema#label"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2001/XMLSchema#string"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2006/vcard/ns#Home"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2006/vcard/ns#country-name"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2006/vcard/ns#hasAddress"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2006/vcard/ns#home"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#Role"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#organization"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#role"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#unitOf"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/firstName"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/memberOf"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/organization"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/prefLabel"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/surname"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/unitOf"
+      }
+    ],
+    "variables_partagees": [
+      "a",
+      "f",
+      "l",
+      "m",
+      "o",
+      "r",
+      "s",
+      "u"
+    ],
+    "values": [],
+    "solutions": []
+  },
+  "controles_par_solution": [],
+  "Answers_adaptes": [],
+  "adaptation_complete": false,
+  "verdict_ensembles": "Au moins une preuve manque ou diffère du motif exact",
+  "diagnostic_motif": {
+    "statut": "diagnostic partiel des motifs obligatoires",
+    "role_IRI_ou_libelle_exact": false,
+    "departement_IRI_ou_libelle_exact": false,
+    "jointure_des_deux_contraintes_avec_cible": false,
+    "type_org_Membership": false,
+    "type_sur_jointure": false,
+    "limite": "Ce relevé couvre les motifs obligatoires, les labels constants et les VALUES univoques. Les expressions FILTER et les prédicats variables restent à examiner."
+  },
+  "variable_cible": null,
+  "nombre_liaisons": 0,
+  "preuve_complete": false,
+  "couverture_reference": {
+    "reference_couverte": false,
+    "correspondances": []
+  },
+  "triplets_par_solution": [],
+  "fragment_supporte": true,
+  "semantiquement_correcte": false
+}

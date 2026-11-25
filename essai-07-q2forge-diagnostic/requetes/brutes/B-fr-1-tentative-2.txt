@@ -1,0 +1,39 @@
+Here is the corrected SPARQL query based on the context provided:
+
+
+```markdown
+```sparql
+prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+SELECT ?r ?o
+WHERE {
+  ?r a org:Role .
+  ?o a vcard:Home .
+  ?o vcard:country-name ?c .
+  ?r vcard:hasAddress ?a .
+  ?a vcard:home ?o .
+  ?o foaf:firstName ?f .
+  ?o foaf:surname ?s .
+  ?o foaf:organization ?o .
+  ?o foaf:unitOf ?u .
+  ?u org:unitOf ?o .
+  ?o org:organization ?o .
+  ?o org:role ?r .
+  ?r rdfs:label ?l .
+  ?r xsd:string ?l .
+  ?r foaf:memberOf ?m .
+  ?m foaf:firstName ?f .
+  ?m foaf:surname ?s .
+  ?m foaf:organization ?o .
+  ?m vcard:hasAddress ?a .
+  ?a vcard:home ?o .
+  ?o foaf:prefLabel ?l .
+  ?o xsd:string ?l .
+}
+```
+
+
+This query selects the role, organization, and unit of the person who occupies the role of chief research officer in the Research Department.

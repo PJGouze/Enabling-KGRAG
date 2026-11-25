@@ -1,0 +1,22 @@
+Here is a new attempt at creating a SPARQL query tailored to the user's question:
+
+```markdown
+```sparql
+prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+SELECT ?r ?o ?m
+WHERE {
+  ?r a org:Role .
+  ?o a org:Organization .
+  ?m a foaf:Person .
+  ?o ?m ?o .
+  ?o ?m ?r .
+}
+```
+
+This query selects the role, organization, and person that occupy the role in the organization.
+
+The query is syntactically correct and should be executed by a SPARQL endpoint.

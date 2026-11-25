@@ -1,0 +1,10 @@
+{
+  "syntaxe": false,
+  "executable": false,
+  "erreur": {
+    "phase": "syntaxe",
+    "type": "ParseException",
+    "message": "Expected {SelectQuery | ConstructQuery | DescribeQuery | AskQuery}, found '.'  (at char 49), (line:2, col:49)"
+  },
+  "variable_cible": null
+}

@@ -1,0 +1,41 @@
+kg_full_name: Graphe organisationnel
+kg_short_name: org
+kg_description: Graphe RDF d’organisations, de personnes et de leurs affectations
+  professionnelles.
+kg_sparql_endpoint_url: http://127.0.0.1:8062/sparql
+ontologies_sparql_endpoint_url: http://127.0.0.1:8063/sparql
+prefixes:
+  ex: https://abc.def/ghi/
+  org: http://www.w3.org/ns/org#
+  foaf: http://xmlns.com/foaf/0.1/
+  vcard: http://www.w3.org/2006/vcard/ns#
+ontology_named_graphs: []
+properties_qnames_info:
+- rdfs:label
+- rdfs:comment
+max_similar_classes: 10
+expand_similar_classes: false
+class_context_format: turtle
+excluded_classes_namespaces: []
+data_directory: ./donnees-D
+temp_directory: ./tmp-D
+class_embeddings_subdir: classes_nomic
+property_embeddings_subdir: properties_nomic
+queries_embeddings_subdir: sparql_nomic
+seq2seq_models:
+  llama-local:
+    server_type: ollama
+    id: llama3.2:1b
+    temperature: 0
+    top_p: 0.95
+    max_retries: 3
+text_embedding_models:
+  nomic-local:
+    server_type: ollama-embeddings
+    id: nomic-embed-text
+    vector_db: faiss
+scenario_5:
+  validate_question: llama-local
+  generate_query: llama-local
+  interpret_results: llama-local
+  text_embedding_model: nomic-local

@@ -1,0 +1,118 @@
+{
+  "essai": "07",
+  "date_locale": "2026-11-25",
+  "source_propositions": "../essai-06-q2forge-ontology/resultats.json",
+  "backend": {
+    "depot": "https://github.com/Wimmics/gen2kgbot",
+    "commit": "b9ffc3c67947e2d6f2e67ad35769d8079d9c40cf",
+    "python": "3.12.3",
+    "environnement": "../essai-05-q2forge/.venv-backend",
+    "dependances": "../essai-05-q2forge/backend.freeze.txt",
+    "configuration": "../essai-06-q2forge-ontology/configurations/D.yml",
+    "scenario": 5,
+    "ollama": {
+      "version": "0.40.18",
+      "archive_sha256": "b82649006cb5b54ed1237fa2d1a26a7f939a4fd03150033759acbff7ff315adf",
+      "adresse": "http://127.0.0.1:11434",
+      "cloud": false,
+      "modeles_charges_max": 1
+    },
+    "generation": {
+      "modele": "llama3.2:1b",
+      "manifeste_ollama_sha256": "728ac54eed40c4c447b407828c1f1c633033657245fe8fd42931efc7eab30743",
+      "temperature": 0,
+      "top_p": 0.95,
+      "seed": null
+    },
+    "embeddings": {
+      "modele": "nomic-embed-text:latest",
+      "manifeste_ollama_sha256": "8688dbc0926c1dfdc1b8b7489034e1fedb06f6ac66472dd2d7f0ed6d7d23ba29",
+      "index": "FAISS CPU"
+    },
+    "ner": {
+      "modele": "en_core_sci_lg",
+      "version": "0.5.4",
+      "archive_sha256": "a2bfde10824958d51cd016b4142563373d553e24767d79b1abf8699596e31a5b"
+    }
+  },
+  "reconstruction": {
+    "python": "3.12.3",
+    "rdflib": "7.6.0",
+    "pyparsing": "3.3.3",
+    "poetry": "2.5.2",
+    "verrou": "../poetry.lock"
+  },
+  "instances": {
+    "B": {
+      "fichier": "../essai-02-queryfy-local/upstream/org.ttl",
+      "sha256": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+      "triplets": 71,
+      "enrichissement": false
+    },
+    "D": {
+      "fichier": "../essai-06-q2forge-ontology/configurations/org-label.ttl",
+      "sha256": "62c15f6da9b2bf90437160bf33bdf94c7bbad63fa6f94b36b500b098963d2e9e",
+      "triplets": 72
+    }
+  },
+  "ontologies": "../essai-06-q2forge-ontology/ontologies/inventaire.json",
+  "configuration_comparaison": "../essai-06-q2forge-ontology/configurations/D.yml",
+  "question": "Who holds the role of chief research officer in the Research Department?",
+  "environnement_machine": {
+    "plateforme": "Linux x86_64",
+    "cpu": "Intel Core Ultra 7 265U",
+    "cpu_logiques": 14,
+    "memoire_GiB": 62,
+    "acceleration": "CPU"
+  },
+  "modeles": {
+    "llama3.2:1b": {
+      "sha256_manifeste": "728ac54eed40c4c447b407828c1f1c633033657245fe8fd42931efc7eab30743",
+      "poids": "sha256:74701a8c35f6c8d9a4b91f3f3497643001d63e0c7a84e085bed452548fa88d45",
+      "octets_poids": 1321082688,
+      "format": "gguf",
+      "quantification": "Q8_0"
+    },
+    "llama3.2:3b": {
+      "sha256_manifeste": "a52a4a87c5affc63e344f4974f75bcc5b478b40e641df57d0f40941dfc406c94",
+      "poids": "sha256:dde5aa3fc5ffc17176b5e8bdc82f587b24b2678c6c66101bf7da77af9f7ccdff",
+      "octets_poids": 2019377376,
+      "format": "gguf",
+      "quantification": "Q4_K_M"
+    },
+    "qwen2.5:3b": {
+      "sha256_manifeste": "cd232a7a8d590449a99eb8fe29b614ef9bf3624d2d17faa496e1135ba4188be0",
+      "poids": "sha256:5ee4f07cdb9beadbbb293e85803c569b01bd37ed059d2715faa7bb405f31caa6",
+      "octets_poids": 1929903008,
+      "format": "gguf",
+      "quantification": "Q4_K_M"
+    },
+    "nomic-embed-text:latest": {
+      "sha256_manifeste": "8688dbc0926c1dfdc1b8b7489034e1fedb06f6ac66472dd2d7f0ed6d7d23ba29",
+      "poids": "sha256:970aa74c0a90ef7482477cf803618e776e173c007bf957f635f1015bfcfef0e6",
+      "octets_poids": 274290656,
+      "format": "gguf",
+      "quantification": "F16"
+    }
+  },
+  "cache_D_sha256": {
+    "org/classes_context/turtle/foaf_Person": "6080a6b29b1392bb2309989f9096694c7f1fd4e6bcd7fce351d251e1777bfe46",
+    "org/classes_context/turtle/org_Membership": "dabf1881a6ff2a3e142d48d49b3c8cab99d598a8c10ed3840931f22bb6457a40",
+    "org/classes_context/turtle/org_Organization": "687ff1aa5708a32a486f6a5d7edd6026f17be2aeaa98127e5b651c481a7ae8f6",
+    "org/classes_context/turtle/org_OrganizationalUnit": "b0402fae39e808782f21979940e2193a0b2d3ff05a7bf1be6f7a40c55d55c489",
+    "org/classes_context/turtle/org_Role": "00b59a40fd729ab3fe15fe70768e59046d348fe1160e76045dc983814d251810",
+    "org/classes_context/turtle/vcard_Home": "36a0f75c9de67086e76790fb152bddc026d67c6539461f1fc29c0d963f447c8a",
+    "org/faiss_embeddings/classes_nomic/index.faiss": "3b412b52fdcfc67ab4b45b1dda4e81462698800b8dd0b6bef38a39e798fce744",
+    "org/faiss_embeddings/classes_nomic/index.pkl": "985a2faf2c184a221d3f689f217d59155ec56a245f153963d6fc5757b048e01a",
+    "org/preprocessing/classes_description.txt": "5b04a788b6537bcc1fe28b8f0a9246f4ee9c917d0db4339b6d13d79e18d1dda7",
+    "org/preprocessing/classes_with_instances_description.txt": "caf8888894df3832c41421f117be82f0e2587259a4e306e0f2c2f967057c1724",
+    "org/preprocessing/properties_description.txt": "13ae9cdb8c9b8796dba17d686c1e2d8e5f3bd75d2446012b5f32f2c05893547f"
+  },
+  "budget": {
+    "executions_par_modele": 1,
+    "delai_secondes": 200,
+    "baseline": "D-en-1 de l’essai 06",
+    "pythonhashseed": 0
+  },
+  "transformation": "Effacer uniquement le point après chaque déclaration PREFIX du prologue"
+}

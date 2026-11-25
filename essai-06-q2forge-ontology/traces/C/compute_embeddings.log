@@ -1,0 +1,9 @@
+/home/pjgouze/Documents/Enabling-KGRAG/essai-05-q2forge/.venv-backend/lib/python3.12/site-packages/langgraph/checkpoint/base/__init__.py:18: LangChainPendingDeprecationWarning: The default value of `allowed_objects` will change in a future version. Pass an explicit value (e.g., allowed_objects='messages' or allowed_objects='core') to suppress this warning.
+  from langgraph.checkpoint.serde.jsonplus import JsonPlusSerializer
+app.utils.config_manager INFO - Loading custom configuration file: /home/pjgouze/Documents/Enabling-KGRAG/essai-06-q2forge-ontology/configurations/C.yml
+app.utils.config_manager INFO - Text embedding model initialized: ollama-embeddings - nomic-embed-text 
+app.preprocessing.compute_embeddings INFO - Loading descriptions from /tmp/enabling-kgrag-gen2kgbot/donnees-C/org/preprocessing/classes_with_instances_description.txt
+app.preprocessing.compute_embeddings INFO - Loaded 0 descriptions
+Ingesting documents: 0it [00:00, ?it/s]Ingesting documents: 0it [00:00, ?it/s]
+app.preprocessing.compute_embeddings INFO - Saving embeddings to directory: /tmp/enabling-kgrag-gen2kgbot/donnees-C/org/faiss_embeddings/classes_nomic
+app.preprocessing.compute_embeddings INFO - Execution time: 70.9 ms

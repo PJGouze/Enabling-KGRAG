@@ -1,0 +1,19 @@
+```sparql
+PREFIX org = <http://www.w3.org/ns/org#>
+PREFIX foaf = <http://xmlns.com/foaf/0.1/>
+PREFIX vcard = <http://www.w3.org/2006/vcard/ns#>
+
+SELECT ?person ?role ?organization
+WHERE {
+  ?person org:member ?memb.
+  ?memb org:role ?role.
+  ?role org:role ?role.
+  ?organization org:unitOf ?ou.
+  ?person foaf:firstName ?firstName.
+  ?person foaf:surname ?surname.
+  ?ou org:unitOf ?organization.
+  ?organization org:label "Research Department".
+}
+```
+
+Cette requête SPARQL est basée sur les informations fournies sur les classes et les propriétés de la Graphe organisationnelle. Elle cherche à identifier les personnes qui occupent le rôle de chef de recherche dans le département de recherche.

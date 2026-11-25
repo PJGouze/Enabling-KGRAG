@@ -1,0 +1,390 @@
+{
+  "syntaxe": true,
+  "executable": true,
+  "resultat_sparql": {
+    "results": {
+      "bindings": [
+        {
+          "affectation": {
+            "type": "bnode",
+            "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+          },
+          "personne": {
+            "type": "uri",
+            "value": "https://abc.def/ghi/charles"
+          }
+        }
+      ]
+    },
+    "head": {
+      "vars": [
+        "personne",
+        "affectation"
+      ]
+    }
+  },
+  "entite_exacte": true,
+  "reconstruction_stricte": {
+    "projection": [
+      "personne",
+      "affectation"
+    ],
+    "motifs": [
+      [
+        {
+          "type": "variable",
+          "value": "affectation"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#Membership"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "affectation"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#member"
+        },
+        {
+          "type": "variable",
+          "value": "personne"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "affectation"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#organization"
+        },
+        {
+          "type": "variable",
+          "value": "departement"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "affectation"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#role"
+        },
+        {
+          "type": "variable",
+          "value": "role"
+        }
+      ]
+    ],
+    "constantes": [
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#Membership"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#member"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#organization"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#role"
+      }
+    ],
+    "variables_partagees": [
+      "affectation"
+    ],
+    "values": [
+      [
+        {
+          "role": {
+            "type": "uri",
+            "value": "https://abc.def/ghi/chiefResearchOfficer"
+          },
+          "departement": {
+            "type": "uri",
+            "value": "https://abc.def/ghi/researchDep"
+          }
+        }
+      ]
+    ],
+    "solutions": [
+      {
+        "liaisons": {
+          "personne": {
+            "type": "uri",
+            "value": "https://abc.def/ghi/charles"
+          },
+          "affectation": {
+            "type": "bnode",
+            "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+          },
+          "departement": {
+            "type": "uri",
+            "value": "https://abc.def/ghi/researchDep"
+          },
+          "role": {
+            "type": "uri",
+            "value": "https://abc.def/ghi/chiefResearchOfficer"
+          }
+        },
+        "preuve": [
+          [
+            {
+              "type": "bnode",
+              "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#Membership"
+            }
+          ],
+          [
+            {
+              "type": "bnode",
+              "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/charles"
+            }
+          ],
+          [
+            {
+              "type": "bnode",
+              "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#organization"
+            },
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/researchDep"
+            }
+          ],
+          [
+            {
+              "type": "bnode",
+              "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#role"
+            },
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/chiefResearchOfficer"
+            }
+          ]
+        ],
+        "origines": [
+          "instance_originale",
+          "instance_originale",
+          "instance_originale",
+          "instance_originale"
+        ]
+      }
+    ]
+  },
+  "controles_par_solution": [
+    {
+      "role": true,
+      "departement": true,
+      "jointure": true,
+      "type_sur_jointure": true,
+      "type_present": true,
+      "appartenance": true
+    }
+  ],
+  "Answers_adaptes": [
+    {
+      "role": [
+        [
+          {
+            "type": "bnode",
+            "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+          },
+          {
+            "type": "uri",
+            "value": "http://www.w3.org/ns/org#role"
+          },
+          {
+            "type": "uri",
+            "value": "https://abc.def/ghi/chiefResearchOfficer"
+          }
+        ],
+        [
+          {
+            "type": "bnode",
+            "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+          },
+          {
+            "type": "uri",
+            "value": "http://www.w3.org/ns/org#member"
+          },
+          {
+            "type": "uri",
+            "value": "https://abc.def/ghi/charles"
+          }
+        ]
+      ],
+      "departement": [
+        [
+          {
+            "type": "bnode",
+            "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+          },
+          {
+            "type": "uri",
+            "value": "http://www.w3.org/ns/org#organization"
+          },
+          {
+            "type": "uri",
+            "value": "https://abc.def/ghi/researchDep"
+          }
+        ],
+        [
+          {
+            "type": "bnode",
+            "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+          },
+          {
+            "type": "uri",
+            "value": "http://www.w3.org/ns/org#member"
+          },
+          {
+            "type": "uri",
+            "value": "https://abc.def/ghi/charles"
+          }
+        ]
+      ],
+      "type": [
+        {
+          "type": "bnode",
+          "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#Membership"
+        }
+      ]
+    }
+  ],
+  "adaptation_complete": true,
+  "verdict_ensembles": "équivalents",
+  "diagnostic_motif": {
+    "statut": "diagnostic partiel des motifs obligatoires",
+    "role_IRI_ou_libelle_exact": true,
+    "departement_IRI_ou_libelle_exact": true,
+    "jointure_des_deux_contraintes_avec_cible": true,
+    "type_org_Membership": true,
+    "type_sur_jointure": true,
+    "limite": "Ce relevé couvre les motifs obligatoires, les labels constants et les VALUES univoques. Les expressions FILTER et les prédicats variables restent à examiner."
+  },
+  "variable_cible": "personne",
+  "nombre_liaisons": 1,
+  "preuve_complete": true,
+  "couverture_reference": {
+    "reference_couverte": true,
+    "correspondances": [
+      {
+        "solution": 0,
+        "ensemble_reference": 0,
+        "triplets_deja_instancies": [
+          [
+            {
+              "type": "bnode",
+              "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#Membership"
+            }
+          ],
+          [
+            {
+              "type": "bnode",
+              "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/charles"
+            }
+          ],
+          [
+            {
+              "type": "bnode",
+              "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#organization"
+            },
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/researchDep"
+            }
+          ],
+          [
+            {
+              "type": "bnode",
+              "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#role"
+            },
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/chiefResearchOfficer"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "triplets_par_solution": [
+    4
+  ],
+  "fragment_supporte": true,
+  "semantiquement_correcte": true
+}

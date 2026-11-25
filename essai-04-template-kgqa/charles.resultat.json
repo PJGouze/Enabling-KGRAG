@@ -1,0 +1,42 @@
+{
+  "question": "Qui occupe le rôle chief research officer dans le département Research Department ?",
+  "parametres": {
+    "rôle": {
+      "type": "uri",
+      "value": "https://abc.def/ghi/chiefResearchOfficer",
+      "libelle_si_absent": "chief research officer"
+    },
+    "département": {
+      "type": "uri",
+      "value": "https://abc.def/ghi/researchDep"
+    }
+  },
+  "graphe": {
+    "chemin": "essai-02-queryfy-local/upstream/org.ttl",
+    "sha256": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+    "triplets": 71,
+    "rdflib": "7.6.0"
+  },
+  "resultat_sparql": {
+    "results": {
+      "bindings": [
+        {
+          "affectation": {
+            "type": "bnode",
+            "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+          },
+          "personne": {
+            "type": "uri",
+            "value": "https://abc.def/ghi/charles"
+          }
+        }
+      ]
+    },
+    "head": {
+      "vars": [
+        "personne",
+        "affectation"
+      ]
+    }
+  }
+}

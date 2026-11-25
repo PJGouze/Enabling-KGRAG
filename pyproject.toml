@@ -1,0 +1,20 @@
+[project]
+name = "enabling-kgrag"
+version = "0.1.0"
+description = "Scripts de rejeu RDF et expériences KGQA"
+requires-python = "==3.12.3"
+dependencies = [
+    "rdflib==7.6.0",
+    "pyparsing==3.3.3",
+]
+
+[tool.poetry]
+package-mode = false
+
+[tool.poetry.group.inference-locale]
+optional = true
+
+[tool.poetry.group.inference-locale.dependencies]
+torch = "==2.15.0"
+transformers = "==4.51.3"
+pyyaml = "==6.0.3"
