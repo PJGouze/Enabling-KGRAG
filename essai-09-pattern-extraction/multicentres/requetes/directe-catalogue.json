@@ -1,0 +1,1 @@
+{"mc-b154e69189961af22b0d": "SELECT ?v0 ?v1 WHERE {\n  ?v0 <urn:multicentres:p> ?v1 .\n}\n"}

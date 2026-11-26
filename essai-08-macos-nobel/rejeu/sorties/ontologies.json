@@ -1,0 +1,18 @@
+{
+  "essai-06-q2forge-ontology/configurations/org-label.ttl": {
+    "sha256": "62c15f6da9b2bf90437160bf33bdf94c7bbad63fa6f94b36b500b098963d2e9e",
+    "triplets": 72
+  },
+  "essai-06-q2forge-ontology/ontologies/org.ttl": {
+    "sha256": "3e01f89a17475a88f8b1606ca0fae04800d34dbbf93adc6db12dc30929848729",
+    "triplets": 748
+  },
+  "essai-06-q2forge-ontology/ontologies/foaf.rdf": {
+    "sha256": "3d859b5d92a2c3d041545d014fa826f682ca06d056af8c7b31e32d930abf2bc5",
+    "triplets": 631
+  },
+  "essai-06-q2forge-ontology/ontologies/vcard.rdf": {
+    "sha256": "6da426ca72faa4b144a8baf53f27b11eb96d09887fd46454d748f0d90e69a399",
+    "triplets": 882
+  }
+}

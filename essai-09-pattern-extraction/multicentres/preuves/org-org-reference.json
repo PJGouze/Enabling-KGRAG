@@ -1,0 +1,60 @@
+[
+  [
+    [
+      {
+        "type": "bnode",
+        "value": "c6"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#Membership"
+      }
+    ],
+    [
+      {
+        "type": "bnode",
+        "value": "c6"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#member"
+      },
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/charles"
+      }
+    ],
+    [
+      {
+        "type": "bnode",
+        "value": "c6"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#organization"
+      },
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/researchDep"
+      }
+    ],
+    [
+      {
+        "type": "bnode",
+        "value": "c6"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#role"
+      },
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/chiefResearchOfficer"
+      }
+    ]
+  ]
+]

@@ -1,0 +1,134 @@
+[
+  [
+    [
+      {
+        "type": "bnode",
+        "value": "nb70806d771f94b3197e024c6622fd6aeb10"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#Membership"
+      }
+    ],
+    [
+      {
+        "type": "bnode",
+        "value": "nb70806d771f94b3197e024c6622fd6aeb10"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#organization"
+      },
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/marketingDep"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/marketingDep"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#OrganizationalUnit"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "bnode",
+        "value": "nb70806d771f94b3197e024c6622fd6aeb11"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#Membership"
+      }
+    ],
+    [
+      {
+        "type": "bnode",
+        "value": "nb70806d771f94b3197e024c6622fd6aeb11"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#organization"
+      },
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/marketingDep"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/marketingDep"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#OrganizationalUnit"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "bnode",
+        "value": "nb70806d771f94b3197e024c6622fd6aeb12"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#Membership"
+      }
+    ],
+    [
+      {
+        "type": "bnode",
+        "value": "nb70806d771f94b3197e024c6622fd6aeb12"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#organization"
+      },
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/marketingDep"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/marketingDep"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#OrganizationalUnit"
+      }
+    ]
+  ]
+]

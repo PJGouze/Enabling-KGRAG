@@ -1,0 +1,10 @@
+digraph motif {
+  rankdir=LR;
+  "constant-0" [label="_:c10"];
+  "constant-1" [label="<https://abc.def/ghi/gerald>"];
+  "constant-2" [label="<https://abc.def/ghi/marketingDep>"];
+  "constant-3" [label="<https://abc.def/ghi/marketingEmployee>"];
+  "constant-0" -> "constant-1" [label="member"];
+  "constant-0" -> "constant-2" [label="organization"];
+  "constant-0" -> "constant-3" [label="role"];
+}

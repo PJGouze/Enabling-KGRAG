@@ -1,0 +1,118 @@
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://weso.es/shexer/ontology/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix weso-s: <http://weso.es/shapes/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+weso-s:Membership a sh:NodeShape ;
+    sh:property [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( org:Membership ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:node weso-s:OrganizationalUnit ;
+            sh:path org:organization ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:node weso-s:Person ;
+            sh:path org:member ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:node weso-s:Role ;
+            sh:path org:role ] ;
+    sh:targetClass org:Membership .
+
+weso-s:Home a sh:NodeShape ;
+    sh:property [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path <http://www.w3.org/2006/vcard/ns#country-name> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( <http://www.w3.org/2006/vcard/ns#Home> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ] ;
+    sh:targetClass <http://www.w3.org/2006/vcard/ns#Home> .
+
+weso-s:Organization a sh:NodeShape ;
+    sh:property [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( org:Organization ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ] ;
+    sh:targetClass org:Organization .
+
+weso-s:OrganizationalUnit a sh:NodeShape ;
+    sh:property [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:node weso-s:Organization ;
+            sh:path org:unitOf ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdfs:label ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( org:OrganizationalUnit ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ] ;
+    sh:targetClass org:OrganizationalUnit .
+
+weso-s:Person a sh:NodeShape ;
+    sh:property [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path foaf:firstName ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path foaf:surname ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( foaf:Person ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 100.0 % obj: BNode. Cardinality: {1}" ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:node weso-s:Home ;
+            sh:path <http://www.w3.org/2006/vcard/ns#hasAddress> ] ;
+    sh:targetClass foaf:Person .
+
+weso-s:Role a sh:NodeShape ;
+    sh:property [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( org:Role ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ] ;
+    sh:targetClass org:Role .
+

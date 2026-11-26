@@ -1,0 +1,36 @@
+@startuml
+
+object ":Home" as _Home {
+http://www.w3.org/2006/vcard/ns#country-name : http://www.w3.org/2001/XMLSchema#string 
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://www.w3.org/2006/vcard/ns#Home] 
+}
+
+object ":Person" as _Person {
+http://xmlns.com/foaf/0.1/surname : http://www.w3.org/2001/XMLSchema#string 
+http://xmlns.com/foaf/0.1/firstName : http://www.w3.org/2001/XMLSchema#string 
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://xmlns.com/foaf/0.1/Person] 
+}
+
+object ":Organization" as _Organization {
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://www.w3.org/ns/org#Organization] 
+}
+
+object ":OrganizationalUnit" as _OrganizationalUnit {
+http://www.w3.org/2000/01/rdf-schema#label : http://www.w3.org/2001/XMLSchema#string 
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://www.w3.org/ns/org#OrganizationalUnit] 
+}
+
+object ":Role" as _Role {
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://www.w3.org/ns/org#Role] 
+}
+
+object ":Membership" as _Membership {
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://www.w3.org/ns/org#Membership] 
+}
+
+_Person --> _Home : http://www.w3.org/2006/vcard/ns#hasAddress
+_OrganizationalUnit --> _Organization : http://www.w3.org/ns/org#unitOf
+_Membership --> _Role : http://www.w3.org/ns/org#role
+_Membership --> _OrganizationalUnit : http://www.w3.org/ns/org#organization
+_Membership --> _Person : http://www.w3.org/ns/org#member
+@enduml

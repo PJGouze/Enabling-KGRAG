@@ -1,0 +1,21 @@
+{
+  "family_weights": {},
+  "pattern_weights": {},
+  "sample_size": 10,
+  "sampling_budget": {
+    "bindings": 100,
+    "seconds": null,
+    "states": 2500
+  },
+  "seed": 42,
+  "strategy": "family-balanced",
+  "stratum": "family",
+  "support_measure": null,
+  "target": 1000,
+  "unavailable": "error",
+  "validation_budget": {
+    "bindings": 100,
+    "seconds": null,
+    "states": 2500
+  }
+}

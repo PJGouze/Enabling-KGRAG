@@ -1,0 +1,24 @@
+SELECT * WHERE {
+  ?centre <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.nobelprize.org/terms/Laureate> .
+  ?centre <http://data.nobelprize.org/terms/laureateAward> ?v1 .
+  ?v1 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.nobelprize.org/terms/LaureateAward> .
+  ?centre <http://data.nobelprize.org/terms/nobelPrize> ?v2 .
+  ?centre <http://dbpedia.org/ontology/birthPlace> ?v3 .
+  ?v3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://dbpedia.org/ontology/Country> .
+  ?centre <http://dbpedia.org/property/dateOfBirth> ?v4 .
+  ?centre <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .
+  ?centre <http://www.w3.org/2000/01/rdf-schema#label> ?v7 .
+  ?centre <http://xmlns.com/foaf/0.1/birthday> ?v8 .
+  ?centre <http://xmlns.com/foaf/0.1/familyName> ?v9 .
+  ?centre <http://xmlns.com/foaf/0.1/gender> ?v10 .
+  ?centre <http://xmlns.com/foaf/0.1/givenName> ?v11 .
+  ?centre <http://xmlns.com/foaf/0.1/name> ?v12 .
+  FILTER (isIRI(?v2))
+  FILTER (isLiteral(?v4) && DATATYPE(?v4) = <http://www.w3.org/2001/XMLSchema#date>)
+  FILTER (isLiteral(?v7) && DATATYPE(?v7) = <http://www.w3.org/2001/XMLSchema#string>)
+  FILTER (isLiteral(?v8) && DATATYPE(?v8) = <http://www.w3.org/2001/XMLSchema#date>)
+  FILTER (isLiteral(?v9) && DATATYPE(?v9) = <http://www.w3.org/2001/XMLSchema#string>)
+  FILTER (isLiteral(?v10) && DATATYPE(?v10) = <http://www.w3.org/2001/XMLSchema#string>)
+  FILTER (isLiteral(?v11) && DATATYPE(?v11) = <http://www.w3.org/2001/XMLSchema#string>)
+  FILTER (isLiteral(?v12) && DATATYPE(?v12) = <http://www.w3.org/2001/XMLSchema#string>)
+}

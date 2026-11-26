@@ -1,0 +1,98 @@
+{
+  "essai": "08-C",
+  "date_locale": "2026-11-26",
+  "commit": "5563e16359e20a2da90bb6da8871eacf70cad1ba",
+  "environnement": {
+    "python": "3.12.3",
+    "architecture": "arm64",
+    "poetry": "2.5.2",
+    "rdflib": "7.6.0"
+  },
+  "verrou_sha256": "36deb22ca195ee394d7e934577786559369471ba96f023b2f8c987fb76a019eb",
+  "moteur": {
+    "fichier": "../../essai-05-q2forge/reconstruction.py",
+    "sha256": "8bd08d5c4c8e9f96b1b5873589386cb09431e1500cdd2f545c4ba65d938144ba",
+    "identique_au_commit": true
+  },
+  "entrees": {
+    "complet": {
+      "fichier": "../nobel/sources/nobel.nt",
+      "sha256": "65318db066dcb0ce62094679f064102b3eff9149fcf98ba93614543a6685b5d5",
+      "triplets": 43881
+    },
+    "extrait": {
+      "fichier": "../nobel/extraits/nobel-small.nt",
+      "sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "triplets": 3997
+    }
+  },
+  "archives_08b_verifiees": {
+    "controles/chaine.rq": "f4828e8ff48f8d18d22c0f125d57bd854708c584fd848b9027c1090e97e80041",
+    "controles/conjonction.rq": "bbfde348611907195d059368000f6d72ea796e807bf88fdd8d0ae86aeea21e43",
+    "controles/directe.rq": "19911f20a0a8911b2aa0cc7274c97a23bf8824b169bfb89bc39430cff9ff05fd",
+    "controles/etoile.rq": "abe78a2b2437d75e1b7dc54d2f1e232cdce0bbff5de88fac2c1902f316d8316b",
+    "controles/preuves_alternatives.rq": "683cdb916744eefeefe3943b348253b3d0add535870b909e30a6e16860d27aef",
+    "controles/reponses_multiples.rq": "5ce6f796a5334ab22f8a21bd4bea5f907b9bd8957825cfda7f03ac6dd2b2924a",
+    "controles/resultats.json": "396a56fb47544ce956a4a10824de760b5081e7cf4d5dd4377a2a1f0c9329b9b0"
+  },
+  "qwen_rejeu_sha256": "b6867b601d7b145a5d3062930f0cc40b2bd029e95afd61089c23012ee194a719",
+  "rejeu": [
+    "AUDIT_YAML_PATH=/chemin/vers/pyyaml-deja-prepare bash essai-08-macos-nobel/rejeu/lancer.sh /chemin/vers/nouveau-repertoire",
+    "poetry run python essai-08-macos-nobel/reconstruction-nobel/reconstruire.py",
+    "poetry run python -m unittest discover -s essai-08-macos-nobel/reconstruction-nobel -v",
+    "poetry run python -m unittest discover -s essai-08-macos-nobel/nobel -v"
+  ],
+  "tests": {
+    "nouveaux": 10,
+    "historiques": 17,
+    "echoues": 0
+  },
+  "verdict_09a": "favorable sur les cas et références archivés",
+  "fichiers_sha256": {
+    "COMPTE-RENDU.md": "6333bf9ec7279fa2a77bfe209c1c9f485b769fe950367977f75c223c932e41bc",
+    "TABLEAU.md": "148dedd0a8f17346ab3dc164de04cdeae1c2d36ab8bf87760bef14c9389f8063",
+    "controles-negatifs/nobel.json": "08d2874d80c814170a493da6bd4e40bc520e2674ed9e0c97bfd288961ea2fd10",
+    "controles-negatifs/qwen-metriques.json": "c33879ac44d35b99af1fbec3b8197bc7f4f5056123632f2fe9603d8bcedfe238",
+    "controles-negatifs/qwen-rejeu-07.json": "b6867b601d7b145a5d3062930f0cc40b2bd029e95afd61089c23012ee194a719",
+    "dataset-pilote/quintuplets.json": "1d3b9a7248726eb2822ed269b47868c6fc9c607355bffce9055a53bd1a72cd2b",
+    "evaluer.py": "b197fe809ac6fab42d8fc64813f860f9c9006a8862b1fd4db96a33938ec96ddf",
+    "preuves/complet/alternatives-et-multiples.json": "b61663d97fc49dd45a4b52a9931831449fca7ac88cf82912a902efb4795aa0ec",
+    "preuves/complet/chaine.json": "ae761191bdaf1d3cf5fbe8f36de836f278e5cf50256febed43ea221e34adfd1e",
+    "preuves/complet/conjonction.json": "64c709de94570969f13b989eb0a70e60a1fed41995e2a5951287dade045733e5",
+    "preuves/complet/contraintes.json": "8f24702f71f59ab905431c20d7544117b870ec2d32c08ba2a9cf75d8d8024282",
+    "preuves/complet/directe.json": "d7824c0345486ae2eec701f168c25222f5a8f534164cd13efcb3b98c747714a1",
+    "preuves/complet/etoile.json": "2bb2daaec616bfbe052e102139776e04751a5d9ad6756dc43b518293fc2855b5",
+    "preuves/complet/multiples-auxiliaire.json": "6d70ea44f36ef650eb50edf5ebf908b2b06792c098aeb3a54d930716ae33d0aa",
+    "preuves/extrait/alternatives-et-multiples.json": "b61663d97fc49dd45a4b52a9931831449fca7ac88cf82912a902efb4795aa0ec",
+    "preuves/extrait/chaine.json": "ae761191bdaf1d3cf5fbe8f36de836f278e5cf50256febed43ea221e34adfd1e",
+    "preuves/extrait/conjonction.json": "64c709de94570969f13b989eb0a70e60a1fed41995e2a5951287dade045733e5",
+    "preuves/extrait/contraintes.json": "8f24702f71f59ab905431c20d7544117b870ec2d32c08ba2a9cf75d8d8024282",
+    "preuves/extrait/directe.json": "d7824c0345486ae2eec701f168c25222f5a8f534164cd13efcb3b98c747714a1",
+    "preuves/extrait/etoile.json": "2bb2daaec616bfbe052e102139776e04751a5d9ad6756dc43b518293fc2855b5",
+    "preuves/extrait/multiples-auxiliaire.json": "6d70ea44f36ef650eb50edf5ebf908b2b06792c098aeb3a54d930716ae33d0aa",
+    "reconstruire.py": "52d8e4f8563cb5f691b5d4d55981bc2fb1d9e0df1b43e59fe0f68c242369c8f8",
+    "references/chaine.json": "0a1fea901061ed10c30c01ccfa543257ed25b43b637411ec0dfd3ebb72c449ee",
+    "references/configuration.json": "d209cba9d150ea7eb5e094d2f11a4a310d7ccc0d610918991ea273539a112049",
+    "references/conjonction.json": "6dbf63c0f38d804f6b3992f2ed9d563ac16a68931ee6378ec92fd3bb5b4380d6",
+    "references/contraintes.json": "28801a4be937660071fa7487c8e3054ba22b79c44d852f7622776f17a490660c",
+    "references/directe.json": "0aad13c25003f2c5dfd24c2aeb6a1ec9d64771c5ca2936ca9ce390d4b369a0f8",
+    "references/etoile.json": "6301352370d7c7788fa9c28557a0a6b1204975842d3f590fe600c1ea893bb8ee",
+    "references/multiples-auxiliaire.json": "0a1fea901061ed10c30c01ccfa543257ed25b43b637411ec0dfd3ebb72c449ee",
+    "requetes/chaine.rq": "f4828e8ff48f8d18d22c0f125d57bd854708c584fd848b9027c1090e97e80041",
+    "requetes/conjonction.rq": "bbfde348611907195d059368000f6d72ea796e807bf88fdd8d0ae86aeea21e43",
+    "requetes/contraintes-proposition.rq": "f4b0961783cb60785fd597ec6b37d2a58db310e24a08b72989509cc3e2443d3e",
+    "requetes/contraintes.rq": "3ec8f82b14fb08944a58164a0e0a0168fa8f790a612b68348c414558378265b2",
+    "requetes/directe.rq": "19911f20a0a8911b2aa0cc7274c97a23bf8824b169bfb89bc39430cff9ff05fd",
+    "requetes/etoile.rq": "abe78a2b2437d75e1b7dc54d2f1e232cdce0bbff5de88fac2c1902f316d8316b",
+    "requetes/multiples-auxiliaire.rq": "9d7aebd307d1db328368cbee768d911e054f969d4e860a3c0b8082184627abd0",
+    "requetes/negatif-curie.rq": "f56dd2e7cca22b34b162c6ca39d9c805a5da304e5a09a6dcc05a32f4d9320dd4",
+    "requetes/preuves_alternatives.rq": "683cdb916744eefeefe3943b348253b3d0add535870b909e30a6e16860d27aef",
+    "requetes/reponses_multiples.rq": "5ce6f796a5334ab22f8a21bd4bea5f907b9bd8957825cfda7f03ac6dd2b2924a",
+    "resultats.json": "fc186e4700b5de17d460f05e3054b3a44a6898d80373646eeac6c7db6aade063",
+    "test_reconstruction_nobel.py": "a2e20236bb92a6c24519f2b755b3221ed87074985687e41e47e2900b1e326c39",
+    "traces/historique.log": "9ccefc160f70ac6a5e3e510496d9a75f5e034b2b5c87cbf0361b3ad4e969cdae",
+    "traces/nobel-08b.log": "0775e34eaeb58d30125d2e4fc86072ccb3324c7ca8a672b170056b34333321af",
+    "traces/reconstruction.log": "bb738ff2b2938d55f10baef93d283e1cf210e82e2f0bb6e0baa3626f8e15fd65",
+    "traces/tests.log": "32d9d285886d97560de950538a34f227c75b7c3b00e4125b80bf7d1f424d82a5"
+  }
+}

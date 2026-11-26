@@ -1,0 +1,10 @@
+All set!
+Building enabling-kgrag (0.1.0)
+Building sdist
+  - Building sdist
+  - Built enabling_kgrag-0.1.0.tar.gz
+Building wheel
+  - Building wheel
+  - Built enabling_kgrag-0.1.0-py3-none-any.whl
+    16070  01-01-2016 00:00   enabling_kgrag/sampling/__init__.py
+     8655  01-01-2016 00:00   enabling_kgrag/sampling/schema.json

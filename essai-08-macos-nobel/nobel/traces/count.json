@@ -1,0 +1,18 @@
+{
+  "head" : {
+    "vars" : [
+      "triplets"
+    ]
+  },
+  "results" : {
+    "bindings" : [
+      {
+        "triplets" : {
+          "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+          "type" : "literal",
+          "value" : "43937"
+        }
+      }
+    ]
+  }
+}

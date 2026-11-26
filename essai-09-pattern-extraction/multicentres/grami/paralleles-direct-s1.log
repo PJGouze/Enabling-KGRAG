@@ -1,0 +1,103 @@
+Freq Label: 0 with size: 2
+0
+1
+(0 1: 0 4 0 1)
+-------------------------Looking into frequency of: v 0 0
+v 1 0
+e 0 1 4
+
+called pruned lists
+called Automorphism pruned lists
+1
+0
+Freq: 1
+Initial with Gedge (0 1: 0 4 0 1) code: v 0 0
+v 1 0
+e 0 1 4
+
+calculating is Canonical?...
+....is Canonical
+Extending code: v 0 0
+v 1 0
+e 0 1 4
+
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 0
+e 0 1 4
+e 1 0 4
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 0
+v 2 0
+e 0 1 4
+e 1 2 4
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 0
+v 2 0
+e 0 1 4
+e 2 1 4
+
+called pruned lists
+called Automorphism pruned lists
+2
+1
+0
+1
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 0
+v 2 0
+e 0 1 4
+e 0 2 4
+
+called pruned lists
+called Automorphism pruned lists
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+        0.10 real         0.09 user         0.02 sys
+            43139072  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+                9691  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   6  voluntary context switches
+                 541  involuntary context switches
+           816198442  instructions retired
+           370885377  cycles elapsed
+            27461376  peak memory footprint

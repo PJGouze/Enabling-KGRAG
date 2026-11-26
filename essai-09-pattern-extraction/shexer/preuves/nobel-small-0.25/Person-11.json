@@ -1,0 +1,95 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/birthday"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1954-01-16"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/birthday"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1953-10-25"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1024"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1024"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/birthday"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1955-01-17"
+      }
+    ]
+  ]
+]

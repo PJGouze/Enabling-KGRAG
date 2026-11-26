@@ -22,3 +22,20 @@ faiss_embeddings/
 *.key
 *.p12
 *.pfx
+
+# Build outputs, development caches and local UI credentials
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.DS_Store
+dist/
+build/
+*.egg-info/
+.streamlit/secrets.toml
+.playwright/
+playwright-report/
+test-results/
+node_modules/
+
+# Nobel DCAT response kept locally pending redistribution review
+/essai-08-macos-nobel/nobel/sources/graphe-7.json

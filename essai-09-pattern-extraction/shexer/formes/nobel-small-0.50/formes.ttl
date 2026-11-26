@@ -1,0 +1,520 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix ns1: <http://weso.es/shexer/ontology/> .
+@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix sh: <http://www.w3.org/ns/shacl#> .
+@prefix weso-s: <http://weso.es/shapes/> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+weso-s:Award a sh:NodeShape ;
+    sh:property [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.7362637362637363 ;
+            sh:dataType xsd:integer ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path <http://data.nobelprize.org/terms/sortOrder> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://data.nobelprize.org/terms/category> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.7362637362637363 ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path dcterms:isPartOf ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:integer ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path <http://data.nobelprize.org/terms/year> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 3 ;
+            sh:minCount 3 ;
+            sh:path rdfs:label ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.7362637362637363 ;
+            sh:dataType xsd:integer ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path <http://data.nobelprize.org/terms/share> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.6483516483516484 ;
+            rdfs:comment "# 57.14285714285714 % obj: IRI. Cardinality: {1}" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://data.nobelprize.org/terms/university> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( <http://dbpedia.org/ontology/Award> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 84.61538461538461 % obj: IRI. Cardinality: {1}",
+                "# 94.5054945054945 % obj: @:Person. Cardinality: +",
+                "# 97.8021978021978 % obj: @:Laureate. Cardinality: +" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://data.nobelprize.org/terms/laureate> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.7362637362637363 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 2 ;
+            sh:minCount 2 ;
+            sh:path <http://data.nobelprize.org/terms/motivation> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.7362637362637363 ;
+            sh:in ( <http://data.nobelprize.org/terms/LaureateAward> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ] ;
+    sh:targetClass <http://dbpedia.org/ontology/Award> .
+
+weso-s:City a sh:NodeShape ;
+    sh:property [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 3 ;
+            sh:minCount 3 ;
+            sh:path rdfs:label ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( <http://dbpedia.org/ontology/City> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ] ;
+    sh:targetClass <http://dbpedia.org/ontology/City> .
+
+weso-s:Country a sh:NodeShape ;
+    sh:property [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 3 ;
+            sh:minCount 3 ;
+            sh:path rdfs:label ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( <http://dbpedia.org/ontology/Country> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ] ;
+    sh:targetClass <http://dbpedia.org/ontology/Country> .
+
+weso-s:Organization a sh:NodeShape ;
+    sh:property [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( <http://data.nobelprize.org/terms/Laureate> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path dcterms:created ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path <http://schema.org/foundingDate> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 100.0 % obj: @:Award. Cardinality: {1}" ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:node weso-s:NobelPrize ;
+            sh:path <http://data.nobelprize.org/terms/nobelPrize> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdfs:label ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 50.0 % obj: <http://www.w3.org/2001/XMLSchema#string>. Cardinality: {2}",
+                "# 50.0 % obj: <http://www.w3.org/2001/XMLSchema#string>. Cardinality: {3}" ;
+            sh:dataType xsd:string ;
+            sh:minCount 1 ;
+            sh:path foaf:name ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( foaf:Organization ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 100.0 % obj: @:Award. Cardinality: {1}" ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:node weso-s:LaureateAward ;
+            sh:path <http://data.nobelprize.org/terms/laureateAward> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.5 ;
+            rdfs:comment "# 100.0 % obj: @:Country. Cardinality: {1}",
+                "# 100.0 % obj: IRI. Cardinality: +",
+                "# 50.0 % obj: @:City. Cardinality: {1}",
+                "# 50.0 % obj: BNode. Cardinality: {1}" ;
+            sh:dataType <NONLITERAL> ;
+            sh:minCount 1 ;
+            sh:path <http://schema.org/foundingLocation> ] ;
+    sh:targetClass foaf:Organization .
+
+weso-s:Person a sh:NodeShape ;
+    sh:property [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path foaf:gender ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path foaf:birthday ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdfs:label ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 90.43478260869566 % obj: IRI. Cardinality: {2}" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://dbpedia.org/ontology/birthPlace> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.7043478260869566 ;
+            sh:dataType xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path <http://dbpedia.org/property/dateOfDeath> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( foaf:Person ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 53.91304347826087 % obj: @:Award. Cardinality: +",
+                "# 53.91304347826087 % obj: @:LaureateAward. Cardinality: +",
+                "# 99.1304347826087 % obj: IRI. Cardinality: {1}" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://data.nobelprize.org/terms/laureateAward> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path foaf:givenName ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path <http://dbpedia.org/property/dateOfBirth> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.6608695652173913 ;
+            rdfs:comment "# 65.21739130434783 % obj: IRI. Cardinality: {2}" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://dbpedia.org/ontology/deathPlace> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( <http://data.nobelprize.org/terms/Laureate> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.8782608695652174 ;
+            rdfs:comment "# 58.26086956521739 % obj: @:University. Cardinality: +",
+                "# 80.0 % obj: IRI. Cardinality: {1}" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://dbpedia.org/ontology/affiliation> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path foaf:name ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 99.1304347826087 % obj: IRI. Cardinality: {1}" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://data.nobelprize.org/terms/nobelPrize> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path foaf:familyName ] ;
+    sh:targetClass foaf:Person .
+
+weso-s:University a sh:NodeShape ;
+    sh:property [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 3 ;
+            sh:minCount 3 ;
+            sh:path rdfs:label ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 55.55555555555556 % obj: @:City. Cardinality: {1}" ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://dbpedia.org/ontology/city> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 97.22222222222221 % obj: IRI. Cardinality: {1}" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://dbpedia.org/ontology/country> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( <http://dbpedia.org/ontology/University> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ] ;
+    sh:targetClass <http://dbpedia.org/ontology/University> .
+
+weso-s:Laureate a sh:NodeShape ;
+    sh:property [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.9829059829059829 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path foaf:givenName ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.9829059829059829 ;
+            sh:dataType xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path <http://dbpedia.org/property/dateOfBirth> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.6495726495726496 ;
+            rdfs:comment "# 64.1025641025641 % obj: IRI. Cardinality: {2}" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://dbpedia.org/ontology/deathPlace> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdfs:label ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 99.14529914529915 % obj: IRI. Cardinality: {1}" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://data.nobelprize.org/terms/nobelPrize> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.9829059829059829 ;
+            sh:in ( foaf:Person ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.9829059829059829 ;
+            rdfs:comment "# 88.88888888888889 % obj: IRI. Cardinality: {2}" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://dbpedia.org/ontology/birthPlace> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.9829059829059829 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path foaf:familyName ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.8632478632478633 ;
+            rdfs:comment "# 57.26495726495726 % obj: @:University. Cardinality: +",
+                "# 78.63247863247864 % obj: IRI. Cardinality: {1}" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://dbpedia.org/ontology/affiliation> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.9829059829059829 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path foaf:gender ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 54.700854700854705 % obj: @:Award. Cardinality: +",
+                "# 54.700854700854705 % obj: @:LaureateAward. Cardinality: +",
+                "# 99.14529914529915 % obj: IRI. Cardinality: {1}" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://data.nobelprize.org/terms/laureateAward> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.6923076923076923 ;
+            sh:dataType xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path <http://dbpedia.org/property/dateOfDeath> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 98.29059829059828 % obj: <http://www.w3.org/2001/XMLSchema#string>. Cardinality: {1}" ;
+            sh:dataType xsd:string ;
+            sh:minCount 1 ;
+            sh:path foaf:name ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.9829059829059829 ;
+            sh:dataType xsd:date ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path foaf:birthday ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( <http://data.nobelprize.org/terms/Laureate> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ] ;
+    sh:targetClass <http://data.nobelprize.org/terms/Laureate> .
+
+weso-s:NobelPrize a sh:NodeShape ;
+    sh:property [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://data.nobelprize.org/terms/category> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 100.0 % obj: @:Award. Cardinality: +",
+                "# 58.333333333333336 % obj: @:LaureateAward. Cardinality: {1}" ;
+            sh:minCount 1 ;
+            sh:node weso-s:LaureateAward ;
+            sh:path dcterms:hasPart ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( <http://dbpedia.org/ontology/Award> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:integer ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path <http://data.nobelprize.org/terms/categoryOrder> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:integer ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path <http://data.nobelprize.org/terms/year> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( <http://data.nobelprize.org/terms/NobelPrize> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 62.5 % obj: @:Laureate. Cardinality: {1}",
+                "# 95.83333333333334 % obj: @:Person. Cardinality: +" ;
+            sh:minCount 1 ;
+            sh:node weso-s:Laureate ;
+            sh:path <http://data.nobelprize.org/terms/laureate> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 3 ;
+            sh:minCount 3 ;
+            sh:path rdfs:label ] ;
+    sh:targetClass <http://data.nobelprize.org/terms/NobelPrize> .
+
+weso-s:LaureateAward a sh:NodeShape ;
+    sh:property [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:integer ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path <http://data.nobelprize.org/terms/sortOrder> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( <http://data.nobelprize.org/terms/LaureateAward> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:integer ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path <http://data.nobelprize.org/terms/year> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 0.8805970149253731 ;
+            rdfs:comment "# 67.16417910447761 % obj: @:University. Cardinality: +",
+                "# 77.61194029850746 % obj: IRI. Cardinality: {1}" ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://data.nobelprize.org/terms/university> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 58.2089552238806 % obj: @:Award. Cardinality: {1}",
+                "# 58.2089552238806 % obj: @:NobelPrize. Cardinality: {1}" ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path dcterms:isPartOf ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:integer ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path <http://data.nobelprize.org/terms/share> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 2 ;
+            sh:minCount 2 ;
+            sh:path <http://data.nobelprize.org/terms/motivation> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://data.nobelprize.org/terms/category> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:in ( <http://dbpedia.org/ontology/Award> ) ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:path rdf:type ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            rdfs:comment "# 94.02985074626866 % obj: @:Person. Cardinality: {1}",
+                "# 97.01492537313433 % obj: @:Laureate. Cardinality: {1}" ;
+            sh:maxCount 1 ;
+            sh:minCount 1 ;
+            sh:nodeKind sh:IRI ;
+            sh:path <http://data.nobelprize.org/terms/laureate> ],
+        [ a sh:PropertyShape ;
+            ns1:ratio_property_usage 1.0 ;
+            sh:dataType xsd:string ;
+            sh:maxCount 3 ;
+            sh:minCount 3 ;
+            sh:path rdfs:label ] ;
+    sh:targetClass <http://data.nobelprize.org/terms/LaureateAward> .
+

@@ -1,0 +1,28 @@
+test_evaluation_syntaxe_execution_et_semantique (test_reconstruction.Reconstruction.test_evaluation_syntaxe_execution_et_semantique) ... ok
+test_operateurs_rejetes (test_reconstruction.Reconstruction.test_operateurs_rejetes) ... ok
+test_pilote_et_controle_negatif (test_reconstruction.Reconstruction.test_pilote_et_controle_negatif) ... ok
+test_plusieurs_tables_values (test_reconstruction.Reconstruction.test_plusieurs_tables_values) ... ok
+test_projection_et_alternatives (test_reconstruction.Reconstruction.test_projection_et_alternatives) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.088s
+
+OK
+test_artefacts_experimentaux (test_experience.Experience.test_artefacts_experimentaux) ... ok
+test_couverture_des_uri_et_enrichissement_unique (test_experience.Experience.test_couverture_des_uri_et_enrichissement_unique) ... ok
+test_limitation_de_reconstruction_independante_de_la_cible (test_experience.Experience.test_limitation_de_reconstruction_independante_de_la_cible) ... ok
+test_reference_et_annotation (test_experience.Experience.test_reference_et_annotation) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.293s
+
+OK
+test_controles_reference (test_diagnostic.Diagnostic.test_controles_reference) ... ok
+test_diffs_et_sources_archives (test_diagnostic.Diagnostic.test_diffs_et_sources_archives) ... ok
+test_ne_touche_que_le_prologue (test_diagnostic.Diagnostic.test_ne_touche_que_le_prologue) ... ok
+test_preuve_native_est_un_surensemble (test_diagnostic.Diagnostic.test_preuve_native_est_un_surensemble) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK

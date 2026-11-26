@@ -1,0 +1,134 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2023"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/NobelPrize"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2023"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/laureate"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1024"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1024"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2023"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/NobelPrize"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2023"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/laureate"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1025"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1025"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2025"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/NobelPrize"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2025"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/laureate"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1047"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1047"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ]
+  ]
+]

@@ -1,0 +1,7 @@
+digraph motif {
+  rankdir=LR;
+  node [shape=box];
+  p [label="?prix"]; a [label="?attribution\ncentre de la signature orientée"]; l [label="?laureat"];
+  p -> a [label="dcterms:hasPart (entrant au centre)"];
+  a -> l [label="nobel:laureate (sortant du centre)"];
+}

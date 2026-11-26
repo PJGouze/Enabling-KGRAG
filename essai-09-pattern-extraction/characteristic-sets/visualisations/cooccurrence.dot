@@ -1,0 +1,8 @@
+digraph motifs {
+  rankdir=LR;
+  {rank=same; a; b; c;}
+  {rank=same; x; y; z;}
+  a -> x [label=p]; a -> y [label=q];
+  b -> x [label=p]; b -> z [label=r];
+  c -> y [label=q]; c -> z [label=r];
+}

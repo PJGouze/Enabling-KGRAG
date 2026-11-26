@@ -1,0 +1,452 @@
+{
+  "classes": {
+    "<http://data.nobelprize.org/terms/Laureate>": 117,
+    "<http://data.nobelprize.org/terms/LaureateAward>": 67,
+    "<http://data.nobelprize.org/terms/NobelPrize>": 24,
+    "<http://dbpedia.org/ontology/Award>": 91,
+    "<http://dbpedia.org/ontology/City>": 37,
+    "<http://dbpedia.org/ontology/Country>": 13,
+    "<http://dbpedia.org/ontology/University>": 36,
+    "<http://xmlns.com/foaf/0.1/Organization>": 2,
+    "<http://xmlns.com/foaf/0.1/Person>": 115
+  },
+  "langues_litteraux": {
+    "en": 231,
+    "no": 183,
+    "sans langue": 622,
+    "sv": 226
+  },
+  "litteraux": 1262,
+  "litteraux_mal_types": {
+    "http://www.w3.org/2001/XMLSchema#date": 3
+  },
+  "noeuds_anonymes": 12,
+  "objets": 1861,
+  "predicats": {
+    "<http://data.nobelprize.org/terms/category>": 91,
+    "<http://data.nobelprize.org/terms/categoryOrder>": 24,
+    "<http://data.nobelprize.org/terms/laureate>": 245,
+    "<http://data.nobelprize.org/terms/laureateAward>": 118,
+    "<http://data.nobelprize.org/terms/motivation>": 134,
+    "<http://data.nobelprize.org/terms/nobelPrize>": 124,
+    "<http://data.nobelprize.org/terms/share>": 67,
+    "<http://data.nobelprize.org/terms/sortOrder>": 67,
+    "<http://data.nobelprize.org/terms/university>": 118,
+    "<http://data.nobelprize.org/terms/year>": 91,
+    "<http://dbpedia.org/ontology/affiliation>": 137,
+    "<http://dbpedia.org/ontology/birthPlace>": 339,
+    "<http://dbpedia.org/ontology/city>": 58,
+    "<http://dbpedia.org/ontology/country>": 47,
+    "<http://dbpedia.org/ontology/deathPlace>": 251,
+    "<http://dbpedia.org/property/dateOfBirth>": 115,
+    "<http://dbpedia.org/property/dateOfDeath>": 81,
+    "<http://purl.org/dc/terms/created>": 2,
+    "<http://purl.org/dc/terms/hasPart>": 73,
+    "<http://purl.org/dc/terms/isPartOf>": 73,
+    "<http://schema.org/foundingDate>": 2,
+    "<http://schema.org/foundingLocation>": 10,
+    "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>": 502,
+    "<http://www.w3.org/2000/01/rdf-schema#label>": 648,
+    "<http://xmlns.com/foaf/0.1/birthday>": 115,
+    "<http://xmlns.com/foaf/0.1/familyName>": 115,
+    "<http://xmlns.com/foaf/0.1/gender>": 115,
+    "<http://xmlns.com/foaf/0.1/givenName>": 115,
+    "<http://xmlns.com/foaf/0.1/name>": 120
+  },
+  "predicats_distincts": 29,
+  "predicats_litteraux": {
+    "<http://data.nobelprize.org/terms/categoryOrder>": 24,
+    "<http://data.nobelprize.org/terms/motivation>": 134,
+    "<http://data.nobelprize.org/terms/share>": 67,
+    "<http://data.nobelprize.org/terms/sortOrder>": 67,
+    "<http://data.nobelprize.org/terms/year>": 91,
+    "<http://dbpedia.org/property/dateOfBirth>": 115,
+    "<http://dbpedia.org/property/dateOfDeath>": 81,
+    "<http://purl.org/dc/terms/created>": 2,
+    "<http://schema.org/foundingDate>": 2,
+    "<http://www.w3.org/2000/01/rdf-schema#label>": 648,
+    "<http://xmlns.com/foaf/0.1/birthday>": 115,
+    "<http://xmlns.com/foaf/0.1/familyName>": 115,
+    "<http://xmlns.com/foaf/0.1/gender>": 115,
+    "<http://xmlns.com/foaf/0.1/givenName>": 115,
+    "<http://xmlns.com/foaf/0.1/name>": 120
+  },
+  "relations_classes": [
+    {
+      "objet": "<http://data.nobelprize.org/terms/LaureateAward>",
+      "predicat": "<http://data.nobelprize.org/terms/laureateAward>",
+      "sujet": "<http://data.nobelprize.org/terms/Laureate>",
+      "triplets": 65
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Award>",
+      "predicat": "<http://data.nobelprize.org/terms/laureateAward>",
+      "sujet": "<http://data.nobelprize.org/terms/Laureate>",
+      "triplets": 65
+    },
+    {
+      "objet": "<http://data.nobelprize.org/terms/NobelPrize>",
+      "predicat": "<http://data.nobelprize.org/terms/nobelPrize>",
+      "sujet": "<http://data.nobelprize.org/terms/Laureate>",
+      "triplets": 38
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Award>",
+      "predicat": "<http://data.nobelprize.org/terms/nobelPrize>",
+      "sujet": "<http://data.nobelprize.org/terms/Laureate>",
+      "triplets": 38
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/University>",
+      "predicat": "<http://dbpedia.org/ontology/affiliation>",
+      "sujet": "<http://data.nobelprize.org/terms/Laureate>",
+      "triplets": 71
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/City>",
+      "predicat": "<http://dbpedia.org/ontology/birthPlace>",
+      "sujet": "<http://data.nobelprize.org/terms/Laureate>",
+      "triplets": 44
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Country>",
+      "predicat": "<http://dbpedia.org/ontology/birthPlace>",
+      "sujet": "<http://data.nobelprize.org/terms/Laureate>",
+      "triplets": 40
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/City>",
+      "predicat": "<http://dbpedia.org/ontology/deathPlace>",
+      "sujet": "<http://data.nobelprize.org/terms/Laureate>",
+      "triplets": 38
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Country>",
+      "predicat": "<http://dbpedia.org/ontology/deathPlace>",
+      "sujet": "<http://data.nobelprize.org/terms/Laureate>",
+      "triplets": 15
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/City>",
+      "predicat": "<http://schema.org/foundingLocation>",
+      "sujet": "<http://data.nobelprize.org/terms/Laureate>",
+      "triplets": 1
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Country>",
+      "predicat": "<http://schema.org/foundingLocation>",
+      "sujet": "<http://data.nobelprize.org/terms/Laureate>",
+      "triplets": 2
+    },
+    {
+      "objet": "<http://data.nobelprize.org/terms/Laureate>",
+      "predicat": "<http://data.nobelprize.org/terms/laureate>",
+      "sujet": "<http://data.nobelprize.org/terms/LaureateAward>",
+      "triplets": 65
+    },
+    {
+      "objet": "<http://xmlns.com/foaf/0.1/Organization>",
+      "predicat": "<http://data.nobelprize.org/terms/laureate>",
+      "sujet": "<http://data.nobelprize.org/terms/LaureateAward>",
+      "triplets": 2
+    },
+    {
+      "objet": "<http://xmlns.com/foaf/0.1/Person>",
+      "predicat": "<http://data.nobelprize.org/terms/laureate>",
+      "sujet": "<http://data.nobelprize.org/terms/LaureateAward>",
+      "triplets": 63
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/University>",
+      "predicat": "<http://data.nobelprize.org/terms/university>",
+      "sujet": "<http://data.nobelprize.org/terms/LaureateAward>",
+      "triplets": 48
+    },
+    {
+      "objet": "<http://data.nobelprize.org/terms/NobelPrize>",
+      "predicat": "<http://purl.org/dc/terms/isPartOf>",
+      "sujet": "<http://data.nobelprize.org/terms/LaureateAward>",
+      "triplets": 39
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Award>",
+      "predicat": "<http://purl.org/dc/terms/isPartOf>",
+      "sujet": "<http://data.nobelprize.org/terms/LaureateAward>",
+      "triplets": 39
+    },
+    {
+      "objet": "<http://data.nobelprize.org/terms/Laureate>",
+      "predicat": "<http://data.nobelprize.org/terms/laureate>",
+      "sujet": "<http://data.nobelprize.org/terms/NobelPrize>",
+      "triplets": 38
+    },
+    {
+      "objet": "<http://xmlns.com/foaf/0.1/Organization>",
+      "predicat": "<http://data.nobelprize.org/terms/laureate>",
+      "sujet": "<http://data.nobelprize.org/terms/NobelPrize>",
+      "triplets": 2
+    },
+    {
+      "objet": "<http://xmlns.com/foaf/0.1/Person>",
+      "predicat": "<http://data.nobelprize.org/terms/laureate>",
+      "sujet": "<http://data.nobelprize.org/terms/NobelPrize>",
+      "triplets": 36
+    },
+    {
+      "objet": "<http://data.nobelprize.org/terms/LaureateAward>",
+      "predicat": "<http://purl.org/dc/terms/hasPart>",
+      "sujet": "<http://data.nobelprize.org/terms/NobelPrize>",
+      "triplets": 39
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Award>",
+      "predicat": "<http://purl.org/dc/terms/hasPart>",
+      "sujet": "<http://data.nobelprize.org/terms/NobelPrize>",
+      "triplets": 39
+    },
+    {
+      "objet": "<http://data.nobelprize.org/terms/Laureate>",
+      "predicat": "<http://data.nobelprize.org/terms/laureate>",
+      "sujet": "<http://dbpedia.org/ontology/Award>",
+      "triplets": 103
+    },
+    {
+      "objet": "<http://xmlns.com/foaf/0.1/Organization>",
+      "predicat": "<http://data.nobelprize.org/terms/laureate>",
+      "sujet": "<http://dbpedia.org/ontology/Award>",
+      "triplets": 4
+    },
+    {
+      "objet": "<http://xmlns.com/foaf/0.1/Person>",
+      "predicat": "<http://data.nobelprize.org/terms/laureate>",
+      "sujet": "<http://dbpedia.org/ontology/Award>",
+      "triplets": 99
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/University>",
+      "predicat": "<http://data.nobelprize.org/terms/university>",
+      "sujet": "<http://dbpedia.org/ontology/Award>",
+      "triplets": 48
+    },
+    {
+      "objet": "<http://data.nobelprize.org/terms/LaureateAward>",
+      "predicat": "<http://purl.org/dc/terms/hasPart>",
+      "sujet": "<http://dbpedia.org/ontology/Award>",
+      "triplets": 39
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Award>",
+      "predicat": "<http://purl.org/dc/terms/hasPart>",
+      "sujet": "<http://dbpedia.org/ontology/Award>",
+      "triplets": 39
+    },
+    {
+      "objet": "<http://data.nobelprize.org/terms/NobelPrize>",
+      "predicat": "<http://purl.org/dc/terms/isPartOf>",
+      "sujet": "<http://dbpedia.org/ontology/Award>",
+      "triplets": 39
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Award>",
+      "predicat": "<http://purl.org/dc/terms/isPartOf>",
+      "sujet": "<http://dbpedia.org/ontology/Award>",
+      "triplets": 39
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/City>",
+      "predicat": "<http://dbpedia.org/ontology/city>",
+      "sujet": "<http://dbpedia.org/ontology/University>",
+      "triplets": 20
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Country>",
+      "predicat": "<http://dbpedia.org/ontology/country>",
+      "sujet": "<http://dbpedia.org/ontology/University>",
+      "triplets": 13
+    },
+    {
+      "objet": "<http://data.nobelprize.org/terms/LaureateAward>",
+      "predicat": "<http://data.nobelprize.org/terms/laureateAward>",
+      "sujet": "<http://xmlns.com/foaf/0.1/Organization>",
+      "triplets": 2
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Award>",
+      "predicat": "<http://data.nobelprize.org/terms/laureateAward>",
+      "sujet": "<http://xmlns.com/foaf/0.1/Organization>",
+      "triplets": 2
+    },
+    {
+      "objet": "<http://data.nobelprize.org/terms/NobelPrize>",
+      "predicat": "<http://data.nobelprize.org/terms/nobelPrize>",
+      "sujet": "<http://xmlns.com/foaf/0.1/Organization>",
+      "triplets": 2
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Award>",
+      "predicat": "<http://data.nobelprize.org/terms/nobelPrize>",
+      "sujet": "<http://xmlns.com/foaf/0.1/Organization>",
+      "triplets": 2
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/City>",
+      "predicat": "<http://schema.org/foundingLocation>",
+      "sujet": "<http://xmlns.com/foaf/0.1/Organization>",
+      "triplets": 1
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Country>",
+      "predicat": "<http://schema.org/foundingLocation>",
+      "sujet": "<http://xmlns.com/foaf/0.1/Organization>",
+      "triplets": 2
+    },
+    {
+      "objet": "<http://data.nobelprize.org/terms/LaureateAward>",
+      "predicat": "<http://data.nobelprize.org/terms/laureateAward>",
+      "sujet": "<http://xmlns.com/foaf/0.1/Person>",
+      "triplets": 63
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Award>",
+      "predicat": "<http://data.nobelprize.org/terms/laureateAward>",
+      "sujet": "<http://xmlns.com/foaf/0.1/Person>",
+      "triplets": 63
+    },
+    {
+      "objet": "<http://data.nobelprize.org/terms/NobelPrize>",
+      "predicat": "<http://data.nobelprize.org/terms/nobelPrize>",
+      "sujet": "<http://xmlns.com/foaf/0.1/Person>",
+      "triplets": 36
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Award>",
+      "predicat": "<http://data.nobelprize.org/terms/nobelPrize>",
+      "sujet": "<http://xmlns.com/foaf/0.1/Person>",
+      "triplets": 36
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/University>",
+      "predicat": "<http://dbpedia.org/ontology/affiliation>",
+      "sujet": "<http://xmlns.com/foaf/0.1/Person>",
+      "triplets": 71
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/City>",
+      "predicat": "<http://dbpedia.org/ontology/birthPlace>",
+      "sujet": "<http://xmlns.com/foaf/0.1/Person>",
+      "triplets": 44
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Country>",
+      "predicat": "<http://dbpedia.org/ontology/birthPlace>",
+      "sujet": "<http://xmlns.com/foaf/0.1/Person>",
+      "triplets": 40
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/City>",
+      "predicat": "<http://dbpedia.org/ontology/deathPlace>",
+      "sujet": "<http://xmlns.com/foaf/0.1/Person>",
+      "triplets": 38
+    },
+    {
+      "objet": "<http://dbpedia.org/ontology/Country>",
+      "predicat": "<http://dbpedia.org/ontology/deathPlace>",
+      "sujet": "<http://xmlns.com/foaf/0.1/Person>",
+      "triplets": 15
+    }
+  ],
+  "ressources_avec_annotation": 294,
+  "ressources_multitypees": 208,
+  "ressources_par_annotation": {
+    "<http://www.w3.org/2000/01/rdf-schema#label>": 294,
+    "<http://xmlns.com/foaf/0.1/name>": 117
+  },
+  "structure": {
+    "composantes": 1,
+    "degre_entrant": {
+      "histogramme": {
+        "0": 215,
+        "1": 240,
+        "2": 264,
+        "3": 13,
+        "4": 22,
+        "5": 8,
+        "6": 12,
+        "7": 1,
+        "9": 3,
+        "10": 2,
+        "12": 2,
+        "13": 4,
+        "15": 5,
+        "18": 2,
+        "19": 2,
+        "22": 1,
+        "24": 2,
+        "25": 1,
+        "26": 2,
+        "27": 1,
+        "28": 1,
+        "29": 1,
+        "36": 3,
+        "37": 1,
+        "38": 1,
+        "67": 1,
+        "91": 1,
+        "96": 1,
+        "115": 1,
+        "117": 1
+      },
+      "max": 117,
+      "mediane": 1.0,
+      "moyenne": 2.6855036855036856,
+      "quantiles": {
+        "25": 0,
+        "50": 1,
+        "75": 2,
+        "90": 4,
+        "95": 6,
+        "99": 36
+      }
+    },
+    "degre_sortant": {
+      "histogramme": {
+        "0": 166,
+        "1": 297,
+        "2": 92,
+        "3": 49,
+        "4": 2,
+        "5": 18,
+        "6": 54,
+        "7": 40,
+        "8": 20,
+        "9": 66,
+        "10": 8,
+        "11": 2
+      },
+      "max": 11,
+      "mediane": 1.0,
+      "moyenne": 2.6855036855036856,
+      "quantiles": {
+        "25": 1,
+        "50": 1,
+        "75": 5,
+        "90": 8,
+        "95": 9,
+        "99": 10
+      }
+    },
+    "principales_composantes": [
+      814
+    ],
+    "sommets": 814
+  },
+  "sujets": 648,
+  "triplets": 3997,
+  "types_litteraux": {
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#langString": 640,
+    "http://www.w3.org/2001/XMLSchema#date": 198,
+    "http://www.w3.org/2001/XMLSchema#integer": 47,
+    "sans datatype explicite": 377
+  },
+  "uri": 831
+}

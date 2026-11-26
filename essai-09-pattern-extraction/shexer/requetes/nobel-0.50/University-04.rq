@@ -1,0 +1,5 @@
+SELECT * WHERE {
+  ?centre <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://dbpedia.org/ontology/University> .
+  ?centre <http://www.w3.org/2000/01/rdf-schema#label> ?v1 .
+  FILTER (isLiteral(?v1) && DATATYPE(?v1) = <http://www.w3.org/2001/XMLSchema#string>)
+}

@@ -1,0 +1,92 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1000"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1000"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/gender"
+      },
+      {
+        "type": "literal",
+        "value": "male"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1001"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1001"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/gender"
+      },
+      {
+        "type": "literal",
+        "value": "male"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1002"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1002"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/gender"
+      },
+      {
+        "type": "literal",
+        "value": "male"
+      }
+    ]
+  ]
+]

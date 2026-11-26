@@ -1,0 +1,64 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/810"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Organization"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/810"
+      },
+      {
+        "type": "uri",
+        "value": "http://schema.org/foundingDate"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1976-00-00"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/948"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Organization"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/948"
+      },
+      {
+        "type": "uri",
+        "value": "http://schema.org/foundingDate"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "2007-00-00"
+      }
+    ]
+  ]
+]

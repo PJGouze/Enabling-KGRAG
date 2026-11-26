@@ -1,0 +1,15 @@
+digraph N04 {
+  rankdir=LR;
+  node [shape=box, fontname="Helvetica"];
+  edge [fontname="Helvetica"];
+  prix [label="?prix"];
+  attribution [label="?attribution"];
+  laureat [label="?laureat\nvariable partagée"];
+  annee [label="?annee"];
+  categorie [label="?categorie"];
+  prix -> attribution [label="dcterms:hasPart", color="#265b91"];
+  attribution -> laureat [label="nobel:laureate", color="#265b91"];
+  prix -> laureat [label="nobel:laureate", color="#265b91"];
+  prix -> annee [label="nobel:year"];
+  prix -> categorie [label="nobel:category"];
+}

@@ -1,0 +1,23 @@
+{
+  "composition": true,
+  "cycle_multiplier": 3,
+  "discovery_operations": 180000,
+  "discovery_seconds": null,
+  "include_classic": true,
+  "max_arcs": 5,
+  "max_centers": 5000,
+  "max_degree": 48,
+  "max_variables": 6,
+  "min_support": 1,
+  "per_composition_family": 180,
+  "per_signature_width": 420,
+  "per_star_width": 900,
+  "priority": "rare_first",
+  "seed": 0,
+  "star_width": 4,
+  "validation": {
+    "bindings": 2500,
+    "seconds": null,
+    "states": 16000
+  }
+}

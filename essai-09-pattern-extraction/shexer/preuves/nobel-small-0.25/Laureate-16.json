@@ -1,0 +1,647 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/laureateAward"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Physics/1975/102"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/nobelPrize"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Physics/1975"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/affiliation"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Niels_Bohr_Institute"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/birthPlace"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/city/Copenhagen"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/deathPlace"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/city/Copenhagen"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/dateOfBirth"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1922-06-19"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/dateOfDeath"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "2009-09-08"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2000/01/rdf-schema#label"
+      },
+      {
+        "type": "literal",
+        "value": "Aage Niels Bohr"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/birthday"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1922-06-19"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/familyName"
+      },
+      {
+        "type": "literal",
+        "value": "Bohr"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/gender"
+      },
+      {
+        "type": "literal",
+        "value": "male"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/givenName"
+      },
+      {
+        "type": "literal",
+        "value": "Aage N."
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/name"
+      },
+      {
+        "type": "literal",
+        "value": "Aage N. Bohr"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/laureateAward"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Physics/1975/102"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/nobelPrize"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Physics/1975"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/affiliation"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Niels_Bohr_Institute"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/birthPlace"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/city/Copenhagen"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/deathPlace"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/country/Denmark"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/dateOfBirth"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1922-06-19"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/dateOfDeath"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "2009-09-08"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2000/01/rdf-schema#label"
+      },
+      {
+        "type": "literal",
+        "value": "Aage Niels Bohr"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/birthday"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1922-06-19"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/familyName"
+      },
+      {
+        "type": "literal",
+        "value": "Bohr"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/gender"
+      },
+      {
+        "type": "literal",
+        "value": "male"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/givenName"
+      },
+      {
+        "type": "literal",
+        "value": "Aage N."
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/name"
+      },
+      {
+        "type": "literal",
+        "value": "Aage N. Bohr"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/laureateAward"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Physics/1975/102"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/nobelPrize"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Physics/1975"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/affiliation"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Niels_Bohr_Institute"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/birthPlace"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/country/Denmark"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/deathPlace"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/city/Copenhagen"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/dateOfBirth"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1922-06-19"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/dateOfDeath"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "2009-09-08"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2000/01/rdf-schema#label"
+      },
+      {
+        "type": "literal",
+        "value": "Aage Niels Bohr"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/birthday"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1922-06-19"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/familyName"
+      },
+      {
+        "type": "literal",
+        "value": "Bohr"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/gender"
+      },
+      {
+        "type": "literal",
+        "value": "male"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/givenName"
+      },
+      {
+        "type": "literal",
+        "value": "Aage N."
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/name"
+      },
+      {
+        "type": "literal",
+        "value": "Aage N. Bohr"
+      }
+    ]
+  ]
+]

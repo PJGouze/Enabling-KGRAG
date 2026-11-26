@@ -1,0 +1,53 @@
+{
+  "date": "2026-11-26",
+  "machine": "MacBook Air M1",
+  "macos": {
+    "version": "15.0",
+    "build": "24A335"
+  },
+  "architecture": "arm64",
+  "memoire_octets": 8589934592,
+  "espace_initial_disponible_gio": 57,
+  "python_initial": {
+    "version": "3.12.6",
+    "origine": "Homebrew ARM64",
+    "virtual_env": null,
+    "conda_default_env": null
+  },
+  "versions": {
+    "python": "3.12.3",
+    "poetry": "2.5.2",
+    "rdflib": "7.6.0",
+    "pyparsing": "3.3.3",
+    "pyyaml_rejeu": "6.0.3"
+  },
+  "python_projet": {
+    "executable": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+    "base": "/Users/pierrejeangouze/.local/share/enabling-kgrag/python/cpython-3.12.3-macos-aarch64-none"
+  },
+  "poetry_executable": "~/.local/share/enabling-kgrag/poetry/bin/poetry",
+  "git": "git version 2.47.0",
+  "ollama": {
+    "client": "0.24.0",
+    "serveur": "0.24.0",
+    "adresse": "http://127.0.0.1:11434",
+    "service_joignable": true,
+    "modeles": [
+      {
+        "nom": "gemma3:4b",
+        "taille_octets": 3338801804,
+        "digest": "a2af6cc3eb7fa8be8504abaf9b04e88f17a119ec3f04a3addf55f92841195f5a"
+      },
+      {
+        "nom": "gemma3:1b",
+        "taille_octets": 815319791,
+        "digest": "8648f39daa8fbf5b18c7b4e6a8fb4990c692751d49917417b8842ca5758e7ffc"
+      },
+      {
+        "nom": "llama3.2:latest",
+        "taille_octets": 2019393189,
+        "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72"
+      }
+    ]
+  }
+}

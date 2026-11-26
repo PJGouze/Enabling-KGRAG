@@ -1,0 +1,92 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/nobelPrize"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2022"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/nobelPrize"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Economic_Sciences/2022"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1024"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1024"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/nobelPrize"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2023"
+      }
+    ]
+  ]
+]

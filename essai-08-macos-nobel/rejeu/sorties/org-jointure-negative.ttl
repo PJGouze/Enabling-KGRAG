@@ -1,0 +1,95 @@
+@prefix : <https://abc.def/ghi/> .
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+@prefix org: <http://www.w3.org/ns/org#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix vcard: <http://www.w3.org/2006/vcard/ns#> .
+
+:chiefResearchOfficer a org:Role .
+
+:deborah a foaf:Person ;
+    vcard:hasAddress [ a vcard:Home ;
+            vcard:country-name "US" ] ;
+    foaf:firstName "Deborah" ;
+    foaf:surname "Jackson" .
+
+:edward a foaf:Person ;
+    vcard:hasAddress [ a vcard:Home ;
+            vcard:country-name "UK" ] ;
+    foaf:firstName "Edward" ;
+    foaf:surname "Johnson" .
+
+:francine a foaf:Person ;
+    vcard:hasAddress [ a vcard:Home ;
+            vcard:country-name "US" ] ;
+    foaf:firstName "Francine" ;
+    foaf:surname "Brown" .
+
+:gerald a foaf:Person ;
+    vcard:hasAddress [ a vcard:Home ;
+            vcard:country-name "UK" ] ;
+    foaf:firstName "Gerald" ;
+    foaf:surname "Riviera" .
+
+:hannah a foaf:Person ;
+    vcard:hasAddress [ a vcard:Home ;
+            vcard:country-name "US" ] ;
+    foaf:firstName "Hannah" ;
+    foaf:surname "Sorenson" .
+
+:marketingManager a org:Role .
+
+:charles a foaf:Person ;
+    vcard:hasAddress [ a vcard:Home ;
+            vcard:country-name "UK" ] ;
+    foaf:firstName "Charles" ;
+    foaf:surname "Turner" .
+
+:marketingEmployee a org:Role .
+
+:wonderOrg a org:Organization .
+
+:researchDep a org:OrganizationalUnit ;
+    rdfs:label "Research Department" ;
+    org:unitOf :wonderOrg .
+
+:researcher a org:Role .
+
+:marketingDep a org:OrganizationalUnit ;
+    rdfs:label "Marketing Department" ;
+    org:unitOf :wonderOrg .
+
+[] a org:Membership ;
+    org:member :deborah ;
+    org:organization :researchDep ;
+    org:role :researcher .
+
+[] a org:Membership ;
+    org:member :francine ;
+    org:organization :marketingDep ;
+    org:role :marketingManager .
+
+[] a org:Membership ;
+    org:member :edward ;
+    org:organization :researchDep ;
+    org:role :researcher .
+
+[] a org:Membership ;
+    org:member :gerald ;
+    org:organization :marketingDep ;
+    org:role :marketingEmployee .
+
+[] a org:Membership ;
+    org:member :hannah ;
+    org:organization :marketingDep ;
+    org:role :marketingEmployee .
+
+[] a org:Membership ;
+    org:member :charles ;
+    org:organization :marketingDep ;
+    org:role :chiefResearchOfficer .
+
+[] a org:Membership ;
+    org:member :charles ;
+    org:organization :researchDep ;
+    org:role :researcher .
+

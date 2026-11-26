@@ -1,0 +1,92 @@
+[
+  [
+    [
+      {
+        "type": "bnode",
+        "value": "nfc91640c5b0c4ffc87d076a481389adbb1"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2006/vcard/ns#Home"
+      }
+    ],
+    [
+      {
+        "type": "bnode",
+        "value": "nfc91640c5b0c4ffc87d076a481389adbb1"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2006/vcard/ns#country-name"
+      },
+      {
+        "type": "literal",
+        "value": "US"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "bnode",
+        "value": "nfc91640c5b0c4ffc87d076a481389adbb2"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2006/vcard/ns#Home"
+      }
+    ],
+    [
+      {
+        "type": "bnode",
+        "value": "nfc91640c5b0c4ffc87d076a481389adbb2"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2006/vcard/ns#country-name"
+      },
+      {
+        "type": "literal",
+        "value": "UK"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "bnode",
+        "value": "nfc91640c5b0c4ffc87d076a481389adbb3"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2006/vcard/ns#Home"
+      }
+    ],
+    [
+      {
+        "type": "bnode",
+        "value": "nfc91640c5b0c4ffc87d076a481389adbb3"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2006/vcard/ns#country-name"
+      },
+      {
+        "type": "literal",
+        "value": "US"
+      }
+    ]
+  ]
+]

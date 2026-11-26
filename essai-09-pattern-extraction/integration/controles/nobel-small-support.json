@@ -1,0 +1,43 @@
+{
+  "indexed": {
+    "bindings_lower_bound": 3,
+    "budget_exceeded": false,
+    "distinct_bindings": 3,
+    "distinct_centers": null,
+    "distinct_proofs": 3,
+    "images_by_variable": {
+      "annee": 1,
+      "attribution": 3,
+      "categorie": 1,
+      "laureat": 3
+    },
+    "injective_mni": 1,
+    "injective_mni_lower_bound": 1,
+    "reason": null,
+    "states": 22,
+    "status": "exact",
+    "witness": {
+      "annee": {
+        "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+        "kind": "literal",
+        "value": "2014"
+      },
+      "attribution": {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909"
+      },
+      "categorie": {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/terms/Chemistry"
+      },
+      "laureat": {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/resource/laureate/909"
+      }
+    }
+  },
+  "sparql": {
+    "binding_count": 3,
+    "status": "verified"
+  }
+}

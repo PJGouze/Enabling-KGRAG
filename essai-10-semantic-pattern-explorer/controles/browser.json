@@ -1,0 +1,50 @@
+{
+  "org": {
+    "startup_seconds": 0.47840554199865437,
+    "overview_and_load_seconds": 0.9612054999997781,
+    "catalogue_page_seconds": 1.0607538750009553,
+    "filter_seconds": 0.13416624999808846,
+    "inspector_render_seconds": 0.25976545899902703,
+    "worker_recount_seconds": 1.4081107909987622,
+    "python_rss_bytes_end": 158924800,
+    "external_requests": 0,
+    "selected_pattern_id": "str-8ff4dea1f109124ae10b8271",
+    "scenario": "upload"
+  },
+  "org-negatif": {
+    "startup_seconds": 0.5415516670000216,
+    "overview_and_load_seconds": 0.992182750000211,
+    "catalogue_page_seconds": 0.4251953749990207,
+    "filter_seconds": 0.1251732089986035,
+    "inspector_render_seconds": 0.26540299999760464,
+    "worker_recount_seconds": 1.3918874160008272,
+    "python_rss_bytes_end": 164954112,
+    "external_requests": 0,
+    "selected_pattern_id": "str-8ff4dea1f109124ae10b8271",
+    "scenario": "startup files"
+  },
+  "nobel-small": {
+    "startup_seconds": 0.4661577090009814,
+    "overview_and_load_seconds": 3.668120292000822,
+    "catalogue_page_seconds": 1.121652207999432,
+    "filter_seconds": 0.2492530830022588,
+    "inspector_render_seconds": 0.9001923750001879,
+    "worker_recount_seconds": 1.9124154999990424,
+    "python_rss_bytes_end": 223002624,
+    "external_requests": 0,
+    "selected_pattern_id": "str-f1b2ca26aaf7e3ca96b203b3",
+    "scenario": "startup files"
+  },
+  "nobel": {
+    "startup_seconds": 0.5146583750029095,
+    "overview_and_load_seconds": 5.026166291001573,
+    "catalogue_page_seconds": 1.5230218329998024,
+    "filter_seconds": 0.8741570839993074,
+    "inspector_render_seconds": 0.8693587090019719,
+    "worker_recount_seconds": 3.4397955000022193,
+    "python_rss_bytes_end": 290832384,
+    "external_requests": 0,
+    "selected_pattern_id": "str-f1b2ca26aaf7e3ca96b203b3",
+    "scenario": "startup files"
+  }
+}

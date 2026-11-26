@@ -1,0 +1,17 @@
+openjdk version "21.0.9" 2025-10-21
+OpenJDK Runtime Environment Homebrew (build 21.0.9)
+OpenJDK 64-Bit Server VM Homebrew (build 21.0.9, mixed mode, sharing)
+javac 21.0.9
+    java.home = /opt/homebrew/Cellar/openjdk@21/21.0.9/libexec/openjdk.jdk/Contents/Home
+    os.arch = aarch64
+d2875ae80afa2f141323a3f6b89a387787fcda38 2018-06-03T03:28:49+01:00 Fixed a typo
+7e8b2f45e8db463da945298ff7d54c4927c8ac6342362c6e49813ee40eacee46  /tmp/kgrag-grami.AHFQAlIp/upstream/LICENCE.txt
+/tmp/kgrag-grami.AHFQAlIp/upstream/GRAMI_DIRECTED_SUBGRAPHS/src/search/RightMostExtension.java:30: error: package javax.jws does not exist
+import javax.jws.Oneway;
+                ^
+/tmp/kgrag-grami.AHFQAlIp/upstream/GRAMI_DIRECTED_SUBGRAPHS/src/search/RightMostExtension.java:31: error: package javax.rmi.CORBA does not exist
+import javax.rmi.CORBA.Util;
+                      ^
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
+2 errors

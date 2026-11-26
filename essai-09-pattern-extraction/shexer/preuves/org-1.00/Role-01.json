@@ -1,0 +1,50 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/chiefResearchOfficer"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#Role"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/marketingEmployee"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#Role"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/marketingManager"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#Role"
+      }
+    ]
+  ]
+]

@@ -1,0 +1,143 @@
+{
+  "catalogues": {
+    "hashes": {
+      "nobel": "ba030b372bba29b42a3c35590f476835485212d43df0714fc125d70bd1e00bf1",
+      "nobel-small": "85617b902593db30e1e76d6707bff4f9b27913aedd019c931b7a64e5e636132f",
+      "org": "df675af934ddd8f6e7198f0fc05a8914675ef8d50be69246d6cc87340de8b152",
+      "org-negatif": "f95e4ebb02cb44c1ebe85d299b48fe0782b1345263bfe7550962bcda1aa69ee5"
+    },
+    "integration_manifest_sha256": "40b2b8a8d537e054f185a0de085199ea6df2e08385d8330bd5681eadc79ed6c8"
+  },
+  "commit_projet": "5563e16359e20a2da90bb6da8871eacf70cad1ba",
+  "configuration": "configurations/explorer.json",
+  "date_locale": "2026-11-26",
+  "entrees": {
+    "nobel": {
+      "fichier_relatif_au_depot": "essai-08-macos-nobel/nobel/sources/nobel.nt",
+      "format": "nt",
+      "sha256": "65318db066dcb0ce62094679f064102b3eff9149fcf98ba93614543a6685b5d5",
+      "triplets": 43881
+    },
+    "nobel-small": {
+      "fichier_relatif_au_depot": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "format": "nt",
+      "sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "triplets": 3997
+    },
+    "org": {
+      "fichier_relatif_au_depot": "essai-02-queryfy-local/upstream/org.ttl",
+      "format": "turtle",
+      "sha256": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+      "triplets": 71
+    },
+    "org-negatif": {
+      "fichier_relatif_au_depot": "essai-05-q2forge/org-jointure-negative.ttl",
+      "format": "turtle",
+      "sha256": "1eb439b495de31d19be5ca5860aca40ed993c6806b4763183649e0a2c92be6c2",
+      "triplets": 75
+    }
+  },
+  "essai": "10",
+  "fichiers_experimentaux_sha256": {
+    "COMPTE-RENDU.md": "93e9428fc9342097b7d8683e5f9e6239aa0fb5fc6821354f8bbfe1b990759e5a",
+    "TABLEAU.md": "eac2c2b12a990b6fbbc0ac206f55f25ba50cdd4e62dfcf2747aed248092231ad",
+    "captures/control-boucle.png": "a339c991580ac1ace54c2e8c00bb99f48e8abde061584cefda6e868f211d00c3",
+    "captures/control-paralleles.png": "b0ae429d912daaddcbcf70a71f2f1eab342867b818f331371642979deebc7e7f",
+    "captures/nobel-catalogue.png": "4b2352a2a9c027af6c78ff995579e2fd1390692a83a96ffb9850e974da73aeb7",
+    "captures/nobel-inspector.png": "8eac366b39a7fd9bba76d96278c814251101f08ebfc1a3dbdb2997fc6e3e34d2",
+    "captures/nobel-small-catalogue.png": "9a2fd5e05ead0d0e4e69cb4c92fd55d3f6cd305501b0ad87fa280f1a063336a6",
+    "captures/nobel-small-inspector.png": "b07e21ed5da017adcb12abbf7ce420fb7b4e73317ba2586f82877e7acbaf94c2",
+    "captures/org-catalogue.png": "5c1260139a4da02e19e1dc2e8845df6d514969e1c7bd4e1a63945033d91ea958",
+    "captures/org-evidence.png": "bc111b5c4bfa1b6573c03d896231e82ea82224729d0462170841bd1a89c1b1d5",
+    "captures/org-inspector.png": "6f8184cd5e76874d610ab5ede904befaf280c92cb251e6e8993acdfcb20f0f6a",
+    "configurations/explorer.json": "22756c2bdbc8dda69c82ece5aef43721a9a4c9b72f3f3d12811fd8584cd70111",
+    "controles/audit.json": "6016bcb2e17464e0a3db5d440e3167175551287935cc06a133b043b2f0281cc7",
+    "controles/audit_catalogues.py": "c4f162ba498cad9b948bb40eb82c7e58a23ced5fb0df6b06c27929eaf2ba5cd0",
+    "controles/browser.json": "04fd8c3e0d89f9d88eab3a2f0a91ba62f7c927888ff3ac9689fd8e53ffa69d4b",
+    "controles/browser_graphs.py": "231169d31e8275d4581e25b98c83d9096188ff128f1aeb8413aeb9f9011267f9",
+    "controles/browser_smoke.py": "55040f681daca217f8f4cc9edb9d48c48ea551d683c20f01f86d2326e5720225",
+    "controles/graph-interactions.json": "8dae60ebed420d47b0fb1a07fd93ab06a0a07b9410e2fa096613c5d49a3e82cb",
+    "controles/nobel-portable-metadata.json": "d98913b233723549454e60e799227a0ab792a4c255a1a72e9746ca49f0af3ac5",
+    "controles/selection-nobel-small.json": "b3d837edd45c0257c33e0fba98147fa2d525112ffbe90f492fb38c8114171cdf",
+    "controles/selection-nobel.json": "bcc03561167291a685a882b4a892aab3a3c38e9774b94456c766967b92181991",
+    "controles/selection-org-negatif.json": "123f2b7ffc9ad4903df8cbd5bccff61fe620944c13be84f0589aa32fc6045280",
+    "controles/selection-org.json": "7f92efdcef3ad4612768aedabd0bf9a55a9120195f2ee3fe2729490f5cf6f71d",
+    "resultats.json": "aabbdf5e5be2955c46fe3767b3bcad634e31a4c402ac0dc32459240688679dce",
+    "traces/audit.log": "5419519acd60cd6912e10a65c98f1528617b9437fc1a5c4674f5c1ea88e572b8",
+    "traces/browser-cache-corrige.log": "1a21e654d410fe697df9f74b3a9e74f02dec10993ad66e3d87b82faea122106f",
+    "traces/browser-graphs-initial.log": "1c6493ab44fc157516bef54959720e9fd208aee02540d8279683c6b4da3f4acd",
+    "traces/browser-graphs.log": "7181afb21140108cc777481d5389de9e63c21ad0ebd47ea8e69caacc1c36b0e0",
+    "traces/browser-premier-rejeu.log": "b88416a58a785fdb4ffad98f3c43cdbf01de3572807d648af75241fa3a3d39b1",
+    "traces/browser.log": "a0baf3323957a598066be17505f684f59f6059424272591500c5db511d37b272",
+    "traces/commandes.md": "c2a8c9d80ed02cec42697bb8a83ca9c13f0fc86597219291807d550875254f31",
+    "traces/core-only.log": "f868e3491d8430e70334adb48099b11ce37910df74a77ba9d88b2cc2cb536725",
+    "traces/cytoscape.sha256": "11f01678c24ed7e37df946bb00f3a3b7858e8edb6f5ca6250f47b7d36bc7f30a",
+    "traces/historique.log": "75bf47c1dc7c5be6a3c947908c152a6a990cad490927ca5b4a5dc6857fe803d7",
+    "traces/installation.log": "9b48c9bb09a0f9c5ca25a2a407a5ce1f08ca44a20261227db712a110b962286a",
+    "traces/outils-test.log": "d5b7f0632fa04ff982a34c3cdfcbd400dfdf1d2d409213f1cc492b1a094d2a77",
+    "traces/package.log": "8dfdc50d586f17572573d43003466ea27b0a9e634e16f3f2dd05b870ec152428",
+    "traces/poetry-lock.log": "04187c6b422e644e23c34681551b462d84d415e397f6b6ce8273dd697b40f5b0",
+    "traces/server-nobel-small.log": "99eb83659564c2cf05213241360c8d0ac45090edb98d66c5122a177f8685b133",
+    "traces/server-nobel.log": "c036f41f086e92104f16269a6a42e076dc5a8fcb1e733610ba207e645842cf0c",
+    "traces/server-org-negatif.log": "641c202734eb674ed1935acdc248ed2b10b08311eb6c66cd4566b10cf8015067",
+    "traces/server-org.log": "07e3539e6b9f7c4fdef388114b89c8816b51a5eef1c29ce6774c936389bd0f2d",
+    "traces/technologies.log": "064a76c34989f83a2069c45411016d5548cf8a5fa07409fd6bba89407540ecb9",
+    "traces/tests.log": "e85c042d366c3501cae6a7a809a4b3b028242f79a9ebe6d3bcdba59630279697"
+  },
+  "fichiers_package_sha256": {
+    "docs/explorer.md": "a761f58eac5448688cdb968ce39e333aeba88bf8bff4f708dd6bd97a7c51a75e",
+    "poetry.lock": "649f90b802851acc0d5643d9546762f18a17031f5f3c2be8b6bfcf3deeb36666",
+    "pyproject.toml": "525b7763a5283830292f7cd3ff0f267c2af246b310c4f8938983b52dcfe2f397",
+    "src/enabling_kgrag/cli.py": "0765bbed8f7c0418b827da65968e35dc34cc41638d1b52178093b1cb217750c2",
+    "src/enabling_kgrag/configuration.py": "3dbf0222797b0468c607440f5609643c74775b85863f9a529b381113993c6cee",
+    "src/enabling_kgrag/explorer/__init__.py": "278f1bcdd48688cff7f1ab20d3d64cb99f760954742fa4bd66889b3140d5d6eb",
+    "src/enabling_kgrag/explorer/app.py": "8d49812362806f55523d798a036c65c9b1a0ae3f9a84021a74b4068e3006b03f",
+    "src/enabling_kgrag/explorer/assets/CYTOSCAPE-LICENSE.txt": "e4b62495bacaefaf330f38f226e20d1d60d658d444998ba7406a191f96a2e701",
+    "src/enabling_kgrag/explorer/assets/cytoscape.min.js": "f55947f3daa3bae53209d4b885c195c157f595c225e508a6b382598d9452d6e2",
+    "src/enabling_kgrag/explorer/assets/graph.html": "52026206af41ee3a23452c783492152806cd1f62b3a868f96e496e4868e6c50c",
+    "src/enabling_kgrag/explorer/catalogue_view.py": "225adf93abd6bf94b05f88108315eb134a554f24b38b5f15f46080f5c56c016a",
+    "src/enabling_kgrag/explorer/evidence_view.py": "c2c45bc411e38ed6b1dba942fbb79015aecc1bfa9db775da4b8105662ea6c6ab",
+    "src/enabling_kgrag/explorer/graph_view.py": "309acd25ac6b7b77bd4ac484c6eb8de27906a06ff13e6bf2b13f2ba2bea1794f",
+    "src/enabling_kgrag/explorer/selection.py": "765ad87d5258617003cd5133f32cea435ad73c8e392765355fe56915ef8be358",
+    "src/enabling_kgrag/explorer/worker.py": "0a9b42c3f58f132539ea363644feecb8e7f75cb80fec403453b10cf2778fc75a",
+    "src/enabling_kgrag/patterns/extraction.py": "1953d36271abdce79ff045ae1e320df843da4dd0f2cae4a5ff3c26606f114f8d",
+    "tests/test_explorer.py": "337354e106da0122ef31d47f417227d64b21b33a46f2da130f03f2a2b69dff02"
+  },
+  "licences": {
+    "cytoscape_js": "MIT",
+    "graphviz_installed": "EPL-1.0",
+    "jsonschema": "MIT",
+    "pillow": "MIT-CMU",
+    "playwright_test": "Apache-2.0",
+    "pyvis_test": "BSD-3-Clause",
+    "streamlit": "Apache-2.0"
+  },
+  "lock": {
+    "current_sha256": "649f90b802851acc0d5643d9546762f18a17031f5f3c2be8b6bfcf3deeb36666",
+    "legacy_locked_versions_preserved": true,
+    "previous_sha256": "36deb22ca195ee394d7e934577786559369471ba96f023b2f8c987fb76a019eb"
+  },
+  "platform": {
+    "architecture": "arm64",
+    "macos": "15.0",
+    "memory_gib": 8
+  },
+  "rejeu": "traces/commandes.md",
+  "tests": {
+    "failed": 0,
+    "historical": 72,
+    "new": 10
+  },
+  "versions": {
+    "cytoscape_js": "3.33.1",
+    "engine": "0.1.0",
+    "graphviz": "14.0.4",
+    "jsonschema": "4.26.0",
+    "pillow": "13.0.0",
+    "playwright_test": "1.61.0",
+    "poetry": "2.5.2",
+    "python": "3.12.3",
+    "rdflib": "7.6.0",
+    "streamlit": "1.67.0"
+  }
+}

@@ -1,0 +1,16 @@
+HTTP/2 406 
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+strict-transport-security: max-age=31536000
+referrer-policy: strict-origin-when-cross-origin
+report-to: {"group":"csp-endpoint","max_age":1800,"endpoints":[{"url":"https://security.entryscape.com/csp-report/"}],"include_subdomains":true}
+content-security-policy: default-src 'none'; connect-src 'self'; object-src 'self'; img-src 'self' data:; style-src 'self'; form-action 'self';
+x-xss-protection: 0
+date: Thu, 26 Nov 2026 09:42:18 GMT
+server: EntryStore/6.1.0
+content-type: application/json
+x-xss-protection: 0
+vary: Accept-Encoding,Origin
+pragma: no-cache
+cache-control: max-age=0, no-store, no-cache, must-revalidate
+

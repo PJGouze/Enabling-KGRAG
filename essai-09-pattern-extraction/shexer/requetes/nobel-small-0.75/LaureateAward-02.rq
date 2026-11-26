@@ -1,0 +1,5 @@
+SELECT * WHERE {
+  ?centre <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.nobelprize.org/terms/LaureateAward> .
+  ?centre <http://data.nobelprize.org/terms/laureate> ?v1 .
+  FILTER (isIRI(?v1))
+}

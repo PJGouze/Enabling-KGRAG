@@ -1,0 +1,5618 @@
+{
+  "budget_majorant_liaisons": 2500,
+  "catalogue": {
+    "entrees": 722,
+    "hors_budget_avec_temoin": 26,
+    "hors_budget_sans_temoin_etabli": 34,
+    "statuts": {
+      "aucune instanciation": 75,
+      "budget dépassé, témoin seulement": 23,
+      "délai dépassé, témoin seulement": 37,
+      "validé": 587
+    }
+  },
+  "compositions_rejouees": {
+    "N02": {
+      "nobel": {
+        "egalite_reference": true,
+        "liaisons": 3,
+        "preuves": 3
+      },
+      "nobel-small": {
+        "egalite_reference": true,
+        "liaisons": 3,
+        "preuves": 3
+      }
+    },
+    "N04": {
+      "nobel": {
+        "egalite_reference": true,
+        "liaisons": 3,
+        "preuves": 3
+      },
+      "nobel-small": {
+        "egalite_reference": true,
+        "liaisons": 3,
+        "preuves": 3
+      }
+    }
+  },
+  "controles": {
+    "categories": {
+      "nobel": [
+        {
+          "categorie": "http://data.nobelprize.org/resource/category/Chemistry",
+          "effectif": 198,
+          "type": "http://data.nobelprize.org/terms/LaureateAward"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/resource/category/Economic_Sciences",
+          "effectif": 100,
+          "type": "http://data.nobelprize.org/terms/LaureateAward"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/resource/category/Literature",
+          "effectif": 122,
+          "type": "http://data.nobelprize.org/terms/LaureateAward"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/resource/category/Peace",
+          "effectif": 144,
+          "type": "http://data.nobelprize.org/terms/LaureateAward"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/resource/category/Physics",
+          "effectif": 224,
+          "type": "http://data.nobelprize.org/terms/LaureateAward"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/resource/category/Physiology_or_Medicine",
+          "effectif": 234,
+          "type": "http://data.nobelprize.org/terms/LaureateAward"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/terms/Chemistry",
+          "effectif": 118,
+          "type": "http://data.nobelprize.org/terms/NobelPrize"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/terms/Economic_Sciences",
+          "effectif": 57,
+          "type": "http://data.nobelprize.org/terms/NobelPrize"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/terms/Literature",
+          "effectif": 118,
+          "type": "http://data.nobelprize.org/terms/NobelPrize"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/terms/Peace",
+          "effectif": 107,
+          "type": "http://data.nobelprize.org/terms/NobelPrize"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/terms/Physics",
+          "effectif": 119,
+          "type": "http://data.nobelprize.org/terms/NobelPrize"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/terms/Physiology_or_Medicine",
+          "effectif": 117,
+          "type": "http://data.nobelprize.org/terms/NobelPrize"
+        }
+      ],
+      "nobel-small": [
+        {
+          "categorie": "http://data.nobelprize.org/resource/category/Chemistry",
+          "effectif": 15,
+          "type": "http://data.nobelprize.org/terms/LaureateAward"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/resource/category/Economic_Sciences",
+          "effectif": 4,
+          "type": "http://data.nobelprize.org/terms/LaureateAward"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/resource/category/Literature",
+          "effectif": 3,
+          "type": "http://data.nobelprize.org/terms/LaureateAward"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/resource/category/Peace",
+          "effectif": 6,
+          "type": "http://data.nobelprize.org/terms/LaureateAward"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/resource/category/Physics",
+          "effectif": 15,
+          "type": "http://data.nobelprize.org/terms/LaureateAward"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/resource/category/Physiology_or_Medicine",
+          "effectif": 24,
+          "type": "http://data.nobelprize.org/terms/LaureateAward"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/terms/Chemistry",
+          "effectif": 6,
+          "type": "http://data.nobelprize.org/terms/NobelPrize"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/terms/Economic_Sciences",
+          "effectif": 2,
+          "type": "http://data.nobelprize.org/terms/NobelPrize"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/terms/Literature",
+          "effectif": 3,
+          "type": "http://data.nobelprize.org/terms/NobelPrize"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/terms/Peace",
+          "effectif": 4,
+          "type": "http://data.nobelprize.org/terms/NobelPrize"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/terms/Physics",
+          "effectif": 4,
+          "type": "http://data.nobelprize.org/terms/NobelPrize"
+        },
+        {
+          "categorie": "http://data.nobelprize.org/terms/Physiology_or_Medicine",
+          "effectif": 5,
+          "type": "http://data.nobelprize.org/terms/NobelPrize"
+        }
+      ]
+    },
+    "nobel-curie-jointure-negative": {
+      "attributions_de_curie": [
+        {
+          "annees": [
+            "\"1911\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+          ],
+          "attribution": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1911/6",
+          "categories": [
+            "http://data.nobelprize.org/resource/category/Chemistry"
+          ]
+        },
+        {
+          "annees": [
+            "\"1903\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+          ],
+          "attribution": "http://data.nobelprize.org/resource/laureateaward/Physics/1903/6",
+          "categories": [
+            "http://data.nobelprize.org/resource/category/Physics"
+          ]
+        }
+      ],
+      "liaisons": 0,
+      "preuves": 0
+    },
+    "org-jointure-negative": {
+      "departement-seul": 3,
+      "liaisons": 0,
+      "preuves": 0,
+      "role-seul": 1,
+      "structure_tous_parametres": 7
+    }
+  },
+  "delai_par_etape_secondes": 1,
+  "executions": {
+    "nobel-0.25": {
+      "candidats": 87,
+      "classes": [
+        "http://data.nobelprize.org/terms/Laureate",
+        "http://data.nobelprize.org/terms/LaureateAward",
+        "http://data.nobelprize.org/terms/NobelPrize",
+        "http://dbpedia.org/ontology/Award",
+        "http://dbpedia.org/ontology/City",
+        "http://dbpedia.org/ontology/Country",
+        "http://dbpedia.org/ontology/University",
+        "http://xmlns.com/foaf/0.1/Organization",
+        "http://xmlns.com/foaf/0.1/Person"
+      ],
+      "contraintes": 80,
+      "datatypes": [
+        "http://www.w3.org/2001/XMLSchema#date",
+        "http://www.w3.org/2001/XMLSchema#integer",
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "directions_inverses": 0,
+      "erreur_api_profil": "Shaper._check_correct_output_params() missing 2 required positional arguments: 'to_uml_path' and 'rdfconfig_directory'",
+      "formes": 9,
+      "graphe": "nobel",
+      "inverse": false,
+      "non_convertibles": [],
+      "pic_rss_octets": 91668480,
+      "predicats": [
+        "http://data.nobelprize.org/terms/category",
+        "http://data.nobelprize.org/terms/categoryOrder",
+        "http://data.nobelprize.org/terms/laureate",
+        "http://data.nobelprize.org/terms/laureateAward",
+        "http://data.nobelprize.org/terms/motivation",
+        "http://data.nobelprize.org/terms/nobelPrize",
+        "http://data.nobelprize.org/terms/share",
+        "http://data.nobelprize.org/terms/sortOrder",
+        "http://data.nobelprize.org/terms/university",
+        "http://data.nobelprize.org/terms/year",
+        "http://dbpedia.org/ontology/affiliation",
+        "http://dbpedia.org/ontology/birthPlace",
+        "http://dbpedia.org/ontology/city",
+        "http://dbpedia.org/ontology/country",
+        "http://dbpedia.org/ontology/deathPlace",
+        "http://dbpedia.org/property/dateOfBirth",
+        "http://dbpedia.org/property/dateOfDeath",
+        "http://purl.org/dc/terms/created",
+        "http://purl.org/dc/terms/hasPart",
+        "http://purl.org/dc/terms/isPartOf",
+        "http://schema.org/foundingDate",
+        "http://schema.org/foundingLocation",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "http://www.w3.org/2000/01/rdf-schema#label",
+        "http://xmlns.com/foaf/0.1/birthday",
+        "http://xmlns.com/foaf/0.1/familyName",
+        "http://xmlns.com/foaf/0.1/gender",
+        "http://xmlns.com/foaf/0.1/givenName",
+        "http://xmlns.com/foaf/0.1/name"
+      ],
+      "proprietes": 29,
+      "references": {
+        "N01": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-0.25/Award-03",
+            "nobel-0.25/Award-15",
+            "nobel-0.25/LaureateAward-02",
+            "nobel-0.25/LaureateAward-12",
+            "nobel-0.25/NobelPrize-03",
+            "nobel-0.25/NobelPrize-09"
+          ],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        },
+        "N02": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "reconstructible en combinant plusieurs formes"
+        },
+        "N03": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-0.25/Award-15",
+            "nobel-0.25/NobelPrize-09"
+          ],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        },
+        "N04": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "type": "http://data.nobelprize.org/terms/LaureateAward"
+            },
+            {
+              "ciblage": [
+                "http://weso.es/shapes/Laureate"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/Laureate"
+              ],
+              "type": "http://data.nobelprize.org/terms/Laureate"
+            },
+            {
+              "ciblage": [
+                "http://weso.es/shapes/NobelPrize"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/NobelPrize"
+              ],
+              "type": "http://data.nobelprize.org/terms/NobelPrize"
+            }
+          ],
+          "verdict": "reconstructible en combinant plusieurs formes"
+        },
+        "parametre": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-0.25/Award-15",
+            "nobel-0.25/LaureateAward-12"
+          ],
+          "parametres_externes": {
+            "annee": {
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "type": "literal",
+              "value": "2014"
+            },
+            "categorie": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/category/Chemistry"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "type": "http://data.nobelprize.org/terms/LaureateAward"
+            }
+          ],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        }
+      },
+      "relations_entre_formes": [
+        [
+          "http://weso.es/shapes/Laureate",
+          "http://data.nobelprize.org/terms/laureateAward",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Laureate",
+          "http://dbpedia.org/ontology/birthPlace",
+          "http://dbpedia.org/ontology/Country",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://data.nobelprize.org/terms/laureateAward",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://data.nobelprize.org/terms/nobelPrize",
+          "http://data.nobelprize.org/terms/NobelPrize",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://schema.org/foundingLocation",
+          "http://dbpedia.org/ontology/Country",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Person",
+          "http://data.nobelprize.org/terms/laureateAward",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Person",
+          "http://dbpedia.org/ontology/birthPlace",
+          "http://dbpedia.org/ontology/Country",
+          false
+        ],
+        [
+          "http://weso.es/shapes/University",
+          "http://dbpedia.org/ontology/city",
+          "http://dbpedia.org/ontology/City",
+          false
+        ],
+        [
+          "http://weso.es/shapes/University",
+          "http://dbpedia.org/ontology/country",
+          "http://dbpedia.org/ontology/Country",
+          false
+        ]
+      ],
+      "secondes_avec_shacl_et_profil": 0.40281633400081773,
+      "secondes_extraction_et_shex": 0.38895570900058374,
+      "seuil": 0.25,
+      "statuts": {
+        "aucune instanciation": 7,
+        "budget dépassé, témoin seulement": 5,
+        "délai dépassé, témoin seulement": 9,
+        "validé": 66
+      }
+    },
+    "nobel-0.50": {
+      "candidats": 83,
+      "classes": [
+        "http://data.nobelprize.org/terms/Laureate",
+        "http://data.nobelprize.org/terms/LaureateAward",
+        "http://data.nobelprize.org/terms/NobelPrize",
+        "http://dbpedia.org/ontology/Award",
+        "http://dbpedia.org/ontology/City",
+        "http://dbpedia.org/ontology/Country",
+        "http://dbpedia.org/ontology/University",
+        "http://xmlns.com/foaf/0.1/Organization",
+        "http://xmlns.com/foaf/0.1/Person"
+      ],
+      "contraintes": 76,
+      "datatypes": [
+        "http://www.w3.org/2001/XMLSchema#date",
+        "http://www.w3.org/2001/XMLSchema#integer",
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "directions_inverses": 0,
+      "erreur_api_profil": "Shaper._check_correct_output_params() missing 2 required positional arguments: 'to_uml_path' and 'rdfconfig_directory'",
+      "formes": 9,
+      "graphe": "nobel",
+      "inverse": false,
+      "non_convertibles": [],
+      "pic_rss_octets": 89309184,
+      "predicats": [
+        "http://data.nobelprize.org/terms/category",
+        "http://data.nobelprize.org/terms/categoryOrder",
+        "http://data.nobelprize.org/terms/laureate",
+        "http://data.nobelprize.org/terms/laureateAward",
+        "http://data.nobelprize.org/terms/motivation",
+        "http://data.nobelprize.org/terms/nobelPrize",
+        "http://data.nobelprize.org/terms/share",
+        "http://data.nobelprize.org/terms/sortOrder",
+        "http://data.nobelprize.org/terms/university",
+        "http://data.nobelprize.org/terms/year",
+        "http://dbpedia.org/ontology/affiliation",
+        "http://dbpedia.org/ontology/birthPlace",
+        "http://dbpedia.org/ontology/city",
+        "http://dbpedia.org/ontology/country",
+        "http://dbpedia.org/ontology/deathPlace",
+        "http://dbpedia.org/property/dateOfBirth",
+        "http://dbpedia.org/property/dateOfDeath",
+        "http://purl.org/dc/terms/created",
+        "http://purl.org/dc/terms/hasPart",
+        "http://purl.org/dc/terms/isPartOf",
+        "http://schema.org/foundingDate",
+        "http://schema.org/foundingLocation",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "http://www.w3.org/2000/01/rdf-schema#label",
+        "http://xmlns.com/foaf/0.1/birthday",
+        "http://xmlns.com/foaf/0.1/familyName",
+        "http://xmlns.com/foaf/0.1/gender",
+        "http://xmlns.com/foaf/0.1/givenName",
+        "http://xmlns.com/foaf/0.1/name"
+      ],
+      "proprietes": 29,
+      "references": {
+        "N01": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-0.50/Award-02",
+            "nobel-0.50/Award-11",
+            "nobel-0.50/LaureateAward-02",
+            "nobel-0.50/LaureateAward-12",
+            "nobel-0.50/NobelPrize-03",
+            "nobel-0.50/NobelPrize-09"
+          ],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        },
+        "N02": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "reconstructible en combinant plusieurs formes"
+        },
+        "N03": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-0.50/NobelPrize-09"
+          ],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        },
+        "N04": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "type": "http://data.nobelprize.org/terms/LaureateAward"
+            },
+            {
+              "ciblage": [
+                "http://weso.es/shapes/Laureate"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/Laureate"
+              ],
+              "type": "http://data.nobelprize.org/terms/Laureate"
+            },
+            {
+              "ciblage": [
+                "http://weso.es/shapes/NobelPrize"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/NobelPrize"
+              ],
+              "type": "http://data.nobelprize.org/terms/NobelPrize"
+            }
+          ],
+          "verdict": "reconstructible en combinant plusieurs formes"
+        },
+        "parametre": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-0.50/Award-11",
+            "nobel-0.50/LaureateAward-12"
+          ],
+          "parametres_externes": {
+            "annee": {
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "type": "literal",
+              "value": "2014"
+            },
+            "categorie": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/category/Chemistry"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "type": "http://data.nobelprize.org/terms/LaureateAward"
+            }
+          ],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        }
+      },
+      "relations_entre_formes": [
+        [
+          "http://weso.es/shapes/Laureate",
+          "http://data.nobelprize.org/terms/laureateAward",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Laureate",
+          "http://dbpedia.org/ontology/birthPlace",
+          "http://dbpedia.org/ontology/Country",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://data.nobelprize.org/terms/laureateAward",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://data.nobelprize.org/terms/nobelPrize",
+          "http://data.nobelprize.org/terms/NobelPrize",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://schema.org/foundingLocation",
+          "http://dbpedia.org/ontology/Country",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Person",
+          "http://data.nobelprize.org/terms/laureateAward",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Person",
+          "http://dbpedia.org/ontology/birthPlace",
+          "http://dbpedia.org/ontology/Country",
+          false
+        ],
+        [
+          "http://weso.es/shapes/University",
+          "http://dbpedia.org/ontology/city",
+          "http://dbpedia.org/ontology/City",
+          false
+        ],
+        [
+          "http://weso.es/shapes/University",
+          "http://dbpedia.org/ontology/country",
+          "http://dbpedia.org/ontology/Country",
+          false
+        ]
+      ],
+      "secondes_avec_shacl_et_profil": 0.40272716700019373,
+      "secondes_extraction_et_shex": 0.39025658299942734,
+      "seuil": 0.5,
+      "statuts": {
+        "aucune instanciation": 6,
+        "budget dépassé, témoin seulement": 6,
+        "délai dépassé, témoin seulement": 9,
+        "validé": 62
+      }
+    },
+    "nobel-0.75": {
+      "candidats": 72,
+      "classes": [
+        "http://data.nobelprize.org/terms/Laureate",
+        "http://data.nobelprize.org/terms/LaureateAward",
+        "http://data.nobelprize.org/terms/NobelPrize",
+        "http://dbpedia.org/ontology/Award",
+        "http://dbpedia.org/ontology/City",
+        "http://dbpedia.org/ontology/Country",
+        "http://dbpedia.org/ontology/University",
+        "http://xmlns.com/foaf/0.1/Organization",
+        "http://xmlns.com/foaf/0.1/Person"
+      ],
+      "contraintes": 65,
+      "datatypes": [
+        "http://www.w3.org/2001/XMLSchema#date",
+        "http://www.w3.org/2001/XMLSchema#integer",
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "directions_inverses": 0,
+      "erreur_api_profil": "Shaper._check_correct_output_params() missing 2 required positional arguments: 'to_uml_path' and 'rdfconfig_directory'",
+      "formes": 9,
+      "graphe": "nobel",
+      "inverse": false,
+      "non_convertibles": [],
+      "pic_rss_octets": 89112576,
+      "predicats": [
+        "http://data.nobelprize.org/terms/category",
+        "http://data.nobelprize.org/terms/categoryOrder",
+        "http://data.nobelprize.org/terms/laureate",
+        "http://data.nobelprize.org/terms/laureateAward",
+        "http://data.nobelprize.org/terms/motivation",
+        "http://data.nobelprize.org/terms/nobelPrize",
+        "http://data.nobelprize.org/terms/share",
+        "http://data.nobelprize.org/terms/sortOrder",
+        "http://data.nobelprize.org/terms/year",
+        "http://dbpedia.org/ontology/affiliation",
+        "http://dbpedia.org/ontology/birthPlace",
+        "http://dbpedia.org/ontology/city",
+        "http://dbpedia.org/ontology/country",
+        "http://dbpedia.org/property/dateOfBirth",
+        "http://purl.org/dc/terms/created",
+        "http://purl.org/dc/terms/hasPart",
+        "http://purl.org/dc/terms/isPartOf",
+        "http://schema.org/foundingDate",
+        "http://schema.org/foundingLocation",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "http://www.w3.org/2000/01/rdf-schema#label",
+        "http://xmlns.com/foaf/0.1/birthday",
+        "http://xmlns.com/foaf/0.1/familyName",
+        "http://xmlns.com/foaf/0.1/gender",
+        "http://xmlns.com/foaf/0.1/givenName",
+        "http://xmlns.com/foaf/0.1/name"
+      ],
+      "proprietes": 26,
+      "references": {
+        "N01": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-0.75/Award-02",
+            "nobel-0.75/Award-06",
+            "nobel-0.75/LaureateAward-02",
+            "nobel-0.75/LaureateAward-11",
+            "nobel-0.75/NobelPrize-03",
+            "nobel-0.75/NobelPrize-09"
+          ],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        },
+        "N02": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "reconstructible en combinant plusieurs formes"
+        },
+        "N03": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-0.75/NobelPrize-09"
+          ],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        },
+        "N04": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "type": "http://data.nobelprize.org/terms/LaureateAward"
+            },
+            {
+              "ciblage": [
+                "http://weso.es/shapes/Laureate"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/Laureate"
+              ],
+              "type": "http://data.nobelprize.org/terms/Laureate"
+            },
+            {
+              "ciblage": [
+                "http://weso.es/shapes/NobelPrize"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/NobelPrize"
+              ],
+              "type": "http://data.nobelprize.org/terms/NobelPrize"
+            }
+          ],
+          "verdict": "reconstructible en combinant plusieurs formes"
+        },
+        "parametre": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-0.75/LaureateAward-11"
+          ],
+          "parametres_externes": {
+            "annee": {
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "type": "literal",
+              "value": "2014"
+            },
+            "categorie": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/category/Chemistry"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "type": "http://data.nobelprize.org/terms/LaureateAward"
+            }
+          ],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        }
+      },
+      "relations_entre_formes": [
+        [
+          "http://weso.es/shapes/Laureate",
+          "http://data.nobelprize.org/terms/laureateAward",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Laureate",
+          "http://dbpedia.org/ontology/birthPlace",
+          "http://dbpedia.org/ontology/Country",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://data.nobelprize.org/terms/laureateAward",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://data.nobelprize.org/terms/nobelPrize",
+          "http://data.nobelprize.org/terms/NobelPrize",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://schema.org/foundingLocation",
+          "http://dbpedia.org/ontology/Country",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Person",
+          "http://data.nobelprize.org/terms/laureateAward",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Person",
+          "http://dbpedia.org/ontology/birthPlace",
+          "http://dbpedia.org/ontology/Country",
+          false
+        ],
+        [
+          "http://weso.es/shapes/University",
+          "http://dbpedia.org/ontology/city",
+          "http://dbpedia.org/ontology/City",
+          false
+        ],
+        [
+          "http://weso.es/shapes/University",
+          "http://dbpedia.org/ontology/country",
+          "http://dbpedia.org/ontology/Country",
+          false
+        ]
+      ],
+      "secondes_avec_shacl_et_profil": 0.3977963750003255,
+      "secondes_extraction_et_shex": 0.3867266670004028,
+      "seuil": 0.75,
+      "statuts": {
+        "aucune instanciation": 5,
+        "budget dépassé, témoin seulement": 6,
+        "délai dépassé, témoin seulement": 9,
+        "validé": 52
+      }
+    },
+    "nobel-1.00": {
+      "candidats": 57,
+      "classes": [
+        "http://data.nobelprize.org/terms/Laureate",
+        "http://data.nobelprize.org/terms/LaureateAward",
+        "http://data.nobelprize.org/terms/NobelPrize",
+        "http://dbpedia.org/ontology/Award",
+        "http://dbpedia.org/ontology/City",
+        "http://dbpedia.org/ontology/Country",
+        "http://dbpedia.org/ontology/University",
+        "http://xmlns.com/foaf/0.1/Organization",
+        "http://xmlns.com/foaf/0.1/Person"
+      ],
+      "contraintes": 51,
+      "datatypes": [
+        "http://www.w3.org/2001/XMLSchema#date",
+        "http://www.w3.org/2001/XMLSchema#integer",
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "directions_inverses": 0,
+      "erreur_api_profil": "Shaper._check_correct_output_params() missing 2 required positional arguments: 'to_uml_path' and 'rdfconfig_directory'",
+      "formes": 9,
+      "graphe": "nobel",
+      "inverse": false,
+      "non_convertibles": [],
+      "pic_rss_octets": 89522176,
+      "predicats": [
+        "http://data.nobelprize.org/terms/category",
+        "http://data.nobelprize.org/terms/categoryOrder",
+        "http://data.nobelprize.org/terms/laureate",
+        "http://data.nobelprize.org/terms/laureateAward",
+        "http://data.nobelprize.org/terms/motivation",
+        "http://data.nobelprize.org/terms/nobelPrize",
+        "http://data.nobelprize.org/terms/share",
+        "http://data.nobelprize.org/terms/sortOrder",
+        "http://data.nobelprize.org/terms/year",
+        "http://dbpedia.org/ontology/birthPlace",
+        "http://dbpedia.org/property/dateOfBirth",
+        "http://purl.org/dc/terms/hasPart",
+        "http://purl.org/dc/terms/isPartOf",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "http://www.w3.org/2000/01/rdf-schema#label",
+        "http://xmlns.com/foaf/0.1/birthday",
+        "http://xmlns.com/foaf/0.1/gender",
+        "http://xmlns.com/foaf/0.1/givenName",
+        "http://xmlns.com/foaf/0.1/name"
+      ],
+      "proprietes": 19,
+      "references": {
+        "N01": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-1.00/Award-02",
+            "nobel-1.00/Award-06",
+            "nobel-1.00/LaureateAward-02",
+            "nobel-1.00/LaureateAward-11",
+            "nobel-1.00/NobelPrize-03",
+            "nobel-1.00/NobelPrize-09"
+          ],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        },
+        "N02": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "reconstructible en combinant plusieurs formes"
+        },
+        "N03": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-1.00/NobelPrize-09"
+          ],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        },
+        "N04": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "type": "http://data.nobelprize.org/terms/LaureateAward"
+            },
+            {
+              "ciblage": [
+                "http://weso.es/shapes/Laureate"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/Laureate"
+              ],
+              "type": "http://data.nobelprize.org/terms/Laureate"
+            },
+            {
+              "ciblage": [
+                "http://weso.es/shapes/NobelPrize"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/NobelPrize"
+              ],
+              "type": "http://data.nobelprize.org/terms/NobelPrize"
+            }
+          ],
+          "verdict": "reconstructible en combinant plusieurs formes"
+        },
+        "parametre": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-1.00/LaureateAward-11"
+          ],
+          "parametres_externes": {
+            "annee": {
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "type": "literal",
+              "value": "2014"
+            },
+            "categorie": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/category/Chemistry"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "type": "http://data.nobelprize.org/terms/LaureateAward"
+            }
+          ],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        }
+      },
+      "relations_entre_formes": [
+        [
+          "http://weso.es/shapes/Laureate",
+          "http://data.nobelprize.org/terms/laureateAward",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://data.nobelprize.org/terms/laureateAward",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://data.nobelprize.org/terms/nobelPrize",
+          "http://data.nobelprize.org/terms/NobelPrize",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Person",
+          "http://data.nobelprize.org/terms/laureateAward",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Person",
+          "http://dbpedia.org/ontology/birthPlace",
+          "http://dbpedia.org/ontology/Country",
+          false
+        ]
+      ],
+      "secondes_avec_shacl_et_profil": 0.3958339580003667,
+      "secondes_extraction_et_shex": 0.3867506669994327,
+      "seuil": 1.0,
+      "statuts": {
+        "aucune instanciation": 5,
+        "budget dépassé, témoin seulement": 6,
+        "délai dépassé, témoin seulement": 6,
+        "validé": 40
+      }
+    },
+    "nobel-small-0.25": {
+      "candidats": 87,
+      "classes": [
+        "http://data.nobelprize.org/terms/Laureate",
+        "http://data.nobelprize.org/terms/LaureateAward",
+        "http://data.nobelprize.org/terms/NobelPrize",
+        "http://dbpedia.org/ontology/Award",
+        "http://dbpedia.org/ontology/City",
+        "http://dbpedia.org/ontology/Country",
+        "http://dbpedia.org/ontology/University",
+        "http://xmlns.com/foaf/0.1/Organization",
+        "http://xmlns.com/foaf/0.1/Person"
+      ],
+      "contraintes": 80,
+      "datatypes": [
+        "file:///Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-09-pattern-extraction/shexer/formes/nobel-small-0.25/NONLITERAL",
+        "http://www.w3.org/2001/XMLSchema#date",
+        "http://www.w3.org/2001/XMLSchema#integer",
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "directions_inverses": 0,
+      "erreur_api_profil": "Shaper._check_correct_output_params() missing 2 required positional arguments: 'to_uml_path' and 'rdfconfig_directory'",
+      "formes": 9,
+      "graphe": "nobel-small",
+      "inverse": false,
+      "non_convertibles": [],
+      "pic_rss_octets": 71729152,
+      "predicats": [
+        "http://data.nobelprize.org/terms/category",
+        "http://data.nobelprize.org/terms/categoryOrder",
+        "http://data.nobelprize.org/terms/laureate",
+        "http://data.nobelprize.org/terms/laureateAward",
+        "http://data.nobelprize.org/terms/motivation",
+        "http://data.nobelprize.org/terms/nobelPrize",
+        "http://data.nobelprize.org/terms/share",
+        "http://data.nobelprize.org/terms/sortOrder",
+        "http://data.nobelprize.org/terms/university",
+        "http://data.nobelprize.org/terms/year",
+        "http://dbpedia.org/ontology/affiliation",
+        "http://dbpedia.org/ontology/birthPlace",
+        "http://dbpedia.org/ontology/city",
+        "http://dbpedia.org/ontology/country",
+        "http://dbpedia.org/ontology/deathPlace",
+        "http://dbpedia.org/property/dateOfBirth",
+        "http://dbpedia.org/property/dateOfDeath",
+        "http://purl.org/dc/terms/created",
+        "http://purl.org/dc/terms/hasPart",
+        "http://purl.org/dc/terms/isPartOf",
+        "http://schema.org/foundingDate",
+        "http://schema.org/foundingLocation",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "http://www.w3.org/2000/01/rdf-schema#label",
+        "http://xmlns.com/foaf/0.1/birthday",
+        "http://xmlns.com/foaf/0.1/familyName",
+        "http://xmlns.com/foaf/0.1/gender",
+        "http://xmlns.com/foaf/0.1/givenName",
+        "http://xmlns.com/foaf/0.1/name"
+      ],
+      "proprietes": 29,
+      "references": {
+        "N01": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-small-0.25/Award-03",
+            "nobel-small-0.25/Award-15",
+            "nobel-small-0.25/LaureateAward-02",
+            "nobel-small-0.25/LaureateAward-12",
+            "nobel-small-0.25/NobelPrize-03",
+            "nobel-small-0.25/NobelPrize-09"
+          ],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        },
+        "N02": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "reconstructible en combinant plusieurs formes"
+        },
+        "N03": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-small-0.25/Award-15",
+            "nobel-small-0.25/NobelPrize-09"
+          ],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        },
+        "N04": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "type": "http://data.nobelprize.org/terms/LaureateAward"
+            },
+            {
+              "ciblage": [
+                "http://weso.es/shapes/Laureate"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/Laureate"
+              ],
+              "type": "http://data.nobelprize.org/terms/Laureate"
+            },
+            {
+              "ciblage": [
+                "http://weso.es/shapes/NobelPrize"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/NobelPrize"
+              ],
+              "type": "http://data.nobelprize.org/terms/NobelPrize"
+            }
+          ],
+          "verdict": "reconstructible en combinant plusieurs formes"
+        },
+        "parametre": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-small-0.25/Award-15",
+            "nobel-small-0.25/LaureateAward-12"
+          ],
+          "parametres_externes": {
+            "annee": {
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "type": "literal",
+              "value": "2014"
+            },
+            "categorie": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/category/Chemistry"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "type": "http://data.nobelprize.org/terms/LaureateAward"
+            }
+          ],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        }
+      },
+      "relations_entre_formes": [
+        [
+          "http://weso.es/shapes/Award",
+          "http://purl.org/dc/terms/hasPart",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/NobelPrize",
+          "http://data.nobelprize.org/terms/laureate",
+          "http://data.nobelprize.org/terms/Laureate",
+          false
+        ],
+        [
+          "http://weso.es/shapes/NobelPrize",
+          "http://purl.org/dc/terms/hasPart",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://data.nobelprize.org/terms/laureateAward",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://data.nobelprize.org/terms/nobelPrize",
+          "http://data.nobelprize.org/terms/NobelPrize",
+          false
+        ]
+      ],
+      "secondes_avec_shacl_et_profil": 0.047367500001200824,
+      "secondes_extraction_et_shex": 0.034266334001586074,
+      "seuil": 0.25,
+      "statuts": {
+        "aucune instanciation": 14,
+        "délai dépassé, témoin seulement": 1,
+        "validé": 72
+      }
+    },
+    "nobel-small-0.50": {
+      "candidats": 84,
+      "classes": [
+        "http://data.nobelprize.org/terms/Laureate",
+        "http://data.nobelprize.org/terms/LaureateAward",
+        "http://data.nobelprize.org/terms/NobelPrize",
+        "http://dbpedia.org/ontology/Award",
+        "http://dbpedia.org/ontology/City",
+        "http://dbpedia.org/ontology/Country",
+        "http://dbpedia.org/ontology/University",
+        "http://xmlns.com/foaf/0.1/Organization",
+        "http://xmlns.com/foaf/0.1/Person"
+      ],
+      "contraintes": 77,
+      "datatypes": [
+        "file:///Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-09-pattern-extraction/shexer/formes/nobel-small-0.50/NONLITERAL",
+        "http://www.w3.org/2001/XMLSchema#date",
+        "http://www.w3.org/2001/XMLSchema#integer",
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "directions_inverses": 0,
+      "erreur_api_profil": "Shaper._check_correct_output_params() missing 2 required positional arguments: 'to_uml_path' and 'rdfconfig_directory'",
+      "formes": 9,
+      "graphe": "nobel-small",
+      "inverse": false,
+      "non_convertibles": [],
+      "pic_rss_octets": 70336512,
+      "predicats": [
+        "http://data.nobelprize.org/terms/category",
+        "http://data.nobelprize.org/terms/categoryOrder",
+        "http://data.nobelprize.org/terms/laureate",
+        "http://data.nobelprize.org/terms/laureateAward",
+        "http://data.nobelprize.org/terms/motivation",
+        "http://data.nobelprize.org/terms/nobelPrize",
+        "http://data.nobelprize.org/terms/share",
+        "http://data.nobelprize.org/terms/sortOrder",
+        "http://data.nobelprize.org/terms/university",
+        "http://data.nobelprize.org/terms/year",
+        "http://dbpedia.org/ontology/affiliation",
+        "http://dbpedia.org/ontology/birthPlace",
+        "http://dbpedia.org/ontology/city",
+        "http://dbpedia.org/ontology/country",
+        "http://dbpedia.org/ontology/deathPlace",
+        "http://dbpedia.org/property/dateOfBirth",
+        "http://dbpedia.org/property/dateOfDeath",
+        "http://purl.org/dc/terms/created",
+        "http://purl.org/dc/terms/hasPart",
+        "http://purl.org/dc/terms/isPartOf",
+        "http://schema.org/foundingDate",
+        "http://schema.org/foundingLocation",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "http://www.w3.org/2000/01/rdf-schema#label",
+        "http://xmlns.com/foaf/0.1/birthday",
+        "http://xmlns.com/foaf/0.1/familyName",
+        "http://xmlns.com/foaf/0.1/gender",
+        "http://xmlns.com/foaf/0.1/givenName",
+        "http://xmlns.com/foaf/0.1/name"
+      ],
+      "proprietes": 29,
+      "references": {
+        "N01": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-small-0.50/Award-02",
+            "nobel-small-0.50/Award-12",
+            "nobel-small-0.50/LaureateAward-02",
+            "nobel-small-0.50/LaureateAward-12",
+            "nobel-small-0.50/NobelPrize-03",
+            "nobel-small-0.50/NobelPrize-09"
+          ],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        },
+        "N02": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "reconstructible en combinant plusieurs formes"
+        },
+        "N03": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-small-0.50/NobelPrize-09"
+          ],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        },
+        "N04": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "type": "http://data.nobelprize.org/terms/LaureateAward"
+            },
+            {
+              "ciblage": [
+                "http://weso.es/shapes/Laureate"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/Laureate"
+              ],
+              "type": "http://data.nobelprize.org/terms/Laureate"
+            },
+            {
+              "ciblage": [
+                "http://weso.es/shapes/NobelPrize"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/NobelPrize"
+              ],
+              "type": "http://data.nobelprize.org/terms/NobelPrize"
+            }
+          ],
+          "verdict": "reconstructible en combinant plusieurs formes"
+        },
+        "parametre": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-small-0.50/Award-12",
+            "nobel-small-0.50/LaureateAward-12"
+          ],
+          "parametres_externes": {
+            "annee": {
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "type": "literal",
+              "value": "2014"
+            },
+            "categorie": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/category/Chemistry"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "type": "http://data.nobelprize.org/terms/LaureateAward"
+            }
+          ],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        }
+      },
+      "relations_entre_formes": [
+        [
+          "http://weso.es/shapes/NobelPrize",
+          "http://data.nobelprize.org/terms/laureate",
+          "http://data.nobelprize.org/terms/Laureate",
+          false
+        ],
+        [
+          "http://weso.es/shapes/NobelPrize",
+          "http://purl.org/dc/terms/hasPart",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://data.nobelprize.org/terms/laureateAward",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://data.nobelprize.org/terms/nobelPrize",
+          "http://data.nobelprize.org/terms/NobelPrize",
+          false
+        ]
+      ],
+      "secondes_avec_shacl_et_profil": 0.04599624999900698,
+      "secondes_extraction_et_shex": 0.033869458000481245,
+      "seuil": 0.5,
+      "statuts": {
+        "aucune instanciation": 14,
+        "délai dépassé, témoin seulement": 1,
+        "validé": 69
+      }
+    },
+    "nobel-small-0.75": {
+      "candidats": 74,
+      "classes": [
+        "http://data.nobelprize.org/terms/Laureate",
+        "http://data.nobelprize.org/terms/LaureateAward",
+        "http://data.nobelprize.org/terms/NobelPrize",
+        "http://dbpedia.org/ontology/Award",
+        "http://dbpedia.org/ontology/City",
+        "http://dbpedia.org/ontology/Country",
+        "http://dbpedia.org/ontology/University",
+        "http://xmlns.com/foaf/0.1/Organization",
+        "http://xmlns.com/foaf/0.1/Person"
+      ],
+      "contraintes": 67,
+      "datatypes": [
+        "http://www.w3.org/2001/XMLSchema#date",
+        "http://www.w3.org/2001/XMLSchema#integer",
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "directions_inverses": 0,
+      "erreur_api_profil": "Shaper._check_correct_output_params() missing 2 required positional arguments: 'to_uml_path' and 'rdfconfig_directory'",
+      "formes": 9,
+      "graphe": "nobel-small",
+      "inverse": false,
+      "non_convertibles": [],
+      "pic_rss_octets": 69419008,
+      "predicats": [
+        "http://data.nobelprize.org/terms/category",
+        "http://data.nobelprize.org/terms/categoryOrder",
+        "http://data.nobelprize.org/terms/laureate",
+        "http://data.nobelprize.org/terms/laureateAward",
+        "http://data.nobelprize.org/terms/motivation",
+        "http://data.nobelprize.org/terms/nobelPrize",
+        "http://data.nobelprize.org/terms/share",
+        "http://data.nobelprize.org/terms/sortOrder",
+        "http://data.nobelprize.org/terms/university",
+        "http://data.nobelprize.org/terms/year",
+        "http://dbpedia.org/ontology/affiliation",
+        "http://dbpedia.org/ontology/birthPlace",
+        "http://dbpedia.org/ontology/city",
+        "http://dbpedia.org/ontology/country",
+        "http://dbpedia.org/property/dateOfBirth",
+        "http://purl.org/dc/terms/created",
+        "http://purl.org/dc/terms/hasPart",
+        "http://purl.org/dc/terms/isPartOf",
+        "http://schema.org/foundingDate",
+        "http://schema.org/foundingLocation",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "http://www.w3.org/2000/01/rdf-schema#label",
+        "http://xmlns.com/foaf/0.1/birthday",
+        "http://xmlns.com/foaf/0.1/familyName",
+        "http://xmlns.com/foaf/0.1/gender",
+        "http://xmlns.com/foaf/0.1/givenName",
+        "http://xmlns.com/foaf/0.1/name"
+      ],
+      "proprietes": 27,
+      "references": {
+        "N01": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-small-0.75/Award-02",
+            "nobel-small-0.75/Award-06",
+            "nobel-small-0.75/LaureateAward-02",
+            "nobel-small-0.75/LaureateAward-12",
+            "nobel-small-0.75/NobelPrize-03",
+            "nobel-small-0.75/NobelPrize-09"
+          ],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        },
+        "N02": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "reconstructible en combinant plusieurs formes"
+        },
+        "N03": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-small-0.75/NobelPrize-09"
+          ],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        },
+        "N04": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "type": "http://data.nobelprize.org/terms/LaureateAward"
+            },
+            {
+              "ciblage": [
+                "http://weso.es/shapes/Laureate"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/Laureate"
+              ],
+              "type": "http://data.nobelprize.org/terms/Laureate"
+            },
+            {
+              "ciblage": [
+                "http://weso.es/shapes/NobelPrize"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/NobelPrize"
+              ],
+              "type": "http://data.nobelprize.org/terms/NobelPrize"
+            }
+          ],
+          "verdict": "reconstructible en combinant plusieurs formes"
+        },
+        "parametre": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-small-0.75/LaureateAward-12"
+          ],
+          "parametres_externes": {
+            "annee": {
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "type": "literal",
+              "value": "2014"
+            },
+            "categorie": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/category/Chemistry"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "type": "http://data.nobelprize.org/terms/LaureateAward"
+            }
+          ],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        }
+      },
+      "relations_entre_formes": [
+        [
+          "http://weso.es/shapes/NobelPrize",
+          "http://data.nobelprize.org/terms/laureate",
+          "http://data.nobelprize.org/terms/Laureate",
+          false
+        ],
+        [
+          "http://weso.es/shapes/NobelPrize",
+          "http://purl.org/dc/terms/hasPart",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://data.nobelprize.org/terms/laureateAward",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://data.nobelprize.org/terms/nobelPrize",
+          "http://data.nobelprize.org/terms/NobelPrize",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://schema.org/foundingLocation",
+          "http://dbpedia.org/ontology/Country",
+          false
+        ]
+      ],
+      "secondes_avec_shacl_et_profil": 0.04514845900121145,
+      "secondes_extraction_et_shex": 0.03427479200036032,
+      "seuil": 0.75,
+      "statuts": {
+        "aucune instanciation": 12,
+        "délai dépassé, témoin seulement": 1,
+        "validé": 61
+      }
+    },
+    "nobel-small-1.00": {
+      "candidats": 64,
+      "classes": [
+        "http://data.nobelprize.org/terms/Laureate",
+        "http://data.nobelprize.org/terms/LaureateAward",
+        "http://data.nobelprize.org/terms/NobelPrize",
+        "http://dbpedia.org/ontology/Award",
+        "http://dbpedia.org/ontology/City",
+        "http://dbpedia.org/ontology/Country",
+        "http://dbpedia.org/ontology/University",
+        "http://xmlns.com/foaf/0.1/Organization",
+        "http://xmlns.com/foaf/0.1/Person"
+      ],
+      "contraintes": 57,
+      "datatypes": [
+        "http://www.w3.org/2001/XMLSchema#date",
+        "http://www.w3.org/2001/XMLSchema#integer",
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "directions_inverses": 0,
+      "erreur_api_profil": "Shaper._check_correct_output_params() missing 2 required positional arguments: 'to_uml_path' and 'rdfconfig_directory'",
+      "formes": 9,
+      "graphe": "nobel-small",
+      "inverse": false,
+      "non_convertibles": [],
+      "pic_rss_octets": 72056832,
+      "predicats": [
+        "http://data.nobelprize.org/terms/category",
+        "http://data.nobelprize.org/terms/categoryOrder",
+        "http://data.nobelprize.org/terms/laureate",
+        "http://data.nobelprize.org/terms/laureateAward",
+        "http://data.nobelprize.org/terms/motivation",
+        "http://data.nobelprize.org/terms/nobelPrize",
+        "http://data.nobelprize.org/terms/share",
+        "http://data.nobelprize.org/terms/sortOrder",
+        "http://data.nobelprize.org/terms/year",
+        "http://dbpedia.org/ontology/birthPlace",
+        "http://dbpedia.org/ontology/city",
+        "http://dbpedia.org/ontology/country",
+        "http://dbpedia.org/property/dateOfBirth",
+        "http://purl.org/dc/terms/created",
+        "http://purl.org/dc/terms/hasPart",
+        "http://purl.org/dc/terms/isPartOf",
+        "http://schema.org/foundingDate",
+        "http://schema.org/foundingLocation",
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "http://www.w3.org/2000/01/rdf-schema#label",
+        "http://xmlns.com/foaf/0.1/birthday",
+        "http://xmlns.com/foaf/0.1/familyName",
+        "http://xmlns.com/foaf/0.1/gender",
+        "http://xmlns.com/foaf/0.1/givenName",
+        "http://xmlns.com/foaf/0.1/name"
+      ],
+      "proprietes": 25,
+      "references": {
+        "N01": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-small-1.00/Award-02",
+            "nobel-small-1.00/Award-06",
+            "nobel-small-1.00/LaureateAward-02",
+            "nobel-small-1.00/LaureateAward-11",
+            "nobel-small-1.00/NobelPrize-03",
+            "nobel-small-1.00/NobelPrize-09"
+          ],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        },
+        "N02": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "reconstructible en combinant plusieurs formes"
+        },
+        "N03": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-small-1.00/NobelPrize-09"
+          ],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        },
+        "N04": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/NobelPrize",
+                  "prix"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "prix"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://purl.org/dc/terms/hasPart"
+                },
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [],
+          "parametres_externes": {
+            "prix": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "type": "http://data.nobelprize.org/terms/LaureateAward"
+            },
+            {
+              "ciblage": [
+                "http://weso.es/shapes/Laureate"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/Laureate"
+              ],
+              "type": "http://data.nobelprize.org/terms/Laureate"
+            },
+            {
+              "ciblage": [
+                "http://weso.es/shapes/NobelPrize"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/NobelPrize"
+              ],
+              "type": "http://data.nobelprize.org/terms/NobelPrize"
+            }
+          ],
+          "verdict": "reconstructible en combinant plusieurs formes"
+        },
+        "parametre": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/category"
+                },
+                {
+                  "type": "variable",
+                  "value": "categorie"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/laureate"
+                },
+                {
+                  "type": "variable",
+                  "value": "laureat"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/LaureateAward",
+                  "attribution"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "attribution"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://data.nobelprize.org/terms/year"
+                },
+                {
+                  "type": "variable",
+                  "value": "annee"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "nobel-small-1.00/LaureateAward-11"
+          ],
+          "parametres_externes": {
+            "annee": {
+              "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+              "type": "literal",
+              "value": "2014"
+            },
+            "categorie": {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/category/Chemistry"
+            }
+          },
+          "preuves_reference_verifiees": 3,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/LaureateAward"
+              ],
+              "type": "http://data.nobelprize.org/terms/LaureateAward"
+            }
+          ],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        }
+      },
+      "relations_entre_formes": [
+        [
+          "http://weso.es/shapes/NobelPrize",
+          "http://data.nobelprize.org/terms/laureate",
+          "http://data.nobelprize.org/terms/Laureate",
+          false
+        ],
+        [
+          "http://weso.es/shapes/NobelPrize",
+          "http://purl.org/dc/terms/hasPart",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://data.nobelprize.org/terms/laureateAward",
+          "http://data.nobelprize.org/terms/LaureateAward",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://data.nobelprize.org/terms/nobelPrize",
+          "http://data.nobelprize.org/terms/NobelPrize",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://schema.org/foundingLocation",
+          "http://dbpedia.org/ontology/Country",
+          false
+        ]
+      ],
+      "secondes_avec_shacl_et_profil": 0.04283916699932888,
+      "secondes_extraction_et_shex": 0.033416042000681045,
+      "seuil": 1.0,
+      "statuts": {
+        "aucune instanciation": 12,
+        "délai dépassé, témoin seulement": 1,
+        "validé": 51
+      }
+    },
+    "org-0.25": {
+      "candidats": 18,
+      "classes": [
+        "http://www.w3.org/2006/vcard/ns#Home",
+        "http://www.w3.org/ns/org#Membership",
+        "http://www.w3.org/ns/org#Organization",
+        "http://www.w3.org/ns/org#OrganizationalUnit",
+        "http://www.w3.org/ns/org#Role",
+        "http://xmlns.com/foaf/0.1/Person"
+      ],
+      "contraintes": 15,
+      "datatypes": [
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "directions_inverses": 0,
+      "erreur_api_profil": "Shaper._check_correct_output_params() missing 2 required positional arguments: 'to_uml_path' and 'rdfconfig_directory'",
+      "formes": 6,
+      "graphe": "org",
+      "inverse": false,
+      "non_convertibles": [],
+      "pic_rss_octets": 68747264,
+      "predicats": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "http://www.w3.org/2000/01/rdf-schema#label",
+        "http://www.w3.org/2006/vcard/ns#country-name",
+        "http://www.w3.org/2006/vcard/ns#hasAddress",
+        "http://www.w3.org/ns/org#member",
+        "http://www.w3.org/ns/org#organization",
+        "http://www.w3.org/ns/org#role",
+        "http://www.w3.org/ns/org#unitOf",
+        "http://xmlns.com/foaf/0.1/firstName",
+        "http://xmlns.com/foaf/0.1/surname"
+      ],
+      "proprietes": 10,
+      "references": {
+        "ORG": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#member"
+                },
+                {
+                  "type": "variable",
+                  "value": "personne"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#role"
+                },
+                {
+                  "type": "variable",
+                  "value": "role"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#organization"
+                },
+                {
+                  "type": "variable",
+                  "value": "departement"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "org-0.25/Membership-05"
+          ],
+          "parametres_externes": {
+            "departement": {
+              "type": "uri",
+              "value": "https://abc.def/ghi/researchDep"
+            },
+            "role": {
+              "type": "uri",
+              "value": "https://abc.def/ghi/chiefResearchOfficer"
+            }
+          },
+          "preuves_reference_verifiees": 1,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/Membership"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/Membership"
+              ],
+              "type": "http://www.w3.org/ns/org#Membership"
+            }
+          ],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        }
+      },
+      "relations_entre_formes": [
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#member",
+          "http://xmlns.com/foaf/0.1/Person",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#organization",
+          "http://www.w3.org/ns/org#OrganizationalUnit",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#role",
+          "http://www.w3.org/ns/org#Role",
+          false
+        ],
+        [
+          "http://weso.es/shapes/OrganizationalUnit",
+          "http://www.w3.org/ns/org#unitOf",
+          "http://www.w3.org/ns/org#Organization",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Person",
+          "http://www.w3.org/2006/vcard/ns#hasAddress",
+          "http://www.w3.org/2006/vcard/ns#Home",
+          false
+        ]
+      ],
+      "secondes_avec_shacl_et_profil": 0.012701457999355625,
+      "secondes_extraction_et_shex": 0.002523375000237138,
+      "seuil": 0.25,
+      "statuts": {
+        "validé": 18
+      }
+    },
+    "org-0.25-inverse": {
+      "candidats": 24,
+      "classes": [
+        "http://www.w3.org/2006/vcard/ns#Home",
+        "http://www.w3.org/ns/org#Membership",
+        "http://www.w3.org/ns/org#Organization",
+        "http://www.w3.org/ns/org#OrganizationalUnit",
+        "http://www.w3.org/ns/org#Role",
+        "http://xmlns.com/foaf/0.1/Person"
+      ],
+      "contraintes": 20,
+      "datatypes": [
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "directions_inverses": 5,
+      "erreur_api_profil": "Shaper._check_correct_output_params() missing 2 required positional arguments: 'to_uml_path' and 'rdfconfig_directory'",
+      "formes": 6,
+      "graphe": "org",
+      "inverse": true,
+      "non_convertibles": [],
+      "pic_rss_octets": 67764224,
+      "predicats": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "http://www.w3.org/2000/01/rdf-schema#label",
+        "http://www.w3.org/2006/vcard/ns#country-name",
+        "http://www.w3.org/2006/vcard/ns#hasAddress",
+        "http://www.w3.org/ns/org#member",
+        "http://www.w3.org/ns/org#organization",
+        "http://www.w3.org/ns/org#role",
+        "http://www.w3.org/ns/org#unitOf",
+        "http://xmlns.com/foaf/0.1/firstName",
+        "http://xmlns.com/foaf/0.1/surname"
+      ],
+      "proprietes": 10,
+      "references": {
+        "ORG": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#member"
+                },
+                {
+                  "type": "variable",
+                  "value": "personne"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#role"
+                },
+                {
+                  "type": "variable",
+                  "value": "role"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#organization"
+                },
+                {
+                  "type": "variable",
+                  "value": "departement"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "org-0.25-inverse/Membership-05"
+          ],
+          "parametres_externes": {
+            "departement": {
+              "type": "uri",
+              "value": "https://abc.def/ghi/researchDep"
+            },
+            "role": {
+              "type": "uri",
+              "value": "https://abc.def/ghi/chiefResearchOfficer"
+            }
+          },
+          "preuves_reference_verifiees": 1,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/Membership"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/Membership"
+              ],
+              "type": "http://www.w3.org/ns/org#Membership"
+            }
+          ],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        }
+      },
+      "relations_entre_formes": [
+        [
+          "http://weso.es/shapes/Home",
+          "http://www.w3.org/2006/vcard/ns#hasAddress",
+          "http://xmlns.com/foaf/0.1/Person",
+          true
+        ],
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#member",
+          "http://xmlns.com/foaf/0.1/Person",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#organization",
+          "http://www.w3.org/ns/org#OrganizationalUnit",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#role",
+          "http://www.w3.org/ns/org#Role",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Organization",
+          "http://www.w3.org/ns/org#unitOf",
+          "http://www.w3.org/ns/org#OrganizationalUnit",
+          true
+        ],
+        [
+          "http://weso.es/shapes/OrganizationalUnit",
+          "http://www.w3.org/ns/org#unitOf",
+          "http://www.w3.org/ns/org#Organization",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Person",
+          "http://www.w3.org/2006/vcard/ns#hasAddress",
+          "http://www.w3.org/2006/vcard/ns#Home",
+          false
+        ]
+      ],
+      "secondes_avec_shacl_et_profil": 0.005850292000104673,
+      "secondes_extraction_et_shex": 0.0014325419997476274,
+      "seuil": 0.25,
+      "statuts": {
+        "validé": 24
+      }
+    },
+    "org-0.50": {
+      "candidats": 18,
+      "classes": [
+        "http://www.w3.org/2006/vcard/ns#Home",
+        "http://www.w3.org/ns/org#Membership",
+        "http://www.w3.org/ns/org#Organization",
+        "http://www.w3.org/ns/org#OrganizationalUnit",
+        "http://www.w3.org/ns/org#Role",
+        "http://xmlns.com/foaf/0.1/Person"
+      ],
+      "contraintes": 15,
+      "datatypes": [
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "directions_inverses": 0,
+      "erreur_api_profil": "Shaper._check_correct_output_params() missing 2 required positional arguments: 'to_uml_path' and 'rdfconfig_directory'",
+      "formes": 6,
+      "graphe": "org",
+      "inverse": false,
+      "non_convertibles": [],
+      "pic_rss_octets": 68812800,
+      "predicats": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "http://www.w3.org/2000/01/rdf-schema#label",
+        "http://www.w3.org/2006/vcard/ns#country-name",
+        "http://www.w3.org/2006/vcard/ns#hasAddress",
+        "http://www.w3.org/ns/org#member",
+        "http://www.w3.org/ns/org#organization",
+        "http://www.w3.org/ns/org#role",
+        "http://www.w3.org/ns/org#unitOf",
+        "http://xmlns.com/foaf/0.1/firstName",
+        "http://xmlns.com/foaf/0.1/surname"
+      ],
+      "proprietes": 10,
+      "references": {
+        "ORG": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#member"
+                },
+                {
+                  "type": "variable",
+                  "value": "personne"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#role"
+                },
+                {
+                  "type": "variable",
+                  "value": "role"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#organization"
+                },
+                {
+                  "type": "variable",
+                  "value": "departement"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "org-0.50/Membership-05"
+          ],
+          "parametres_externes": {
+            "departement": {
+              "type": "uri",
+              "value": "https://abc.def/ghi/researchDep"
+            },
+            "role": {
+              "type": "uri",
+              "value": "https://abc.def/ghi/chiefResearchOfficer"
+            }
+          },
+          "preuves_reference_verifiees": 1,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/Membership"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/Membership"
+              ],
+              "type": "http://www.w3.org/ns/org#Membership"
+            }
+          ],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        }
+      },
+      "relations_entre_formes": [
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#member",
+          "http://xmlns.com/foaf/0.1/Person",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#organization",
+          "http://www.w3.org/ns/org#OrganizationalUnit",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#role",
+          "http://www.w3.org/ns/org#Role",
+          false
+        ],
+        [
+          "http://weso.es/shapes/OrganizationalUnit",
+          "http://www.w3.org/ns/org#unitOf",
+          "http://www.w3.org/ns/org#Organization",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Person",
+          "http://www.w3.org/2006/vcard/ns#hasAddress",
+          "http://www.w3.org/2006/vcard/ns#Home",
+          false
+        ]
+      ],
+      "secondes_avec_shacl_et_profil": 0.004816167000171845,
+      "secondes_extraction_et_shex": 0.0012628340009541716,
+      "seuil": 0.5,
+      "statuts": {
+        "validé": 18
+      }
+    },
+    "org-0.75": {
+      "candidats": 18,
+      "classes": [
+        "http://www.w3.org/2006/vcard/ns#Home",
+        "http://www.w3.org/ns/org#Membership",
+        "http://www.w3.org/ns/org#Organization",
+        "http://www.w3.org/ns/org#OrganizationalUnit",
+        "http://www.w3.org/ns/org#Role",
+        "http://xmlns.com/foaf/0.1/Person"
+      ],
+      "contraintes": 15,
+      "datatypes": [
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "directions_inverses": 0,
+      "erreur_api_profil": "Shaper._check_correct_output_params() missing 2 required positional arguments: 'to_uml_path' and 'rdfconfig_directory'",
+      "formes": 6,
+      "graphe": "org",
+      "inverse": false,
+      "non_convertibles": [],
+      "pic_rss_octets": 67993600,
+      "predicats": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "http://www.w3.org/2000/01/rdf-schema#label",
+        "http://www.w3.org/2006/vcard/ns#country-name",
+        "http://www.w3.org/2006/vcard/ns#hasAddress",
+        "http://www.w3.org/ns/org#member",
+        "http://www.w3.org/ns/org#organization",
+        "http://www.w3.org/ns/org#role",
+        "http://www.w3.org/ns/org#unitOf",
+        "http://xmlns.com/foaf/0.1/firstName",
+        "http://xmlns.com/foaf/0.1/surname"
+      ],
+      "proprietes": 10,
+      "references": {
+        "ORG": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#member"
+                },
+                {
+                  "type": "variable",
+                  "value": "personne"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#role"
+                },
+                {
+                  "type": "variable",
+                  "value": "role"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#organization"
+                },
+                {
+                  "type": "variable",
+                  "value": "departement"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "org-0.75/Membership-05"
+          ],
+          "parametres_externes": {
+            "departement": {
+              "type": "uri",
+              "value": "https://abc.def/ghi/researchDep"
+            },
+            "role": {
+              "type": "uri",
+              "value": "https://abc.def/ghi/chiefResearchOfficer"
+            }
+          },
+          "preuves_reference_verifiees": 1,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/Membership"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/Membership"
+              ],
+              "type": "http://www.w3.org/ns/org#Membership"
+            }
+          ],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        }
+      },
+      "relations_entre_formes": [
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#member",
+          "http://xmlns.com/foaf/0.1/Person",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#organization",
+          "http://www.w3.org/ns/org#OrganizationalUnit",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#role",
+          "http://www.w3.org/ns/org#Role",
+          false
+        ],
+        [
+          "http://weso.es/shapes/OrganizationalUnit",
+          "http://www.w3.org/ns/org#unitOf",
+          "http://www.w3.org/ns/org#Organization",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Person",
+          "http://www.w3.org/2006/vcard/ns#hasAddress",
+          "http://www.w3.org/2006/vcard/ns#Home",
+          false
+        ]
+      ],
+      "secondes_avec_shacl_et_profil": 0.004916624999168562,
+      "secondes_extraction_et_shex": 0.0012650829994527157,
+      "seuil": 0.75,
+      "statuts": {
+        "validé": 18
+      }
+    },
+    "org-1.00": {
+      "candidats": 18,
+      "classes": [
+        "http://www.w3.org/2006/vcard/ns#Home",
+        "http://www.w3.org/ns/org#Membership",
+        "http://www.w3.org/ns/org#Organization",
+        "http://www.w3.org/ns/org#OrganizationalUnit",
+        "http://www.w3.org/ns/org#Role",
+        "http://xmlns.com/foaf/0.1/Person"
+      ],
+      "contraintes": 15,
+      "datatypes": [
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "directions_inverses": 0,
+      "erreur_api_profil": "Shaper._check_correct_output_params() missing 2 required positional arguments: 'to_uml_path' and 'rdfconfig_directory'",
+      "formes": 6,
+      "graphe": "org",
+      "inverse": false,
+      "non_convertibles": [],
+      "pic_rss_octets": 69451776,
+      "predicats": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "http://www.w3.org/2000/01/rdf-schema#label",
+        "http://www.w3.org/2006/vcard/ns#country-name",
+        "http://www.w3.org/2006/vcard/ns#hasAddress",
+        "http://www.w3.org/ns/org#member",
+        "http://www.w3.org/ns/org#organization",
+        "http://www.w3.org/ns/org#role",
+        "http://www.w3.org/ns/org#unitOf",
+        "http://xmlns.com/foaf/0.1/firstName",
+        "http://xmlns.com/foaf/0.1/surname"
+      ],
+      "proprietes": 10,
+      "references": {
+        "ORG": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#member"
+                },
+                {
+                  "type": "variable",
+                  "value": "personne"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#role"
+                },
+                {
+                  "type": "variable",
+                  "value": "role"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#organization"
+                },
+                {
+                  "type": "variable",
+                  "value": "departement"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "org-1.00/Membership-05"
+          ],
+          "parametres_externes": {
+            "departement": {
+              "type": "uri",
+              "value": "https://abc.def/ghi/researchDep"
+            },
+            "role": {
+              "type": "uri",
+              "value": "https://abc.def/ghi/chiefResearchOfficer"
+            }
+          },
+          "preuves_reference_verifiees": 1,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/Membership"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/Membership"
+              ],
+              "type": "http://www.w3.org/ns/org#Membership"
+            }
+          ],
+          "verdict": "contenu dans une forme plus large ou à spécialiser"
+        }
+      },
+      "relations_entre_formes": [
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#member",
+          "http://xmlns.com/foaf/0.1/Person",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#organization",
+          "http://www.w3.org/ns/org#OrganizationalUnit",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#role",
+          "http://www.w3.org/ns/org#Role",
+          false
+        ],
+        [
+          "http://weso.es/shapes/OrganizationalUnit",
+          "http://www.w3.org/ns/org#unitOf",
+          "http://www.w3.org/ns/org#Organization",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Person",
+          "http://www.w3.org/2006/vcard/ns#hasAddress",
+          "http://www.w3.org/2006/vcard/ns#Home",
+          false
+        ]
+      ],
+      "secondes_avec_shacl_et_profil": 0.004828458000702085,
+      "secondes_extraction_et_shex": 0.0012474580016714754,
+      "seuil": 1.0,
+      "statuts": {
+        "validé": 18
+      }
+    },
+    "org-negatif-0.25": {
+      "candidats": 18,
+      "classes": [
+        "http://www.w3.org/2006/vcard/ns#Home",
+        "http://www.w3.org/ns/org#Membership",
+        "http://www.w3.org/ns/org#Organization",
+        "http://www.w3.org/ns/org#OrganizationalUnit",
+        "http://www.w3.org/ns/org#Role",
+        "http://xmlns.com/foaf/0.1/Person"
+      ],
+      "contraintes": 15,
+      "datatypes": [
+        "http://www.w3.org/2001/XMLSchema#string"
+      ],
+      "directions_inverses": 0,
+      "erreur_api_profil": "Shaper._check_correct_output_params() missing 2 required positional arguments: 'to_uml_path' and 'rdfconfig_directory'",
+      "formes": 6,
+      "graphe": "org-negatif",
+      "inverse": false,
+      "non_convertibles": [],
+      "pic_rss_octets": 65650688,
+      "predicats": [
+        "http://www.w3.org/1999/02/22-rdf-syntax-ns#type",
+        "http://www.w3.org/2000/01/rdf-schema#label",
+        "http://www.w3.org/2006/vcard/ns#country-name",
+        "http://www.w3.org/2006/vcard/ns#hasAddress",
+        "http://www.w3.org/ns/org#member",
+        "http://www.w3.org/ns/org#organization",
+        "http://www.w3.org/ns/org#role",
+        "http://www.w3.org/ns/org#unitOf",
+        "http://xmlns.com/foaf/0.1/firstName",
+        "http://xmlns.com/foaf/0.1/surname"
+      ],
+      "proprietes": 10,
+      "references": {
+        "ORG": {
+          "branches": [
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#member"
+                },
+                {
+                  "type": "variable",
+                  "value": "personne"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#role"
+                },
+                {
+                  "type": "variable",
+                  "value": "role"
+                }
+              ]
+            },
+            {
+              "formes_et_centres": [
+                [
+                  "http://weso.es/shapes/Membership",
+                  "affectation"
+                ]
+              ],
+              "triplet": [
+                {
+                  "type": "variable",
+                  "value": "affectation"
+                },
+                {
+                  "type": "uri",
+                  "value": "http://www.w3.org/ns/org#organization"
+                },
+                {
+                  "type": "variable",
+                  "value": "departement"
+                }
+              ]
+            }
+          ],
+          "egalites_bgp_avant_parametrage": [],
+          "inclusions_bgp": [
+            "org-negatif-0.25/Membership-05"
+          ],
+          "parametres_externes": {
+            "departement": {
+              "type": "uri",
+              "value": "https://abc.def/ghi/researchDep"
+            },
+            "role": {
+              "type": "uri",
+              "value": "https://abc.def/ghi/chiefResearchOfficer"
+            }
+          },
+          "preuves_reference_verifiees": 0,
+          "types": [
+            {
+              "ciblage": [
+                "http://weso.es/shapes/Membership"
+              ],
+              "contrainte_explicite": [
+                "http://weso.es/shapes/Membership"
+              ],
+              "type": "http://www.w3.org/ns/org#Membership"
+            }
+          ],
+          "verdict": "non évaluable sur une instance de référence"
+        }
+      },
+      "relations_entre_formes": [
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#member",
+          "http://xmlns.com/foaf/0.1/Person",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#organization",
+          "http://www.w3.org/ns/org#OrganizationalUnit",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Membership",
+          "http://www.w3.org/ns/org#role",
+          "http://www.w3.org/ns/org#Role",
+          false
+        ],
+        [
+          "http://weso.es/shapes/OrganizationalUnit",
+          "http://www.w3.org/ns/org#unitOf",
+          "http://www.w3.org/ns/org#Organization",
+          false
+        ],
+        [
+          "http://weso.es/shapes/Person",
+          "http://www.w3.org/2006/vcard/ns#hasAddress",
+          "http://www.w3.org/2006/vcard/ns#Home",
+          false
+        ]
+      ],
+      "secondes_avec_shacl_et_profil": 0.004919290999168879,
+      "secondes_extraction_et_shex": 0.001336790999630466,
+      "seuil": 0.25,
+      "statuts": {
+        "validé": 18
+      }
+    }
+  },
+  "ontologie_separee": {
+    "motif": "Aucun paramètre dédié dans l’API Shaper",
+    "statut": "non évalué"
+  },
+  "tests": {
+    "echoues": 0,
+    "historiques": 27,
+    "nouveaux": 7
+  }
+}

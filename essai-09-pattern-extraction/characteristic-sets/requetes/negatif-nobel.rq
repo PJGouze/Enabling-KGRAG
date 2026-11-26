@@ -1,0 +1,7 @@
+PREFIX n: <http://data.nobelprize.org/terms/>
+SELECT ?attribution WHERE {
+  ?attribution a n:LaureateAward ;
+    n:year 1903 ;
+    n:category <http://data.nobelprize.org/resource/category/Chemistry> ;
+    n:laureate <http://data.nobelprize.org/resource/laureate/6> .
+}

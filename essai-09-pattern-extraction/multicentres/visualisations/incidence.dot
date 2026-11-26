@@ -1,0 +1,12 @@
+digraph incidence {
+  rankdir=LR;
+  node [shape=box, fontname="Helvetica"];
+  s [label="Ressource s"];
+  o [label="Ressource o"];
+  p [label="Assertion de prédicat p", shape=ellipse];
+  q [label="Assertion de prédicat q", shape=ellipse];
+  s -> p [label="1"];
+  s -> q [label="1"];
+  p -> o [label="2"];
+  q -> o [label="2"];
+}

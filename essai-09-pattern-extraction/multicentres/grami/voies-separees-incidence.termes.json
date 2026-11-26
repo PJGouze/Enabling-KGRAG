@@ -1,0 +1,55 @@
+{
+  "aretes_lg": 8,
+  "boucles": 0,
+  "mode": "incidence",
+  "paires_paralleles": 0,
+  "predicats": {
+    "3": "urn:multicentres:p",
+    "4": "urn:multicentres:q",
+    "5": "urn:multicentres:r",
+    "6": "urn:multicentres:s"
+  },
+  "sommets_lg": 9,
+  "sommets_rdf_actifs": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "termes": [
+    {
+      "datatype": null,
+      "kind": "iri",
+      "lang": null,
+      "value": "urn:multicentres:n0"
+    },
+    {
+      "datatype": null,
+      "kind": "iri",
+      "lang": null,
+      "value": "urn:multicentres:n1"
+    },
+    {
+      "datatype": null,
+      "kind": "iri",
+      "lang": null,
+      "value": "urn:multicentres:n2"
+    },
+    {
+      "datatype": null,
+      "kind": "iri",
+      "lang": null,
+      "value": "urn:multicentres:n3"
+    },
+    {
+      "datatype": null,
+      "kind": "iri",
+      "lang": null,
+      "value": "urn:multicentres:n4"
+    }
+  ],
+  "triplets_en_exces_sur_paires": 0,
+  "triplets_relationnels": 4,
+  "types_ecartes": []
+}

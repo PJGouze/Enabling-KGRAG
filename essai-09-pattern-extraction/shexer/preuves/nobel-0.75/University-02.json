@@ -1,0 +1,134 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Institute_for_Biochemical_Research"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/University"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Institute_for_Biochemical_Research"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/country"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/country/Argentina"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/country/Argentina"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/Country"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Instituto_de_Biologia_y_Medicina_Experimental_(Institute_for_Biology_and_Experimental_Medicine)"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/University"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Instituto_de_Biologia_y_Medicina_Experimental_(Institute_for_Biology_and_Experimental_Medicine)"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/country"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/country/Argentina"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/country/Argentina"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/Country"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Australian_National_University"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/University"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Australian_National_University"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/country"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/country/Australia"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/country/Australia"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/Country"
+      }
+    ]
+  ]
+]

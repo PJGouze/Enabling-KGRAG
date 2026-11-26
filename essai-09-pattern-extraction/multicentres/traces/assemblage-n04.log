@@ -1,0 +1,830 @@
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+Failed to convert Literal lexical form to value. Datatype=http://www.w3.org/2001/XMLSchema#date, Converter=<function parse_xsd_date at 0x10113f920>
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/term.py", line 2262, in _castLexicalToPython
+    return conv_func(lexical)  # type: ignore[arg-type]
+           ^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/xsd_datetime.py", line 587, in parse_xsd_date
+    return parse_date(date_string if not minus else ("-" + date_string))
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: month must be in 1..12
+nobel {'liaisons_structurelles_apres_parametrage': 3, 'types_communs_ajoutes_au_profil': {'attribution': ['http://data.nobelprize.org/terms/LaureateAward', 'http://dbpedia.org/ontology/Award'], 'laureat': ['http://data.nobelprize.org/terms/Laureate', 'http://xmlns.com/foaf/0.1/Person'], 'prix': ['http://data.nobelprize.org/terms/NobelPrize', 'http://dbpedia.org/ontology/Award']}, 'types_reference_disponibles': True, 'selection_des_types_guidée_par_reference': True, 'controle_exact': {'liaisons': 3, 'preuves_distinctes': 3, 'conforme_reference': True}}
+nobel-small {'liaisons_structurelles_apres_parametrage': 3, 'types_communs_ajoutes_au_profil': {'attribution': ['http://data.nobelprize.org/terms/LaureateAward', 'http://dbpedia.org/ontology/Award'], 'laureat': ['http://data.nobelprize.org/terms/Laureate', 'http://xmlns.com/foaf/0.1/Person'], 'prix': ['http://data.nobelprize.org/terms/NobelPrize', 'http://dbpedia.org/ontology/Award']}, 'types_reference_disponibles': True, 'selection_des_types_guidée_par_reference': True, 'controle_exact': {'liaisons': 3, 'preuves_distinctes': 3, 'conforme_reference': True}}

@@ -1,0 +1,2225 @@
+{
+  "grami": {
+    "alias-direct-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpbozj8nfj/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 0,
+      "motif_attendu_present": true,
+      "motifs_bruts": 3,
+      "rss_octets": 43974656,
+      "secondes_mur": 0.12763220899978478,
+      "secondes_natives": 0.051,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "alias-incidence-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpmj5scjpv/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 10,
+      "motif_attendu_present": true,
+      "motifs_bruts": 13,
+      "rss_octets": 51036160,
+      "secondes_mur": 0.18722175000038987,
+      "secondes_natives": 0.083,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "boucle-direct-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp0wrg_jvy/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 0,
+      "motif_attendu_present": false,
+      "motifs_bruts": 0,
+      "rss_octets": 42483712,
+      "secondes_mur": 0.13240029199914716,
+      "secondes_natives": 0.038,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "boucle-incidence-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpll_ery6x/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 2,
+      "motif_attendu_present": true,
+      "motifs_bruts": 3,
+      "rss_octets": 43909120,
+      "secondes_mur": 0.12568587500027206,
+      "secondes_natives": 0.049,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "chaine2-direct-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpry_2ktl9/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 0,
+      "motif_attendu_present": true,
+      "motifs_bruts": 3,
+      "rss_octets": 43991040,
+      "secondes_mur": 0.13261258300008194,
+      "secondes_natives": 0.05,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "chaine2-incidence-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp8vywjga4/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 7,
+      "motif_attendu_present": true,
+      "motifs_bruts": 10,
+      "rss_octets": 49283072,
+      "secondes_mur": 0.1876057919998857,
+      "secondes_natives": 0.075,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "chaine3-direct-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmps8zy1dq8/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 0,
+      "motif_attendu_present": true,
+      "motifs_bruts": 6,
+      "rss_octets": 48398336,
+      "secondes_mur": 0.18324862500048766,
+      "secondes_natives": 0.07,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "chaine3-incidence-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpyeckvzra/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 15,
+      "motif_attendu_present": true,
+      "motifs_bruts": 21,
+      "rss_octets": 63471616,
+      "secondes_mur": 0.1867438339995715,
+      "secondes_natives": 0.116,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "cycle-direct-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp01jiupf9/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 0,
+      "motif_attendu_present": true,
+      "motifs_bruts": 7,
+      "rss_octets": 48906240,
+      "secondes_mur": 0.12669895799990627,
+      "secondes_natives": 0.072,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "cycle-incidence-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp4i2ektdc/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 24,
+      "motif_attendu_present": true,
+      "motifs_bruts": 31,
+      "rss_octets": 74235904,
+      "secondes_mur": 0.23929733299883083,
+      "secondes_natives": 0.171,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "deux-centres-direct-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpj2nb2678/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 0,
+      "motif_attendu_present": true,
+      "motifs_bruts": 12,
+      "rss_octets": 56180736,
+      "secondes_mur": 0.23833995800123375,
+      "secondes_natives": 0.105,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "deux-centres-incidence-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp6879vfos/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 40,
+      "motif_attendu_present": true,
+      "motifs_bruts": 52,
+      "rss_octets": 79118336,
+      "secondes_mur": 0.2873163749991363,
+      "secondes_natives": 0.174,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "directe-direct-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpplt94k3s/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 0,
+      "motif_attendu_present": true,
+      "motifs_bruts": 1,
+      "rss_octets": 42926080,
+      "secondes_mur": 0.18661608299953514,
+      "secondes_natives": 0.058,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "directe-incidence-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpq3k0z28j/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 2,
+      "motif_attendu_present": true,
+      "motifs_bruts": 3,
+      "rss_octets": 44072960,
+      "secondes_mur": 0.13271491700106708,
+      "secondes_natives": 0.048,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "etoile-direct-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpudv7ag1_/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 0,
+      "motif_attendu_present": true,
+      "motifs_bruts": 7,
+      "rss_octets": 45449216,
+      "secondes_mur": 0.12986812500093947,
+      "secondes_natives": 0.062,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "etoile-incidence-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpgodq856w/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 22,
+      "motif_attendu_present": true,
+      "motifs_bruts": 29,
+      "rss_octets": 66011136,
+      "secondes_mur": 0.18252504200063413,
+      "secondes_natives": 0.111,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "nobel-incidence-s1": {
+      "seuil_mni": 1,
+      "statut": "non exécuté, seuil 5 hors budget sur l’extrait"
+    },
+    "nobel-incidence-s2": {
+      "seuil_mni": 2,
+      "statut": "non exécuté, seuil 5 hors budget sur l’extrait"
+    },
+    "nobel-incidence-s5": {
+      "seuil_mni": 5,
+      "statut": "non exécuté, seuil 5 hors budget sur l’extrait"
+    },
+    "nobel-small-incidence-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpcnbdzqhx/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "rss_octets": null,
+      "secondes_mur": 3.009005709000121,
+      "seuil_mni": 1,
+      "statut": "hors délai",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "nobel-small-incidence-s2": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=2",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmps8u4qhvl/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "rss_octets": null,
+      "secondes_mur": 3.0048147910001717,
+      "seuil_mni": 2,
+      "statut": "hors délai",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "nobel-small-incidence-s5": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=5",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp4ywoi0jb/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "rss_octets": null,
+      "secondes_mur": 3.009015500001624,
+      "seuil_mni": 5,
+      "statut": "hors délai",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "org-direct-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp6xlckndv/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "rss_octets": null,
+      "secondes_mur": 3.007084707998729,
+      "seuil_mni": 1,
+      "statut": "hors délai",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "org-direct-s2": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=2",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpnwn54tbd/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "rss_octets": null,
+      "secondes_mur": 3.0084155419990566,
+      "seuil_mni": 2,
+      "statut": "hors délai",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "org-direct-s5": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=5",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpf8gwh85o/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 0,
+      "motifs_bruts": 15,
+      "rss_octets": 75841536,
+      "secondes_mur": 0.5664840419995016,
+      "secondes_natives": 0.367,
+      "seuil_mni": 5,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "org-incidence-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp42pl46lc/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "rss_octets": null,
+      "secondes_mur": 3.0046278329991765,
+      "seuil_mni": 1,
+      "statut": "hors délai",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "org-incidence-s2": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=2",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpvdw216gi/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "rss_octets": null,
+      "secondes_mur": 3.0084564999997383,
+      "seuil_mni": 2,
+      "statut": "hors délai",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "org-incidence-s5": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=5",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp8px18qah/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 212,
+      "motifs_bruts": 227,
+      "rss_octets": 161792000,
+      "secondes_mur": 0.7902959169987298,
+      "secondes_natives": 0.709,
+      "seuil_mni": 5,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "paralleles-direct-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpkstn35dh/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 0,
+      "motif_attendu_present": false,
+      "motifs_bruts": 1,
+      "rss_octets": 43139072,
+      "secondes_mur": 0.12941808399955335,
+      "secondes_natives": 0.042,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "paralleles-incidence-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpv165quiu/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 10,
+      "motif_attendu_present": true,
+      "motifs_bruts": 13,
+      "rss_octets": 51380224,
+      "secondes_mur": 0.18810541600032593,
+      "secondes_natives": 0.085,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "triangle-direct-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp1q1p7pa5/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 0,
+      "motif_attendu_present": true,
+      "motifs_bruts": 7,
+      "rss_octets": 48267264,
+      "secondes_mur": 0.1323703750003915,
+      "secondes_natives": 0.073,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "triangle-incidence-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpvvxen7uf/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 24,
+      "motif_attendu_present": true,
+      "motifs_bruts": 31,
+      "rss_octets": 73875456,
+      "secondes_mur": 0.24038233300052525,
+      "secondes_natives": 0.13,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "voies-communes-direct-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpmzrlw7y5/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 0,
+      "motif_attendu_present": true,
+      "motifs_bruts": 13,
+      "rss_octets": 67158016,
+      "secondes_mur": 0.18771841600027983,
+      "secondes_natives": 0.114,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "voies-communes-incidence-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp8eidil05/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 44,
+      "motif_attendu_present": true,
+      "motifs_bruts": 57,
+      "rss_octets": 86523904,
+      "secondes_mur": 0.29320866700072656,
+      "secondes_natives": 0.219,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "voies-separees-direct-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp5utdnlhu/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 0,
+      "motif_attendu_present": true,
+      "motifs_bruts": 10,
+      "rss_octets": 53329920,
+      "secondes_mur": 0.18629833299928578,
+      "secondes_natives": 0.097,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    },
+    "voies-separees-incidence-s1": {
+      "argv": [
+        "/usr/bin/time",
+        "-l",
+        "java",
+        "-Xms32m",
+        "-Xmx384m",
+        "-cp",
+        "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+        "Dijkstra.main",
+        "freq=1",
+        "filename=graphe.lg",
+        "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpb0uliv6j/",
+        "approximate=1",
+        "limitedtime=false",
+        "distinct=false",
+        "maxLabelAppearance=-1"
+      ],
+      "hors_taille_rdf": 0,
+      "incidences_incompletes": 26,
+      "motif_attendu_present": true,
+      "motifs_bruts": 36,
+      "rss_octets": 73515008,
+      "secondes_mur": 0.23998112499975832,
+      "secondes_natives": 0.154,
+      "seuil_mni": 1,
+      "statut": "sortie produite",
+      "taille_rdf_filtree_apres_fouille": [
+        1,
+        5
+      ]
+    }
+  },
+  "graphes": {
+    "alias": {
+      "comparaisons_natives": {
+        "alias-direct-s1": {
+          "commun": 3,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 3,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        },
+        "alias-incidence-s1": {
+          "commun": 3,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 3,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        }
+      },
+      "decouverte": {
+        "coupes": {
+          "centres_hors_budget": 0
+        },
+        "familles": {
+          "1/etoile": 2,
+          "2/paralleles": 1
+        },
+        "secondes": 0.0005568749984377064
+      },
+      "moteur_historique": {
+        "rejeu historique exhaustif": 3
+      },
+      "motifs_09b": 0,
+      "motifs_composition": 3,
+      "motifs_nouveaux_depuis_09b": 3,
+      "motifs_union": 3,
+      "pic_rss_processus_octets": 204111872,
+      "secondes_normalisation": 0.00022491600066132378,
+      "secondes_validation": 0.003803374998824438,
+      "statuts": {
+        "exhaustif": 3
+      },
+      "temoin_synthetique": {
+        "decouvert": false,
+        "etats": 2,
+        "images_par_variable": {
+          "v0": 1,
+          "v1": 1,
+          "v2": 1
+        },
+        "liaisons_distinctes": 1,
+        "liaisons_explorees_borne_inferieure": 1,
+        "mni_injectif_borne_inferieure": 0,
+        "mni_injectif_recalcule": 0,
+        "preuves_distinctes": 1,
+        "secondes": 2.2500000341096893e-05,
+        "statut": "exhaustif"
+      },
+      "temoins_verifies": 3
+    },
+    "boucle": {
+      "comparaisons_natives": {
+        "boucle-direct-s1": {
+          "commun": 0,
+          "composition_seule": [
+            "mc-4b0bfd1319617474be03"
+          ],
+          "composition_seule_mni_compatible_verifiee": [
+            "mc-4b0bfd1319617474be03"
+          ],
+          "grami_distincts": 0,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        },
+        "boucle-incidence-s1": {
+          "commun": 1,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 1,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        }
+      },
+      "decouverte": {
+        "coupes": {
+          "centres_hors_budget": 0
+        },
+        "familles": {
+          "1/boucle": 1
+        },
+        "secondes": 4.708300002675969e-05
+      },
+      "moteur_historique": {
+        "rejeu historique exhaustif": 1
+      },
+      "motifs_09b": 0,
+      "motifs_composition": 1,
+      "motifs_nouveaux_depuis_09b": 1,
+      "motifs_union": 1,
+      "pic_rss_processus_octets": 204046336,
+      "secondes_normalisation": 0.0001755419998517027,
+      "secondes_validation": 0.0012246249989402713,
+      "statuts": {
+        "exhaustif": 1
+      },
+      "temoin_synthetique": {
+        "decouvert": true,
+        "etats": 1,
+        "images_par_variable": {
+          "v0": 1
+        },
+        "liaisons_distinctes": 1,
+        "liaisons_explorees_borne_inferieure": 1,
+        "mni_injectif_borne_inferieure": 1,
+        "mni_injectif_recalcule": 1,
+        "preuves_distinctes": 1,
+        "secondes": 1.3416998626780696e-05,
+        "statut": "exhaustif"
+      },
+      "temoins_verifies": 1
+    },
+    "chaine2": {
+      "comparaisons_natives": {
+        "chaine2-direct-s1": {
+          "commun": 3,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 3,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        },
+        "chaine2-incidence-s1": {
+          "commun": 3,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 3,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        }
+      },
+      "decouverte": {
+        "coupes": {
+          "centres_hors_budget": 0
+        },
+        "familles": {
+          "1/etoile": 2,
+          "2/etoile": 1
+        },
+        "secondes": 0.0002115419993060641
+      },
+      "moteur_historique": {
+        "rejeu historique exhaustif": 3
+      },
+      "motifs_09b": 0,
+      "motifs_composition": 3,
+      "motifs_nouveaux_depuis_09b": 3,
+      "motifs_union": 3,
+      "pic_rss_processus_octets": 202883072,
+      "secondes_normalisation": 0.00021962500068184454,
+      "secondes_validation": 0.003690624998853309,
+      "statuts": {
+        "exhaustif": 3
+      },
+      "temoin_synthetique": {
+        "decouvert": true,
+        "etats": 2,
+        "images_par_variable": {
+          "v0": 1,
+          "v1": 1,
+          "v2": 1
+        },
+        "liaisons_distinctes": 1,
+        "liaisons_explorees_borne_inferieure": 1,
+        "mni_injectif_borne_inferieure": 1,
+        "mni_injectif_recalcule": 1,
+        "preuves_distinctes": 1,
+        "secondes": 2.2374999389285222e-05,
+        "statut": "exhaustif"
+      },
+      "temoins_verifies": 3
+    },
+    "chaine3": {
+      "comparaisons_natives": {
+        "chaine3-direct-s1": {
+          "commun": 6,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 6,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        },
+        "chaine3-incidence-s1": {
+          "commun": 6,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 6,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        }
+      },
+      "decouverte": {
+        "coupes": {
+          "centres_hors_budget": 0
+        },
+        "familles": {
+          "1/etoile": 3,
+          "2/etoile": 2,
+          "3/chaine": 1
+        },
+        "secondes": 0.0005207499998505227
+      },
+      "moteur_historique": {
+        "rejeu historique exhaustif": 6
+      },
+      "motifs_09b": 0,
+      "motifs_composition": 6,
+      "motifs_nouveaux_depuis_09b": 6,
+      "motifs_union": 6,
+      "pic_rss_processus_octets": 203063296,
+      "secondes_normalisation": 0.00022237499979382847,
+      "secondes_validation": 0.007960040999023477,
+      "statuts": {
+        "exhaustif": 6
+      },
+      "temoin_synthetique": {
+        "decouvert": true,
+        "etats": 3,
+        "images_par_variable": {
+          "v0": 1,
+          "v1": 1,
+          "v2": 1,
+          "v3": 1
+        },
+        "liaisons_distinctes": 1,
+        "liaisons_explorees_borne_inferieure": 1,
+        "mni_injectif_borne_inferieure": 1,
+        "mni_injectif_recalcule": 1,
+        "preuves_distinctes": 1,
+        "secondes": 3.095799911534414e-05,
+        "statut": "exhaustif"
+      },
+      "temoins_verifies": 6
+    },
+    "cycle": {
+      "comparaisons_natives": {
+        "cycle-direct-s1": {
+          "commun": 7,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 7,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        },
+        "cycle-incidence-s1": {
+          "commun": 7,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 7,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        }
+      },
+      "decouverte": {
+        "coupes": {
+          "centres_hors_budget": 0
+        },
+        "familles": {
+          "1/etoile": 3,
+          "2/etoile": 3,
+          "3/cycle": 1
+        },
+        "secondes": 0.0006874169994262047
+      },
+      "moteur_historique": {
+        "rejeu historique exhaustif": 7
+      },
+      "motifs_09b": 0,
+      "motifs_composition": 7,
+      "motifs_nouveaux_depuis_09b": 7,
+      "motifs_union": 7,
+      "pic_rss_processus_octets": 203587584,
+      "secondes_normalisation": 0.00032774999999674037,
+      "secondes_validation": 0.009082792001208873,
+      "statuts": {
+        "exhaustif": 7
+      },
+      "temoin_synthetique": {
+        "decouvert": true,
+        "etats": 3,
+        "images_par_variable": {
+          "v0": 1,
+          "v1": 1,
+          "v2": 1
+        },
+        "liaisons_distinctes": 1,
+        "liaisons_explorees_borne_inferieure": 1,
+        "mni_injectif_borne_inferieure": 1,
+        "mni_injectif_recalcule": 1,
+        "preuves_distinctes": 1,
+        "secondes": 2.6499999876250513e-05,
+        "statut": "exhaustif"
+      },
+      "temoins_verifies": 7
+    },
+    "deux-centres": {
+      "comparaisons_natives": {
+        "deux-centres-direct-s1": {
+          "commun": 12,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 12,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        },
+        "deux-centres-incidence-s1": {
+          "commun": 12,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 12,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        }
+      },
+      "decouverte": {
+        "coupes": {
+          "centres_hors_budget": 0
+        },
+        "familles": {
+          "1/etoile": 4,
+          "2/etoile": 4,
+          "3/chaine": 2,
+          "3/etoile": 1,
+          "4/arbre_multicentres": 1
+        },
+        "secondes": 0.0014523750014632242
+      },
+      "moteur_historique": {
+        "rejeu historique exhaustif": 12
+      },
+      "motifs_09b": 0,
+      "motifs_composition": 12,
+      "motifs_nouveaux_depuis_09b": 12,
+      "motifs_union": 12,
+      "pic_rss_processus_octets": 203374592,
+      "secondes_normalisation": 0.0003419169988774229,
+      "secondes_validation": 0.017202458999236114,
+      "statuts": {
+        "exhaustif": 12
+      },
+      "temoin_synthetique": {
+        "decouvert": true,
+        "etats": 4,
+        "images_par_variable": {
+          "v0": 1,
+          "v1": 1,
+          "v2": 1,
+          "v3": 1,
+          "v4": 1
+        },
+        "liaisons_distinctes": 1,
+        "liaisons_explorees_borne_inferieure": 1,
+        "mni_injectif_borne_inferieure": 1,
+        "mni_injectif_recalcule": 1,
+        "preuves_distinctes": 1,
+        "secondes": 4.108299981453456e-05,
+        "statut": "exhaustif"
+      },
+      "temoins_verifies": 12
+    },
+    "directe": {
+      "comparaisons_natives": {
+        "directe-direct-s1": {
+          "commun": 1,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 1,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        },
+        "directe-incidence-s1": {
+          "commun": 1,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 1,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        }
+      },
+      "decouverte": {
+        "coupes": {
+          "centres_hors_budget": 0
+        },
+        "familles": {
+          "1/etoile": 1
+        },
+        "secondes": 0.00013679100084118545
+      },
+      "moteur_historique": {
+        "rejeu historique exhaustif": 1
+      },
+      "motifs_09b": 0,
+      "motifs_composition": 1,
+      "motifs_nouveaux_depuis_09b": 1,
+      "motifs_union": 1,
+      "pic_rss_processus_octets": 202866688,
+      "secondes_normalisation": 0.0018168339993280824,
+      "secondes_validation": 0.013568333999501192,
+      "statuts": {
+        "exhaustif": 1
+      },
+      "temoin_synthetique": {
+        "decouvert": true,
+        "etats": 1,
+        "images_par_variable": {
+          "v0": 1,
+          "v1": 1
+        },
+        "liaisons_distinctes": 1,
+        "liaisons_explorees_borne_inferieure": 1,
+        "mni_injectif_borne_inferieure": 1,
+        "mni_injectif_recalcule": 1,
+        "preuves_distinctes": 1,
+        "secondes": 1.9375000192667358e-05,
+        "statut": "exhaustif"
+      },
+      "temoins_verifies": 1
+    },
+    "etoile": {
+      "comparaisons_natives": {
+        "etoile-direct-s1": {
+          "commun": 7,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 7,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        },
+        "etoile-incidence-s1": {
+          "commun": 7,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 7,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        }
+      },
+      "decouverte": {
+        "coupes": {
+          "centres_hors_budget": 0
+        },
+        "familles": {
+          "1/etoile": 3,
+          "2/etoile": 3,
+          "3/etoile": 1
+        },
+        "secondes": 0.0006916670008649817
+      },
+      "moteur_historique": {
+        "rejeu historique exhaustif": 7
+      },
+      "motifs_09b": 0,
+      "motifs_composition": 7,
+      "motifs_nouveaux_depuis_09b": 7,
+      "motifs_union": 7,
+      "pic_rss_processus_octets": 203096064,
+      "secondes_normalisation": 0.0002476250010658987,
+      "secondes_validation": 0.009006874999613501,
+      "statuts": {
+        "exhaustif": 7
+      },
+      "temoin_synthetique": {
+        "decouvert": true,
+        "etats": 3,
+        "images_par_variable": {
+          "v0": 1,
+          "v1": 1,
+          "v2": 1,
+          "v3": 1
+        },
+        "liaisons_distinctes": 1,
+        "liaisons_explorees_borne_inferieure": 1,
+        "mni_injectif_borne_inferieure": 1,
+        "mni_injectif_recalcule": 1,
+        "preuves_distinctes": 1,
+        "secondes": 3.6875000660074875e-05,
+        "statut": "exhaustif"
+      },
+      "temoins_verifies": 7
+    },
+    "nobel": {
+      "comparaisons_natives": {},
+      "decouverte": {
+        "coupes": {
+          "centres_degre_tronque": 27,
+          "centres_hors_budget": 0,
+          "delai_atteint": 1,
+          "ecartes_cap_famille": 90640
+        },
+        "familles": {
+          "1/etoile": 28,
+          "2/etoile": 180,
+          "2/paralleles": 10,
+          "3/chaine": 180,
+          "3/cycle": 18,
+          "3/etoile": 180,
+          "3/paralleles": 126,
+          "4/arbre_multicentres": 180,
+          "4/chaine": 180,
+          "4/cycle": 351,
+          "4/etoile": 180,
+          "4/paralleles": 180,
+          "5/cycle": 540,
+          "5/paralleles": 180
+        },
+        "secondes": 10.000492375000249
+      },
+      "moteur_historique": {
+        "rejeu historique témoin": 24
+      },
+      "motifs_09b": 2305,
+      "motifs_composition": 2513,
+      "motifs_nouveaux_depuis_09b": 2065,
+      "motifs_union": 4370,
+      "pic_rss_processus_octets": 241172480,
+      "references": {
+        "N01": {
+          "conforme_reference": true,
+          "liaisons": 3,
+          "preuves_distinctes": 3,
+          "structure": "mc-9b8c9d8a7504454421b2",
+          "structure_09b": "mc-9b8c9d8a7504454421b2"
+        },
+        "N02": {
+          "conforme_reference": true,
+          "liaisons": 3,
+          "preuves_distinctes": 3,
+          "structure": null,
+          "structure_09b": "mc-35384338d4372f75773b"
+        },
+        "N03": {
+          "conforme_reference": true,
+          "liaisons": 3,
+          "preuves_distinctes": 3,
+          "structure": null,
+          "structure_09b": "mc-422da9c7006cf11b1cee"
+        },
+        "N04": {
+          "assemblage_candidat_parametre": {
+            "controle_exact": {
+              "conforme_reference": true,
+              "liaisons": 3,
+              "preuves_distinctes": 3
+            },
+            "liaisons_structurelles_apres_parametrage": 3,
+            "selection_des_types_guidée_par_reference": true,
+            "types_communs_ajoutes_au_profil": {
+              "attribution": [
+                "http://data.nobelprize.org/terms/LaureateAward",
+                "http://dbpedia.org/ontology/Award"
+              ],
+              "laureat": [
+                "http://data.nobelprize.org/terms/Laureate",
+                "http://xmlns.com/foaf/0.1/Person"
+              ],
+              "prix": [
+                "http://data.nobelprize.org/terms/NobelPrize",
+                "http://dbpedia.org/ontology/Award"
+              ]
+            },
+            "types_reference_disponibles": true
+          },
+          "conforme_reference": true,
+          "etapes": {
+            "avec_annee": "mc-2e47c72d789ad679fbc2",
+            "avec_annee_et_categorie": "mc-16f881fc87c6118d3242",
+            "avec_categorie": "mc-e42527bdb2b8c214d9cd",
+            "triangle": "mc-b09e66c4a39966ff5839"
+          },
+          "liaisons": 3,
+          "meme_laureat": true,
+          "preuves_distinctes": 3,
+          "structure": "mc-16f881fc87c6118d3242",
+          "structure_09b": null,
+          "triplets_par_preuve_parametree": [
+            8,
+            8,
+            8
+          ],
+          "types_reference_dans_premier_temoin": false
+        },
+        "annee-categorie": {
+          "conforme_reference": true,
+          "liaisons": 3,
+          "preuves_distinctes": 3,
+          "structure": null,
+          "structure_09b": "mc-63d1ba948ddf0077b885"
+        },
+        "negatif-curie": {
+          "conforme_reference": null,
+          "liaisons": 0,
+          "preuves_distinctes": 0
+        }
+      },
+      "secondes_normalisation": 0.20974112499970943,
+      "secondes_validation": 14.432116416999634,
+      "statuts": {
+        "budget liaisons dépassé": 24,
+        "budget temps ou états dépassé": 85,
+        "budget total dépassé": 2094,
+        "exhaustif": 310
+      },
+      "temoins_verifies": 2513
+    },
+    "nobel-small": {
+      "comparaisons_natives": {
+        "nobel-small-incidence-s1": {
+          "commun": null,
+          "grami_distincts": null,
+          "statut": "hors délai"
+        },
+        "nobel-small-incidence-s2": {
+          "commun": null,
+          "grami_distincts": null,
+          "statut": "hors délai"
+        },
+        "nobel-small-incidence-s5": {
+          "commun": null,
+          "grami_distincts": null,
+          "statut": "hors délai"
+        }
+      },
+      "decouverte": {
+        "coupes": {
+          "centres_degre_tronque": 1,
+          "centres_hors_budget": 0,
+          "delai_atteint": 1,
+          "ecartes_cap_famille": 139344
+        },
+        "familles": {
+          "1/etoile": 28,
+          "2/etoile": 180,
+          "2/paralleles": 8,
+          "3/chaine": 180,
+          "3/cycle": 16,
+          "3/etoile": 180,
+          "3/paralleles": 115,
+          "4/arbre_multicentres": 180,
+          "4/chaine": 180,
+          "4/cycle": 404,
+          "4/etoile": 180,
+          "4/paralleles": 180,
+          "5/cycle": 540,
+          "5/paralleles": 180
+        },
+        "secondes": 10.000112666999485
+      },
+      "moteur_historique": {
+        "rejeu historique exhaustif": 7,
+        "rejeu historique témoin": 17
+      },
+      "motifs_09b": 2187,
+      "motifs_composition": 2551,
+      "motifs_nouveaux_depuis_09b": 2044,
+      "motifs_union": 4231,
+      "pic_rss_processus_octets": 241172480,
+      "references": {
+        "N01": {
+          "conforme_reference": true,
+          "liaisons": 3,
+          "preuves_distinctes": 3,
+          "structure": "mc-9b8c9d8a7504454421b2",
+          "structure_09b": "mc-9b8c9d8a7504454421b2"
+        },
+        "N02": {
+          "conforme_reference": true,
+          "liaisons": 3,
+          "preuves_distinctes": 3,
+          "structure": null,
+          "structure_09b": "mc-35384338d4372f75773b"
+        },
+        "N03": {
+          "conforme_reference": true,
+          "liaisons": 3,
+          "preuves_distinctes": 3,
+          "structure": null,
+          "structure_09b": "mc-422da9c7006cf11b1cee"
+        },
+        "N04": {
+          "assemblage_candidat_parametre": {
+            "controle_exact": {
+              "conforme_reference": true,
+              "liaisons": 3,
+              "preuves_distinctes": 3
+            },
+            "liaisons_structurelles_apres_parametrage": 3,
+            "selection_des_types_guidée_par_reference": true,
+            "types_communs_ajoutes_au_profil": {
+              "attribution": [
+                "http://data.nobelprize.org/terms/LaureateAward",
+                "http://dbpedia.org/ontology/Award"
+              ],
+              "laureat": [
+                "http://data.nobelprize.org/terms/Laureate",
+                "http://xmlns.com/foaf/0.1/Person"
+              ],
+              "prix": [
+                "http://data.nobelprize.org/terms/NobelPrize",
+                "http://dbpedia.org/ontology/Award"
+              ]
+            },
+            "types_reference_disponibles": true
+          },
+          "conforme_reference": true,
+          "etapes": {
+            "avec_annee": "mc-2e47c72d789ad679fbc2",
+            "avec_annee_et_categorie": "mc-16f881fc87c6118d3242",
+            "avec_categorie": "mc-e42527bdb2b8c214d9cd",
+            "triangle": "mc-b09e66c4a39966ff5839"
+          },
+          "liaisons": 3,
+          "meme_laureat": true,
+          "preuves_distinctes": 3,
+          "structure": "mc-16f881fc87c6118d3242",
+          "structure_09b": null,
+          "triplets_par_preuve_parametree": [
+            8,
+            8,
+            8
+          ],
+          "types_reference_dans_premier_temoin": false
+        },
+        "annee-categorie": {
+          "conforme_reference": true,
+          "liaisons": 3,
+          "preuves_distinctes": 3,
+          "structure": null,
+          "structure_09b": "mc-63d1ba948ddf0077b885"
+        }
+      },
+      "secondes_normalisation": 0.25775516599969706,
+      "secondes_validation": 14.037264500000674,
+      "statuts": {
+        "budget liaisons dépassé": 72,
+        "budget temps ou états dépassé": 24,
+        "budget total dépassé": 160,
+        "exhaustif": 2295
+      },
+      "temoins_verifies": 2551
+    },
+    "org": {
+      "comparaisons_natives": {
+        "org-direct-s1": {
+          "commun": null,
+          "grami_distincts": null,
+          "statut": "hors délai"
+        },
+        "org-direct-s2": {
+          "commun": null,
+          "grami_distincts": null,
+          "statut": "hors délai"
+        },
+        "org-direct-s5": {
+          "commun": 15,
+          "composition_seule": null,
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 15,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        },
+        "org-incidence-s1": {
+          "commun": null,
+          "grami_distincts": null,
+          "statut": "hors délai"
+        },
+        "org-incidence-s2": {
+          "commun": null,
+          "grami_distincts": null,
+          "statut": "hors délai"
+        },
+        "org-incidence-s5": {
+          "commun": 15,
+          "composition_seule": null,
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 15,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        }
+      },
+      "decouverte": {
+        "coupes": {
+          "centres_hors_budget": 0
+        },
+        "familles": {
+          "1/etoile": 9,
+          "2/etoile": 16,
+          "3/chaine": 19,
+          "3/etoile": 9,
+          "4/arbre_multicentres": 26,
+          "4/chaine": 25,
+          "4/cycle": 1,
+          "4/etoile": 4,
+          "5/arbre_multicentres": 71,
+          "5/cycle": 4,
+          "5/etoile": 1
+        },
+        "secondes": 0.12936174999958894
+      },
+      "moteur_historique": {
+        "preuve témoin vérifiée par appartenance": 12,
+        "rejeu historique exhaustif": 12
+      },
+      "motifs_09b": 29,
+      "motifs_composition": 185,
+      "motifs_nouveaux_depuis_09b": 156,
+      "motifs_union": 185,
+      "pic_rss_processus_octets": 241172480,
+      "references": {
+        "ORG": {
+          "conforme_reference": null,
+          "liaisons": 1,
+          "preuves_distinctes": 1,
+          "structure": "mc-336427ab8eb48d5b3a60",
+          "structure_09b": "mc-336427ab8eb48d5b3a60"
+        }
+      },
+      "secondes_normalisation": 0.005145749999428517,
+      "secondes_validation": 0.09847441600140883,
+      "statuts": {
+        "exhaustif": 185
+      },
+      "temoins_verifies": 185
+    },
+    "org-negatif": {
+      "comparaisons_natives": {},
+      "decouverte": {
+        "coupes": {
+          "centres_hors_budget": 0
+        },
+        "familles": {
+          "1/etoile": 9,
+          "2/etoile": 17,
+          "3/chaine": 21,
+          "3/etoile": 12,
+          "4/arbre_multicentres": 34,
+          "4/chaine": 30,
+          "4/cycle": 1,
+          "4/etoile": 8,
+          "5/arbre_multicentres": 96,
+          "5/cycle": 4,
+          "5/etoile": 2
+        },
+        "secondes": 0.19742041599965887
+      },
+      "moteur_historique": {
+        "preuve témoin vérifiée par appartenance": 12,
+        "rejeu historique exhaustif": 12
+      },
+      "motifs_09b": 29,
+      "motifs_composition": 234,
+      "motifs_nouveaux_depuis_09b": 205,
+      "motifs_union": 234,
+      "pic_rss_processus_octets": 241172480,
+      "references": {
+        "ORG": {
+          "conforme_reference": null,
+          "liaisons": 0,
+          "preuves_distinctes": 0,
+          "structure": "mc-336427ab8eb48d5b3a60",
+          "structure_09b": "mc-336427ab8eb48d5b3a60"
+        }
+      },
+      "secondes_normalisation": 0.007559540999864112,
+      "secondes_validation": 0.13177779099896725,
+      "statuts": {
+        "exhaustif": 234
+      },
+      "temoins_verifies": 234
+    },
+    "paralleles": {
+      "comparaisons_natives": {
+        "paralleles-direct-s1": {
+          "commun": 1,
+          "composition_seule": [
+            "mc-b154e69189961af22b0d",
+            "mc-dd7b35dffab0563fb3f5"
+          ],
+          "composition_seule_mni_compatible_verifiee": [
+            "mc-b154e69189961af22b0d",
+            "mc-dd7b35dffab0563fb3f5"
+          ],
+          "grami_distincts": 1,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        },
+        "paralleles-incidence-s1": {
+          "commun": 3,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 3,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        }
+      },
+      "decouverte": {
+        "coupes": {
+          "centres_hors_budget": 0
+        },
+        "familles": {
+          "1/etoile": 2,
+          "2/paralleles": 1
+        },
+        "secondes": 0.00021308299983502366
+      },
+      "moteur_historique": {
+        "rejeu historique exhaustif": 3
+      },
+      "motifs_09b": 0,
+      "motifs_composition": 3,
+      "motifs_nouveaux_depuis_09b": 3,
+      "motifs_union": 3,
+      "pic_rss_processus_octets": 203636736,
+      "secondes_normalisation": 0.00020349999977042899,
+      "secondes_validation": 0.003770167000766378,
+      "statuts": {
+        "exhaustif": 3
+      },
+      "temoin_synthetique": {
+        "decouvert": true,
+        "etats": 2,
+        "images_par_variable": {
+          "v0": 1,
+          "v1": 1
+        },
+        "liaisons_distinctes": 1,
+        "liaisons_explorees_borne_inferieure": 1,
+        "mni_injectif_borne_inferieure": 1,
+        "mni_injectif_recalcule": 1,
+        "preuves_distinctes": 1,
+        "secondes": 1.9499999325489625e-05,
+        "statut": "exhaustif"
+      },
+      "temoins_verifies": 3
+    },
+    "triangle": {
+      "comparaisons_natives": {
+        "triangle-direct-s1": {
+          "commun": 7,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 7,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        },
+        "triangle-incidence-s1": {
+          "commun": 7,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 7,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        }
+      },
+      "decouverte": {
+        "coupes": {
+          "centres_hors_budget": 0
+        },
+        "familles": {
+          "1/etoile": 3,
+          "2/etoile": 3,
+          "3/cycle": 1
+        },
+        "secondes": 0.0007337919996643905
+      },
+      "moteur_historique": {
+        "rejeu historique exhaustif": 7
+      },
+      "motifs_09b": 0,
+      "motifs_composition": 7,
+      "motifs_nouveaux_depuis_09b": 7,
+      "motifs_union": 7,
+      "pic_rss_processus_octets": 203554816,
+      "secondes_normalisation": 0.00039116699917940423,
+      "secondes_validation": 0.008746166999117122,
+      "statuts": {
+        "exhaustif": 7
+      },
+      "temoin_synthetique": {
+        "decouvert": true,
+        "etats": 3,
+        "images_par_variable": {
+          "v0": 1,
+          "v1": 1,
+          "v2": 1
+        },
+        "liaisons_distinctes": 1,
+        "liaisons_explorees_borne_inferieure": 1,
+        "mni_injectif_borne_inferieure": 1,
+        "mni_injectif_recalcule": 1,
+        "preuves_distinctes": 1,
+        "secondes": 2.8041999030392617e-05,
+        "statut": "exhaustif"
+      },
+      "temoins_verifies": 7
+    },
+    "voies-communes": {
+      "comparaisons_natives": {
+        "voies-communes-direct-s1": {
+          "commun": 13,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 13,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        },
+        "voies-communes-incidence-s1": {
+          "commun": 13,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 13,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        }
+      },
+      "decouverte": {
+        "coupes": {
+          "centres_hors_budget": 0
+        },
+        "familles": {
+          "1/etoile": 4,
+          "2/etoile": 4,
+          "3/chaine": 4,
+          "4/cycle": 1
+        },
+        "secondes": 0.0018620420014485717
+      },
+      "moteur_historique": {
+        "rejeu historique exhaustif": 12,
+        "rejeu historique témoin": 1
+      },
+      "motifs_09b": 0,
+      "motifs_composition": 13,
+      "motifs_nouveaux_depuis_09b": 13,
+      "motifs_union": 13,
+      "pic_rss_processus_octets": 203849728,
+      "secondes_normalisation": 0.0003244580002501607,
+      "secondes_validation": 0.01903616600066016,
+      "statuts": {
+        "exhaustif": 13
+      },
+      "temoin_synthetique": {
+        "decouvert": true,
+        "etats": 4,
+        "images_par_variable": {
+          "v0": 1,
+          "v1": 1,
+          "v2": 1,
+          "v3": 1
+        },
+        "liaisons_distinctes": 1,
+        "liaisons_explorees_borne_inferieure": 1,
+        "mni_injectif_borne_inferieure": 1,
+        "mni_injectif_recalcule": 1,
+        "preuves_distinctes": 1,
+        "secondes": 3.562500023690518e-05,
+        "statut": "exhaustif"
+      },
+      "temoins_verifies": 13
+    },
+    "voies-separees": {
+      "comparaisons_natives": {
+        "voies-separees-direct-s1": {
+          "commun": 10,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 10,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        },
+        "voies-separees-incidence-s1": {
+          "commun": 10,
+          "composition_seule": [],
+          "composition_seule_mni_compatible_verifiee": [],
+          "grami_distincts": 10,
+          "grami_mni_injectif_violation_verifiee": [],
+          "grami_seul": [],
+          "grami_seul_mni_compatible_verifiee": [],
+          "statut": "sortie produite"
+        }
+      },
+      "decouverte": {
+        "coupes": {
+          "centres_hors_budget": 0
+        },
+        "familles": {
+          "1/etoile": 4,
+          "2/etoile": 3,
+          "3/chaine": 2,
+          "4/chaine": 1
+        },
+        "secondes": 0.0009540419996483251
+      },
+      "moteur_historique": {
+        "rejeu historique exhaustif": 10
+      },
+      "motifs_09b": 0,
+      "motifs_composition": 10,
+      "motifs_nouveaux_depuis_09b": 10,
+      "motifs_union": 10,
+      "pic_rss_processus_octets": 204046336,
+      "secondes_normalisation": 0.0003627089990914101,
+      "secondes_validation": 0.014299541000582394,
+      "statuts": {
+        "exhaustif": 10
+      },
+      "temoin_synthetique": {
+        "decouvert": false,
+        "etats": 3,
+        "images_par_variable": {
+          "v0": 0,
+          "v1": 0,
+          "v2": 0,
+          "v3": 0
+        },
+        "liaisons_distinctes": 0,
+        "liaisons_explorees_borne_inferieure": 0,
+        "mni_injectif_borne_inferieure": 0,
+        "mni_injectif_recalcule": 0,
+        "preuves_distinctes": 0,
+        "secondes": 3.329199898871593e-05,
+        "statut": "exhaustif"
+      },
+      "temoins_verifies": 10
+    }
+  },
+  "tests": {
+    "echoues": 0,
+    "historiques": 43,
+    "nouveaux": 11
+  }
+}

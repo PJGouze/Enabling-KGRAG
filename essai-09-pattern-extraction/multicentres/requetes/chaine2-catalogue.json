@@ -1,0 +1,1 @@
+{"mc-05d91a6bd98342043a65": "SELECT ?v0 ?v1 WHERE {\n  ?v0 <urn:multicentres:q> ?v1 .\n}\n", "mc-5af081630c6e6ca44e34": "SELECT ?v0 ?v1 ?v2 WHERE {\n  ?v0 <urn:multicentres:p> ?v1 .\n  ?v1 <urn:multicentres:q> ?v2 .\n}\n", "mc-b154e69189961af22b0d": "SELECT ?v0 ?v1 WHERE {\n  ?v0 <urn:multicentres:p> ?v1 .\n}\n"}

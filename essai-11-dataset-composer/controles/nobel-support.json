@@ -1,0 +1,36 @@
+{
+  "bindings_lower_bound": 100,
+  "budget_exceeded": true,
+  "distinct_bindings": null,
+  "distinct_centers": null,
+  "distinct_proofs": null,
+  "images_by_variable": null,
+  "injective_mni": null,
+  "injective_mni_lower_bound": 1,
+  "reason": "budget liaisons dépassé",
+  "states": 573,
+  "status": "partial",
+  "witness": {
+    "v0": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1901"
+    },
+    "v1": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1901/160"
+    },
+    "v2": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/terms/Chemistry"
+    },
+    "v3": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/resource/laureate/160"
+    },
+    "v4": {
+      "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+      "kind": "literal",
+      "value": "1901"
+    }
+  }
+}

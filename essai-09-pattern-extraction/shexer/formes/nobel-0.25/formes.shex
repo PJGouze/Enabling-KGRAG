@@ -1,0 +1,184 @@
+PREFIX : <http://weso.es/shapes/>
+
+:City
+{
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://dbpedia.org/ontology/City>]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/2000/01/rdf-schema#label>  <http://www.w3.org/2001/XMLSchema#string>  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.59514170040485 % obj: <http://www.w3.org/2001/XMLSchema#string>. Cardinality: {3}"  
+}  
+
+
+:Country
+{
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://dbpedia.org/ontology/Country>]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/2000/01/rdf-schema#label>  <http://www.w3.org/2001/XMLSchema#string>  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.2248062015504 % obj: <http://www.w3.org/2001/XMLSchema#string>. Cardinality: {3}"  
+}  
+
+
+:Laureate
+{
+   <http://data.nobelprize.org/terms/laureateAward>  @:LaureateAward  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.30209371884347 % obj: @:LaureateAward. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 100.0 % obj: @:Award. Cardinality: +"  ;
+   <http://data.nobelprize.org/terms/nobelPrize>  IRI  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.30209371884347 % obj: IRI. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.6011964107677 % obj: @:NobelPrize. Cardinality: +"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.6011964107677 % obj: @:Award. Cardinality: +"  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://data.nobelprize.org/terms/Laureate>]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/2000/01/rdf-schema#label>  <http://www.w3.org/2001/XMLSchema#string>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://xmlns.com/foaf/0.1/name>  <http://www.w3.org/2001/XMLSchema#string>  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 97.30807577268196 % obj: <http://www.w3.org/2001/XMLSchema#string>. Cardinality: {1}"  ;
+   <http://dbpedia.org/ontology/birthPlace>  @:Country  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.973
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 86.24127617148555 % obj: @:Country. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 96.90927218344964 % obj: @:City. Cardinality: {1}"  ;
+   <http://dbpedia.org/property/dateOfBirth>  <http://www.w3.org/2001/XMLSchema#date>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.973  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://xmlns.com/foaf/0.1/Person>]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.973  ;
+   <http://xmlns.com/foaf/0.1/birthday>  <http://www.w3.org/2001/XMLSchema#date>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.973  ;
+   <http://xmlns.com/foaf/0.1/gender>  <http://www.w3.org/2001/XMLSchema#string>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.973  ;
+   <http://xmlns.com/foaf/0.1/givenName>  <http://www.w3.org/2001/XMLSchema#string>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.973  ;
+   <http://xmlns.com/foaf/0.1/familyName>  <http://www.w3.org/2001/XMLSchema#string>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.971  ;
+   <http://dbpedia.org/ontology/affiliation>  IRI  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.740
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 65.80259222333001 % obj: IRI. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 73.77866400797608 % obj: @:University. Cardinality: +"  ;
+   <http://dbpedia.org/property/dateOfDeath>  <http://www.w3.org/2001/XMLSchema#date>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.681  ;
+   <http://dbpedia.org/ontology/deathPlace>  IRI  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.661
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 61.615154536390826 % obj: IRI. Cardinality: {2}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 66.00199401794616 % obj: @:Country. Cardinality: +"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 65.40378863409771 % obj: @:City. Cardinality: {1}"  
+}  
+
+
+:Person
+{
+   <http://data.nobelprize.org/terms/laureateAward>  @:LaureateAward  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.48770491803278 % obj: @:LaureateAward. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 100.0 % obj: @:Award. Cardinality: +"  ;
+   <http://data.nobelprize.org/terms/nobelPrize>  IRI  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.48770491803278 % obj: IRI. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.59016393442623 % obj: @:NobelPrize. Cardinality: +"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.59016393442623 % obj: @:Award. Cardinality: +"  ;
+   <http://dbpedia.org/ontology/birthPlace>  @:Country  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 88.62704918032787 % obj: @:Country. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.59016393442623 % obj: @:City. Cardinality: {1}"  ;
+   <http://dbpedia.org/property/dateOfBirth>  <http://www.w3.org/2001/XMLSchema#date>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://data.nobelprize.org/terms/Laureate>]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://xmlns.com/foaf/0.1/Person>]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/2000/01/rdf-schema#label>  <http://www.w3.org/2001/XMLSchema#string>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://xmlns.com/foaf/0.1/birthday>  <http://www.w3.org/2001/XMLSchema#date>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://xmlns.com/foaf/0.1/gender>  <http://www.w3.org/2001/XMLSchema#string>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://xmlns.com/foaf/0.1/givenName>  <http://www.w3.org/2001/XMLSchema#string>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://xmlns.com/foaf/0.1/name>  <http://www.w3.org/2001/XMLSchema#string>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://xmlns.com/foaf/0.1/familyName>  <http://www.w3.org/2001/XMLSchema#string>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.998  ;
+   <http://dbpedia.org/ontology/affiliation>  IRI  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.760
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 67.62295081967213 % obj: IRI. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 75.81967213114754 % obj: @:University. Cardinality: +"  ;
+   <http://dbpedia.org/property/dateOfDeath>  <http://www.w3.org/2001/XMLSchema#date>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.700  ;
+   <http://dbpedia.org/ontology/deathPlace>  IRI  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.679
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 63.31967213114754 % obj: IRI. Cardinality: {2}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 67.82786885245902 % obj: @:Country. Cardinality: +"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 67.21311475409836 % obj: @:City. Cardinality: {1}"  
+}  
+
+
+:Organization
+{
+   <http://data.nobelprize.org/terms/laureateAward>  @:LaureateAward  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 92.5925925925926 % obj: @:LaureateAward. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 100.0 % obj: @:Award. Cardinality: +"  ;
+   <http://data.nobelprize.org/terms/nobelPrize>  @:NobelPrize  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 92.5925925925926 % obj: @:NobelPrize. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 100.0 % obj: @:Award. Cardinality: +"  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://data.nobelprize.org/terms/Laureate>]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://xmlns.com/foaf/0.1/Organization>]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/2000/01/rdf-schema#label>  <http://www.w3.org/2001/XMLSchema#string>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://xmlns.com/foaf/0.1/name>  <http://www.w3.org/2001/XMLSchema#string>  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 85.18518518518519 % obj: <http://www.w3.org/2001/XMLSchema#string>. Cardinality: {3}"  ;
+   <http://purl.org/dc/terms/created>  <http://www.w3.org/2001/XMLSchema#date>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.963  ;
+   <http://schema.org/foundingDate>  <http://www.w3.org/2001/XMLSchema#date>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.963  ;
+   <http://schema.org/foundingLocation>  @:Country    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.852
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 77.77777777777779 % obj: @:City. Cardinality: {1}"  
+}  
+
+
+:LaureateAward
+{
+   <http://data.nobelprize.org/terms/category>  IRI    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://data.nobelprize.org/terms/laureate>  IRI    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 98.92367906066536 % obj: @:Laureate. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 95.98825831702544 % obj: @:Person. Cardinality: {1}"  ;
+   <http://data.nobelprize.org/terms/motivation>  <http://www.w3.org/2001/XMLSchema#string>  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.02152641878669 % obj: <http://www.w3.org/2001/XMLSchema#string>. Cardinality: {2}"  ;
+   <http://data.nobelprize.org/terms/share>  <http://www.w3.org/2001/XMLSchema#integer>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://data.nobelprize.org/terms/sortOrder>  <http://www.w3.org/2001/XMLSchema#integer>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://data.nobelprize.org/terms/year>  <http://www.w3.org/2001/XMLSchema#integer>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://purl.org/dc/terms/isPartOf>  IRI    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.60861056751467 % obj: @:NobelPrize. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.60861056751467 % obj: @:Award. Cardinality: {1}"  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://data.nobelprize.org/terms/LaureateAward>]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://dbpedia.org/ontology/Award>]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/2000/01/rdf-schema#label>  <http://www.w3.org/2001/XMLSchema#string>  {3}  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://data.nobelprize.org/terms/university>  IRI  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.737
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 65.75342465753424 % obj: IRI. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 73.48336594911937 % obj: @:University. Cardinality: +"  
+}  
+
+
+:Award
+{
+   <http://data.nobelprize.org/terms/category>  IRI    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://data.nobelprize.org/terms/laureate>  IRI  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 83.5946924004825 % obj: IRI. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.09529553679131 % obj: @:Laureate. Cardinality: +"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 95.9589867310012 % obj: @:Person. Cardinality: +"  ;
+   <http://data.nobelprize.org/terms/year>  <http://www.w3.org/2001/XMLSchema#integer>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://dbpedia.org/ontology/Award>]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/2000/01/rdf-schema#label>  <http://www.w3.org/2001/XMLSchema#string>  {3}  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://data.nobelprize.org/terms/motivation>  <http://www.w3.org/2001/XMLSchema#string>  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.622
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 61.2183353437877 % obj: <http://www.w3.org/2001/XMLSchema#string>. Cardinality: {2}"  ;
+   <http://data.nobelprize.org/terms/share>  <http://www.w3.org/2001/XMLSchema#integer>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.616  ;
+   <http://data.nobelprize.org/terms/sortOrder>  <http://www.w3.org/2001/XMLSchema#integer>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.616  ;
+   <http://purl.org/dc/terms/isPartOf>  IRI    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.616
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 61.399276236429436 % obj: @:NobelPrize. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 61.399276236429436 % obj: @:Award. Cardinality: {1}"  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://data.nobelprize.org/terms/LaureateAward>]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.616  ;
+   <http://data.nobelprize.org/terms/university>  IRI  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.454
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 40.5307599517491 % obj: IRI. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 45.29553679131484 % obj: @:University. Cardinality: +"  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://data.nobelprize.org/terms/NobelPrize>]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.384  ;
+   <http://data.nobelprize.org/terms/categoryOrder>  <http://www.w3.org/2001/XMLSchema#integer>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.384  ;
+   <http://purl.org/dc/terms/hasPart>  IRI  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.384
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 38.23884197828709 % obj: @:LaureateAward. Cardinality: +"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 38.23884197828709 % obj: @:Award. Cardinality: +"  
+}  
+
+
+:NobelPrize
+{
+   <http://data.nobelprize.org/terms/category>  IRI    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://data.nobelprize.org/terms/categoryOrder>  <http://www.w3.org/2001/XMLSchema#integer>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://data.nobelprize.org/terms/laureate>  IRI  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 57.23270440251572 % obj: IRI. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.37106918238993 % obj: @:Laureate. Cardinality: +"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 95.9119496855346 % obj: @:Person. Cardinality: +"  ;
+   <http://data.nobelprize.org/terms/year>  <http://www.w3.org/2001/XMLSchema#integer>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://purl.org/dc/terms/hasPart>  IRI  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 57.23270440251572 % obj: IRI. Cardinality: {1}"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.68553459119497 % obj: @:LaureateAward. Cardinality: +"
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 99.68553459119497 % obj: @:Award. Cardinality: +"  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://data.nobelprize.org/terms/NobelPrize>]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://dbpedia.org/ontology/Award>]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/2000/01/rdf-schema#label>  <http://www.w3.org/2001/XMLSchema#string>  {3}  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  
+}  
+
+
+:University
+{
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://dbpedia.org/ontology/University>]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/2000/01/rdf-schema#label>  <http://www.w3.org/2001/XMLSchema#string>  {3}  //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://dbpedia.org/ontology/country>  @:Country  +  //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.997
+    //  <http://www.w3.org/2000/01/rdf-schema#comment>  " 97.99426934097421 % obj: @:Country. Cardinality: {1}"  ;
+   <http://dbpedia.org/ontology/city>  @:City    //  <http://weso.es/shexer/ontology/ratio_property_usage>  0.991  
+}  
+
+

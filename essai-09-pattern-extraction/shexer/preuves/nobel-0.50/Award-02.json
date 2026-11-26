@@ -1,0 +1,92 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1901/160"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/Award"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1901/160"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/laureate"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/160"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1902/161"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/Award"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1902/161"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/laureate"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/161"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1903/162"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/Award"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1903/162"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/laureate"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/162"
+      }
+    ]
+  ]
+]

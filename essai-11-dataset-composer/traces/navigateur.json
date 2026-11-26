@@ -1,0 +1,12 @@
+{
+  "seconds_server_start": 0.5178464169985091,
+  "seconds_composer_ready": 1.1507105829987267,
+  "rss_python_bytes": 332529664,
+  "external_requests": [],
+  "page_errors": [],
+  "selected": "str-f1b2ca26aaf7e3ca96b203b3",
+  "quota": 17,
+  "plan_roundtrip": true,
+  "cli_api_ui_parity": true,
+  "kg_switch_rejects_old_plan": true
+}

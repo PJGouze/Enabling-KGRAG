@@ -1,0 +1,27 @@
+/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG
+arm64
+ProductName:		macOS
+ProductVersion:		15.0
+BuildVersion:		24A335
+Filesystem      Size    Used   Avail Capacity iused ifree %iused  Mounted on
+/dev/disk3s5   460Gi   370Gi    57Gi    87%    3.1M  598M    1%   /System/Volumes/Data
+git version 2.47.0
+Python 3.12.6
+Python 3.12.2
+lrwxr-xr-x@ 1 pierrejeangouze  staff  106 Nov 26 10:15 .venv/bin/python -> /Users/pierrejeangouze/.local/share/enabling-kgrag/python/cpython-3.12.3-macos-aarch64-none/bin/python3.12
+home = /Users/pierrejeangouze/.local/share/enabling-kgrag/python/cpython-3.12.3-macos-aarch64-none/bin
+implementation = CPython
+python-version = 3.12
+version_info = 3.12.3.final.0
+version = 3.12.3
+executable = /Users/pierrejeangouze/.local/share/enabling-kgrag/python/cpython-3.12.3-macos-aarch64-none/bin/python3.12
+command = /Users/pierrejeangouze/.local/share/enabling-kgrag/poetry/bin/python -m virtualenv /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv
+virtualenv = 21.15.13
+prompt = "enabling-kgrag-py3.12"
+include-system-site-packages = false
+base-prefix = /Users/pierrejeangouze/.local/share/enabling-kgrag/python/cpython-3.12.3-macos-aarch64-none
+base-exec-prefix = /Users/pierrejeangouze/.local/share/enabling-kgrag/python/cpython-3.12.3-macos-aarch64-none
+base-executable = /Users/pierrejeangouze/.local/share/enabling-kgrag/python/cpython-3.12.3-macos-aarch64-none/bin/python3.12
+/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python
+3.12.3 (main, Apr 15 2024, 17:43:11) [Clang 17.0.6 ]
+arm64

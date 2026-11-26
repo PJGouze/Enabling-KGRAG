@@ -1,0 +1,381 @@
+{
+  "entites_distinct": [
+    "<http://data.nobelprize.org/resource/laureate/909>",
+    "<http://data.nobelprize.org/resource/laureate/910>",
+    "<http://data.nobelprize.org/resource/laureate/911>"
+  ],
+  "liaisons_union": [
+    {
+      "laureat": "<http://data.nobelprize.org/resource/laureate/909>",
+      "voie": "\"directe\""
+    },
+    {
+      "laureat": "<http://data.nobelprize.org/resource/laureate/910>",
+      "voie": "\"directe\""
+    },
+    {
+      "laureat": "<http://data.nobelprize.org/resource/laureate/911>",
+      "voie": "\"directe\""
+    },
+    {
+      "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+      "laureat": "<http://data.nobelprize.org/resource/laureate/909>",
+      "voie": "\"attribution\""
+    },
+    {
+      "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910>",
+      "laureat": "<http://data.nobelprize.org/resource/laureate/910>",
+      "voie": "\"attribution\""
+    },
+    {
+      "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911>",
+      "laureat": "<http://data.nobelprize.org/resource/laureate/911>",
+      "voie": "\"attribution\""
+    }
+  ],
+  "preuves_auxiliaires_conservees": 3,
+  "preuves_candidates": 6,
+  "preuves_par_entite": {
+    "http://data.nobelprize.org/resource/laureate/909": {
+      "attribution": {
+        "comparaisons_individuelles": {
+          "chaine": {
+            "appartenance_anonyme_coherente": true,
+            "appartenance_kg": true,
+            "communs": 2,
+            "couverture_reference": true,
+            "egalite_stricte": true,
+            "f1": 1.0,
+            "manquants": 0,
+            "precision": 1.0,
+            "rappel": 1.0,
+            "satisfaction_motif": true,
+            "supplementaires": 0,
+            "triplets_groundes_absents": 0
+          },
+          "directe": {
+            "appartenance_anonyme_coherente": true,
+            "appartenance_kg": true,
+            "communs": 0,
+            "couverture_reference": false,
+            "egalite_stricte": false,
+            "f1": 0.0,
+            "manquants": 1,
+            "precision": 0.0,
+            "rappel": 0.0,
+            "satisfaction_motif": false,
+            "supplementaires": 2,
+            "triplets_groundes_absents": 0
+          }
+        },
+        "preuve": [
+          [
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909"
+            },
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/laureate/909"
+            }
+          ],
+          [
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            },
+            {
+              "type": "uri",
+              "value": "http://purl.org/dc/terms/hasPart"
+            },
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909"
+            }
+          ]
+        ]
+      },
+      "directe": {
+        "comparaisons_individuelles": {
+          "chaine": {
+            "appartenance_anonyme_coherente": true,
+            "appartenance_kg": true,
+            "communs": 0,
+            "couverture_reference": false,
+            "egalite_stricte": false,
+            "f1": 0.0,
+            "manquants": 2,
+            "precision": 0.0,
+            "rappel": 0.0,
+            "satisfaction_motif": false,
+            "supplementaires": 1,
+            "triplets_groundes_absents": 0
+          },
+          "directe": {
+            "appartenance_anonyme_coherente": true,
+            "appartenance_kg": true,
+            "communs": 1,
+            "couverture_reference": true,
+            "egalite_stricte": true,
+            "f1": 1.0,
+            "manquants": 0,
+            "precision": 1.0,
+            "rappel": 1.0,
+            "satisfaction_motif": true,
+            "supplementaires": 0,
+            "triplets_groundes_absents": 0
+          }
+        },
+        "preuve": [
+          [
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            },
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/laureate/909"
+            }
+          ]
+        ]
+      }
+    },
+    "http://data.nobelprize.org/resource/laureate/910": {
+      "attribution": {
+        "comparaisons_individuelles": {
+          "chaine": {
+            "appartenance_anonyme_coherente": true,
+            "appartenance_kg": true,
+            "communs": 2,
+            "couverture_reference": true,
+            "egalite_stricte": true,
+            "f1": 1.0,
+            "manquants": 0,
+            "precision": 1.0,
+            "rappel": 1.0,
+            "satisfaction_motif": true,
+            "supplementaires": 0,
+            "triplets_groundes_absents": 0
+          },
+          "directe": {
+            "appartenance_anonyme_coherente": true,
+            "appartenance_kg": true,
+            "communs": 0,
+            "couverture_reference": false,
+            "egalite_stricte": false,
+            "f1": 0.0,
+            "manquants": 1,
+            "precision": 0.0,
+            "rappel": 0.0,
+            "satisfaction_motif": false,
+            "supplementaires": 2,
+            "triplets_groundes_absents": 0
+          }
+        },
+        "preuve": [
+          [
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910"
+            },
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/laureate/910"
+            }
+          ],
+          [
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            },
+            {
+              "type": "uri",
+              "value": "http://purl.org/dc/terms/hasPart"
+            },
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910"
+            }
+          ]
+        ]
+      },
+      "directe": {
+        "comparaisons_individuelles": {
+          "chaine": {
+            "appartenance_anonyme_coherente": true,
+            "appartenance_kg": true,
+            "communs": 0,
+            "couverture_reference": false,
+            "egalite_stricte": false,
+            "f1": 0.0,
+            "manquants": 2,
+            "precision": 0.0,
+            "rappel": 0.0,
+            "satisfaction_motif": false,
+            "supplementaires": 1,
+            "triplets_groundes_absents": 0
+          },
+          "directe": {
+            "appartenance_anonyme_coherente": true,
+            "appartenance_kg": true,
+            "communs": 1,
+            "couverture_reference": true,
+            "egalite_stricte": true,
+            "f1": 1.0,
+            "manquants": 0,
+            "precision": 1.0,
+            "rappel": 1.0,
+            "satisfaction_motif": true,
+            "supplementaires": 0,
+            "triplets_groundes_absents": 0
+          }
+        },
+        "preuve": [
+          [
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            },
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/laureate/910"
+            }
+          ]
+        ]
+      }
+    },
+    "http://data.nobelprize.org/resource/laureate/911": {
+      "attribution": {
+        "comparaisons_individuelles": {
+          "chaine": {
+            "appartenance_anonyme_coherente": true,
+            "appartenance_kg": true,
+            "communs": 2,
+            "couverture_reference": true,
+            "egalite_stricte": true,
+            "f1": 1.0,
+            "manquants": 0,
+            "precision": 1.0,
+            "rappel": 1.0,
+            "satisfaction_motif": true,
+            "supplementaires": 0,
+            "triplets_groundes_absents": 0
+          },
+          "directe": {
+            "appartenance_anonyme_coherente": true,
+            "appartenance_kg": true,
+            "communs": 0,
+            "couverture_reference": false,
+            "egalite_stricte": false,
+            "f1": 0.0,
+            "manquants": 1,
+            "precision": 0.0,
+            "rappel": 0.0,
+            "satisfaction_motif": false,
+            "supplementaires": 2,
+            "triplets_groundes_absents": 0
+          }
+        },
+        "preuve": [
+          [
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911"
+            },
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/laureate/911"
+            }
+          ],
+          [
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            },
+            {
+              "type": "uri",
+              "value": "http://purl.org/dc/terms/hasPart"
+            },
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911"
+            }
+          ]
+        ]
+      },
+      "directe": {
+        "comparaisons_individuelles": {
+          "chaine": {
+            "appartenance_anonyme_coherente": true,
+            "appartenance_kg": true,
+            "communs": 0,
+            "couverture_reference": false,
+            "egalite_stricte": false,
+            "f1": 0.0,
+            "manquants": 2,
+            "precision": 0.0,
+            "rappel": 0.0,
+            "satisfaction_motif": false,
+            "supplementaires": 1,
+            "triplets_groundes_absents": 0
+          },
+          "directe": {
+            "appartenance_anonyme_coherente": true,
+            "appartenance_kg": true,
+            "communs": 1,
+            "couverture_reference": true,
+            "egalite_stricte": true,
+            "f1": 1.0,
+            "manquants": 0,
+            "precision": 1.0,
+            "rappel": 1.0,
+            "satisfaction_motif": true,
+            "supplementaires": 0,
+            "triplets_groundes_absents": 0
+          }
+        },
+        "preuve": [
+          [
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+            },
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "type": "uri",
+              "value": "http://data.nobelprize.org/resource/laureate/911"
+            }
+          ]
+        ]
+      }
+    }
+  },
+  "rejets_attendus": {
+    "preuves_alternatives": "Union",
+    "reponses_multiples": "SELECT simple sur le graphe local requis"
+  },
+  "structures_equivalentes_pour_question_canonique": "Pour ce prix, un lien direct et un lien via son attribution attestent chacun que le lauréat a reçu le prix. Cela ne démontre pas une équivalence générale des deux requêtes."
+}

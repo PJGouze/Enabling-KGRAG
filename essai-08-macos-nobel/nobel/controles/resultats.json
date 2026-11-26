@@ -1,0 +1,221 @@
+{
+  "exemples": {
+    "chaine": {
+      "extrait": [
+        {
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/909>"
+        },
+        {
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/910>"
+        },
+        {
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/911>"
+        }
+      ],
+      "source": [
+        {
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/909>"
+        },
+        {
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/910>"
+        },
+        {
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/911>"
+        }
+      ]
+    },
+    "conjonction": {
+      "extrait": [
+        {
+          "annee": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "categorie": "<http://data.nobelprize.org/terms/Chemistry>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/909>"
+        },
+        {
+          "annee": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910>",
+          "categorie": "<http://data.nobelprize.org/terms/Chemistry>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/910>"
+        },
+        {
+          "annee": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911>",
+          "categorie": "<http://data.nobelprize.org/terms/Chemistry>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/911>"
+        }
+      ],
+      "source": [
+        {
+          "annee": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "categorie": "<http://data.nobelprize.org/terms/Chemistry>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/909>"
+        },
+        {
+          "annee": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910>",
+          "categorie": "<http://data.nobelprize.org/terms/Chemistry>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/910>"
+        },
+        {
+          "annee": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911>",
+          "categorie": "<http://data.nobelprize.org/terms/Chemistry>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/911>"
+        }
+      ]
+    },
+    "directe": {
+      "extrait": [
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/909>"
+        },
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/910>"
+        },
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/911>"
+        }
+      ],
+      "source": [
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/909>"
+        },
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/910>"
+        },
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/911>"
+        }
+      ]
+    },
+    "etoile": {
+      "extrait": [
+        {
+          "annee": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "categorie": "<http://data.nobelprize.org/terms/Chemistry>"
+        },
+        {
+          "annee": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910>",
+          "categorie": "<http://data.nobelprize.org/terms/Chemistry>"
+        },
+        {
+          "annee": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911>",
+          "categorie": "<http://data.nobelprize.org/terms/Chemistry>"
+        }
+      ],
+      "source": [
+        {
+          "annee": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "categorie": "<http://data.nobelprize.org/terms/Chemistry>"
+        },
+        {
+          "annee": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910>",
+          "categorie": "<http://data.nobelprize.org/terms/Chemistry>"
+        },
+        {
+          "annee": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911>",
+          "categorie": "<http://data.nobelprize.org/terms/Chemistry>"
+        }
+      ]
+    },
+    "preuves_alternatives": {
+      "extrait": [
+        {
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/909>",
+          "voie": "\"attribution\""
+        },
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/909>",
+          "voie": "\"directe\""
+        },
+        {
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/910>",
+          "voie": "\"attribution\""
+        },
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/910>",
+          "voie": "\"directe\""
+        },
+        {
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/911>",
+          "voie": "\"attribution\""
+        },
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/911>",
+          "voie": "\"directe\""
+        }
+      ],
+      "source": [
+        {
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/909>",
+          "voie": "\"attribution\""
+        },
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/909>",
+          "voie": "\"directe\""
+        },
+        {
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/910>",
+          "voie": "\"attribution\""
+        },
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/910>",
+          "voie": "\"directe\""
+        },
+        {
+          "attribution": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911>",
+          "laureat": "<http://data.nobelprize.org/resource/laureate/911>",
+          "voie": "\"attribution\""
+        },
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/911>",
+          "voie": "\"directe\""
+        }
+      ]
+    },
+    "reponses_multiples": {
+      "extrait": [
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/909>"
+        },
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/910>"
+        },
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/911>"
+        }
+      ],
+      "source": [
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/909>"
+        },
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/910>"
+        },
+        {
+          "laureat": "<http://data.nobelprize.org/resource/laureate/911>"
+        }
+      ]
+    }
+  },
+  "prix": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+}

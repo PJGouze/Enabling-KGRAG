@@ -1,0 +1,8 @@
+{
+  "directe": {"cible": ["laureat"], "triplets": 1},
+  "chaine": {"cible": ["laureat"], "triplets": 2},
+  "etoile": {"cible": ["attribution"], "triplets": 3},
+  "conjonction": {"cible": ["laureat"], "triplets": 8},
+  "multiples-auxiliaire": {"cible": ["laureat"], "triplets": 2},
+  "contraintes": {"cible": ["laureat"], "triplets": 4}
+}

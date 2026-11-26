@@ -1,0 +1,18 @@
+HTTP/2 200 
+x-frame-options: SAMEORIGIN
+x-content-type-options: nosniff
+strict-transport-security: max-age=31536000
+referrer-policy: strict-origin-when-cross-origin
+report-to: {"group":"csp-endpoint","max_age":1800,"endpoints":[{"url":"https://security.entryscape.com/csp-report/"}],"include_subdomains":true}
+x-xss-protection: 0
+date: Thu, 26 Nov 2026 09:41:55 GMT
+server: Apache
+access-control-allow-origin: *
+last-modified: Mon, 23 Nov 2026 15:09:30 GMT
+etag: "1c8a-660f2fb0e261c"
+accept-ranges: bytes
+content-length: 7306
+cache-control: max-age=120
+expires: Thu, 26 Nov 2026 09:43:55 GMT
+content-type: application/rdf+xml
+

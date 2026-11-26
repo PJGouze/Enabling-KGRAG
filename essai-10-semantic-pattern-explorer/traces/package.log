@@ -1,0 +1,9 @@
+All set!
+Building enabling-kgrag (0.1.0)
+Building sdist
+  - Building sdist
+  - Built enabling_kgrag-0.1.0.tar.gz
+Building wheel
+  - Building wheel
+  - Built enabling_kgrag-0.1.0-py3-none-any.whl
+Wheel bundles local UI assets and licence. No graph data or screenshots packaged.

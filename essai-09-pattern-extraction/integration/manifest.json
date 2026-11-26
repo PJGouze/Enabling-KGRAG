@@ -1,0 +1,113 @@
+{
+  "catalogues_valides": 16,
+  "commit_projet": "5563e16359e20a2da90bb6da8871eacf70cad1ba",
+  "configurations": "configurations/",
+  "date_locale": "2026-11-26",
+  "entrees": {
+    "nobel": {
+      "fichier_relatif_au_depot": "essai-08-macos-nobel/nobel/sources/nobel.nt",
+      "format": "nt",
+      "sha256": "65318db066dcb0ce62094679f064102b3eff9149fcf98ba93614543a6685b5d5",
+      "triplets": 43881
+    },
+    "nobel-small": {
+      "fichier_relatif_au_depot": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "format": "nt",
+      "sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "triplets": 3997
+    },
+    "org": {
+      "fichier_relatif_au_depot": "essai-02-queryfy-local/upstream/org.ttl",
+      "format": "turtle",
+      "sha256": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+      "triplets": 71
+    },
+    "org-negatif": {
+      "fichier_relatif_au_depot": "essai-05-q2forge/org-jointure-negative.ttl",
+      "format": "turtle",
+      "sha256": "1eb439b495de31d19be5ca5860aca40ed993c6806b4763183649e0a2c92be6c2",
+      "triplets": 75
+    }
+  },
+  "essai": "09-E/F",
+  "fichiers_experimentaux_sha256": {
+    "COMPTE-RENDU.md": "ab21a65657a03fcb0cb3807126f0d5ca1289984f8aaed708370db2c559c8f3a1",
+    "TABLEAU.md": "1681fea327947867d9093c38d004de72b4c3a2f9e9bcf125153c7ef353f0dc48",
+    "catalogues/alias.json.gz": "c5097d2ef5b3f1b257ae7d87796022b753382bb126327cc719e3be26200b2358",
+    "catalogues/boucle.json.gz": "1ffaaecbc2e7ebe331dfac2d54f5d6a210fede58d7066a69b382f6927d435aec",
+    "catalogues/chaine2.json.gz": "ec85a44875dea2bc3c4cb517d506ee39e6616109f30c9b050efc03db33cc9c5c",
+    "catalogues/chaine3.json.gz": "8f18b18ca405d7235a7e50640313430f47de5fd78149cf5038b9443f0721af7c",
+    "catalogues/cycle.json.gz": "0b0f19a38fee978929e59340d3b616c04c9f756fff61bd44c6ed0478e0ee7186",
+    "catalogues/deux-centres.json.gz": "460b923e0339e1536eeb828a81d428cd5454526f426128eb7b748411eb1d5f92",
+    "catalogues/directe.json.gz": "c198bae456aadf4c848453641b1e070409797a056a3db6051a0a6cdb35ef94a8",
+    "catalogues/etoile.json.gz": "b0cd93f5e5376f23c9ef7c53d8ba0d7350d9d82d1ba58c306a06610bc97003a9",
+    "catalogues/nobel-small.json.gz": "85617b902593db30e1e76d6707bff4f9b27913aedd019c931b7a64e5e636132f",
+    "catalogues/nobel.json.gz": "ba030b372bba29b42a3c35590f476835485212d43df0714fc125d70bd1e00bf1",
+    "catalogues/org-negatif.json.gz": "f95e4ebb02cb44c1ebe85d299b48fe0782b1345263bfe7550962bcda1aa69ee5",
+    "catalogues/org.json.gz": "df675af934ddd8f6e7198f0fc05a8914675ef8d50be69246d6cc87340de8b152",
+    "catalogues/paralleles.json.gz": "2361611c660ab97e76eb2ad8205697fb7ee1fbec5fa37d2710c68a3065be0638",
+    "catalogues/triangle.json.gz": "3d54b72e7582649623a118d255f34b57d9164d8eb0dfda661c6a7aaaf250d402",
+    "catalogues/voies-communes.json.gz": "a3e3e376938c0351bb0a699b21808eef40c937650a56638a4f8fb0cd1e1b1589",
+    "catalogues/voies-separees.json.gz": "b26e6ac45f8ed2f171639fec013045d72bbf9b1c1dcaae41cdb9a29f1739edcf",
+    "configurations/09b.json": "8955f8eb54d3fa7d622457572a94b7da5d62def8d6544e19072ee8013bc01145",
+    "configurations/09c.json": "1e7d0573f1f9b501ce3e60197b33403acf1a9adc716bcb37eafa58b638abf60f",
+    "configurations/deterministic.json": "342f3c84fe8721c6158416f95a7e75d3c77c418031d8439be2fe0a37569c38a6",
+    "controles/nobel-small-support.json": "7c6f1c8411da703a49f65d0fa43684f6b043a6875eeab31f95c8bb6c69393b9c",
+    "controles/nobel-support.json": "7c6f1c8411da703a49f65d0fa43684f6b043a6875eeab31f95c8bb6c69393b9c",
+    "controles/org-negatif-support.json": "8a568eadb49749d2d59205f43c46a31192419b49259748eac01409f8691909f0",
+    "controles/org-support.json": "adeb8f41cd682b4f68dd899c0d276b7c854a9a4c42ad3eb16988ec2b39a6ca91",
+    "controles/shexer.json": "ea5f9dcc356acd7ebf0bfafaae0014cb5bbafc8fe5fb3266ae4550ab7d96f900",
+    "rejouer.py": "d5d2a1207412b2b4e5fcd6afdb9466060312bac78e4a5dc0e6f00d4b4d2778b7",
+    "resultats.json": "c706b65fb8a98b6adcc22bb06579aa950a1d04f43936c61fb40c39a79652eed7",
+    "traces/cli.log": "c973a9dafe3449c88a169a47c1837a95bb14009111f8171644df469a0b9cda65",
+    "traces/commandes.md": "bff80d00c7dc53dcdc9c50653ffa7f47f47c3465355d324811d190dbce7fe6e1",
+    "traces/comparaison.log": "1f2e1e51083aff6853f69361bf93cd2cc93c01f19e2d7dc586450e8795c6f481",
+    "traces/extraction.log": "bfa0cbc87fd373adb159d72adb3108ee3f377f44e9de19d8052515ffa872fc9c",
+    "traces/historique.log": "fdb9081227f8760711ef8f12254df49d8bd8c1d5518b5c904e7b9a26ba7cbe35",
+    "traces/package.log": "0ae137957725e4dfdc36f2231cf20b605afa732c5f491d35189fa8b5a7800568",
+    "traces/schema-installation.log": "ff42354500ec57764f6aed8d56c6047f54179adf80d1785a36f1686aa3b82e2d",
+    "traces/schema.log": "338290d8c35467393c3af17b3532fb518d79f3858823077b7ecdefbec94ae2cb",
+    "traces/tests.log": "a295eb7f206cb3c83003fcab52233ad9971a54d8da6972a5264e3a58bcca47c1",
+    "visualisations/nobel-small.dot": "d67a78dec62f57ef412264a5766c88b5d324d3b0fb8fc1c53bb0d936d25609da",
+    "visualisations/nobel-small.png": "1daba8fa39aa10a4b1923a0b41d1b947edffdba5d27208cb4042e56d2937c2fb",
+    "visualisations/org-witness.dot": "f5e95304907c65358e90f91f6e31484ef86947ff162c509dc769d7a05ca3c0b3",
+    "visualisations/org-witness.png": "80a245da40d9130f8dbd2d4c0f462b0cc1566b6bdac39905a99c918d758ec4ac",
+    "visualisations/org.dot": "7cb96cf444e2b0280b4bf9993998908f9441cc41ba59c3a8b392493177c75ae4",
+    "visualisations/org.png": "3590403ba22fb22b9e2a5617c1ae2bdc689188fa120cdc15c45a01d4d02e60ca"
+  },
+  "fichiers_package_sha256": {
+    "docs/catalogue.md": "1c8d43cf607cf746aa700a5640c5e4e3d219d642b589b01e2c18886a5d4e5671",
+    "docs/resources-track.md": "a00d1ca68ee8c07f8ac339d2bce747dc373531f0d588b7b9162c2d095c53edda",
+    "pyproject.toml": "7016ad3005bb21efc5a26aa083554aadb61e6e298a1f8587ecfde18f573bc7ab",
+    "src/enabling_kgrag/__init__.py": "7ab95bfb5a00f92ed5a5844f1c999d2c80f4c92a44086803e8aa763a5e719e2e",
+    "src/enabling_kgrag/catalogue/__init__.py": "dc5219de94e3b83f46c89ad1e8ed79a62e245787d620a44dbb5835ac5a6351f1",
+    "src/enabling_kgrag/catalogue/schema.json": "4112c6d86b99b1f69ffcb561a3260b9bbfdb9b1b7b26863b9757e856180bc752",
+    "src/enabling_kgrag/cli.py": "2ff5c58bc60a26b1249aba16e1f870427894db705f12d5714954cf81ed40be3f",
+    "src/enabling_kgrag/configuration.py": "9536196229c4f357e092384c04781837c20eb2429190a3bcff549ce9b43ddb81",
+    "src/enabling_kgrag/evidence/__init__.py": "93dfdd51db30b10babceee05f03f53fc02de8eb9fa91556c09edde456a06c5db",
+    "src/enabling_kgrag/evidence/reconstruction.py": "7f59b22236e52632077794cd38b4108bfb0ed2f257957214dbad1143aa2754c7",
+    "src/enabling_kgrag/ingestion.py": "7c70349ce1632e827ff5f33528abc45e3aeab8754540632c6ed72cfcf869e585",
+    "src/enabling_kgrag/patterns/canonicalization.py": "81d9fc6d5e0209c66bfba2c6d636865cc9c1f079f23ddaece222ebf8bdc72e4e",
+    "src/enabling_kgrag/patterns/characteristic_sets.py": "3f1172b5a107284bb572caf2f571b65999f31b5afa4ca66629fbc98387ab5382",
+    "src/enabling_kgrag/patterns/composition.py": "89e911b3d240b8e749f7b590187a1e3dc73b05c32f82f1a57def29b4157a9628",
+    "src/enabling_kgrag/patterns/extraction.py": "5d8987bdeeae33b650f655ad8d93669a144e2f1a0cf58f6173a56fc416c739b4",
+    "src/enabling_kgrag/patterns/model.py": "302feff6c3a06b1ee7813aa0fbacacaa5793e5dcba1b157b5c14cba77f1fc188",
+    "src/enabling_kgrag/semantic_profiles.py": "fb4cbd4307667aecfbe64c668cd669b9ab64a1258bce0f22c0bc04a93feb6829",
+    "src/enabling_kgrag/validation.py": "b9be4a2c1465ec27ebee3d05d656788fb665827fe665aff8bde7f9b2fe132a33",
+    "tests/test_enabling_kgrag.py": "3d29b5fd763c0e25a016b858f86be17a04d9d18e6946e328587c56040a66e438"
+  },
+  "moteur_historique_sha256": "8bd08d5c4c8e9f96b1b5873589386cb09431e1500cdd2f545c4ba65d938144ba",
+  "rejeu": "traces/commandes.md",
+  "tests": {
+    "historiques": 54,
+    "nouveaux": 18
+  },
+  "verrou_sha256": "36deb22ca195ee394d7e934577786559369471ba96f023b2f8c987fb76a019eb",
+  "versions": {
+    "package": "0.1.0",
+    "poetry": "2.5.2",
+    "python": "3.12.3",
+    "rdflib": "7.6.0",
+    "schema": "0.1.0"
+  }
+}

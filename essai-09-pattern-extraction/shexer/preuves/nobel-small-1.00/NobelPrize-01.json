@@ -1,0 +1,92 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1905"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/NobelPrize"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1905"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/category"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Chemistry"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1954"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/NobelPrize"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1954"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/category"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Chemistry"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1955"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/NobelPrize"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1955"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/category"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Chemistry"
+      }
+    ]
+  ]
+]

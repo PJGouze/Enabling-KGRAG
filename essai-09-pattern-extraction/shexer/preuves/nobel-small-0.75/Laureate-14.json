@@ -1,0 +1,560 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/laureateAward"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2022/1016"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/nobelPrize"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2022"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/affiliation"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/University_of_Copenhagen"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/birthPlace"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/city/Copenhagen"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/dateOfBirth"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1954-01-16"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2000/01/rdf-schema#label"
+      },
+      {
+        "type": "literal",
+        "value": "Morten Meldal"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/birthday"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1954-01-16"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/familyName"
+      },
+      {
+        "type": "literal",
+        "value": "Meldal"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/gender"
+      },
+      {
+        "type": "literal",
+        "value": "male"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/givenName"
+      },
+      {
+        "type": "literal",
+        "value": "Morten"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/name"
+      },
+      {
+        "type": "literal",
+        "value": "Morten Meldal"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/laureateAward"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2022/1016"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/nobelPrize"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2022"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/affiliation"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/University_of_Copenhagen"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/birthPlace"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/country/Denmark"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/dateOfBirth"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1954-01-16"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2000/01/rdf-schema#label"
+      },
+      {
+        "type": "literal",
+        "value": "Morten Meldal"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/birthday"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1954-01-16"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/familyName"
+      },
+      {
+        "type": "literal",
+        "value": "Meldal"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/gender"
+      },
+      {
+        "type": "literal",
+        "value": "male"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/givenName"
+      },
+      {
+        "type": "literal",
+        "value": "Morten"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/name"
+      },
+      {
+        "type": "literal",
+        "value": "Morten Meldal"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/laureateAward"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Economic_Sciences/2022/1022"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/nobelPrize"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Economic_Sciences/2022"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/affiliation"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/University_of_Chicago"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/birthPlace"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/city/Chicago%2C_IL"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/dateOfBirth"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1953-10-25"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2000/01/rdf-schema#label"
+      },
+      {
+        "type": "literal",
+        "value": "Douglas W. Diamond"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/birthday"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1953-10-25"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/familyName"
+      },
+      {
+        "type": "literal",
+        "value": "Diamond"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/gender"
+      },
+      {
+        "type": "literal",
+        "value": "male"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/givenName"
+      },
+      {
+        "type": "literal",
+        "value": "Douglas"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/name"
+      },
+      {
+        "type": "literal",
+        "value": "Douglas Diamond"
+      }
+    ]
+  ]
+]

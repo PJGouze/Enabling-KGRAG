@@ -1,0 +1,4 @@
+SELECT (COUNT(DISTINCT ?centre) AS ?centres) (COUNT(*) AS ?liaisons) WHERE {
+  ?v1 <urn:cs:p> ?centre .
+  FILTER (isIRI(?v1))
+}

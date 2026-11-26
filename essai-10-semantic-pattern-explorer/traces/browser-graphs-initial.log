@@ -1,0 +1,26 @@
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-10-semantic-pattern-explorer/controles/browser_graphs.py", line 22, in <module>
+    expect(page.locator("#network[data-ready=true]")).to_be_visible()
+  File "/tmp/kgrag-browser.NxTFu8Do/python/playwright/sync_api/_generated.py", line 23019, in to_be_visible
+    self._sync(
+  File "/tmp/kgrag-browser.NxTFu8Do/python/playwright/_impl/_sync_base.py", line 115, in _sync
+    return task.result()
+           ^^^^^^^^^^^^^
+  File "/tmp/kgrag-browser.NxTFu8Do/python/playwright/_impl/_assertions.py", line 841, in to_be_visible
+    await self._expect_impl(
+  File "/tmp/kgrag-browser.NxTFu8Do/python/playwright/_impl/_assertions.py", line 126, in _expect_impl
+    _record_soft_or_raise(
+  File "/tmp/kgrag-browser.NxTFu8Do/python/playwright/_impl/_assertions.py", line 60, in _record_soft_or_raise
+    raise error
+AssertionError: Locator expected to be visible
+Actual value: None
+Error: element(s) not found 
+Call log:
+  - Expect "to_be_visible" with timeout 5000ms
+  - waiting for locator("#network[data-ready=true]")
+
+Aria snapshot:
+- button "Fit graph"
+- button "Zoom in": +
+- button "Zoom out": −
+- text: Drag to pan · Select a node or edge Select an element to see its exact RDF data.

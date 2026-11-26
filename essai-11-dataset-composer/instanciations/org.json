@@ -1,0 +1,429 @@
+{
+  "configuration": {
+    "family_weights": {},
+    "pattern_weights": {},
+    "sample_size": 10,
+    "sampling_budget": {
+      "bindings": 100,
+      "seconds": null,
+      "states": 2500
+    },
+    "seed": 42,
+    "strategy": "catalogue-proportional",
+    "stratum": "family",
+    "support_measure": null,
+    "target": 17,
+    "unavailable": "error",
+    "validation_budget": {
+      "bindings": 100,
+      "seconds": null,
+      "states": 2500
+    }
+  },
+  "exhaustive": true,
+  "graph_sha256": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+  "pattern_id": "str-8ff4dea1f109124ae10b8271",
+  "population_examined": 6,
+  "proofs_examined": 6,
+  "samples": [
+    {
+      "binding": {
+        "v0": {
+          "kind": "bnode",
+          "value": "c7"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/deborah"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researchDep"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researcher"
+        }
+      },
+      "binding_id": "a17a28fb302cb18254e2a378dc884262dc3e051167a14ea3fa7c6d42d3070065",
+      "proof": [
+        [
+          {
+            "kind": "bnode",
+            "value": "c7"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#member"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/deborah"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c7"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#organization"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/researchDep"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c7"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#role"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/researcher"
+          }
+        ]
+      ],
+      "proof_id": "c0f61dc0113545ef0819e611bbe109f0263f59a1929bc14f8bb18c6da70c537c"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "bnode",
+          "value": "c10"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/gerald"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/marketingDep"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/marketingEmployee"
+        }
+      },
+      "binding_id": "3d9975d802a625c52dc45196187ad75358b151284ea65e1e230b8748a448b988",
+      "proof": [
+        [
+          {
+            "kind": "bnode",
+            "value": "c10"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#member"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/gerald"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c10"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#organization"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/marketingDep"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c10"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#role"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/marketingEmployee"
+          }
+        ]
+      ],
+      "proof_id": "ec0f4444c5db8158d52f6721c1c8956a33ea2d66c66c9641e1dc1f159dea63bd"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "bnode",
+          "value": "c11"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/hannah"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/marketingDep"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/marketingEmployee"
+        }
+      },
+      "binding_id": "7fe1b1511a4f01fe4748604ad2626ca84b4a857c31a6abdf7c6cf157c6149651",
+      "proof": [
+        [
+          {
+            "kind": "bnode",
+            "value": "c11"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#member"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/hannah"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c11"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#organization"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/marketingDep"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c11"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#role"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/marketingEmployee"
+          }
+        ]
+      ],
+      "proof_id": "2ece4d3fac976cf06c146cd34c807057bcffa81ac72aa9613730966908ec3078"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "bnode",
+          "value": "c9"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/francine"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/marketingDep"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/marketingManager"
+        }
+      },
+      "binding_id": "3ffb26aa2faa6263329ac982f28d858e2193a20dac2c13fe548c6e1c7a3ebd15",
+      "proof": [
+        [
+          {
+            "kind": "bnode",
+            "value": "c9"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#member"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/francine"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c9"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#organization"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/marketingDep"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c9"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#role"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/marketingManager"
+          }
+        ]
+      ],
+      "proof_id": "5bfe77bfecf30c7116ca84332d67a6399a8dd301f785c29b1e7a34310e440663"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "bnode",
+          "value": "c6"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/charles"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researchDep"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/chiefResearchOfficer"
+        }
+      },
+      "binding_id": "3e59858f143f91adbefa93664f5e3fa4a1a3fe8e99784645ee4d7fc58e7842e5",
+      "proof": [
+        [
+          {
+            "kind": "bnode",
+            "value": "c6"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#member"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/charles"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c6"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#organization"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/researchDep"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c6"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#role"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/chiefResearchOfficer"
+          }
+        ]
+      ],
+      "proof_id": "e7bd49ba8284d2794edf8ec25f6f5196c093a4d07ef08edc83b8b7d49206b108"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "bnode",
+          "value": "c8"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/edward"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researchDep"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researcher"
+        }
+      },
+      "binding_id": "4262c602b840d8d7a08d58fb21eade4f85457e052bace84b671a70a291add7d1",
+      "proof": [
+        [
+          {
+            "kind": "bnode",
+            "value": "c8"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#member"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/edward"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c8"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#organization"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/researchDep"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c8"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#role"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/researcher"
+          }
+        ]
+      ],
+      "proof_id": "f9206d5811ee9ea59be983e99ee2fadd2c763f31e01ed71ec266b586e2286a2f"
+    }
+  ],
+  "states": 18,
+  "stop_reason": null,
+  "termination": "exhaustif"
+}

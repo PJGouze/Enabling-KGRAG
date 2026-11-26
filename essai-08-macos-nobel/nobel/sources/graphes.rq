@@ -1,0 +1,1 @@
+SELECT ?g (COUNT(*) AS ?triplets) WHERE { GRAPH ?g { ?s ?p ?o } } GROUP BY ?g ORDER BY ?g

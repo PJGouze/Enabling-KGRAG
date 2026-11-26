@@ -1,0 +1,92 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1000"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1000"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/affiliation"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Max_Planck_Institute_for_Meteorology"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1001"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1001"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/affiliation"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Sapienza_University_of_Rome"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1002"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1002"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/affiliation"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Max-Planck-Institut_f%C3%BCr_Kohlenforschung"
+      }
+    ]
+  ]
+]

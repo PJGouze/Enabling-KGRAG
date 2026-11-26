@@ -1,0 +1,609 @@
+{
+  "syntaxe": true,
+  "executable": true,
+  "resultat_sparql": {
+    "results": {
+      "bindings": [
+        {
+          "unit": {
+            "type": "uri",
+            "value": "https://abc.def/ghi/researchDep"
+          },
+          "person": {
+            "type": "uri",
+            "value": "https://abc.def/ghi/charles"
+          },
+          "role": {
+            "type": "uri",
+            "value": "https://abc.def/ghi/chiefResearchOfficer"
+          }
+        }
+      ]
+    },
+    "head": {
+      "vars": [
+        "person",
+        "role",
+        "unit"
+      ]
+    }
+  },
+  "entite_exacte": true,
+  "reconstruction_stricte": {
+    "projection": [
+      "person",
+      "role",
+      "unit"
+    ],
+    "motifs": [
+      [
+        {
+          "type": "variable",
+          "value": "unit"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        {
+          "type": "literal",
+          "value": "Research Department"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "membership"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#organization"
+        },
+        {
+          "type": "variable",
+          "value": "unit"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "membership"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#member"
+        },
+        {
+          "type": "variable",
+          "value": "person"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "membership"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#role"
+        },
+        {
+          "type": "variable",
+          "value": "role"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "unit"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#OrganizationalUnit"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "membership"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#Membership"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "person"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        {
+          "type": "uri",
+          "value": "http://xmlns.com/foaf/0.1/Person"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "role"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        {
+          "type": "literal",
+          "value": "chief research officer"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "role"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#Role"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "unit"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/2000/01/rdf-schema#label"
+        },
+        {
+          "type": "variable",
+          "value": "unitLabel"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "unit"
+        },
+        {
+          "type": "uri",
+          "value": "http://www.w3.org/ns/org#unitOf"
+        },
+        {
+          "type": "variable",
+          "value": "organization"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "person"
+        },
+        {
+          "type": "uri",
+          "value": "http://xmlns.com/foaf/0.1/firstName"
+        },
+        {
+          "type": "variable",
+          "value": "firstName"
+        }
+      ],
+      [
+        {
+          "type": "variable",
+          "value": "person"
+        },
+        {
+          "type": "uri",
+          "value": "http://xmlns.com/foaf/0.1/surname"
+        },
+        {
+          "type": "variable",
+          "value": "lastName"
+        }
+      ]
+    ],
+    "constantes": [
+      {
+        "type": "literal",
+        "value": "Research Department"
+      },
+      {
+        "type": "literal",
+        "value": "chief research officer"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2000/01/rdf-schema#label"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#Membership"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#OrganizationalUnit"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#Role"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#member"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#organization"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#role"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#unitOf"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/firstName"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/surname"
+      }
+    ],
+    "variables_partagees": [
+      "membership",
+      "person",
+      "role",
+      "unit"
+    ],
+    "values": [],
+    "solutions": [
+      {
+        "liaisons": {
+          "person": {
+            "type": "uri",
+            "value": "https://abc.def/ghi/charles"
+          },
+          "role": {
+            "type": "uri",
+            "value": "https://abc.def/ghi/chiefResearchOfficer"
+          },
+          "unit": {
+            "type": "uri",
+            "value": "https://abc.def/ghi/researchDep"
+          },
+          "firstName": {
+            "type": "literal",
+            "value": "Charles"
+          },
+          "lastName": {
+            "type": "literal",
+            "value": "Turner"
+          },
+          "membership": {
+            "type": "bnode",
+            "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+          },
+          "organization": {
+            "type": "uri",
+            "value": "https://abc.def/ghi/wonderOrg"
+          },
+          "unitLabel": {
+            "type": "literal",
+            "value": "Research Department"
+          }
+        },
+        "preuve": [
+          [
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/researchDep"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/2000/01/rdf-schema#label"
+            },
+            {
+              "type": "literal",
+              "value": "Research Department"
+            }
+          ],
+          [
+            {
+              "type": "bnode",
+              "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#organization"
+            },
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/researchDep"
+            }
+          ],
+          [
+            {
+              "type": "bnode",
+              "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/charles"
+            }
+          ],
+          [
+            {
+              "type": "bnode",
+              "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#role"
+            },
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/chiefResearchOfficer"
+            }
+          ],
+          [
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/researchDep"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#OrganizationalUnit"
+            }
+          ],
+          [
+            {
+              "type": "bnode",
+              "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#Membership"
+            }
+          ],
+          [
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/charles"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "type": "uri",
+              "value": "http://xmlns.com/foaf/0.1/Person"
+            }
+          ],
+          [
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/chiefResearchOfficer"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/2000/01/rdf-schema#label"
+            },
+            {
+              "type": "literal",
+              "value": "chief research officer"
+            }
+          ],
+          [
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/chiefResearchOfficer"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#Role"
+            }
+          ],
+          [
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/researchDep"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#unitOf"
+            },
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/wonderOrg"
+            }
+          ],
+          [
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/charles"
+            },
+            {
+              "type": "uri",
+              "value": "http://xmlns.com/foaf/0.1/firstName"
+            },
+            {
+              "type": "literal",
+              "value": "Charles"
+            }
+          ],
+          [
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/charles"
+            },
+            {
+              "type": "uri",
+              "value": "http://xmlns.com/foaf/0.1/surname"
+            },
+            {
+              "type": "literal",
+              "value": "Turner"
+            }
+          ]
+        ],
+        "origines": [
+          "instance_originale",
+          "instance_originale",
+          "instance_originale",
+          "instance_originale",
+          "instance_originale",
+          "instance_originale",
+          "instance_originale",
+          "annotation_ajoutee",
+          "instance_originale",
+          "instance_originale",
+          "instance_originale",
+          "instance_originale"
+        ]
+      }
+    ]
+  },
+  "controles_par_solution": [
+    {
+      "role": true,
+      "departement": true,
+      "jointure": true,
+      "type_sur_jointure": true,
+      "type_present": true,
+      "appartenance": true
+    }
+  ],
+  "Answers_adaptes": [],
+  "adaptation_complete": false,
+  "verdict_ensembles": "Au moins une preuve manque ou diffère du motif exact",
+  "diagnostic_motif": {
+    "statut": "diagnostic partiel des motifs obligatoires",
+    "role_IRI_ou_libelle_exact": true,
+    "departement_IRI_ou_libelle_exact": true,
+    "jointure_des_deux_contraintes_avec_cible": true,
+    "type_org_Membership": true,
+    "type_sur_jointure": true,
+    "limite": "Ce relevé couvre les motifs obligatoires, les labels constants et les VALUES univoques. Les expressions FILTER et les prédicats variables restent à examiner."
+  },
+  "variable_cible": "person",
+  "nombre_liaisons": 1,
+  "preuve_complete": false,
+  "couverture_reference": {
+    "reference_couverte": true,
+    "correspondances": [
+      {
+        "solution": 0,
+        "ensemble_reference": 0,
+        "triplets_deja_instancies": [
+          [
+            {
+              "type": "bnode",
+              "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#Membership"
+            }
+          ],
+          [
+            {
+              "type": "bnode",
+              "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/charles"
+            }
+          ],
+          [
+            {
+              "type": "bnode",
+              "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#organization"
+            },
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/researchDep"
+            }
+          ],
+          [
+            {
+              "type": "bnode",
+              "value": "cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64"
+            },
+            {
+              "type": "uri",
+              "value": "http://www.w3.org/ns/org#role"
+            },
+            {
+              "type": "uri",
+              "value": "https://abc.def/ghi/chiefResearchOfficer"
+            }
+          ]
+        ]
+      }
+    ]
+  },
+  "triplets_par_solution": [
+    12
+  ],
+  "fragment_supporte": true,
+  "semantiquement_correcte": true,
+  "triplets_supplementaires": 8,
+  "requete_sha256": "aac6d3d7c15ee41de13966892f144f6887fd42f90de5ce5fdb69c5e5f7d50c4d"
+}

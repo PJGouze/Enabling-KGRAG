@@ -1,0 +1,234 @@
+{
+  "alias": {
+    "liaisons_bgp": 1,
+    "mni_injectif": 0,
+    "motif_bgp": [
+      [
+        "?n0",
+        "<urn:multicentres:p>",
+        "?n1"
+      ],
+      [
+        "?n1",
+        "<urn:multicentres:q>",
+        "?n2"
+      ]
+    ]
+  },
+  "boucle": {
+    "liaisons_bgp": 1,
+    "mni_injectif": 1,
+    "motif_bgp": [
+      [
+        "?n0",
+        "<urn:multicentres:p>",
+        "?n0"
+      ]
+    ]
+  },
+  "chaine2": {
+    "liaisons_bgp": 1,
+    "mni_injectif": 1,
+    "motif_bgp": [
+      [
+        "?n0",
+        "<urn:multicentres:p>",
+        "?n1"
+      ],
+      [
+        "?n1",
+        "<urn:multicentres:q>",
+        "?n2"
+      ]
+    ]
+  },
+  "chaine3": {
+    "liaisons_bgp": 1,
+    "mni_injectif": 1,
+    "motif_bgp": [
+      [
+        "?n0",
+        "<urn:multicentres:p>",
+        "?n1"
+      ],
+      [
+        "?n1",
+        "<urn:multicentres:q>",
+        "?n2"
+      ],
+      [
+        "?n2",
+        "<urn:multicentres:r>",
+        "?n3"
+      ]
+    ]
+  },
+  "cycle": {
+    "liaisons_bgp": 1,
+    "mni_injectif": 1,
+    "motif_bgp": [
+      [
+        "?n0",
+        "<urn:multicentres:p>",
+        "?n1"
+      ],
+      [
+        "?n1",
+        "<urn:multicentres:q>",
+        "?n2"
+      ],
+      [
+        "?n2",
+        "<urn:multicentres:r>",
+        "?n0"
+      ]
+    ]
+  },
+  "deux-centres": {
+    "liaisons_bgp": 1,
+    "mni_injectif": 1,
+    "motif_bgp": [
+      [
+        "?n0",
+        "<urn:multicentres:p>",
+        "?n1"
+      ],
+      [
+        "?n0",
+        "<urn:multicentres:q>",
+        "?n2"
+      ],
+      [
+        "?n1",
+        "<urn:multicentres:r>",
+        "?n3"
+      ],
+      [
+        "?n1",
+        "<urn:multicentres:s>",
+        "?n4"
+      ]
+    ]
+  },
+  "directe": {
+    "liaisons_bgp": 1,
+    "mni_injectif": 1,
+    "motif_bgp": [
+      [
+        "?n0",
+        "<urn:multicentres:p>",
+        "?n1"
+      ]
+    ]
+  },
+  "etoile": {
+    "liaisons_bgp": 1,
+    "mni_injectif": 1,
+    "motif_bgp": [
+      [
+        "?n0",
+        "<urn:multicentres:p>",
+        "?n1"
+      ],
+      [
+        "?n0",
+        "<urn:multicentres:q>",
+        "?n2"
+      ],
+      [
+        "?n3",
+        "<urn:multicentres:r>",
+        "?n0"
+      ]
+    ]
+  },
+  "paralleles": {
+    "liaisons_bgp": 1,
+    "mni_injectif": 1,
+    "motif_bgp": [
+      [
+        "?n0",
+        "<urn:multicentres:p>",
+        "?n1"
+      ],
+      [
+        "?n0",
+        "<urn:multicentres:q>",
+        "?n1"
+      ]
+    ]
+  },
+  "triangle": {
+    "liaisons_bgp": 1,
+    "mni_injectif": 1,
+    "motif_bgp": [
+      [
+        "?n0",
+        "<urn:multicentres:p>",
+        "?n1"
+      ],
+      [
+        "?n1",
+        "<urn:multicentres:q>",
+        "?n2"
+      ],
+      [
+        "?n0",
+        "<urn:multicentres:r>",
+        "?n2"
+      ]
+    ]
+  },
+  "voies-communes": {
+    "liaisons_bgp": 1,
+    "mni_injectif": 1,
+    "motif_bgp": [
+      [
+        "?n0",
+        "<urn:multicentres:p>",
+        "?n1"
+      ],
+      [
+        "?n0",
+        "<urn:multicentres:q>",
+        "?n2"
+      ],
+      [
+        "?n1",
+        "<urn:multicentres:r>",
+        "?n3"
+      ],
+      [
+        "?n2",
+        "<urn:multicentres:s>",
+        "?n3"
+      ]
+    ]
+  },
+  "voies-separees": {
+    "liaisons_bgp": 0,
+    "mni_injectif": 0,
+    "motif_bgp": [
+      [
+        "?n0",
+        "<urn:multicentres:p>",
+        "?n1"
+      ],
+      [
+        "?n0",
+        "<urn:multicentres:q>",
+        "?n2"
+      ],
+      [
+        "?n1",
+        "<urn:multicentres:r>",
+        "?n3"
+      ],
+      [
+        "?n2",
+        "<urn:multicentres:s>",
+        "?n3"
+      ]
+    ]
+  }
+}

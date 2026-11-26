@@ -1,0 +1,88 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/laureateAward"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Physics/1901/1"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Physics/1901/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/LaureateAward"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/nobelPrize"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Physics/1901"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2000/01/rdf-schema#label"
+      },
+      {
+        "type": "literal",
+        "value": "Wilhelm Conrad Röntgen"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/name"
+      },
+      {
+        "type": "literal",
+        "value": "Wilhelm Conrad Röntgen"
+      }
+    ]
+  ]
+]

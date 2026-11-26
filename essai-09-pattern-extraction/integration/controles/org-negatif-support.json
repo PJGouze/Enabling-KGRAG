@@ -1,0 +1,42 @@
+{
+  "indexed": {
+    "bindings_lower_bound": 7,
+    "budget_exceeded": false,
+    "distinct_bindings": 7,
+    "distinct_centers": null,
+    "distinct_proofs": 7,
+    "images_by_variable": {
+      "v0": 7,
+      "v1": 6,
+      "v2": 2,
+      "v3": 4
+    },
+    "injective_mni": 2,
+    "injective_mni_lower_bound": 2,
+    "reason": null,
+    "states": 21,
+    "status": "exact",
+    "witness": {
+      "v0": {
+        "kind": "bnode",
+        "value": "c10"
+      },
+      "v1": {
+        "kind": "iri",
+        "value": "https://abc.def/ghi/francine"
+      },
+      "v2": {
+        "kind": "iri",
+        "value": "https://abc.def/ghi/marketingDep"
+      },
+      "v3": {
+        "kind": "iri",
+        "value": "https://abc.def/ghi/marketingManager"
+      }
+    }
+  },
+  "sparql": {
+    "binding_count": 7,
+    "status": "verified"
+  }
+}

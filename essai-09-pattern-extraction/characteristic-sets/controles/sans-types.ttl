@@ -1,0 +1,4 @@
+@prefix ex: <urn:cs:> .
+ex:a ex:p ex:x ; ex:q ex:y .
+ex:b ex:p ex:x ; ex:r ex:z .
+ex:c ex:q ex:y ; ex:r ex:z .

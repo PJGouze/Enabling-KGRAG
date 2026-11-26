@@ -1,0 +1,21 @@
+digraph formes {
+  rankdir=LR;
+  "http://data.nobelprize.org/terms/Laureate" -> "http://data.nobelprize.org/terms/LaureateAward" [label="http://data.nobelprize.org/terms/laureateAward"];
+  "http://data.nobelprize.org/terms/Laureate" -> "http://dbpedia.org/ontology/Country" [label="http://dbpedia.org/ontology/birthPlace"];
+  "http://data.nobelprize.org/terms/Laureate" [shape=box];
+  "http://data.nobelprize.org/terms/LaureateAward" [shape=box];
+  "http://data.nobelprize.org/terms/NobelPrize" [shape=box];
+  "http://dbpedia.org/ontology/Award" [shape=box];
+  "http://dbpedia.org/ontology/City" [shape=box];
+  "http://dbpedia.org/ontology/Country" [shape=box];
+  "http://dbpedia.org/ontology/University" -> "http://dbpedia.org/ontology/City" [label="http://dbpedia.org/ontology/city"];
+  "http://dbpedia.org/ontology/University" -> "http://dbpedia.org/ontology/Country" [label="http://dbpedia.org/ontology/country"];
+  "http://dbpedia.org/ontology/University" [shape=box];
+  "http://xmlns.com/foaf/0.1/Organization" -> "http://data.nobelprize.org/terms/LaureateAward" [label="http://data.nobelprize.org/terms/laureateAward"];
+  "http://xmlns.com/foaf/0.1/Organization" -> "http://data.nobelprize.org/terms/NobelPrize" [label="http://data.nobelprize.org/terms/nobelPrize"];
+  "http://xmlns.com/foaf/0.1/Organization" -> "http://dbpedia.org/ontology/Country" [label="http://schema.org/foundingLocation"];
+  "http://xmlns.com/foaf/0.1/Organization" [shape=box];
+  "http://xmlns.com/foaf/0.1/Person" -> "http://data.nobelprize.org/terms/LaureateAward" [label="http://data.nobelprize.org/terms/laureateAward"];
+  "http://xmlns.com/foaf/0.1/Person" -> "http://dbpedia.org/ontology/Country" [label="http://dbpedia.org/ontology/birthPlace"];
+  "http://xmlns.com/foaf/0.1/Person" [shape=box];
+}

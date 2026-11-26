@@ -1,0 +1,8 @@
+{
+  "entite": "https://abc.def/ghi/charles",
+  "nom": "Charles Turner",
+  "triplets": 4,
+  "chemins": 2,
+  "affectation_commune_typee": true,
+  "equivalence_noeuds_anonymes": true
+}

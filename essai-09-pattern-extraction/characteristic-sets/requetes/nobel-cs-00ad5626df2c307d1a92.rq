@@ -1,0 +1,8 @@
+SELECT (COUNT(DISTINCT ?centre) AS ?centres) (COUNT(*) AS ?liaisons) WHERE {
+  ?centre a <http://data.nobelprize.org/terms/Laureate> .
+  ?centre a <http://xmlns.com/foaf/0.1/Person> .
+  ?centre <http://data.nobelprize.org/terms/laureateAward> ?v1 .
+  ?centre <http://dbpedia.org/property/dateOfBirth> ?v2 .
+  ?centre <http://xmlns.com/foaf/0.1/birthday> ?v3 .
+  ?centre <http://xmlns.com/foaf/0.1/name> ?v4 .
+}

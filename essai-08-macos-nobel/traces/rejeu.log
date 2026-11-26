@@ -1,0 +1,47 @@
++ set -euo pipefail
+++ git rev-parse --show-toplevel
++ racine=/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG
++ rapport=/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel
++ sortie=essai-08-macos-nobel/rejeu/sorties
++ commit=5563e16359e20a2da90bb6da8871eacf70cad1ba
+++ cd /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG
+++ poetry env info --executable
++ python=/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python
++ mkdir essai-08-macos-nobel/rejeu/sorties
+++ cd essai-08-macos-nobel/rejeu/sorties
+++ pwd
++ sortie=/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel/rejeu/sorties
+++ mktemp -d
++ travail=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.IKJ9hjZCoi
++ trap 'rm -rf -- "$travail"' EXIT
++ mkdir /var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.IKJ9hjZCoi/archive
++ git -C /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG archive 5563e16359e20a2da90bb6da8871eacf70cad1ba -- essai-02-queryfy-local/upstream/org.ttl essai-04-template-kgqa essai-05-q2forge essai-06-q2forge-ontology essai-07-q2forge-diagnostic
++ tar -xf - -C /var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.IKJ9hjZCoi/archive
+tar: Failed to set default locale
++ [[ -n /tmp/enabling-kgrag-yaml.QNKmqc3f ]]
++ export PYTHONPATH=/tmp/enabling-kgrag-yaml.QNKmqc3f
++ PYTHONPATH=/tmp/enabling-kgrag-yaml.QNKmqc3f
++ export PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1
++ PYTHONHASHSEED=0
++ PYTHONDONTWRITEBYTECODE=1
++ cd /var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.IKJ9hjZCoi/archive
++ controle kg
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel/rejeu/controles.py kg
++ cp essai-04-template-kgqa/charles.json essai-04-template-kgqa/charles.rq .
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python essai-04-template-kgqa/rejouer.py charles.json
++ controle pilote
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel/rejeu/controles.py pilote
++ cp charles.rq charles.dataset.json charles.resultat.json /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel/rejeu/sorties/
++ controle reconstruction
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel/rejeu/controles.py reconstruction
++ cp essai-05-q2forge/org-jointure-negative.ttl /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel/rejeu/sorties/
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python -m unittest discover -s essai-05-q2forge -v
++ controle ontologies
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel/rejeu/controles.py ontologies
++ controle qwen
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel/rejeu/controles.py qwen
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python -m unittest discover -s essai-06-q2forge-ontology -v
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python -m unittest discover -s essai-07-q2forge-diagnostic -v
++ cmp essai-06-q2forge-ontology/configurations/org-label.ttl /dev/fd/63
+++ git -C /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG show 5563e16359e20a2da90bb6da8871eacf70cad1ba:essai-06-q2forge-ontology/configurations/org-label.ttl
++ rm -rf -- /var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.IKJ9hjZCoi

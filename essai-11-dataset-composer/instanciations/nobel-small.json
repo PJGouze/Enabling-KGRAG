@@ -1,0 +1,1033 @@
+{
+  "configuration": {
+    "family_weights": {},
+    "pattern_weights": {},
+    "sample_size": 10,
+    "sampling_budget": {
+      "bindings": 100,
+      "seconds": null,
+      "states": 2500
+    },
+    "seed": 42,
+    "strategy": "catalogue-proportional",
+    "stratum": "family",
+    "support_measure": null,
+    "target": 1000,
+    "unavailable": "error",
+    "validation_budget": {
+      "bindings": 100,
+      "seconds": null,
+      "states": 2500
+    }
+  },
+  "exhaustive": true,
+  "graph_sha256": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+  "pattern_id": "str-f1b2ca26aaf7e3ca96b203b3",
+  "population_examined": 39,
+  "proofs_examined": 39,
+  "samples": [
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2023"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Physiology_or_Medicine/2023/1024"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Physiology_or_Medicine"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/1024"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "2023"
+        }
+      },
+      "binding_id": "2e324dd5f56691c7ca7a42ea30efec15c0375181fe16b6e93e3040d54831b3d9",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Physiology_or_Medicine/2023/1024"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/1024"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2023"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Physiology_or_Medicine"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2023"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/1024"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2023"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2023"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2023"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Physiology_or_Medicine/2023/1024"
+          }
+        ]
+      ],
+      "proof_id": "3993973c6f1f3934ef9fd800885ae30e2b07b92495c18d7bd35342951fb5c514"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/1962"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Physiology_or_Medicine/1962/373"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Physiology_or_Medicine"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/373"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "1962"
+        }
+      },
+      "binding_id": "173bc1a4d18c1d72c1729e70b4476e2b79a0eab1d5f5525795ef9c0ff676108f",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Physiology_or_Medicine/1962/373"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/373"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/1962"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Physiology_or_Medicine"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/1962"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/373"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/1962"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "1962"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/1962"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Physiology_or_Medicine/1962/373"
+          }
+        ]
+      ],
+      "proof_id": "a15ee862981e4fabb2b421414dda612b924feada341aeaf9824080fbdd616306"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Literature/1957"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Literature/1957/628"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Literature"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/628"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "1957"
+        }
+      },
+      "binding_id": "7dce8c5d215496bf18b8281ddb27c72124bfe1b022ca40661ee8d2e8ffe6cd8c",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Literature/1957/628"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/628"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Literature/1957"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Literature"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Literature/1957"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/628"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Literature/1957"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "1957"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Literature/1957"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Literature/1957/628"
+          }
+        ]
+      ],
+      "proof_id": "b5cb94ec7a4d16e4e6726b3c2d2567e277d8b02012e7142c93ac453576573748"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2023"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Physiology_or_Medicine/2023/1025"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Physiology_or_Medicine"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/1025"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "2023"
+        }
+      },
+      "binding_id": "6491039297e34171b7aed18848e93b357da8574bf159555122f9ec2d28ca82b2",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Physiology_or_Medicine/2023/1025"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/1025"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2023"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Physiology_or_Medicine"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2023"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/1025"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2023"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2023"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2023"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Physiology_or_Medicine/2023/1025"
+          }
+        ]
+      ],
+      "proof_id": "b78333da01797f45c2d135c603683cec0d9f76a53f6671d139a91df78eb4a063"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Physics/1922"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Physics/1922/27"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Physics"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/27"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "1922"
+        }
+      },
+      "binding_id": "600936ac6348f565323b3d5d2f4adb1f356e770c4d699c379585b22c5107cfce",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Physics/1922/27"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/27"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physics/1922"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Physics"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physics/1922"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/27"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physics/1922"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "1922"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physics/1922"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Physics/1922/27"
+          }
+        ]
+      ],
+      "proof_id": "ed87b9d99981e80c5b08d9beeeb5d9c76ee15769fc09dd95e22cb0a89b53674d"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Peace/2006"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Peace/2006/809"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Peace"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/809"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "2006"
+        }
+      },
+      "binding_id": "326c9b1ff8caae7575b9f2d812675126fb27bf86bf5a2c728a7b4bd15c734deb",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Peace/2006/809"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/809"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Peace/2006"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Peace"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Peace/2006"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/809"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Peace/2006"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2006"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Peace/2006"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Peace/2006/809"
+          }
+        ]
+      ],
+      "proof_id": "7905b505043688c6afb5bf88c71c230521adb913256ac69a824ba1d967b72e38"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2025"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Physiology_or_Medicine/2025/1047"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Physiology_or_Medicine"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/1047"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "2025"
+        }
+      },
+      "binding_id": "252b2bd01f8bad5eea0128b7bf77e3d86aab9efc3ea27c21f6e461cfae12afcd",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Physiology_or_Medicine/2025/1047"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/1047"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2025"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Physiology_or_Medicine"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2025"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/1047"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2025"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2025"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physiology_or_Medicine/2025"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Physiology_or_Medicine/2025/1047"
+          }
+        ]
+      ],
+      "proof_id": "e015f207b484b00c8cebbb2930758dca5c8368f1d6273b9f02c677a7cd4b216b"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2003"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Physics/2003/767"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Physics"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/767"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "2003"
+        }
+      },
+      "binding_id": "24200e17f98adf663ab3afa40f6684c088e1f81b65fb7bc7fa6cf2f24fb6567d",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Physics/2003/767"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/767"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2003"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Physics"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2003"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/767"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2003"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2003"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2003"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Physics/2003/767"
+          }
+        ]
+      ],
+      "proof_id": "f93b841d3b0cc67d40068727f0585205d6b7b4b66f24515c10a7c001fad6911f"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2020"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Physics/2020/988"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Physics"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/988"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "2020"
+        }
+      },
+      "binding_id": "7fd6a76a5eb73c65e8ad09102d82237733bbd8421b10364971a17f0a050d2f6a",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Physics/2020/988"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/988"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2020"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Physics"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2020"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/988"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2020"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2020"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2020"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Physics/2020/988"
+          }
+        ]
+      ],
+      "proof_id": "b18c8dc14f1d23ae96cdd0002ff3c8d55243d57e2919ab136b216affec015d15"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2003"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Physics/2003/768"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Physics"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/768"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "2003"
+        }
+      },
+      "binding_id": "5eda7722c53446fda24f5bbce490af0dc7cb9e422995896110618772cba7e21a",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Physics/2003/768"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/768"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2003"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Physics"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2003"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/768"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2003"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2003"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2003"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Physics/2003/768"
+          }
+        ]
+      ],
+      "proof_id": "983bcd90a1e6f436ade55539c9eddb8af7c8252f902cd2bb03e53ffd0b1e02e5"
+    }
+  ],
+  "states": 303,
+  "stop_reason": null,
+  "termination": "exhaustif"
+}

@@ -1,0 +1,90 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/marketingDep"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#OrganizationalUnit"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/marketingDep"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#unitOf"
+      },
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/wonderOrg"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/wonderOrg"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#Organization"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/researchDep"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#OrganizationalUnit"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/researchDep"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#unitOf"
+      },
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/wonderOrg"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/wonderOrg"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#Organization"
+      }
+    ]
+  ]
+]

@@ -1,0 +1,23 @@
+test_canonical_identifiers_and_symmetry (test_enabling_kgrag.Package.test_canonical_identifiers_and_symmetry) ... ok
+test_classification_parallel_loop_tree_and_chain (test_enabling_kgrag.Package.test_classification_parallel_loop_tree_and_chain) ... ok
+test_cli_and_optional_shexer_adapter (test_enabling_kgrag.Package.test_cli_and_optional_shexer_adapter) ... ok
+test_concrete_evidence_graph_has_separate_nodes (test_enabling_kgrag.Package.test_concrete_evidence_graph_has_separate_nodes) ... ok
+test_configuration_rejects_invalid_and_loads_profiles (test_enabling_kgrag.Package.test_configuration_rejects_invalid_and_loads_profiles) ... ok
+test_explicit_constraints_and_observations (test_enabling_kgrag.Package.test_explicit_constraints_and_observations) ... ok
+test_fingerprints_blank_renaming (test_enabling_kgrag.Package.test_fingerprints_blank_renaming) ... ok
+test_graph_fingerprint_and_ontology_remain_separate (test_enabling_kgrag.Package.test_graph_fingerprint_and_ontology_remain_separate) ... ok
+test_ground_pattern_uses_empty_binding (test_enabling_kgrag.Package.test_ground_pattern_uses_empty_binding) ... ok
+test_guards_and_independent_sparql (test_enabling_kgrag.Package.test_guards_and_independent_sparql) ... ok
+test_json_schema_validate_and_reject (test_enabling_kgrag.Package.test_json_schema_validate_and_reject) ... ok
+test_local_turtle_nt_and_lexical_form (test_enabling_kgrag.Package.test_local_turtle_nt_and_lexical_form) ... ok
+test_lower_bound_not_a_truncated_total (test_enabling_kgrag.Package.test_lower_bound_not_a_truncated_total) ... ok
+test_operation_budget_and_determinism (test_enabling_kgrag.Package.test_operation_budget_and_determinism) ... ok
+test_serialization_dot_and_schema (test_enabling_kgrag.Package.test_serialization_dot_and_schema) ... ok
+test_stability_across_processes (test_enabling_kgrag.Package.test_stability_across_processes) ... ok
+test_union_keeps_provenance_and_possible_roots (test_enabling_kgrag.Package.test_union_keeps_provenance_and_possible_roots) ... ok
+test_witness_support_and_progressive_status (test_enabling_kgrag.Package.test_witness_support_and_progressive_status) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 1.164s
+
+OK

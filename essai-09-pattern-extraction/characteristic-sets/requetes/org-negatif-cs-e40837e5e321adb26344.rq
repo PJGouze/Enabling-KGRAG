@@ -1,0 +1,5 @@
+SELECT (COUNT(DISTINCT ?centre) AS ?centres) (COUNT(*) AS ?liaisons) WHERE {
+  ?centre <http://www.w3.org/ns/org#member> ?v1 .
+  ?centre <http://www.w3.org/ns/org#organization> ?v2 .
+  ?centre <http://www.w3.org/ns/org#role> ?v3 .
+}

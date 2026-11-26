@@ -1,0 +1,20 @@
+SELECT * WHERE {
+  ?centre <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.nobelprize.org/terms/LaureateAward> .
+  ?centre <http://data.nobelprize.org/terms/category> ?v1 .
+  ?centre <http://data.nobelprize.org/terms/laureate> ?v2 .
+  ?centre <http://data.nobelprize.org/terms/motivation> ?v3 .
+  ?centre <http://data.nobelprize.org/terms/share> ?v4 .
+  ?centre <http://data.nobelprize.org/terms/sortOrder> ?v5 .
+  ?centre <http://data.nobelprize.org/terms/year> ?v6 .
+  ?centre <http://purl.org/dc/terms/isPartOf> ?v7 .
+  ?centre <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://dbpedia.org/ontology/Award> .
+  ?centre <http://www.w3.org/2000/01/rdf-schema#label> ?v10 .
+  FILTER (isIRI(?v1))
+  FILTER (isIRI(?v2))
+  FILTER (isLiteral(?v3) && DATATYPE(?v3) = <http://www.w3.org/2001/XMLSchema#string>)
+  FILTER (isLiteral(?v4) && DATATYPE(?v4) = <http://www.w3.org/2001/XMLSchema#integer>)
+  FILTER (isLiteral(?v5) && DATATYPE(?v5) = <http://www.w3.org/2001/XMLSchema#integer>)
+  FILTER (isLiteral(?v6) && DATATYPE(?v6) = <http://www.w3.org/2001/XMLSchema#integer>)
+  FILTER (isIRI(?v7))
+  FILTER (isLiteral(?v10) && DATATYPE(?v10) = <http://www.w3.org/2001/XMLSchema#string>)
+}

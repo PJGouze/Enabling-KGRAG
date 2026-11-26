@@ -1,0 +1,1033 @@
+{
+  "configuration": {
+    "family_weights": {},
+    "pattern_weights": {},
+    "sample_size": 10,
+    "sampling_budget": {
+      "bindings": 100,
+      "seconds": null,
+      "states": 2500
+    },
+    "seed": 42,
+    "strategy": "catalogue-proportional",
+    "stratum": "family",
+    "support_measure": null,
+    "target": 1000,
+    "unavailable": "error",
+    "validation_budget": {
+      "bindings": 100,
+      "seconds": null,
+      "states": 2500
+    }
+  },
+  "exhaustive": false,
+  "graph_sha256": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+  "pattern_id": "str-f1b2ca26aaf7e3ca96b203b3",
+  "population_examined": 100,
+  "proofs_examined": 100,
+  "samples": [
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1921"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1921/179"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Chemistry"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/179"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "1921"
+        }
+      },
+      "binding_id": "c06c9b5fa784c23443e6eb37b372348e903828dbdb80d59795ee79d19e452b73",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1921/179"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/179"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1921"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Chemistry"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1921"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/179"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1921"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "1921"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1921"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1921/179"
+          }
+        ]
+      ],
+      "proof_id": "a89aeef064a7e0f3467cc6535c353977a382912b236361b94d93b5c6d5945ccc"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1962"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1962/227"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Chemistry"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/227"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "1962"
+        }
+      },
+      "binding_id": "1dae3bb288eb4389f063e711b5002e9a83c6d9c6d0800529034e7afd90f5daaf",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1962/227"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/227"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1962"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Chemistry"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1962"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/227"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1962"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "1962"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1962"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1962/227"
+          }
+        ]
+      ],
+      "proof_id": "3fc6307187b1546578b58879e39d4a7debc8fa462670ddc5a4327987d4a7158e"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1911"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1911/6"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Chemistry"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/6"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "1911"
+        }
+      },
+      "binding_id": "052d741287967b8fa7332d6be8773188139909655585f3d255a37b43608c2166",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1911/6"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/6"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1911"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Chemistry"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1911"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/6"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1911"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "1911"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1911"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1911/6"
+          }
+        ]
+      ],
+      "proof_id": "d21abc8303c67d555784323d6a775d41c34750a289383fc68a7741e2bbde0f53"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1932"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1932/191"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Chemistry"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/191"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "1932"
+        }
+      },
+      "binding_id": "e70749f748e427ffbfe78886727ec547b4d253ca9e39cffcf51025942d5ae4fb",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1932/191"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/191"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1932"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Chemistry"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1932"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/191"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1932"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "1932"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1932"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1932/191"
+          }
+        ]
+      ],
+      "proof_id": "f9959d42ac9cf22cdffe4ed87a2b1fbb422081766b5a6c0a0607e4074b2bc075"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1970"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1970/239"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Chemistry"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/239"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "1970"
+        }
+      },
+      "binding_id": "4c753e57dc7d76fd78d4851d538a5e9e575713ed3569ccd0ed8318230814dff4",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1970/239"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/239"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1970"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Chemistry"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1970"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/239"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1970"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "1970"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1970"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1970/239"
+          }
+        ]
+      ],
+      "proof_id": "105b85cd63675e37a43f45b769a996ad57972b266af4f782394073c4bd8113e7"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1906"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1906/165"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Chemistry"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/165"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "1906"
+        }
+      },
+      "binding_id": "421f7397239375bd286a792122ae074c68d564a79e2e5aa6b0523e480dd8fd78",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1906/165"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/165"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1906"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Chemistry"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1906"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/165"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1906"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "1906"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1906"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1906/165"
+          }
+        ]
+      ],
+      "proof_id": "5cac901991f9568baf297e6e7cb13d1c09d5bc868913e99dde3ffdbb6d6e461f"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1925"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1925/182"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Chemistry"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/182"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "1925"
+        }
+      },
+      "binding_id": "39020190a38e44e97cc5c0b49f416031c704054fa14cdfd0aec462f0b24c3234",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1925/182"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/182"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1925"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Chemistry"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1925"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/182"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1925"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "1925"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1925"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1925/182"
+          }
+        ]
+      ],
+      "proof_id": "77c7f79e0825b10b3fab0035c8422329cacdc0d5a893b01b52a5366ac3661707"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1952"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1952/214"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Chemistry"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/214"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "1952"
+        }
+      },
+      "binding_id": "1ff4b1e3b4f14749e932c860631fd6fa6f5f7666c2dba6000e2c6ec898c1d242",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1952/214"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/214"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1952"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Chemistry"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1952"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/214"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1952"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "1952"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1952"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1952/214"
+          }
+        ]
+      ],
+      "proof_id": "5dfbde4bf2456df0ba9fea0bdc497c875ff17f86163161e9d0a342475d846f18"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1975"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1975/248"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Chemistry"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/248"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "1975"
+        }
+      },
+      "binding_id": "19e808bd9ebea2df5325f27a897733f2739bb46bd449bac4e7bd5c4ca3be7b30",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1975/248"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/248"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1975"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Chemistry"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1975"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/248"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1975"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "1975"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1975"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1975/248"
+          }
+        ]
+      ],
+      "proof_id": "e99ff965b4aa03e5d7c6844e7b7bfe28ba11fb3ac628f62446b1f231e4355359"
+    },
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1963"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1963/229"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/Chemistry"
+        },
+        "v3": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/229"
+        },
+        "v4": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "1963"
+        }
+      },
+      "binding_id": "c9f135d6d8f37884b493b0c9c673827a6b7e9e35abeb0ddf06b2d8e22462c831",
+      "proof": [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1963/229"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/229"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1963"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Chemistry"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1963"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/229"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1963"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "1963"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/1963"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1963/229"
+          }
+        ]
+      ],
+      "proof_id": "b93214b71ef765ff566cb8cbbe173cfcfc2de4d7df897b171a6925bc7b9cbf49"
+    }
+  ],
+  "states": 573,
+  "stop_reason": "bindings",
+  "termination": "budget liaisons dépassé"
+}

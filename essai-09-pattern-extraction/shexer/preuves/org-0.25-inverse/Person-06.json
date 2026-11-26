@@ -1,0 +1,260 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/charles"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/charles"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2006/vcard/ns#hasAddress"
+      },
+      {
+        "type": "bnode",
+        "value": "nb70806d771f94b3197e024c6622fd6aeb1"
+      }
+    ],
+    [
+      {
+        "type": "bnode",
+        "value": "nb70806d771f94b3197e024c6622fd6aeb1"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2006/vcard/ns#Home"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/charles"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/firstName"
+      },
+      {
+        "type": "literal",
+        "value": "Charles"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/charles"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/surname"
+      },
+      {
+        "type": "literal",
+        "value": "Turner"
+      }
+    ],
+    [
+      {
+        "type": "bnode",
+        "value": "nb70806d771f94b3197e024c6622fd6aeb7"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#member"
+      },
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/charles"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/deborah"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/deborah"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2006/vcard/ns#hasAddress"
+      },
+      {
+        "type": "bnode",
+        "value": "nb70806d771f94b3197e024c6622fd6aeb2"
+      }
+    ],
+    [
+      {
+        "type": "bnode",
+        "value": "nb70806d771f94b3197e024c6622fd6aeb2"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2006/vcard/ns#Home"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/deborah"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/firstName"
+      },
+      {
+        "type": "literal",
+        "value": "Deborah"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/deborah"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/surname"
+      },
+      {
+        "type": "literal",
+        "value": "Jackson"
+      }
+    ],
+    [
+      {
+        "type": "bnode",
+        "value": "nb70806d771f94b3197e024c6622fd6aeb8"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#member"
+      },
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/deborah"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/edward"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/edward"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2006/vcard/ns#hasAddress"
+      },
+      {
+        "type": "bnode",
+        "value": "nb70806d771f94b3197e024c6622fd6aeb3"
+      }
+    ],
+    [
+      {
+        "type": "bnode",
+        "value": "nb70806d771f94b3197e024c6622fd6aeb3"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2006/vcard/ns#Home"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/edward"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/firstName"
+      },
+      {
+        "type": "literal",
+        "value": "Edward"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/edward"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/surname"
+      },
+      {
+        "type": "literal",
+        "value": "Johnson"
+      }
+    ],
+    [
+      {
+        "type": "bnode",
+        "value": "nb70806d771f94b3197e024c6622fd6aeb9"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/ns/org#member"
+      },
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/edward"
+      }
+    ]
+  ]
+]

@@ -1,0 +1,24 @@
+{
+  "aretes_lg": 1,
+  "boucles": 1,
+  "mode": "direct",
+  "paires_paralleles": 0,
+  "predicats": {
+    "3": "urn:multicentres:p"
+  },
+  "sommets_lg": 1,
+  "sommets_rdf_actifs": [
+    0
+  ],
+  "termes": [
+    {
+      "datatype": null,
+      "kind": "iri",
+      "lang": null,
+      "value": "urn:multicentres:n0"
+    }
+  ],
+  "triplets_en_exces_sur_paires": 0,
+  "triplets_relationnels": 1,
+  "types_ecartes": []
+}

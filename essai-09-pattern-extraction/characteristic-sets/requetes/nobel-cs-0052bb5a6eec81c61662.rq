@@ -1,0 +1,5 @@
+SELECT (COUNT(DISTINCT ?centre) AS ?centres) (COUNT(*) AS ?liaisons) WHERE {
+  ?centre <http://dbpedia.org/ontology/deathPlace> ?v1 .
+  ?centre <http://dbpedia.org/property/dateOfBirth> ?v2 .
+  ?centre <http://dbpedia.org/property/dateOfDeath> ?v3 .
+}

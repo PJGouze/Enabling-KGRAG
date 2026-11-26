@@ -1,0 +1,16 @@
+{"patterns": 185, "signatures": {"classique": 5, "sans-types": 7}, "rejected": {}, "topologies": {"direct": 9, "chain": 60, "star": 14, "tree": 97, "cycle": 5}}
+{"patterns": 234, "signatures": {"classique": 5, "sans-types": 7}, "rejected": {}, "topologies": {"direct": 9, "chain": 68, "star": 22, "tree": 130, "cycle": 5}}
+{"patterns": 4201, "signatures": {"classique": 27, "sans-types": 56}, "rejected": {}, "topologies": {"direct": 28, "chain": 729, "star": 2137, "cycle": 1094, "triangle": 33, "tree": 180}}
+{"patterns": 4260, "signatures": {"classique": 14, "sans-types": 45}, "rejected": {}, "topologies": {"direct": 28, "chain": 689, "star": 2283, "cycle": 1041, "triangle": 39, "tree": 180}}
+{"patterns": 5, "signatures": {"classique": 2, "sans-types": 2}, "rejected": {}, "topologies": {"direct": 2, "chain": 2, "star": 1}}
+{"patterns": 3, "signatures": {"classique": 1, "sans-types": 1}, "rejected": {}, "topologies": {"direct": 1, "chain": 1, "loop": 1}}
+{"patterns": 3, "signatures": {"classique": 2, "sans-types": 3}, "rejected": {}, "topologies": {"direct": 2, "chain": 1}}
+{"patterns": 6, "signatures": {"classique": 3, "sans-types": 4}, "rejected": {}, "topologies": {"direct": 3, "chain": 3}}
+{"patterns": 7, "signatures": {"classique": 3, "sans-types": 3}, "rejected": {}, "topologies": {"direct": 3, "chain": 3, "triangle": 1}}
+{"patterns": 12, "signatures": {"classique": 2, "sans-types": 5}, "rejected": {}, "topologies": {"direct": 4, "chain": 6, "star": 1, "tree": 1}}
+{"patterns": 1, "signatures": {"classique": 1, "sans-types": 2}, "rejected": {}, "topologies": {"direct": 1}}
+{"patterns": 7, "signatures": {"classique": 2, "sans-types": 4}, "rejected": {}, "topologies": {"direct": 3, "chain": 3, "star": 1}}
+{"patterns": 5, "signatures": {"classique": 1, "sans-types": 2}, "rejected": {}, "topologies": {"direct": 2, "chain": 2, "star": 1}}
+{"patterns": 7, "signatures": {"classique": 2, "sans-types": 3}, "rejected": {}, "topologies": {"direct": 3, "chain": 3, "triangle": 1}}
+{"patterns": 13, "signatures": {"classique": 3, "sans-types": 4}, "rejected": {}, "topologies": {"direct": 4, "chain": 8, "cycle": 1}}
+{"patterns": 10, "signatures": {"classique": 3, "sans-types": 5}, "rejected": {}, "topologies": {"direct": 4, "chain": 6}}

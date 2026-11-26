@@ -1,0 +1,11 @@
+SELECT * WHERE {
+  ?centre <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.nobelprize.org/terms/Laureate> .
+  ?centre <http://data.nobelprize.org/terms/laureateAward> ?v1 .
+  ?centre <http://data.nobelprize.org/terms/nobelPrize> ?v2 .
+  ?centre <http://www.w3.org/2000/01/rdf-schema#label> ?v4 .
+  ?centre <http://xmlns.com/foaf/0.1/name> ?v5 .
+  FILTER (isIRI(?v1))
+  FILTER (isIRI(?v2))
+  FILTER (isLiteral(?v4) && DATATYPE(?v4) = <http://www.w3.org/2001/XMLSchema#string>)
+  FILTER (isLiteral(?v5) && DATATYPE(?v5) = <http://www.w3.org/2001/XMLSchema#string>)
+}

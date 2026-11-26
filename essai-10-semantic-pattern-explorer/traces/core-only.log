@@ -1,0 +1,2 @@
+0.1.0
+{"patterns": 7, "signatures": {"classique": 2, "sans-types": 3}, "rejected": {}, "topologies": {"direct": 3, "chain": 3, "triangle": 1}}

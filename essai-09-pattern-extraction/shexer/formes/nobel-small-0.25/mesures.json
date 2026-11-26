@@ -1,0 +1,9 @@
+{
+  "erreur_api_profil": "Shaper._check_correct_output_params() missing 2 required positional arguments: 'to_uml_path' and 'rdfconfig_directory'",
+  "graphe": "nobel-small",
+  "inverse": false,
+  "pic_rss_octets": 71729152,
+  "secondes_avec_shacl_et_profil": 0.047367500001200824,
+  "secondes_extraction_et_shex": 0.034266334001586074,
+  "seuil": 0.25
+}

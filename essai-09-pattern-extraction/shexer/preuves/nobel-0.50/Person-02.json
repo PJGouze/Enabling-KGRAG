@@ -1,0 +1,92 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1000"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1000"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/nobelPrize"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2021"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1001"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1001"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/nobelPrize"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Physics/2021"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1002"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1002"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/nobelPrize"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2021"
+      }
+    ]
+  ]
+]

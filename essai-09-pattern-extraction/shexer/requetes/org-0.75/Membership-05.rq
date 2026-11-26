@@ -1,0 +1,9 @@
+SELECT * WHERE {
+  ?centre <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/org#Membership> .
+  ?centre <http://www.w3.org/ns/org#member> ?v2 .
+  ?v2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .
+  ?centre <http://www.w3.org/ns/org#organization> ?v3 .
+  ?v3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/org#OrganizationalUnit> .
+  ?centre <http://www.w3.org/ns/org#role> ?v4 .
+  ?v4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/org#Role> .
+}

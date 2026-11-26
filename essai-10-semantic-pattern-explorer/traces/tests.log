@@ -1,0 +1,18 @@
+test_activated_methods (test_explorer.Explorer.test_activated_methods) ... ok
+test_filters_support_none_versus_zero_and_pagination (test_explorer.Explorer.test_filters_support_none_versus_zero_and_pagination) ... ok
+test_framework_smoke (test_explorer.Explorer.test_framework_smoke) ... 2026-11-26 17:49:59.838 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-26 17:50:00.009 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-26 17:50:00.009 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_graph_assets_local_and_payload_escaped (test_explorer.Explorer.test_graph_assets_local_and_payload_escaped) ... ok
+test_match_and_portable_metadata (test_explorer.Explorer.test_match_and_portable_metadata) ... ok
+test_orientation_parallel_loop_and_shared_node (test_explorer.Explorer.test_orientation_parallel_loop_and_shared_node) ... ok
+test_schema_load_and_dangling_reference (test_explorer.Explorer.test_schema_load_and_dangling_reference) ... ok
+test_selection_transitions_every_visible_filter (test_explorer.Explorer.test_selection_transitions_every_visible_filter) ... ok
+test_worker_deadline_applies_without_polling (test_explorer.Explorer.test_worker_deadline_applies_without_polling) ... ok
+test_worker_support_and_cancel (test_explorer.Explorer.test_worker_support_and_cancel) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 1.436s
+
+OK

@@ -1,0 +1,16 @@
+alias.json.gz 5 valid
+boucle.json.gz 3 valid
+chaine2.json.gz 3 valid
+chaine3.json.gz 6 valid
+cycle.json.gz 7 valid
+deux-centres.json.gz 12 valid
+directe.json.gz 1 valid
+etoile.json.gz 7 valid
+nobel-small.json.gz 4201 valid
+nobel.json.gz 4260 valid
+org-negatif.json.gz 234 valid
+org.json.gz 185 valid
+paralleles.json.gz 5 valid
+triangle.json.gz 7 valid
+voies-communes.json.gz 13 valid
+voies-separees.json.gz 10 valid

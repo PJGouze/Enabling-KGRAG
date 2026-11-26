@@ -1,0 +1,4 @@
+SELECT (COUNT(DISTINCT ?centre) AS ?centres) (COUNT(*) AS ?liaisons) WHERE {
+  ?v1 <http://purl.org/dc/terms/hasPart> ?centre .
+  ?centre <http://data.nobelprize.org/terms/laureate> ?v2 .
+}

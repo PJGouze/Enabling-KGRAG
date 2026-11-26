@@ -1,0 +1,9 @@
+PREFIX n: <http://data.nobelprize.org/terms/>
+SELECT ?laureat ?attribution WHERE {
+  VALUES (?annee ?categorie) { (2014 <http://data.nobelprize.org/resource/category/Chemistry>) }
+  ?attribution a n:LaureateAward ;
+      n:year ?annee ;
+      n:category ?categorie ;
+      n:laureate ?laureat .
+}
+ORDER BY ?laureat ?attribution

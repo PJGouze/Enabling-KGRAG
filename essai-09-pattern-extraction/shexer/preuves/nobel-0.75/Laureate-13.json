@@ -1,0 +1,202 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/laureateAward"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Physics/1901/1"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Physics/1901/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/LaureateAward"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/nobelPrize"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/nobelprize/Physics/1901"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/birthPlace"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/country/Germany"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/country/Germany"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/Country"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/property/dateOfBirth"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1845-03-27"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/2000/01/rdf-schema#label"
+      },
+      {
+        "type": "literal",
+        "value": "Wilhelm Conrad Röntgen"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/birthday"
+      },
+      {
+        "datatype": "http://www.w3.org/2001/XMLSchema#date",
+        "type": "literal",
+        "value": "1845-03-27"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/familyName"
+      },
+      {
+        "type": "literal",
+        "value": "Röntgen"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/gender"
+      },
+      {
+        "type": "literal",
+        "value": "male"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/givenName"
+      },
+      {
+        "type": "literal",
+        "value": "Wilhelm Conrad"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/name"
+      },
+      {
+        "type": "literal",
+        "value": "Wilhelm Conrad Röntgen"
+      }
+    ]
+  ]
+]

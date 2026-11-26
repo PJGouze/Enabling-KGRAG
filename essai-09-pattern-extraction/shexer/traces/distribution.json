@@ -1,0 +1,28 @@
+{
+  "version": "2.7.3.1",
+  "requires_python": null,
+  "license": null,
+  "requires_dist": [
+    "Flask",
+    "Flask-Cors",
+    "rdflib",
+    "SPARQLWrapper",
+    "wlighter",
+    "plantuml",
+    "python-xz",
+    "lightrdf",
+    "six"
+  ],
+  "distribution": [
+    {
+      "fichier": "shexer-2.7.3.1-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/14/21/34935b7c595733216d67c793b663669686b4da1f248b28bedb772c0a996e/shexer-2.7.3.1-py3-none-any.whl",
+      "sha256": "15ff890e8d0ed3ca77ef3c34d705a26f9b4d0faf4524a65eeb69f1041ee7cb4e"
+    },
+    {
+      "fichier": "shexer-2.7.3.1.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/9d/b8/e821ffa3c595084e86f297f9c0b842207fd1f20369969bd699f9f2ed7b90/shexer-2.7.3.1.tar.gz",
+      "sha256": "78d75cdaa7f1fc6f4404930c2031c4f7c4639a552939bb360ab56cf4cd8d47b3"
+    }
+  ]
+}

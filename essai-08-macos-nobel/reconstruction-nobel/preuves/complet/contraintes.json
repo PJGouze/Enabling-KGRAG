@@ -1,0 +1,360 @@
+{
+  "constantes": [
+    {
+      "type": "uri",
+      "value": "http://data.nobelprize.org/terms/LaureateAward"
+    },
+    {
+      "type": "uri",
+      "value": "http://data.nobelprize.org/terms/category"
+    },
+    {
+      "type": "uri",
+      "value": "http://data.nobelprize.org/terms/laureate"
+    },
+    {
+      "type": "uri",
+      "value": "http://data.nobelprize.org/terms/year"
+    },
+    {
+      "type": "uri",
+      "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+    }
+  ],
+  "entites_reponse": [
+    [
+      "http://data.nobelprize.org/resource/laureate/909"
+    ],
+    [
+      "http://data.nobelprize.org/resource/laureate/910"
+    ],
+    [
+      "http://data.nobelprize.org/resource/laureate/911"
+    ]
+  ],
+  "motifs": [
+    [
+      {
+        "type": "variable",
+        "value": "attribution"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/LaureateAward"
+      }
+    ],
+    [
+      {
+        "type": "variable",
+        "value": "attribution"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/category"
+      },
+      {
+        "type": "variable",
+        "value": "categorie"
+      }
+    ],
+    [
+      {
+        "type": "variable",
+        "value": "attribution"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/laureate"
+      },
+      {
+        "type": "variable",
+        "value": "laureat"
+      }
+    ],
+    [
+      {
+        "type": "variable",
+        "value": "attribution"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/year"
+      },
+      {
+        "type": "variable",
+        "value": "annee"
+      }
+    ]
+  ],
+  "projection": [
+    "laureat",
+    "attribution"
+  ],
+  "solutions": [
+    {
+      "liaisons": {
+        "annee": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2014"
+        },
+        "attribution": {
+          "type": "uri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909"
+        },
+        "categorie": {
+          "type": "uri",
+          "value": "http://data.nobelprize.org/resource/category/Chemistry"
+        },
+        "laureat": {
+          "type": "uri",
+          "value": "http://data.nobelprize.org/resource/laureate/909"
+        }
+      },
+      "preuve": [
+        [
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909"
+          },
+          {
+            "type": "uri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/terms/LaureateAward"
+          }
+        ],
+        [
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/category/Chemistry"
+          }
+        ],
+        [
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/laureate/909"
+          }
+        ],
+        [
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2014"
+          }
+        ]
+      ]
+    },
+    {
+      "liaisons": {
+        "annee": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2014"
+        },
+        "attribution": {
+          "type": "uri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910"
+        },
+        "categorie": {
+          "type": "uri",
+          "value": "http://data.nobelprize.org/resource/category/Chemistry"
+        },
+        "laureat": {
+          "type": "uri",
+          "value": "http://data.nobelprize.org/resource/laureate/910"
+        }
+      },
+      "preuve": [
+        [
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910"
+          },
+          {
+            "type": "uri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/terms/LaureateAward"
+          }
+        ],
+        [
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/category/Chemistry"
+          }
+        ],
+        [
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/laureate/910"
+          }
+        ],
+        [
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2014"
+          }
+        ]
+      ]
+    },
+    {
+      "liaisons": {
+        "annee": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2014"
+        },
+        "attribution": {
+          "type": "uri",
+          "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911"
+        },
+        "categorie": {
+          "type": "uri",
+          "value": "http://data.nobelprize.org/resource/category/Chemistry"
+        },
+        "laureat": {
+          "type": "uri",
+          "value": "http://data.nobelprize.org/resource/laureate/911"
+        }
+      },
+      "preuve": [
+        [
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911"
+          },
+          {
+            "type": "uri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/terms/LaureateAward"
+          }
+        ],
+        [
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/category/Chemistry"
+          }
+        ],
+        [
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/laureate/911"
+          }
+        ],
+        [
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911"
+          },
+          {
+            "type": "uri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2014"
+          }
+        ]
+      ]
+    }
+  ],
+  "values": [
+    [
+      {
+        "annee": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "type": "literal",
+          "value": "2014"
+        },
+        "categorie": {
+          "type": "uri",
+          "value": "http://data.nobelprize.org/resource/category/Chemistry"
+        }
+      }
+    ]
+  ],
+  "variables_cibles": [
+    "laureat"
+  ],
+  "variables_partagees": [
+    "attribution"
+  ]
+}

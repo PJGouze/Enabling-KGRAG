@@ -1,0 +1,14 @@
+{
+  "appartenance_anonyme_coherente": true,
+  "appartenance_kg": true,
+  "communs": 4,
+  "couverture_reference": true,
+  "egalite_stricte": false,
+  "f1": 0.5,
+  "manquants": 0,
+  "precision": 0.3333333333333333,
+  "rappel": 1.0,
+  "satisfaction_motif": true,
+  "supplementaires": 8,
+  "triplets_groundes_absents": 0
+}

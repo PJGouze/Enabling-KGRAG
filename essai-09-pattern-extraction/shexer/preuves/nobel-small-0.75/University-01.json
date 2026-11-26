@@ -1,0 +1,92 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Aarhus_University"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/University"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Aarhus_University"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/city"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/city/Aarhus"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Argonne_National_Laboratory"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/University"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Argonne_National_Laboratory"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/city"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/city/Argonne%2C_IL"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Australian_National_University"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/University"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Australian_National_University"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/city"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/city/Weston_Creek"
+      }
+    ]
+  ]
+]

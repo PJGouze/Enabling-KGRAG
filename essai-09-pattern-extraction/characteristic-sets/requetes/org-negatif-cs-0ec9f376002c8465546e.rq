@@ -1,0 +1,4 @@
+SELECT (COUNT(DISTINCT ?centre) AS ?centres) (COUNT(*) AS ?liaisons) WHERE {
+  ?centre <http://xmlns.com/foaf/0.1/firstName> ?v1 .
+  ?centre <http://xmlns.com/foaf/0.1/surname> ?v2 .
+}

@@ -1,0 +1,110 @@
+@startuml
+
+object ":City" as _City {
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://dbpedia.org/ontology/City] 
+http://www.w3.org/2000/01/rdf-schema#label : http://www.w3.org/2001/XMLSchema#string 3
+}
+
+object ":Country" as _Country {
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://dbpedia.org/ontology/Country] 
+http://www.w3.org/2000/01/rdf-schema#label : http://www.w3.org/2001/XMLSchema#string 3
+}
+
+object ":Laureate" as _Laureate {
+http://data.nobelprize.org/terms/laureateAward : IRI +
+http://data.nobelprize.org/terms/nobelPrize : IRI +
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://data.nobelprize.org/terms/Laureate] 
+http://www.w3.org/2000/01/rdf-schema#label : http://www.w3.org/2001/XMLSchema#string 
+http://xmlns.com/foaf/0.1/name : http://www.w3.org/2001/XMLSchema#string +
+http://dbpedia.org/ontology/birthPlace : IRI +
+http://dbpedia.org/property/dateOfBirth : http://www.w3.org/2001/XMLSchema#date 
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://xmlns.com/foaf/0.1/Person] 
+http://xmlns.com/foaf/0.1/birthday : http://www.w3.org/2001/XMLSchema#date 
+http://xmlns.com/foaf/0.1/familyName : http://www.w3.org/2001/XMLSchema#string 
+http://xmlns.com/foaf/0.1/gender : http://www.w3.org/2001/XMLSchema#string 
+http://xmlns.com/foaf/0.1/givenName : http://www.w3.org/2001/XMLSchema#string 
+http://dbpedia.org/ontology/affiliation : IRI +
+http://dbpedia.org/property/dateOfDeath : http://www.w3.org/2001/XMLSchema#date 
+http://dbpedia.org/ontology/deathPlace : IRI +
+}
+
+object ":Person" as _Person {
+http://data.nobelprize.org/terms/laureateAward : IRI +
+http://data.nobelprize.org/terms/nobelPrize : IRI +
+http://dbpedia.org/ontology/birthPlace : IRI +
+http://dbpedia.org/property/dateOfBirth : http://www.w3.org/2001/XMLSchema#date 
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://data.nobelprize.org/terms/Laureate] 
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://xmlns.com/foaf/0.1/Person] 
+http://www.w3.org/2000/01/rdf-schema#label : http://www.w3.org/2001/XMLSchema#string 
+http://xmlns.com/foaf/0.1/birthday : http://www.w3.org/2001/XMLSchema#date 
+http://xmlns.com/foaf/0.1/familyName : http://www.w3.org/2001/XMLSchema#string 
+http://xmlns.com/foaf/0.1/gender : http://www.w3.org/2001/XMLSchema#string 
+http://xmlns.com/foaf/0.1/givenName : http://www.w3.org/2001/XMLSchema#string 
+http://xmlns.com/foaf/0.1/name : http://www.w3.org/2001/XMLSchema#string 
+http://dbpedia.org/ontology/affiliation : IRI +
+http://dbpedia.org/property/dateOfDeath : http://www.w3.org/2001/XMLSchema#date 
+http://dbpedia.org/ontology/deathPlace : IRI +
+}
+
+object ":Organization" as _Organization {
+http://schema.org/foundingLocation : NONLITERAL +
+http://purl.org/dc/terms/created : http://www.w3.org/2001/XMLSchema#date 
+http://schema.org/foundingDate : http://www.w3.org/2001/XMLSchema#date 
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://data.nobelprize.org/terms/Laureate] 
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://xmlns.com/foaf/0.1/Organization] 
+http://www.w3.org/2000/01/rdf-schema#label : http://www.w3.org/2001/XMLSchema#string 
+http://xmlns.com/foaf/0.1/name : http://www.w3.org/2001/XMLSchema#string +
+}
+
+object ":LaureateAward" as _LaureateAward {
+http://data.nobelprize.org/terms/category : IRI 
+http://data.nobelprize.org/terms/laureate : IRI 
+http://data.nobelprize.org/terms/motivation : http://www.w3.org/2001/XMLSchema#string 2
+http://data.nobelprize.org/terms/share : http://www.w3.org/2001/XMLSchema#integer 
+http://data.nobelprize.org/terms/sortOrder : http://www.w3.org/2001/XMLSchema#integer 
+http://data.nobelprize.org/terms/year : http://www.w3.org/2001/XMLSchema#integer 
+http://purl.org/dc/terms/isPartOf : IRI 
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://data.nobelprize.org/terms/LaureateAward] 
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://dbpedia.org/ontology/Award] 
+http://www.w3.org/2000/01/rdf-schema#label : http://www.w3.org/2001/XMLSchema#string 3
+http://data.nobelprize.org/terms/university : IRI +
+}
+
+object ":Award" as _Award {
+http://data.nobelprize.org/terms/category : IRI 
+http://data.nobelprize.org/terms/laureate : IRI +
+http://data.nobelprize.org/terms/year : http://www.w3.org/2001/XMLSchema#integer 
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://dbpedia.org/ontology/Award] 
+http://www.w3.org/2000/01/rdf-schema#label : http://www.w3.org/2001/XMLSchema#string 3
+http://data.nobelprize.org/terms/motivation : http://www.w3.org/2001/XMLSchema#string 2
+http://data.nobelprize.org/terms/share : http://www.w3.org/2001/XMLSchema#integer 
+http://data.nobelprize.org/terms/sortOrder : http://www.w3.org/2001/XMLSchema#integer 
+http://purl.org/dc/terms/isPartOf : IRI 
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://data.nobelprize.org/terms/LaureateAward] 
+http://data.nobelprize.org/terms/university : IRI +
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://data.nobelprize.org/terms/NobelPrize] 
+http://data.nobelprize.org/terms/categoryOrder : http://www.w3.org/2001/XMLSchema#integer 
+}
+
+object ":NobelPrize" as _NobelPrize {
+http://data.nobelprize.org/terms/category : IRI 
+http://data.nobelprize.org/terms/categoryOrder : http://www.w3.org/2001/XMLSchema#integer 
+http://data.nobelprize.org/terms/year : http://www.w3.org/2001/XMLSchema#integer 
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://data.nobelprize.org/terms/NobelPrize] 
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://dbpedia.org/ontology/Award] 
+http://www.w3.org/2000/01/rdf-schema#label : http://www.w3.org/2001/XMLSchema#string 3
+}
+
+object ":University" as _University {
+http://dbpedia.org/ontology/city : IRI 
+http://dbpedia.org/ontology/country : IRI +
+http://www.w3.org/1999/02/22-rdf-syntax-ns#type : [http://dbpedia.org/ontology/University] 
+http://www.w3.org/2000/01/rdf-schema#label : http://www.w3.org/2001/XMLSchema#string 3
+}
+
+_Organization --> _LaureateAward : http://data.nobelprize.org/terms/laureateAward
+_Organization --> _NobelPrize : http://data.nobelprize.org/terms/nobelPrize
+_Award --> _LaureateAward : http://purl.org/dc/terms/hasPart
+_NobelPrize --> _Laureate : http://data.nobelprize.org/terms/laureate
+_NobelPrize --> _LaureateAward : http://purl.org/dc/terms/hasPart
+@enduml

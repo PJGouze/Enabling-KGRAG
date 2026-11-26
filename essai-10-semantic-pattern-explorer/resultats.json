@@ -1,0 +1,268 @@
+{
+  "browser": {
+    "nobel": {
+      "catalogue_page_seconds": 1.5230218329998024,
+      "external_requests": 0,
+      "filter_seconds": 0.8741570839993074,
+      "inspector_render_seconds": 0.8693587090019719,
+      "overview_and_load_seconds": 5.026166291001573,
+      "python_rss_bytes_end": 290832384,
+      "scenario": "startup files",
+      "selected_pattern_id": "str-f1b2ca26aaf7e3ca96b203b3",
+      "startup_seconds": 0.5146583750029095,
+      "worker_recount_seconds": 3.4397955000022193
+    },
+    "nobel-small": {
+      "catalogue_page_seconds": 1.121652207999432,
+      "external_requests": 0,
+      "filter_seconds": 0.2492530830022588,
+      "inspector_render_seconds": 0.9001923750001879,
+      "overview_and_load_seconds": 3.668120292000822,
+      "python_rss_bytes_end": 223002624,
+      "scenario": "startup files",
+      "selected_pattern_id": "str-f1b2ca26aaf7e3ca96b203b3",
+      "startup_seconds": 0.4661577090009814,
+      "worker_recount_seconds": 1.9124154999990424
+    },
+    "org": {
+      "catalogue_page_seconds": 1.0607538750009553,
+      "external_requests": 0,
+      "filter_seconds": 0.13416624999808846,
+      "inspector_render_seconds": 0.25976545899902703,
+      "overview_and_load_seconds": 0.9612054999997781,
+      "python_rss_bytes_end": 158924800,
+      "scenario": "upload",
+      "selected_pattern_id": "str-8ff4dea1f109124ae10b8271",
+      "startup_seconds": 0.47840554199865437,
+      "worker_recount_seconds": 1.4081107909987622
+    },
+    "org-negatif": {
+      "catalogue_page_seconds": 0.4251953749990207,
+      "external_requests": 0,
+      "filter_seconds": 0.1251732089986035,
+      "inspector_render_seconds": 0.26540299999760464,
+      "overview_and_load_seconds": 0.992182750000211,
+      "python_rss_bytes_end": 164954112,
+      "scenario": "startup files",
+      "selected_pattern_id": "str-8ff4dea1f109124ae10b8271",
+      "startup_seconds": 0.5415516670000216,
+      "worker_recount_seconds": 1.3918874160008272
+    }
+  },
+  "catalogue_and_rdf": {
+    "boucle": {
+      "arcs": 1,
+      "bgp": "SELECT ?v0 WHERE {\n  ?v0 <urn:multicentres:p> ?v0 .\n}\n",
+      "directed_cycle": true,
+      "family": "loop",
+      "id": "str-ab820cb1183d70b20df25aaf",
+      "proof_verified": true
+    },
+    "nobel": {
+      "catalogue_index_seconds": 0.11254987500069547,
+      "catalogue_load_validate_seconds": 2.876166416997876,
+      "catalogue_sha256": "ba030b372bba29b42a3c35590f476835485212d43df0714fc125d70bd1e00bf1",
+      "controls": {
+        "N01": {
+          "arcs": 1,
+          "bgp": "SELECT ?v0 ?v1 WHERE {\n  ?v0 <http://data.nobelprize.org/terms/laureate> ?v1 .\n}\n",
+          "directed_cycle": false,
+          "family": "direct",
+          "id": "str-9786621b0085a793390a7f64",
+          "proof_verified": true
+        },
+        "N02": {
+          "arcs": 2,
+          "bgp": "SELECT ?v0 ?v1 ?v2 WHERE {\n  ?v0 <http://data.nobelprize.org/terms/laureate> ?v2 .\n  ?v1 <http://purl.org/dc/terms/hasPart> ?v0 .\n}\n",
+          "directed_cycle": false,
+          "family": "chain",
+          "id": "str-c1457d4b443da1a86878d288",
+          "proof_verified": true
+        },
+        "N03": {
+          "arcs": 3,
+          "bgp": "SELECT ?v0 ?v1 ?v2 ?v3 WHERE {\n  ?v0 <http://data.nobelprize.org/terms/category> ?v1 .\n  ?v0 <http://data.nobelprize.org/terms/year> ?v2 .\n  ?v0 <http://purl.org/dc/terms/hasPart> ?v3 .\n}\n",
+          "directed_cycle": false,
+          "family": "star",
+          "id": "str-060d976fd8a6faaa42424295",
+          "proof_verified": true
+        },
+        "N04": {
+          "arcs": 5,
+          "bgp": "SELECT ?v0 ?v1 ?v2 ?v3 ?v4 WHERE {\n  ?v0 <http://data.nobelprize.org/terms/category> ?v2 .\n  ?v0 <http://data.nobelprize.org/terms/laureate> ?v3 .\n  ?v0 <http://data.nobelprize.org/terms/year> ?v4 .\n  ?v0 <http://purl.org/dc/terms/hasPart> ?v1 .\n  ?v1 <http://data.nobelprize.org/terms/laureate> ?v3 .\n}\n",
+          "directed_cycle": false,
+          "family": "cycle",
+          "id": "str-f1b2ca26aaf7e3ca96b203b3",
+          "proof_verified": true
+        },
+        "N04-triangle": {
+          "arcs": 3,
+          "bgp": "SELECT ?v0 ?v1 ?v2 WHERE {\n  ?v0 <http://data.nobelprize.org/terms/laureate> ?v2 .\n  ?v0 <http://purl.org/dc/terms/hasPart> ?v1 .\n  ?v1 <http://data.nobelprize.org/terms/laureate> ?v2 .\n}\n",
+          "directed_cycle": false,
+          "family": "triangle",
+          "id": "str-d3b1f36718e771a02a89bfdb",
+          "proof_verified": true
+        },
+        "datatype": {
+          "arcs": 5,
+          "bgp": "SELECT ?v0 ?v1 ?v2 ?v3 ?v4 WHERE {\n  ?v0 <http://data.nobelprize.org/terms/category> ?v2 .\n  ?v0 <http://data.nobelprize.org/terms/laureate> ?v3 .\n  ?v0 <http://data.nobelprize.org/terms/sortOrder> ?v4 .\n  ?v0 <http://purl.org/dc/terms/isPartOf> ?v1 .\n  ?v1 <http://data.nobelprize.org/terms/laureate> ?v3 .\n}\n",
+          "directed_cycle": false,
+          "family": "cycle",
+          "id": "str-000ea078d92acf2e8c4be31e",
+          "proof_verified": true,
+          "term": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "language": {
+          "arcs": 3,
+          "bgp": "SELECT ?v0 ?v1 ?v2 ?v3 WHERE {\n  ?v0 <http://data.nobelprize.org/terms/motivation> ?v1 .\n  ?v0 <http://data.nobelprize.org/terms/sortOrder> ?v2 .\n  ?v0 <http://purl.org/dc/terms/isPartOf> ?v3 .\n}\n",
+          "directed_cycle": false,
+          "family": "star",
+          "id": "str-00510302e71dd214de66e47a",
+          "proof_verified": true,
+          "term": "en"
+        },
+        "year-category": {
+          "arcs": 3,
+          "bgp": "SELECT ?v0 ?v1 ?v2 ?v3 WHERE {\n  ?v0 <http://data.nobelprize.org/terms/category> ?v1 .\n  ?v0 <http://data.nobelprize.org/terms/laureate> ?v2 .\n  ?v0 <http://data.nobelprize.org/terms/year> ?v3 .\n}\n",
+          "directed_cycle": false,
+          "family": "star",
+          "id": "str-d52237da12ebd12a44cfc389",
+          "proof_verified": true
+        }
+      },
+      "patterns": 4260
+    },
+    "nobel-small": {
+      "catalogue_index_seconds": 0.14607941699796356,
+      "catalogue_load_validate_seconds": 3.0110910830007924,
+      "catalogue_sha256": "85617b902593db30e1e76d6707bff4f9b27913aedd019c931b7a64e5e636132f",
+      "controls": {
+        "N01": {
+          "arcs": 1,
+          "bgp": "SELECT ?v0 ?v1 WHERE {\n  ?v0 <http://data.nobelprize.org/terms/laureate> ?v1 .\n}\n",
+          "directed_cycle": false,
+          "family": "direct",
+          "id": "str-9786621b0085a793390a7f64",
+          "proof_verified": true
+        },
+        "N02": {
+          "arcs": 2,
+          "bgp": "SELECT ?v0 ?v1 ?v2 WHERE {\n  ?v0 <http://data.nobelprize.org/terms/laureate> ?v2 .\n  ?v1 <http://purl.org/dc/terms/hasPart> ?v0 .\n}\n",
+          "directed_cycle": false,
+          "family": "chain",
+          "id": "str-c1457d4b443da1a86878d288",
+          "proof_verified": true
+        },
+        "N03": {
+          "arcs": 3,
+          "bgp": "SELECT ?v0 ?v1 ?v2 ?v3 WHERE {\n  ?v0 <http://data.nobelprize.org/terms/category> ?v1 .\n  ?v0 <http://data.nobelprize.org/terms/year> ?v2 .\n  ?v0 <http://purl.org/dc/terms/hasPart> ?v3 .\n}\n",
+          "directed_cycle": false,
+          "family": "star",
+          "id": "str-060d976fd8a6faaa42424295",
+          "proof_verified": true
+        },
+        "N04": {
+          "arcs": 5,
+          "bgp": "SELECT ?v0 ?v1 ?v2 ?v3 ?v4 WHERE {\n  ?v0 <http://data.nobelprize.org/terms/category> ?v2 .\n  ?v0 <http://data.nobelprize.org/terms/laureate> ?v3 .\n  ?v0 <http://data.nobelprize.org/terms/year> ?v4 .\n  ?v0 <http://purl.org/dc/terms/hasPart> ?v1 .\n  ?v1 <http://data.nobelprize.org/terms/laureate> ?v3 .\n}\n",
+          "directed_cycle": false,
+          "family": "cycle",
+          "id": "str-f1b2ca26aaf7e3ca96b203b3",
+          "proof_verified": true
+        },
+        "N04-triangle": {
+          "arcs": 3,
+          "bgp": "SELECT ?v0 ?v1 ?v2 WHERE {\n  ?v0 <http://data.nobelprize.org/terms/laureate> ?v2 .\n  ?v0 <http://purl.org/dc/terms/hasPart> ?v1 .\n  ?v1 <http://data.nobelprize.org/terms/laureate> ?v2 .\n}\n",
+          "directed_cycle": false,
+          "family": "triangle",
+          "id": "str-d3b1f36718e771a02a89bfdb",
+          "proof_verified": true
+        },
+        "datatype": {
+          "arcs": 5,
+          "bgp": "SELECT ?v0 ?v1 ?v2 ?v3 ?v4 WHERE {\n  ?v0 <http://data.nobelprize.org/terms/category> ?v2 .\n  ?v0 <http://data.nobelprize.org/terms/laureate> ?v3 .\n  ?v0 <http://data.nobelprize.org/terms/sortOrder> ?v4 .\n  ?v0 <http://purl.org/dc/terms/isPartOf> ?v1 .\n  ?v1 <http://data.nobelprize.org/terms/laureate> ?v3 .\n}\n",
+          "directed_cycle": false,
+          "family": "cycle",
+          "id": "str-000ea078d92acf2e8c4be31e",
+          "proof_verified": true,
+          "term": "http://www.w3.org/2001/XMLSchema#integer"
+        },
+        "language": {
+          "arcs": 3,
+          "bgp": "SELECT ?v0 ?v1 ?v2 ?v3 WHERE {\n  ?v0 <http://data.nobelprize.org/terms/motivation> ?v1 .\n  ?v0 <http://data.nobelprize.org/terms/sortOrder> ?v2 .\n  ?v0 <http://purl.org/dc/terms/isPartOf> ?v3 .\n}\n",
+          "directed_cycle": false,
+          "family": "star",
+          "id": "str-00510302e71dd214de66e47a",
+          "proof_verified": true,
+          "term": "en"
+        },
+        "year-category": {
+          "arcs": 3,
+          "bgp": "SELECT ?v0 ?v1 ?v2 ?v3 WHERE {\n  ?v0 <http://data.nobelprize.org/terms/category> ?v1 .\n  ?v0 <http://data.nobelprize.org/terms/laureate> ?v2 .\n  ?v0 <http://data.nobelprize.org/terms/year> ?v3 .\n}\n",
+          "directed_cycle": false,
+          "family": "star",
+          "id": "str-d52237da12ebd12a44cfc389",
+          "proof_verified": true
+        }
+      },
+      "patterns": 4201
+    },
+    "org": {
+      "catalogue_index_seconds": 0.020379915997182252,
+      "catalogue_load_validate_seconds": 0.12543225000263192,
+      "catalogue_sha256": "df675af934ddd8f6e7198f0fc05a8914675ef8d50be69246d6cc87340de8b152",
+      "controls": {
+        "ORG": {
+          "arcs": 3,
+          "bgp": "SELECT ?v0 ?v1 ?v2 ?v3 WHERE {\n  ?v0 <http://www.w3.org/ns/org#member> ?v1 .\n  ?v0 <http://www.w3.org/ns/org#organization> ?v2 .\n  ?v0 <http://www.w3.org/ns/org#role> ?v3 .\n}\n",
+          "directed_cycle": false,
+          "family": "star",
+          "id": "str-8ff4dea1f109124ae10b8271",
+          "proof_verified": true
+        }
+      },
+      "patterns": 185
+    },
+    "org-negatif": {
+      "catalogue_index_seconds": 0.0025373339994985145,
+      "catalogue_load_validate_seconds": 0.15740974999789614,
+      "catalogue_sha256": "f95e4ebb02cb44c1ebe85d299b48fe0782b1345263bfe7550962bcda1aa69ee5",
+      "controls": {
+        "ORG": {
+          "arcs": 3,
+          "bgp": "SELECT ?v0 ?v1 ?v2 ?v3 WHERE {\n  ?v0 <http://www.w3.org/ns/org#member> ?v1 .\n  ?v0 <http://www.w3.org/ns/org#organization> ?v2 .\n  ?v0 <http://www.w3.org/ns/org#role> ?v3 .\n}\n",
+          "directed_cycle": false,
+          "family": "star",
+          "id": "str-8ff4dea1f109124ae10b8271",
+          "proof_verified": true
+        }
+      },
+      "patterns": 234
+    },
+    "paralleles": {
+      "arcs": 2,
+      "bgp": "SELECT ?v0 ?v1 WHERE {\n  ?v0 <urn:multicentres:p> ?v1 .\n  ?v0 <urn:multicentres:q> ?v1 .\n}\n",
+      "directed_cycle": false,
+      "family": "star",
+      "id": "str-a7580201ccfb8cea8a442d1c",
+      "proof_verified": true
+    }
+  },
+  "core_without_explorer": "verified",
+  "graph_interactions": {
+    "boucle": {
+      "edge_selection": true,
+      "edges": 1,
+      "pan": true
+    },
+    "paralleles": {
+      "edge_selection": true,
+      "edges": 2,
+      "pan": true
+    }
+  },
+  "tests": {
+    "failed": 0,
+    "historical": 72,
+    "new": 10
+  }
+}

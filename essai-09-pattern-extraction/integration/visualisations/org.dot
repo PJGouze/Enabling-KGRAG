@@ -1,0 +1,10 @@
+digraph motif {
+  rankdir=LR;
+  "variable:v0" [label="?v0"];
+  "variable:v1" [label="?v1"];
+  "variable:v2" [label="?v2"];
+  "variable:v3" [label="?v3"];
+  "variable:v0" -> "variable:v1" [label="member"];
+  "variable:v0" -> "variable:v2" [label="organization"];
+  "variable:v0" -> "variable:v3" [label="role"];
+}

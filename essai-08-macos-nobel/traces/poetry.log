@@ -1,0 +1,57 @@
++zsh:7> which poetry
+/Users/pierrejeangouze/.local/share/enabling-kgrag/poetry/bin/poetry
++zsh:8> poetry --version
+Poetry (version 2.5.2)
++zsh:9> poetry check --lock
+All set!
++zsh:10> poetry env info
+
+Virtualenv
+Python:         3.12.6
+Implementation: CPython
+Path:           NA
+Executable:     NA
+
+Base
+Platform:   darwin
+OS:         posix
+Python:     3.12.6
+Path:       /opt/homebrew/opt/python@3.12/Frameworks/Python.framework/Versions/3.12
+Executable: /opt/homebrew/opt/python@3.12/Frameworks/Python.framework/Versions/3.12/bin/python3.12
++zsh:11> poetry env list
++zsh:12> poetry env use /Users/pierrejeangouze/.local/share/enabling-kgrag/python/cpython-3.12.3-macos-aarch64-none/bin/python3.12
+Creating virtualenv enabling-kgrag in /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv
+Using virtualenv: /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv
++zsh:13> poetry install
+Installing dependencies from lock file
+
+Package operations: 2 installs, 0 updates, 0 removals
+
+  - Installing pyparsing (3.3.3)
+  - Installing rdflib (7.6.0)
++zsh:14> poetry env info
+
+Virtualenv
+Python:         3.12.3
+Implementation: CPython
+Path:           /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv
+Executable:     /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python
+Valid:          True
+
+Base
+Platform:   darwin
+OS:         posix
+Python:     3.12.3
+Path:       /Users/pierrejeangouze/.local/share/enabling-kgrag/python/cpython-3.12.3-macos-aarch64-none
+Executable: /Users/pierrejeangouze/.local/share/enabling-kgrag/python/cpython-3.12.3-macos-aarch64-none/bin/python3.12
++zsh:15> poetry env list
+.venv (Activated)
++zsh:16> poetry run python -c 'import sys,platform,rdflib,pyparsing; print(sys.version,sys.executable,sys.base_prefix,platform.machine(),rdflib.__version__,pyparsing.__version__,sep=chr(10))'
+3.12.3 (main, Apr 15 2024, 17:43:11) [Clang 17.0.6 ]
+/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python
+/Users/pierrejeangouze/.local/share/enabling-kgrag/python/cpython-3.12.3-macos-aarch64-none
+arm64
+7.6.0
+3.3.3
++zsh:17> poetry run python -m pip check
+No broken requirements found.

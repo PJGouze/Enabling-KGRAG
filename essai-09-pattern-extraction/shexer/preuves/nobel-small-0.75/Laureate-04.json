@@ -1,0 +1,92 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/birthPlace"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/city/Copenhagen"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1016"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/birthPlace"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/country/Denmark"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/1022"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/birthPlace"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/city/Chicago%2C_IL"
+      }
+    ]
+  ]
+]

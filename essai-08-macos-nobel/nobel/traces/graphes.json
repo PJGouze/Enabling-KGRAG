@@ -1,0 +1,34 @@
+{
+  "head" : {
+    "vars" : [
+      "g",
+      "triplets"
+    ]
+  },
+  "results" : {
+    "bindings" : [
+      {
+        "g" : {
+          "type" : "uri",
+          "value" : "https://data.nobelprize.org/store/6"
+        },
+        "triplets" : {
+          "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+          "type" : "literal",
+          "value" : "43881"
+        }
+      },
+      {
+        "g" : {
+          "type" : "uri",
+          "value" : "https://data.nobelprize.org/store/7"
+        },
+        "triplets" : {
+          "datatype" : "http://www.w3.org/2001/XMLSchema#integer",
+          "type" : "literal",
+          "value" : "56"
+        }
+      }
+    ]
+  }
+}

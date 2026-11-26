@@ -1,0 +1,8 @@
+PREFIX n: <http://data.nobelprize.org/terms/>
+PREFIX dct: <http://purl.org/dc/terms/>
+SELECT ?prix ?attribution ?laureat WHERE {
+  VALUES ?prix { <http://data.nobelprize.org/resource/nobelprize/Chemistry/2014> }
+  ?prix dct:hasPart ?attribution .
+  ?attribution n:laureate ?laureat .
+}
+ORDER BY ?laureat ?attribution

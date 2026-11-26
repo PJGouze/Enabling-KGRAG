@@ -1,0 +1,118 @@
+{
+  "http://www.w3.org/2006/vcard/ns#Home": {
+    "http://www.w3.org/2006/vcard/ns#country-name": {
+      "http://www.w3.org/2001/XMLSchema#string": {
+        "1": 6,
+        "+": 6
+      }
+    },
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
+      "http://www.w3.org/2006/vcard/ns#Home": {
+        "1": 6
+      }
+    }
+  },
+  "http://xmlns.com/foaf/0.1/Person": {
+    "http://www.w3.org/2006/vcard/ns#hasAddress": {
+      "BNode": {
+        "1": 6,
+        "+": 6
+      },
+      "%<http://weso.es/shapes/Home>": {
+        "1": 6,
+        "+": 6
+      }
+    },
+    "http://xmlns.com/foaf/0.1/surname": {
+      "http://www.w3.org/2001/XMLSchema#string": {
+        "1": 6,
+        "+": 6
+      }
+    },
+    "http://xmlns.com/foaf/0.1/firstName": {
+      "http://www.w3.org/2001/XMLSchema#string": {
+        "1": 6,
+        "+": 6
+      }
+    },
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
+      "http://xmlns.com/foaf/0.1/Person": {
+        "1": 6
+      }
+    }
+  },
+  "http://www.w3.org/ns/org#Organization": {
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
+      "http://www.w3.org/ns/org#Organization": {
+        "1": 1
+      }
+    }
+  },
+  "http://www.w3.org/ns/org#OrganizationalUnit": {
+    "http://www.w3.org/2000/01/rdf-schema#label": {
+      "http://www.w3.org/2001/XMLSchema#string": {
+        "1": 2,
+        "+": 2
+      }
+    },
+    "http://www.w3.org/ns/org#unitOf": {
+      "IRI": {
+        "1": 2,
+        "+": 2
+      },
+      "%<http://weso.es/shapes/Organization>": {
+        "1": 2,
+        "+": 2
+      }
+    },
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
+      "http://www.w3.org/ns/org#OrganizationalUnit": {
+        "1": 2
+      }
+    }
+  },
+  "http://www.w3.org/ns/org#Role": {
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
+      "http://www.w3.org/ns/org#Role": {
+        "1": 4
+      }
+    }
+  },
+  "http://www.w3.org/ns/org#Membership": {
+    "http://www.w3.org/ns/org#role": {
+      "IRI": {
+        "1": 6,
+        "+": 6
+      },
+      "%<http://weso.es/shapes/Role>": {
+        "1": 6,
+        "+": 6
+      }
+    },
+    "http://www.w3.org/ns/org#organization": {
+      "IRI": {
+        "1": 6,
+        "+": 6
+      },
+      "%<http://weso.es/shapes/OrganizationalUnit>": {
+        "1": 6,
+        "+": 6
+      }
+    },
+    "http://www.w3.org/ns/org#member": {
+      "IRI": {
+        "1": 6,
+        "+": 6
+      },
+      "%<http://weso.es/shapes/Person>": {
+        "1": 6,
+        "+": 6
+      }
+    },
+    "http://www.w3.org/1999/02/22-rdf-syntax-ns#type": {
+      "http://www.w3.org/ns/org#Membership": {
+        "1": 6
+      }
+    }
+  }
+}

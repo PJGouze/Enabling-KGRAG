@@ -1,0 +1,10 @@
+....................2026-11-26 18:13:46.238 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-26 18:13:46.341 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-11-26 18:13:46.341 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+...........<home>/.local/share/enabling-kgrag/python/cpython-3.12.3-macos-aarch64-none/lib/python3.12/tempfile.py:936: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/kgrag-input-xn0rw8nk'>
+  _warnings.warn(warn_message, ResourceWarning)
+......
+----------------------------------------------------------------------
+Ran 37 tests in 1.841s
+
+OK

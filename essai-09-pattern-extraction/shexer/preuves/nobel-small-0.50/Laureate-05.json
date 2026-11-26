@@ -1,0 +1,92 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/deathPlace"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/city/Copenhagen"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/102"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/deathPlace"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/country/Denmark"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/116"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureate/116"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/deathPlace"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/city/St._Paul%2C_MN"
+      }
+    ]
+  ]
+]

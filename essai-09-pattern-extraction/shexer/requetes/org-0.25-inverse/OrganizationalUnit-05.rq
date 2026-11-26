@@ -1,0 +1,8 @@
+SELECT * WHERE {
+  ?centre <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/org#OrganizationalUnit> .
+  ?centre <http://www.w3.org/2000/01/rdf-schema#label> ?v2 .
+  ?v3 <http://www.w3.org/ns/org#organization> ?centre .
+  ?centre <http://www.w3.org/ns/org#unitOf> ?v4 .
+  ?v4 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/org#Organization> .
+  FILTER (isLiteral(?v2) && DATATYPE(?v2) = <http://www.w3.org/2001/XMLSchema#string>)
+}

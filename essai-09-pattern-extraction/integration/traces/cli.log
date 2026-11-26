@@ -1,0 +1,230 @@
+{"patterns": 7, "signatures": {"classique": 2, "sans-types": 3}, "rejected": {}, "topologies": {"direct": 3, "chain": 3, "triangle": 1}}
+{
+  "effective_constraints": {
+    "guards": [],
+    "types": []
+  },
+  "evidence": [
+    {
+      "binding": {
+        "v0": {
+          "kind": "iri",
+          "value": "urn:multicentres:n0"
+        },
+        "v1": {
+          "kind": "iri",
+          "value": "urn:multicentres:n1"
+        },
+        "v2": {
+          "kind": "iri",
+          "value": "urn:multicentres:n2"
+        }
+      },
+      "triples": [
+        [
+          {
+            "kind": "iri",
+            "value": "urn:multicentres:n0"
+          },
+          {
+            "kind": "iri",
+            "value": "urn:multicentres:p"
+          },
+          {
+            "kind": "iri",
+            "value": "urn:multicentres:n1"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "urn:multicentres:n0"
+          },
+          {
+            "kind": "iri",
+            "value": "urn:multicentres:r"
+          },
+          {
+            "kind": "iri",
+            "value": "urn:multicentres:n2"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "urn:multicentres:n1"
+          },
+          {
+            "kind": "iri",
+            "value": "urn:multicentres:q"
+          },
+          {
+            "kind": "iri",
+            "value": "urn:multicentres:n2"
+          }
+        ]
+      ]
+    }
+  ],
+  "graph": {
+    "edges": [
+      {
+        "directed": true,
+        "id": "relation-0",
+        "kind": "relation",
+        "label": "urn:multicentres:p",
+        "predicate": "urn:multicentres:p",
+        "source": "variable:v0",
+        "target": "variable:v1"
+      },
+      {
+        "directed": true,
+        "id": "relation-1",
+        "kind": "relation",
+        "label": "urn:multicentres:r",
+        "predicate": "urn:multicentres:r",
+        "source": "variable:v0",
+        "target": "variable:v2"
+      },
+      {
+        "directed": true,
+        "id": "relation-2",
+        "kind": "relation",
+        "label": "urn:multicentres:q",
+        "predicate": "urn:multicentres:q",
+        "source": "variable:v1",
+        "target": "variable:v2"
+      }
+    ],
+    "guards": [],
+    "nodes": [
+      {
+        "id": "variable:v0",
+        "label": "?v0",
+        "term": {
+          "kind": "variable",
+          "value": "v0"
+        }
+      },
+      {
+        "id": "variable:v1",
+        "label": "?v1",
+        "term": {
+          "kind": "variable",
+          "value": "v1"
+        }
+      },
+      {
+        "id": "variable:v2",
+        "label": "?v2",
+        "term": {
+          "kind": "variable",
+          "value": "v2"
+        }
+      }
+    ],
+    "root": null
+  },
+  "identifiers": {
+    "rooted_pattern_id": null,
+    "semantic_pattern_id": "sem-0b520c0c52f9aab32beae84a",
+    "structural_pattern_id": "str-440f33701747dbaee82d3edc",
+    "template_id": null,
+    "topology_id": "top-172cb3e0c814791fedd82f9b"
+  },
+  "observed_profiles": {
+    "v0": {
+      "labels": [],
+      "observed_types": [],
+      "outgoing_cardinalities": {
+        "urn:multicentres:p": 1,
+        "urn:multicentres:r": 1
+      },
+      "term": {
+        "kind": "iri",
+        "value": "urn:multicentres:n0"
+      }
+    },
+    "v1": {
+      "labels": [],
+      "observed_types": [],
+      "outgoing_cardinalities": {
+        "urn:multicentres:q": 1
+      },
+      "term": {
+        "kind": "iri",
+        "value": "urn:multicentres:n1"
+      }
+    },
+    "v2": {
+      "labels": [],
+      "observed_types": [],
+      "outgoing_cardinalities": {},
+      "term": {
+        "kind": "iri",
+        "value": "urn:multicentres:n2"
+      }
+    }
+  },
+  "possible_roots": [],
+  "provenance": [
+    {
+      "method": "composition",
+      "origin": "fermeture de triangle observée"
+    }
+  ],
+  "question_roles": {
+    "answers": [],
+    "parameters": [],
+    "template_status": "reserved"
+  },
+  "topology": {
+    "connected_components": 1,
+    "family": "triangle",
+    "tags": [
+      "multi_center"
+    ]
+  },
+  "validation": {
+    "bindings_lower_bound": 1,
+    "budget_exceeded": false,
+    "distinct_bindings": null,
+    "distinct_centers": null,
+    "distinct_proofs": null,
+    "images_by_variable": null,
+    "injective_mni": null,
+    "support_status": "unknown",
+    "witness_status": "verified"
+  }
+}
+{
+  "status": "exact",
+  "budget_exceeded": false,
+  "reason": null,
+  "distinct_bindings": 1,
+  "distinct_proofs": 1,
+  "images_by_variable": {
+    "v0": 1,
+    "v1": 1,
+    "v2": 1
+  },
+  "distinct_centers": null,
+  "injective_mni": 1,
+  "bindings_lower_bound": 1,
+  "injective_mni_lower_bound": 1,
+  "witness": {
+    "v0": {
+      "kind": "iri",
+      "value": "urn:multicentres:n0"
+    },
+    "v1": {
+      "kind": "iri",
+      "value": "urn:multicentres:n1"
+    },
+    "v2": {
+      "kind": "iri",
+      "value": "urn:multicentres:n2"
+    }
+  },
+  "states": 3
+}

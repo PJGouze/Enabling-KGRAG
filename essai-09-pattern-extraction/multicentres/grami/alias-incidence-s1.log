@@ -1,0 +1,2476 @@
+Freq Label: 0 with size: 2
+Freq Label: 3 with size: 1
+Freq Label: 4 with size: 1
+0
+1
+0
+0
+(0 1: 0 1 1 1)
+(0 1: 0 1 2 1)
+(0 1: 1 2 0 1)
+(0 1: 2 2 0 1)
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+e 0 1 1
+
+called pruned lists
+called Automorphism pruned lists
+1
+0
+Freq: 1
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+e 0 1 1
+
+called pruned lists
+called Automorphism pruned lists
+1
+0
+Freq: 1
+-------------------------Looking into frequency of: v 0 3
+v 1 0
+e 0 1 2
+
+called pruned lists
+called Automorphism pruned lists
+1
+0
+Freq: 1
+-------------------------Looking into frequency of: v 0 4
+v 1 0
+e 0 1 2
+
+called pruned lists
+called Automorphism pruned lists
+1
+0
+Freq: 1
+Initial with Gedge (0 1: 0 1 1 1) code: v 0 0
+v 1 3
+e 0 1 1
+
+Initial with Gedge (0 1: 0 1 2 1) code: v 0 0
+v 1 4
+e 0 1 1
+
+Initial with Gedge (0 1: 1 2 0 1) code: v 0 3
+v 1 0
+e 0 1 2
+
+Initial with Gedge (0 1: 2 2 0 1) code: v 0 4
+v 1 0
+e 0 1 2
+
+calculating is Canonical?...
+....is Canonical
+Extending code: v 0 0
+v 1 3
+e 0 1 1
+
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+e 0 1 1
+e 1 0 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+e 0 1 1
+e 1 0 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+e 0 1 1
+e 1 2 1
+
+called pruned lists
+called Automorphism pruned lists
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+e 0 1 1
+e 1 2 2
+
+called pruned lists
+called Automorphism pruned lists
+2
+1
+0
+Freq: 1
+Extending code: v 0 0
+v 1 3
+v 2 0
+e 0 1 1
+e 1 2 2
+
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+e 0 1 1
+e 1 2 2
+e 2 1 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 3
+e 0 1 1
+e 1 2 2
+e 2 3 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+
+called pruned lists
+called Automorphism pruned lists
+3
+2
+1
+0
+Freq: 1
+Extending code: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 1
+
+called pruned lists
+called Automorphism pruned lists
+4
+3
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+
+called pruned lists
+called Automorphism pruned lists
+4
+3
+2
+1
+0
+Freq: 1
+Extending code: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 0 3 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 0 3 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 3 2 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 3 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 3 4 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 3 4 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 4 3 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 4 3 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 2 4 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 3
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 2 4 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 2 4 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 3
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 4 2 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 4 2 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 3
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 4 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 4 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 1 4 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 4 1 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 4 1 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 3
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 0 4 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 0 4 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 3
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 0 4 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 0 4 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 3
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 4 0 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 4 0 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 3
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 4 0 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 0 2
+e 4 0 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 0 3 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 0 3 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 2 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 4 1
+
+called pruned lists
+called Automorphism pruned lists
+4
+3
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 3 4 2
+
+called pruned lists
+called Automorphism pruned lists
+4
+3
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 4 3 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 4 3 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 2 4 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 3
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 2 4 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 2 4 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 3
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 4 2 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 4 2 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 3
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 4 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 4 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 1 4 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 4 1 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 4 1 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 3
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 0 4 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 0 4 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 3
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 0 4 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 0 4 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 3
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 4 0 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 4 0 1
+
+called pruned lists
+called Automorphism pruned lists
+4
+3
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 3
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 4 0 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+e 4 0 2
+
+called pruned lists
+called Automorphism pruned lists
+4
+3
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 3
+e 0 1 1
+e 1 2 2
+e 2 3 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 2 3 2
+
+called pruned lists
+called Automorphism pruned lists
+3
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 3
+e 0 1 1
+e 1 2 2
+e 3 2 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 3 2 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 3
+e 0 1 1
+e 1 2 2
+e 3 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 3 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 0
+e 0 1 1
+e 1 2 2
+e 1 3 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 0
+e 0 1 1
+e 1 2 2
+e 3 1 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 0
+e 0 1 1
+e 1 2 2
+e 3 1 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 3
+e 0 1 1
+e 1 2 2
+e 0 3 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 0 3 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 3
+e 0 1 1
+e 1 2 2
+e 0 3 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 0 3 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 3
+e 0 1 1
+e 1 2 2
+e 3 0 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 3 0 1
+
+called pruned lists
+called Automorphism pruned lists
+3
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 3
+e 0 1 1
+e 1 2 2
+e 3 0 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 3 0 2
+
+called pruned lists
+called Automorphism pruned lists
+3
+2
+1
+0
+Freq: 1
+Extending code: v 0 0
+v 1 3
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 3 0 2
+
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 3 0 2
+e 3 4 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 3 0 2
+e 3 4 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 3 0 2
+e 4 3 1
+
+called pruned lists
+called Automorphism pruned lists
+4
+3
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 0
+e 0 1 1
+e 1 2 2
+e 3 0 2
+e 4 3 2
+
+called pruned lists
+called Automorphism pruned lists
+4
+3
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+v 3 4
+v 4 4
+e 0 1 1
+e 1 2 2
+e 3 0 2
+e 4 0 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+e 0 1 1
+e 2 1 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 0
+e 0 1 1
+e 2 1 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 3
+e 0 1 1
+e 0 2 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+e 0 1 1
+e 0 2 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 3
+e 0 1 1
+e 0 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+e 0 1 1
+e 0 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 3
+e 0 1 1
+e 2 0 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+e 0 1 1
+e 2 0 1
+
+called pruned lists
+called Automorphism pruned lists
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 3
+e 0 1 1
+e 2 0 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+e 0 1 1
+e 2 0 2
+
+called pruned lists
+called Automorphism pruned lists
+2
+1
+0
+Freq: 1
+Extending code: v 0 0
+v 1 3
+v 2 4
+e 0 1 1
+e 2 0 2
+
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+v 3 0
+e 0 1 1
+e 2 0 2
+e 2 3 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+v 3 0
+e 0 1 1
+e 2 0 2
+e 2 3 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+v 3 0
+e 0 1 1
+e 2 0 2
+e 3 2 1
+
+called pruned lists
+called Automorphism pruned lists
+3
+2
+1
+0
+Freq: 1
+Extending code: v 0 0
+v 1 3
+v 2 4
+v 3 0
+e 0 1 1
+e 2 0 2
+e 3 2 1
+
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+v 3 0
+v 4 4
+e 0 1 1
+e 2 0 2
+e 3 2 1
+e 3 4 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+v 3 0
+v 4 3
+e 0 1 1
+e 2 0 2
+e 3 2 1
+e 3 4 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+v 3 0
+v 4 4
+e 0 1 1
+e 2 0 2
+e 3 2 1
+e 3 4 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+v 3 0
+v 4 3
+e 0 1 1
+e 2 0 2
+e 3 2 1
+e 4 3 1
+
+called pruned lists
+called Automorphism pruned lists
+4
+3
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+v 3 0
+v 4 4
+e 0 1 1
+e 2 0 2
+e 3 2 1
+e 4 3 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+v 3 0
+v 4 3
+e 0 1 1
+e 2 0 2
+e 3 2 1
+e 4 3 2
+
+called pruned lists
+called Automorphism pruned lists
+4
+3
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+v 3 0
+v 4 4
+e 0 1 1
+e 2 0 2
+e 3 2 1
+e 4 3 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+v 3 0
+v 4 0
+e 0 1 1
+e 2 0 2
+e 3 2 1
+e 4 2 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+v 3 0
+v 4 0
+e 0 1 1
+e 2 0 2
+e 3 2 1
+e 4 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+v 3 0
+v 4 4
+e 0 1 1
+e 2 0 2
+e 3 2 1
+e 4 0 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+v 3 0
+e 0 1 1
+e 2 0 2
+e 3 2 2
+
+called pruned lists
+called Automorphism pruned lists
+3
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 3
+v 2 4
+v 3 4
+e 0 1 1
+e 2 0 2
+e 3 0 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+Extending code: v 0 0
+v 1 4
+e 0 1 1
+
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+e 0 1 1
+e 1 0 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+e 0 1 1
+e 1 0 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+e 0 1 1
+e 1 2 1
+
+called pruned lists
+called Automorphism pruned lists
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+e 0 1 1
+e 1 2 2
+
+called pruned lists
+called Automorphism pruned lists
+2
+1
+0
+Freq: 1
+Extending code: v 0 0
+v 1 4
+v 2 0
+e 0 1 1
+e 1 2 2
+
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+e 0 1 1
+e 1 2 2
+e 2 1 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 2 3 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 3
+e 0 1 1
+e 1 2 2
+e 2 3 2
+
+called pruned lists
+called Automorphism pruned lists
+3
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 2 3 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 3
+e 0 1 1
+e 1 2 2
+e 3 2 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 3 2 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 3
+e 0 1 1
+e 1 2 2
+e 3 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 3 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 0
+e 0 1 1
+e 1 2 2
+e 1 3 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 0
+e 0 1 1
+e 1 2 2
+e 3 1 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 0
+e 0 1 1
+e 1 2 2
+e 3 1 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 0 3 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 3
+e 0 1 1
+e 1 2 2
+e 0 3 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 0 3 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 3
+e 0 1 1
+e 1 2 2
+e 3 0 1
+
+called pruned lists
+called Automorphism pruned lists
+3
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 3 0 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 3
+e 0 1 1
+e 1 2 2
+e 3 0 2
+
+called pruned lists
+called Automorphism pruned lists
+3
+2
+1
+0
+Freq: 1
+Extending code: v 0 0
+v 1 4
+v 2 0
+v 3 3
+e 0 1 1
+e 1 2 2
+e 3 0 2
+
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 3
+v 4 0
+e 0 1 1
+e 1 2 2
+e 3 0 2
+e 3 4 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 3
+v 4 0
+e 0 1 1
+e 1 2 2
+e 3 0 2
+e 3 4 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 3
+v 4 0
+e 0 1 1
+e 1 2 2
+e 3 0 2
+e 4 3 2
+
+called pruned lists
+called Automorphism pruned lists
+4
+3
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 3
+v 4 3
+e 0 1 1
+e 1 2 2
+e 3 0 2
+e 4 0 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 3
+v 4 4
+e 0 1 1
+e 1 2 2
+e 3 0 2
+e 4 0 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+v 3 4
+e 0 1 1
+e 1 2 2
+e 3 0 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+e 0 1 1
+e 2 1 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 0
+e 0 1 1
+e 2 1 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 4
+e 0 1 1
+e 0 2 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 3
+e 0 1 1
+e 0 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 4
+e 0 1 1
+e 0 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 3
+e 0 1 1
+e 2 0 1
+
+called pruned lists
+called Automorphism pruned lists
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 4
+e 0 1 1
+e 2 0 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 3
+e 0 1 1
+e 2 0 2
+
+called pruned lists
+called Automorphism pruned lists
+2
+1
+0
+Freq: 1
+Extending code: v 0 0
+v 1 4
+v 2 3
+e 0 1 1
+e 2 0 2
+
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 3
+v 3 0
+e 0 1 1
+e 2 0 2
+e 2 3 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 3
+v 3 0
+e 0 1 1
+e 2 0 2
+e 2 3 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 3
+v 3 0
+e 0 1 1
+e 2 0 2
+e 3 2 2
+
+called pruned lists
+called Automorphism pruned lists
+3
+2
+1
+0
+into TMP Part 1
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 3
+v 3 3
+e 0 1 1
+e 2 0 2
+e 3 0 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 3
+v 3 4
+e 0 1 1
+e 2 0 2
+e 3 0 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 0
+v 1 4
+v 2 4
+e 0 1 1
+e 2 0 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+Extending code: v 0 3
+v 1 0
+e 0 1 2
+
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 3
+v 1 0
+v 2 4
+e 0 1 2
+e 2 1 1
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 3
+v 1 0
+v 2 3
+e 0 1 2
+e 2 1 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 3
+v 1 0
+v 2 4
+e 0 1 2
+e 2 1 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 3
+v 1 0
+v 2 0
+e 0 1 2
+e 0 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+Extending code: v 0 4
+v 1 0
+e 0 1 2
+
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 4
+v 1 0
+v 2 4
+e 0 1 2
+e 2 1 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is Canonical
+-------------------------Looking into frequency of: v 0 4
+v 1 0
+v 2 0
+e 0 1 2
+e 0 2 2
+
+called pruned lists
+Freq: 0
+calculating is Canonical?...
+....is NOT Canonical
+calculating is Canonical?...
+....is NOT Canonical
+        0.13 real         0.19 user         0.03 sys
+            51036160  maximum resident set size
+                   0  average shared memory size
+                   0  average unshared data size
+                   0  average unshared stack size
+               10352  page reclaims
+                   0  page faults
+                   0  swaps
+                   0  block input operations
+                   0  block output operations
+                   0  messages sent
+                   0  messages received
+                   0  signals received
+                   1  voluntary context switches
+                1084  involuntary context switches
+          1557676965  instructions retired
+           695779834  cycles elapsed
+            35227520  peak memory footprint

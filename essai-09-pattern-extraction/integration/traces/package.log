@@ -1,0 +1,22 @@
+All set!
+Building enabling-kgrag (0.1.0)
+Building sdist
+  - Building sdist
+  - Built enabling_kgrag-0.1.0.tar.gz
+Building wheel
+  - Building wheel
+  - Built enabling_kgrag-0.1.0-py3-none-any.whl
+Processing /tmp/kgrag-release.SiCsncC2/enabling_kgrag-0.1.0-py3-none-any.whl
+Installing collected packages: enabling-kgrag
+Successfully installed enabling-kgrag-0.1.0
+Wheel and sdist checked. The wheel includes the schema and no experimental datasets.
+usage: enabling-kgrag [-h] {extract,inspect,validate} ...
+
+positional arguments:
+  {extract,inspect,validate}
+    extract             Discover patterns in a local RDF graph
+    inspect             Display one catalogue entry
+    validate            Recompute support for one catalogue entry
+
+options:
+  -h, --help            show this help message and exit

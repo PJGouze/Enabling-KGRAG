@@ -1,0 +1,92 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1905/164"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/Award"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1905/164"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/university"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Munich_University"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1929/186"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/Award"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1929/186"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/university"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/London_University"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1946/204"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://dbpedia.org/ontology/Award"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1946/204"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/terms/university"
+      },
+      {
+        "type": "uri",
+        "value": "http://data.nobelprize.org/resource/university/Cornell_University"
+      }
+    ]
+  ]
+]

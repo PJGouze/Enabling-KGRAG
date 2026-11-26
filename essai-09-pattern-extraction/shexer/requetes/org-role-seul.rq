@@ -1,0 +1,7 @@
+PREFIX ex: <https://abc.def/ghi/>
+PREFIX org: <http://www.w3.org/ns/org#>
+SELECT ?personne ?affectation WHERE {
+  ?affectation a org:Membership ;
+    org:role ex:chiefResearchOfficer ;
+    org:member ?personne .
+}

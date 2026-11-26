@@ -1,0 +1,11 @@
+SELECT ?annee ?attribution ?categorie ?laureat ?prix WHERE {
+  VALUES (?prix) { (<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>) }
+  ?attribution <http://data.nobelprize.org/terms/laureate> ?laureat .
+  ?prix <http://data.nobelprize.org/terms/category> ?categorie .
+  ?prix <http://data.nobelprize.org/terms/laureate> ?laureat .
+  ?prix <http://data.nobelprize.org/terms/year> ?annee .
+  ?prix <http://purl.org/dc/terms/hasPart> ?attribution .
+  ?attribution <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.nobelprize.org/terms/LaureateAward> .
+  ?laureat <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.nobelprize.org/terms/Laureate> .
+  ?prix <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.nobelprize.org/terms/NobelPrize> .
+}

@@ -1,0 +1,119 @@
+"""Local command-line interface."""
+import argparse
+import json
+from dataclasses import replace
+from pathlib import Path
+
+from . import Catalogue, ExtractionConfig, ValidationBudget, export_dot, extract_patterns, load_kg, recompute_support
+from .semantic_profiles import shexer_shacl_profile
+
+
+def main(argv=None):
+    parser = argparse.ArgumentParser(prog="enabling-kgrag")
+    commands = parser.add_subparsers(dest="command", required=True)
+    extract = commands.add_parser("extract", help="Discover patterns in a local RDF graph")
+    extract.add_argument("--kg", required=True)
+    extract.add_argument("--output", required=True, help="JSON or JSON.gz")
+    extract.add_argument("--format", choices=("turtle", "nt"))
+    extract.add_argument("--ontology")
+    extract.add_argument("--profile", choices=("deterministic", "09b", "09c"), default="deterministic")
+    extract.add_argument("--config", type=Path, help="JSON ExtractionConfig, overrides profile")
+    extract.add_argument("--no-composition", action="store_true")
+    extract.add_argument("--shexer-shacl", help="Optional local SHACL export to annotate the catalogue")
+    inspect = commands.add_parser("inspect", help="Display one catalogue entry")
+    inspect.add_argument("--catalogue", required=True)
+    inspect.add_argument("--pattern", required=True)
+    inspect.add_argument("--dot")
+    validate = commands.add_parser("validate", help="Recompute support for one catalogue entry")
+    validate.add_argument("--catalogue", required=True)
+    validate.add_argument("--pattern", required=True)
+    validate.add_argument("--kg", required=True)
+    validate.add_argument("--format", choices=("turtle", "nt"))
+    validate.add_argument("--bindings", type=int, default=2500)
+    validate.add_argument("--states", type=int, default=16000)
+    validate.add_argument("--seconds", type=float)
+    from .sampling import MEASURES, STRATA, STRATEGIES
+
+    sample = commands.add_parser("sample", help="Build or replay a structural generation plan")
+    sample.add_argument("--catalogue", required=True)
+    source = sample.add_mutually_exclusive_group(required=True)
+    source.add_argument("--selection", type=Path)
+    source.add_argument("--plan", type=Path)
+    sample.add_argument("--config", type=Path)
+    sample.add_argument("--support-observations", type=Path, help="Exact or incomplete recount observations as JSON")
+    sample.add_argument("--strategy", choices=STRATEGIES)
+    sample.add_argument("--stratum", choices=STRATA)
+    sample.add_argument("--support-measure", choices=MEASURES)
+    sample.add_argument("--unavailable", choices=("error", "exclude"))
+    sample.add_argument("--target", type=int)
+    sample.add_argument("--seed", type=int)
+    sample.add_argument("--output", required=True)
+    sample.add_argument("--kg", type=Path, help="Matching local graph for optional RDF sampling")
+    sample.add_argument("--pattern", help="Selected structural ID for RDF sampling")
+    sample.add_argument("--instances", type=Path, help="Separate output for sampled RDF evidence")
+    explore = commands.add_parser("explore", help="Launch the optional local Semantic Pattern Explorer")
+    explore.add_argument("--port", type=int, default=8501)
+    explore.add_argument("--kg", type=Path, help="Local RDF file to open at startup")
+    explore.add_argument("--catalogue", type=Path, help="Local JSON or JSON.gz catalogue to open at startup")
+    args = parser.parse_args(argv)
+    try:
+        if args.command == "explore":
+            from .explorer import launch
+
+            return launch(args.port, kg=args.kg, catalogue=args.catalogue)
+        if args.command == "extract":
+            config = (ExtractionConfig.from_dict(json.loads(args.config.read_text())) if args.config
+                      else ExtractionConfig.profile(args.profile))
+            if args.no_composition:
+                config = replace(config, composition=False)
+            kg = load_kg(args.kg, format=args.format, ontology=args.ontology)
+            profile = shexer_shacl_profile(args.shexer_shacl) if args.shexer_shacl else None
+            catalogue = extract_patterns(kg, config, semantic_profile=profile)
+            catalogue.export(args.output)
+            print(json.dumps(catalogue.document["statistics"], ensure_ascii=False))
+            return 0
+        catalogue = Catalogue.load(args.catalogue)
+        if args.command == "sample":
+            from .sampling import build_plan, config_from_dict, load_plan, sample_instantiations, save_plan
+
+            overrides = {key: getattr(args, key) for key in
+                         ("strategy", "stratum", "support_measure", "unavailable", "target", "seed")
+                         if getattr(args, key) is not None}
+            if args.plan:
+                if args.config or args.support_observations or overrides:
+                    raise ValueError("A generation plan already contains its configuration")
+                plan = load_plan(catalogue, args.plan)
+            else:
+                config = json.loads(args.config.read_text()) if args.config else {}
+                observed = json.loads(args.support_observations.read_text()) if args.support_observations else None
+                plan = build_plan(catalogue, json.loads(args.selection.read_text()),
+                                  config_from_dict(config | overrides), observed)
+            sampling_options = (args.kg, args.pattern, args.instances)
+            if any(sampling_options):
+                if not all(sampling_options) or args.pattern not in plan["selection"]["pattern_ids"]:
+                    raise ValueError("RDF sampling requires --kg, --pattern (selected), and --instances")
+                if args.instances.resolve() == Path(args.output).resolve():
+                    raise ValueError("Use distinct destinations for plans and RDF samples")
+                evidence = sample_instantiations(load_kg(args.kg), catalogue, args.pattern,
+                                                 config_from_dict(plan["configuration"]))
+                args.instances.write_text(json.dumps(evidence, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            save_plan(catalogue, plan, args.output)
+            return 0
+        if args.command == "inspect":
+            data = catalogue.inspect(args.pattern)
+            if args.dot:
+                export_dot(data["graph"], args.dot)
+        else:
+            kg = load_kg(args.kg, format=args.format)
+            if kg.metadata["graph_sha256"] != catalogue.document["kg"]["graph_sha256"]:
+                raise ValueError("The RDF graph fingerprint differs from the catalogue")
+            budget = ValidationBudget(bindings=args.bindings, states=args.states, seconds=args.seconds)
+            data = recompute_support(kg, catalogue.pattern(args.pattern), budget)
+        print(json.dumps(data, ensure_ascii=False, indent=2))
+        return 0
+    except (OSError, ValueError, TypeError, KeyError) as error:
+        parser.exit(2, f"enabling-kgrag: {error}\n")
+
+
+if __name__ == "__main__":
+    main()

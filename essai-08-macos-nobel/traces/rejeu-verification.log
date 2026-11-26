@@ -1,0 +1,53 @@
++ set -euo pipefail
++ export PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1 PYTHONUTF8=1 LC_ALL=C
++ PYTHONHASHSEED=0
++ PYTHONDONTWRITEBYTECODE=1
++ PYTHONUTF8=1
++ LC_ALL=C
+++ git rev-parse --show-toplevel
++ racine=/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG
++ rapport=/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel
++ sortie=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.HaUQCTU5Dq/sorties
++ commit=5563e16359e20a2da90bb6da8871eacf70cad1ba
+++ cd /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG
+++ poetry env info --executable
++ python=/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python
++ mkdir /var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.HaUQCTU5Dq/sorties
+++ cd /var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.HaUQCTU5Dq/sorties
+++ pwd
++ sortie=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.HaUQCTU5Dq/sorties
+++ mktemp -d
++ travail=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.R7W2ow9MZh
++ trap 'rm -rf -- "$travail"' EXIT
++ mkdir /var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.R7W2ow9MZh/archive
++ git -C /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG archive 5563e16359e20a2da90bb6da8871eacf70cad1ba -- essai-02-queryfy-local/upstream/org.ttl essai-04-template-kgqa essai-05-q2forge essai-06-q2forge-ontology essai-07-q2forge-diagnostic
++ tar -xf - -C /var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.R7W2ow9MZh/archive
++ [[ -n '' ]]
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python -m pip install --require-hashes --no-deps --only-binary=:all: --target /var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.R7W2ow9MZh/yaml -r /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel/rejeu/pyyaml-verrou.txt
+Collecting PyYAML==6.0.3 (from -r /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel/rejeu/pyyaml-verrou.txt (line 1))
+  Using cached pyyaml-6.0.3-cp312-cp312-macosx_11_0_arm64.whl (173 kB)
+Installing collected packages: PyYAML
+Successfully installed PyYAML-6.0.3
++ export PYTHONPATH=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.R7W2ow9MZh/yaml
++ PYTHONPATH=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.R7W2ow9MZh/yaml
++ cd /var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.R7W2ow9MZh/archive
++ controle kg
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel/rejeu/controles.py kg
++ cp essai-04-template-kgqa/charles.json essai-04-template-kgqa/charles.rq .
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python essai-04-template-kgqa/rejouer.py charles.json
++ controle pilote
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel/rejeu/controles.py pilote
++ cp charles.rq charles.dataset.json charles.resultat.json /var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.HaUQCTU5Dq/sorties/
++ controle reconstruction
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel/rejeu/controles.py reconstruction
++ cp essai-05-q2forge/org-jointure-negative.ttl /var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.HaUQCTU5Dq/sorties/
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python -m unittest discover -s essai-05-q2forge -v
++ controle ontologies
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel/rejeu/controles.py ontologies
++ controle qwen
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-08-macos-nobel/rejeu/controles.py qwen
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python -m unittest discover -s essai-06-q2forge-ontology -v
++ /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python -m unittest discover -s essai-07-q2forge-diagnostic -v
++ cmp essai-06-q2forge-ontology/configurations/org-label.ttl /dev/fd/63
+++ git -C /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG show 5563e16359e20a2da90bb6da8871eacf70cad1ba:essai-06-q2forge-ontology/configurations/org-label.ttl
++ rm -rf -- /var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp.R7W2ow9MZh

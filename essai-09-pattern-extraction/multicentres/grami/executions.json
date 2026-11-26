@@ -1,0 +1,1033 @@
+{
+  "alias-direct-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpbozj8nfj/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 0,
+    "motif_attendu_present": true,
+    "motifs_bruts": 3,
+    "rss_octets": 43974656,
+    "secondes_mur": 0.12763220899978478,
+    "secondes_natives": 0.051,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "alias-incidence-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpmj5scjpv/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 10,
+    "motif_attendu_present": true,
+    "motifs_bruts": 13,
+    "rss_octets": 51036160,
+    "secondes_mur": 0.18722175000038987,
+    "secondes_natives": 0.083,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "boucle-direct-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp0wrg_jvy/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 0,
+    "motif_attendu_present": false,
+    "motifs_bruts": 0,
+    "rss_octets": 42483712,
+    "secondes_mur": 0.13240029199914716,
+    "secondes_natives": 0.038,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "boucle-incidence-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpll_ery6x/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 2,
+    "motif_attendu_present": true,
+    "motifs_bruts": 3,
+    "rss_octets": 43909120,
+    "secondes_mur": 0.12568587500027206,
+    "secondes_natives": 0.049,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "chaine2-direct-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpry_2ktl9/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 0,
+    "motif_attendu_present": true,
+    "motifs_bruts": 3,
+    "rss_octets": 43991040,
+    "secondes_mur": 0.13261258300008194,
+    "secondes_natives": 0.05,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "chaine2-incidence-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp8vywjga4/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 7,
+    "motif_attendu_present": true,
+    "motifs_bruts": 10,
+    "rss_octets": 49283072,
+    "secondes_mur": 0.1876057919998857,
+    "secondes_natives": 0.075,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "chaine3-direct-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmps8zy1dq8/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 0,
+    "motif_attendu_present": true,
+    "motifs_bruts": 6,
+    "rss_octets": 48398336,
+    "secondes_mur": 0.18324862500048766,
+    "secondes_natives": 0.07,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "chaine3-incidence-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpyeckvzra/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 15,
+    "motif_attendu_present": true,
+    "motifs_bruts": 21,
+    "rss_octets": 63471616,
+    "secondes_mur": 0.1867438339995715,
+    "secondes_natives": 0.116,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "cycle-direct-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp01jiupf9/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 0,
+    "motif_attendu_present": true,
+    "motifs_bruts": 7,
+    "rss_octets": 48906240,
+    "secondes_mur": 0.12669895799990627,
+    "secondes_natives": 0.072,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "cycle-incidence-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp4i2ektdc/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 24,
+    "motif_attendu_present": true,
+    "motifs_bruts": 31,
+    "rss_octets": 74235904,
+    "secondes_mur": 0.23929733299883083,
+    "secondes_natives": 0.171,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "deux-centres-direct-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpj2nb2678/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 0,
+    "motif_attendu_present": true,
+    "motifs_bruts": 12,
+    "rss_octets": 56180736,
+    "secondes_mur": 0.23833995800123375,
+    "secondes_natives": 0.105,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "deux-centres-incidence-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp6879vfos/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 40,
+    "motif_attendu_present": true,
+    "motifs_bruts": 52,
+    "rss_octets": 79118336,
+    "secondes_mur": 0.2873163749991363,
+    "secondes_natives": 0.174,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "directe-direct-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpplt94k3s/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 0,
+    "motif_attendu_present": true,
+    "motifs_bruts": 1,
+    "rss_octets": 42926080,
+    "secondes_mur": 0.18661608299953514,
+    "secondes_natives": 0.058,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "directe-incidence-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpq3k0z28j/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 2,
+    "motif_attendu_present": true,
+    "motifs_bruts": 3,
+    "rss_octets": 44072960,
+    "secondes_mur": 0.13271491700106708,
+    "secondes_natives": 0.048,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "etoile-direct-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpudv7ag1_/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 0,
+    "motif_attendu_present": true,
+    "motifs_bruts": 7,
+    "rss_octets": 45449216,
+    "secondes_mur": 0.12986812500093947,
+    "secondes_natives": 0.062,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "etoile-incidence-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpgodq856w/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 22,
+    "motif_attendu_present": true,
+    "motifs_bruts": 29,
+    "rss_octets": 66011136,
+    "secondes_mur": 0.18252504200063413,
+    "secondes_natives": 0.111,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "nobel-incidence-s1": {
+    "seuil_mni": 1,
+    "statut": "non exécuté, seuil 5 hors budget sur l’extrait"
+  },
+  "nobel-incidence-s2": {
+    "seuil_mni": 2,
+    "statut": "non exécuté, seuil 5 hors budget sur l’extrait"
+  },
+  "nobel-incidence-s5": {
+    "seuil_mni": 5,
+    "statut": "non exécuté, seuil 5 hors budget sur l’extrait"
+  },
+  "nobel-small-incidence-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpcnbdzqhx/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "rss_octets": null,
+    "secondes_mur": 3.009005709000121,
+    "seuil_mni": 1,
+    "statut": "hors délai",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "nobel-small-incidence-s2": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=2",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmps8u4qhvl/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "rss_octets": null,
+    "secondes_mur": 3.0048147910001717,
+    "seuil_mni": 2,
+    "statut": "hors délai",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "nobel-small-incidence-s5": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=5",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp4ywoi0jb/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "rss_octets": null,
+    "secondes_mur": 3.009015500001624,
+    "seuil_mni": 5,
+    "statut": "hors délai",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "org-direct-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp6xlckndv/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "rss_octets": null,
+    "secondes_mur": 3.007084707998729,
+    "seuil_mni": 1,
+    "statut": "hors délai",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "org-direct-s2": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=2",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpnwn54tbd/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "rss_octets": null,
+    "secondes_mur": 3.0084155419990566,
+    "seuil_mni": 2,
+    "statut": "hors délai",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "org-direct-s5": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=5",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpf8gwh85o/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 0,
+    "motifs_bruts": 15,
+    "rss_octets": 75841536,
+    "secondes_mur": 0.5664840419995016,
+    "secondes_natives": 0.367,
+    "seuil_mni": 5,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "org-incidence-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp42pl46lc/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "rss_octets": null,
+    "secondes_mur": 3.0046278329991765,
+    "seuil_mni": 1,
+    "statut": "hors délai",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "org-incidence-s2": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=2",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpvdw216gi/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "rss_octets": null,
+    "secondes_mur": 3.0084564999997383,
+    "seuil_mni": 2,
+    "statut": "hors délai",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "org-incidence-s5": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=5",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp8px18qah/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 212,
+    "motifs_bruts": 227,
+    "rss_octets": 161792000,
+    "secondes_mur": 0.7902959169987298,
+    "secondes_natives": 0.709,
+    "seuil_mni": 5,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "paralleles-direct-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpkstn35dh/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 0,
+    "motif_attendu_present": false,
+    "motifs_bruts": 1,
+    "rss_octets": 43139072,
+    "secondes_mur": 0.12941808399955335,
+    "secondes_natives": 0.042,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "paralleles-incidence-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpv165quiu/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 10,
+    "motif_attendu_present": true,
+    "motifs_bruts": 13,
+    "rss_octets": 51380224,
+    "secondes_mur": 0.18810541600032593,
+    "secondes_natives": 0.085,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "triangle-direct-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp1q1p7pa5/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 0,
+    "motif_attendu_present": true,
+    "motifs_bruts": 7,
+    "rss_octets": 48267264,
+    "secondes_mur": 0.1323703750003915,
+    "secondes_natives": 0.073,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "triangle-incidence-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpvvxen7uf/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 24,
+    "motif_attendu_present": true,
+    "motifs_bruts": 31,
+    "rss_octets": 73875456,
+    "secondes_mur": 0.24038233300052525,
+    "secondes_natives": 0.13,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "voies-communes-direct-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpmzrlw7y5/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 0,
+    "motif_attendu_present": true,
+    "motifs_bruts": 13,
+    "rss_octets": 67158016,
+    "secondes_mur": 0.18771841600027983,
+    "secondes_natives": 0.114,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "voies-communes-incidence-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp8eidil05/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 44,
+    "motif_attendu_present": true,
+    "motifs_bruts": 57,
+    "rss_octets": 86523904,
+    "secondes_mur": 0.29320866700072656,
+    "secondes_natives": 0.219,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "voies-separees-direct-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmp5utdnlhu/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 0,
+    "motif_attendu_present": true,
+    "motifs_bruts": 10,
+    "rss_octets": 53329920,
+    "secondes_mur": 0.18629833299928578,
+    "secondes_natives": 0.097,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  },
+  "voies-separees-incidence-s1": {
+    "argv": [
+      "/usr/bin/time",
+      "-l",
+      "java",
+      "-Xms32m",
+      "-Xmx384m",
+      "-cp",
+      "/private/tmp/kgrag-grami.AHFQAlIp/upstream/classes",
+      "Dijkstra.main",
+      "freq=1",
+      "filename=graphe.lg",
+      "datasetFolder=/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/tmpb0uliv6j/",
+      "approximate=1",
+      "limitedtime=false",
+      "distinct=false",
+      "maxLabelAppearance=-1"
+    ],
+    "hors_taille_rdf": 0,
+    "incidences_incompletes": 26,
+    "motif_attendu_present": true,
+    "motifs_bruts": 36,
+    "rss_octets": 73515008,
+    "secondes_mur": 0.23998112499975832,
+    "secondes_natives": 0.154,
+    "seuil_mni": 1,
+    "statut": "sortie produite",
+    "taille_rdf_filtree_apres_fouille": [
+      1,
+      5
+    ]
+  }
+}

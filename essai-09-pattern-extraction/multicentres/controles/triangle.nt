@@ -1,0 +1,3 @@
+<urn:multicentres:n0> <urn:multicentres:p> <urn:multicentres:n1> .
+<urn:multicentres:n0> <urn:multicentres:r> <urn:multicentres:n2> .
+<urn:multicentres:n1> <urn:multicentres:q> <urn:multicentres:n2> .

@@ -1,0 +1,9 @@
+digraph motif {
+  rankdir=LR;
+  node [shape=box];
+  c [label="?affectation\n6 centres dans ORG"];
+  p [label="?personne"]; r [label="?role"]; d [label="?departement"];
+  t [label="org:Membership"];
+  c -> p [label="org:member"]; c -> r [label="org:role"];
+  c -> d [label="org:organization"]; c -> t [label="rdf:type"];
+}

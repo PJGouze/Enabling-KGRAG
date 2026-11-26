@@ -1,0 +1,1538 @@
+{
+  "browser": {
+    "cli_api_ui_parity": true,
+    "external_requests": [],
+    "kg_switch_rejects_old_plan": true,
+    "page_errors": [],
+    "plan_roundtrip": true,
+    "quota": 17,
+    "rss_python_bytes": 332529664,
+    "seconds_composer_ready": 1.1507105829987267,
+    "seconds_server_start": 0.5178464169985091,
+    "selected": "str-f1b2ca26aaf7e3ca96b203b3"
+  },
+  "checks": {
+    "historic_outputs_identical": 5,
+    "historical_tests": 82,
+    "new_tests": 9,
+    "validated_plans": 16
+  },
+  "graphs": {
+    "nobel": {
+      "distinct_semantic_ids": 4260,
+      "distinct_topologies": 109,
+      "hamilton_1000_equal_motif_weights": {
+        "median_seconds": 0.012530249998235377,
+        "seconds": [
+          0.09026833300231374,
+          0.012481667003157781,
+          0.012530249998235377
+        ]
+      },
+      "hash_seed_replay": {
+        "1": {
+          "plan_sha256": "9160961f6db99ac977f46d9ef3623a61cc643ae8f1c5e0216f32f10473142a00",
+          "samples_sha256": "6e2a367b66088c960450f78b6dcdcf9e7caca9c277e52a0cc5ee59b83b7a1b89"
+        },
+        "777": {
+          "plan_sha256": "9160961f6db99ac977f46d9ef3623a61cc643ae8f1c5e0216f32f10473142a00",
+          "samples_sha256": "6e2a367b66088c960450f78b6dcdcf9e7caca9c277e52a0cc5ee59b83b7a1b89"
+        }
+      },
+      "legacy_selection": [
+        "str-f1b2ca26aaf7e3ca96b203b3"
+      ],
+      "motifs_with_composition_provenance": 1599,
+      "population": 4260,
+      "prepare_selection": {
+        "median_seconds": 0.23621366699808277,
+        "seconds": [
+          0.31585699999777717,
+          0.2320220830006292,
+          0.23621366699808277
+        ]
+      },
+      "rdf": {
+        "exhaustive": false,
+        "graph_sha256": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+        "pattern_id": "str-f1b2ca26aaf7e3ca96b203b3",
+        "population_examined": 100,
+        "proofs_examined": 100,
+        "sample_distinct_proofs": 10,
+        "sample_size": 10,
+        "states": 573,
+        "stop_reason": "bindings",
+        "termination": "budget liaisons dépassé"
+      },
+      "rdf_sampling": {
+        "median_seconds": 0.05767704200115986,
+        "seconds": [
+          0.05767704200115986
+        ]
+      },
+      "root_orbits": 2318,
+      "scenarios": {
+        "A": {
+          "allocation_with_validation": {
+            "median_seconds": 0.3058477499980654,
+            "seconds": [
+              0.6268880409988924,
+              0.3058477499980654,
+              0.30093045799731044
+            ]
+          },
+          "composition_quota": 382,
+          "distribution_table_preparation": {
+            "median_seconds": 0.0002963330007332843,
+            "seconds": [
+              0.0003628750018833671,
+              0.0001482500010752119,
+              0.0002963330007332843
+            ]
+          },
+          "distributions": {
+            "arcs": {
+              "1": {
+                "allocated": 7,
+                "catalogue": 28,
+                "generated": 0,
+                "selected": 28,
+                "target_share": "7/1065"
+              },
+              "2": {
+                "allocated": 44,
+                "catalogue": 236,
+                "generated": 0,
+                "selected": 236,
+                "target_share": "59/1065"
+              },
+              "3": {
+                "allocated": 251,
+                "catalogue": 1023,
+                "generated": 0,
+                "selected": 1023,
+                "target_share": "341/1420"
+              },
+              "4": {
+                "allocated": 542,
+                "catalogue": 2253,
+                "generated": 0,
+                "selected": 2253,
+                "target_share": "751/1420"
+              },
+              "5": {
+                "allocated": 156,
+                "catalogue": 720,
+                "generated": 0,
+                "selected": 720,
+                "target_share": "12/71"
+              }
+            },
+            "family": {
+              "chain": {
+                "allocated": 162,
+                "catalogue": 689,
+                "generated": 0,
+                "selected": 689,
+                "target_share": "689/4260"
+              },
+              "cycle": {
+                "allocated": 244,
+                "catalogue": 1041,
+                "generated": 0,
+                "selected": 1041,
+                "target_share": "347/1420"
+              },
+              "direct": {
+                "allocated": 7,
+                "catalogue": 28,
+                "generated": 0,
+                "selected": 28,
+                "target_share": "7/1065"
+              },
+              "star": {
+                "allocated": 536,
+                "catalogue": 2283,
+                "generated": 0,
+                "selected": 2283,
+                "target_share": "761/1420"
+              },
+              "tree": {
+                "allocated": 42,
+                "catalogue": 180,
+                "generated": 0,
+                "selected": 180,
+                "target_share": "3/71"
+              },
+              "triangle": {
+                "allocated": 9,
+                "catalogue": 39,
+                "generated": 0,
+                "selected": 39,
+                "target_share": "13/1420"
+              }
+            }
+          },
+          "patterns_with_quota": 1000
+        },
+        "B": {
+          "allocation_with_validation": {
+            "median_seconds": 0.3044493749985122,
+            "seconds": [
+              0.2968432500019844,
+              0.3044493749985122,
+              0.32216500000140513
+            ]
+          },
+          "composition_quota": 589,
+          "distribution_table_preparation": {
+            "median_seconds": 6.512499749078415e-05,
+            "seconds": [
+              0.0001082500020856969,
+              6.512499749078415e-05,
+              6.354200013447553e-05
+            ]
+          },
+          "distributions": {
+            "arcs": {
+              "1": {
+                "allocated": 167,
+                "catalogue": 28,
+                "generated": 0,
+                "selected": 28,
+                "target_share": "1/6"
+              },
+              "2": {
+                "allocated": 44,
+                "catalogue": 236,
+                "generated": 0,
+                "selected": 236,
+                "target_share": "261424/4718961"
+              },
+              "3": {
+                "allocated": 203,
+                "catalogue": 1023,
+                "generated": 0,
+                "selected": 1023,
+                "target_share": "1899827/9437922"
+              },
+              "4": {
+                "allocated": 454,
+                "catalogue": 2253,
+                "generated": 0,
+                "selected": 2253,
+                "target_share": "715060004/1637479467"
+              },
+              "5": {
+                "allocated": 132,
+                "catalogue": 720,
+                "generated": 0,
+                "selected": 720,
+                "target_share": "1894/13533"
+              }
+            },
+            "family": {
+              "chain": {
+                "allocated": 167,
+                "catalogue": 689,
+                "generated": 0,
+                "selected": 689,
+                "target_share": "1/6"
+              },
+              "cycle": {
+                "allocated": 167,
+                "catalogue": 1041,
+                "generated": 0,
+                "selected": 1041,
+                "target_share": "1/6"
+              },
+              "direct": {
+                "allocated": 167,
+                "catalogue": 28,
+                "generated": 0,
+                "selected": 28,
+                "target_share": "1/6"
+              },
+              "star": {
+                "allocated": 167,
+                "catalogue": 2283,
+                "generated": 0,
+                "selected": 2283,
+                "target_share": "1/6"
+              },
+              "tree": {
+                "allocated": 166,
+                "catalogue": 180,
+                "generated": 0,
+                "selected": 180,
+                "target_share": "1/6"
+              },
+              "triangle": {
+                "allocated": 166,
+                "catalogue": 39,
+                "generated": 0,
+                "selected": 39,
+                "target_share": "1/6"
+              }
+            }
+          },
+          "patterns_with_quota": 734
+        },
+        "C": {
+          "allocation_with_validation": {
+            "median_seconds": 0.3167232910018356,
+            "seconds": [
+              0.5444613750005374,
+              0.3167232910018356,
+              0.30859883399898536
+            ]
+          },
+          "composition_quota": 866,
+          "distribution_table_preparation": {
+            "median_seconds": 6.70000008540228e-05,
+            "seconds": [
+              9.920899901771918e-05,
+              6.70000008540228e-05,
+              6.166599996504374e-05
+            ]
+          },
+          "distributions": {
+            "arcs": {
+              "1": {
+                "allocated": 67,
+                "catalogue": 28,
+                "generated": 0,
+                "selected": 28,
+                "target_share": "1/15"
+              },
+              "2": {
+                "allocated": 0,
+                "catalogue": 236,
+                "generated": 0,
+                "selected": 236,
+                "target_share": "536408/70031025"
+              },
+              "3": {
+                "allocated": 183,
+                "catalogue": 1023,
+                "generated": 0,
+                "selected": 1023,
+                "target_share": "161070833/910403325"
+              },
+              "4": {
+                "allocated": 540,
+                "catalogue": 2253,
+                "generated": 0,
+                "selected": 2253,
+                "target_share": "165797301931/315909953775"
+              },
+              "5": {
+                "allocated": 210,
+                "catalogue": 720,
+                "generated": 0,
+                "selected": 720,
+                "target_share": "15152/67665"
+              }
+            },
+            "family": {
+              "chain": {
+                "allocated": 67,
+                "catalogue": 689,
+                "generated": 0,
+                "selected": 689,
+                "target_share": "1/15"
+              },
+              "cycle": {
+                "allocated": 267,
+                "catalogue": 1041,
+                "generated": 0,
+                "selected": 1041,
+                "target_share": "4/15"
+              },
+              "direct": {
+                "allocated": 67,
+                "catalogue": 28,
+                "generated": 0,
+                "selected": 28,
+                "target_share": "1/15"
+              },
+              "star": {
+                "allocated": 67,
+                "catalogue": 2283,
+                "generated": 0,
+                "selected": 2283,
+                "target_share": "1/15"
+              },
+              "tree": {
+                "allocated": 266,
+                "catalogue": 180,
+                "generated": 0,
+                "selected": 180,
+                "target_share": "4/15"
+              },
+              "triangle": {
+                "allocated": 266,
+                "catalogue": 39,
+                "generated": 0,
+                "selected": 39,
+                "target_share": "4/15"
+              }
+            }
+          },
+          "patterns_with_quota": 648
+        }
+      },
+      "source_support_statuses": {
+        "unknown": 4260
+      },
+      "support_recount": {
+        "median_seconds": 0.052246249997551786,
+        "seconds": [
+          0.052246249997551786
+        ]
+      },
+      "validate_selection": {
+        "median_seconds": 0.21239908300049137,
+        "seconds": [
+          0.25342112500220537,
+          0.21239908300049137,
+          0.20306362500195974
+        ]
+      }
+    },
+    "nobel-small": {
+      "distinct_semantic_ids": 4201,
+      "distinct_topologies": 109,
+      "hamilton_1000_equal_motif_weights": {
+        "median_seconds": 0.012907541000458878,
+        "seconds": [
+          0.5298422910018417,
+          0.012042207999911625,
+          0.012907541000458878
+        ]
+      },
+      "hash_seed_replay": {
+        "1": {
+          "plan_sha256": "6c4bc9f746062e325684a477b587bb61a7178655c12e745be0cdef294e45d174",
+          "samples_sha256": "c54ad0cb45765332d03b55e4ddfec185a9db724f5a2896ef99c559548206bbdc"
+        },
+        "777": {
+          "plan_sha256": "6c4bc9f746062e325684a477b587bb61a7178655c12e745be0cdef294e45d174",
+          "samples_sha256": "c54ad0cb45765332d03b55e4ddfec185a9db724f5a2896ef99c559548206bbdc"
+        }
+      },
+      "legacy_selection": [
+        "str-f1b2ca26aaf7e3ca96b203b3"
+      ],
+      "motifs_with_composition_provenance": 1696,
+      "population": 4201,
+      "prepare_selection": {
+        "median_seconds": 0.17230291699888767,
+        "seconds": [
+          0.17292024999915157,
+          0.17230291699888767,
+          0.16939445899697603
+        ]
+      },
+      "rdf": {
+        "exhaustive": true,
+        "graph_sha256": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+        "pattern_id": "str-f1b2ca26aaf7e3ca96b203b3",
+        "population_examined": 39,
+        "proofs_examined": 39,
+        "sample_distinct_proofs": 10,
+        "sample_size": 10,
+        "states": 303,
+        "stop_reason": null,
+        "termination": "exhaustif"
+      },
+      "rdf_sampling": {
+        "median_seconds": 0.00943412500055274,
+        "seconds": [
+          0.00943412500055274
+        ]
+      },
+      "root_orbits": 2200,
+      "scenarios": {
+        "A": {
+          "allocation_with_validation": {
+            "median_seconds": 0.2701441249992058,
+            "seconds": [
+              0.2701441249992058,
+              0.26752091700109304,
+              0.2838766669992765
+            ]
+          },
+          "composition_quota": 408,
+          "distribution_table_preparation": {
+            "median_seconds": 6.849999772384763e-05,
+            "seconds": [
+              0.00010129200018127449,
+              6.849999772384763e-05,
+              6.608300100197084e-05
+            ]
+          },
+          "distributions": {
+            "arcs": {
+              "1": {
+                "allocated": 7,
+                "catalogue": 28,
+                "generated": 0,
+                "selected": 28,
+                "target_share": "28/4201"
+              },
+              "2": {
+                "allocated": 44,
+                "catalogue": 232,
+                "generated": 0,
+                "selected": 232,
+                "target_share": "232/4201"
+              },
+              "3": {
+                "allocated": 246,
+                "catalogue": 983,
+                "generated": 0,
+                "selected": 983,
+                "target_share": "983/4201"
+              },
+              "4": {
+                "allocated": 548,
+                "catalogue": 2238,
+                "generated": 0,
+                "selected": 2238,
+                "target_share": "2238/4201"
+              },
+              "5": {
+                "allocated": 155,
+                "catalogue": 720,
+                "generated": 0,
+                "selected": 720,
+                "target_share": "720/4201"
+              }
+            },
+            "family": {
+              "chain": {
+                "allocated": 173,
+                "catalogue": 729,
+                "generated": 0,
+                "selected": 729,
+                "target_share": "729/4201"
+              },
+              "cycle": {
+                "allocated": 260,
+                "catalogue": 1094,
+                "generated": 0,
+                "selected": 1094,
+                "target_share": "1094/4201"
+              },
+              "direct": {
+                "allocated": 7,
+                "catalogue": 28,
+                "generated": 0,
+                "selected": 28,
+                "target_share": "28/4201"
+              },
+              "star": {
+                "allocated": 509,
+                "catalogue": 2137,
+                "generated": 0,
+                "selected": 2137,
+                "target_share": "2137/4201"
+              },
+              "tree": {
+                "allocated": 43,
+                "catalogue": 180,
+                "generated": 0,
+                "selected": 180,
+                "target_share": "180/4201"
+              },
+              "triangle": {
+                "allocated": 8,
+                "catalogue": 33,
+                "generated": 0,
+                "selected": 33,
+                "target_share": "33/4201"
+              }
+            }
+          },
+          "patterns_with_quota": 1000
+        },
+        "B": {
+          "allocation_with_validation": {
+            "median_seconds": 0.27489499999865075,
+            "seconds": [
+              0.2753381670008821,
+              0.27489499999865075,
+              0.2722480420015927
+            ]
+          },
+          "composition_quota": 591,
+          "distribution_table_preparation": {
+            "median_seconds": 6.479099829448387e-05,
+            "seconds": [
+              9.737499931361526e-05,
+              6.479099829448387e-05,
+              6.349999966914766e-05
+            ]
+          },
+          "distributions": {
+            "arcs": {
+              "1": {
+                "allocated": 167,
+                "catalogue": 28,
+                "generated": 0,
+                "selected": 28,
+                "target_share": "1/6"
+              },
+              "2": {
+                "allocated": 42,
+                "catalogue": 232,
+                "generated": 0,
+                "selected": 232,
+                "target_share": "242260/4673619"
+              },
+              "3": {
+                "allocated": 198,
+                "catalogue": 983,
+                "generated": 0,
+                "selected": 983,
+                "target_share": "19578469/102819618"
+              },
+              "4": {
+                "allocated": 473,
+                "catalogue": 2238,
+                "generated": 0,
+                "selected": 2238,
+                "target_share": "12986358620/28121165523"
+              },
+              "5": {
+                "allocated": 120,
+                "catalogue": 720,
+                "generated": 0,
+                "selected": 720,
+                "target_share": "7001/54153"
+              }
+            },
+            "family": {
+              "chain": {
+                "allocated": 167,
+                "catalogue": 729,
+                "generated": 0,
+                "selected": 729,
+                "target_share": "1/6"
+              },
+              "cycle": {
+                "allocated": 167,
+                "catalogue": 1094,
+                "generated": 0,
+                "selected": 1094,
+                "target_share": "1/6"
+              },
+              "direct": {
+                "allocated": 167,
+                "catalogue": 28,
+                "generated": 0,
+                "selected": 28,
+                "target_share": "1/6"
+              },
+              "star": {
+                "allocated": 167,
+                "catalogue": 2137,
+                "generated": 0,
+                "selected": 2137,
+                "target_share": "1/6"
+              },
+              "tree": {
+                "allocated": 166,
+                "catalogue": 180,
+                "generated": 0,
+                "selected": 180,
+                "target_share": "1/6"
+              },
+              "triangle": {
+                "allocated": 166,
+                "catalogue": 33,
+                "generated": 0,
+                "selected": 33,
+                "target_share": "1/6"
+              }
+            }
+          },
+          "patterns_with_quota": 728
+        },
+        "C": {
+          "allocation_with_validation": {
+            "median_seconds": 0.2845720830009668,
+            "seconds": [
+              0.2801192499973695,
+              0.2845720830009668,
+              0.3677955419989303
+            ]
+          },
+          "composition_quota": 866,
+          "distribution_table_preparation": {
+            "median_seconds": 6.804199801990762e-05,
+            "seconds": [
+              0.00010395799836260267,
+              6.804199801990762e-05,
+              6.3292001868831e-05
+            ]
+          },
+          "distributions": {
+            "arcs": {
+              "1": {
+                "allocated": 67,
+                "catalogue": 28,
+                "generated": 0,
+                "selected": 28,
+                "target_share": "1/15"
+              },
+              "2": {
+                "allocated": 0,
+                "catalogue": 232,
+                "generated": 0,
+                "selected": 232,
+                "target_share": "165656/24415225"
+              },
+              "3": {
+                "allocated": 170,
+                "catalogue": 983,
+                "generated": 0,
+                "selected": 983,
+                "target_share": "395862073/2417107275"
+              },
+              "4": {
+                "allocated": 572,
+                "catalogue": 2238,
+                "generated": 0,
+                "selected": 2238,
+                "target_share": "245005642157/440719226475"
+              },
+              "5": {
+                "allocated": 191,
+                "catalogue": 720,
+                "generated": 0,
+                "selected": 720,
+                "target_share": "56008/270765"
+              }
+            },
+            "family": {
+              "chain": {
+                "allocated": 67,
+                "catalogue": 729,
+                "generated": 0,
+                "selected": 729,
+                "target_share": "1/15"
+              },
+              "cycle": {
+                "allocated": 267,
+                "catalogue": 1094,
+                "generated": 0,
+                "selected": 1094,
+                "target_share": "4/15"
+              },
+              "direct": {
+                "allocated": 67,
+                "catalogue": 28,
+                "generated": 0,
+                "selected": 28,
+                "target_share": "1/15"
+              },
+              "star": {
+                "allocated": 67,
+                "catalogue": 2137,
+                "generated": 0,
+                "selected": 2137,
+                "target_share": "1/15"
+              },
+              "tree": {
+                "allocated": 266,
+                "catalogue": 180,
+                "generated": 0,
+                "selected": 180,
+                "target_share": "4/15"
+              },
+              "triangle": {
+                "allocated": 266,
+                "catalogue": 33,
+                "generated": 0,
+                "selected": 33,
+                "target_share": "4/15"
+              }
+            }
+          },
+          "patterns_with_quota": 642
+        }
+      },
+      "source_support_statuses": {
+        "unknown": 4201
+      },
+      "support_recount": {
+        "median_seconds": 0.008558167002775008,
+        "seconds": [
+          0.008558167002775008
+        ]
+      },
+      "support_weighting": {
+        "excluded": [
+          "str-00086f9556a0ad82ae92e1f6"
+        ],
+        "quotas": {
+          "str-00086f9556a0ad82ae92e1f6": 0,
+          "str-f1b2ca26aaf7e3ca96b203b3": 1000
+        }
+      },
+      "validate_selection": {
+        "median_seconds": 0.1756282079986704,
+        "seconds": [
+          0.174250750002102,
+          0.1756282079986704,
+          0.20539204200031236
+        ]
+      }
+    },
+    "org": {
+      "distinct_semantic_ids": 185,
+      "distinct_topologies": 58,
+      "hamilton_1000_equal_motif_weights": {
+        "median_seconds": 0.0005040830001235008,
+        "seconds": [
+          0.0005499170001712628,
+          0.0005040830001235008,
+          0.0004983750004612375
+        ]
+      },
+      "hash_seed_replay": {
+        "1": {
+          "plan_sha256": "58047beb5b429a21ceca2863579b88d0bb40c84444b9a8b34cafc5487d22ae85",
+          "samples_sha256": "e936e9d34ab2a008bf6772d160d110ac1145f5ee84382641d4463083be28ea5e"
+        },
+        "777": {
+          "plan_sha256": "58047beb5b429a21ceca2863579b88d0bb40c84444b9a8b34cafc5487d22ae85",
+          "samples_sha256": "e936e9d34ab2a008bf6772d160d110ac1145f5ee84382641d4463083be28ea5e"
+        }
+      },
+      "legacy_selection": [
+        "str-8ff4dea1f109124ae10b8271"
+      ],
+      "motifs_with_composition_provenance": 146,
+      "population": 185,
+      "prepare_selection": {
+        "median_seconds": 0.006362500000250293,
+        "seconds": [
+          0.006362500000250293,
+          0.006444791000831174,
+          0.0063132909999694675
+        ]
+      },
+      "rdf": {
+        "exhaustive": true,
+        "graph_sha256": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+        "pattern_id": "str-8ff4dea1f109124ae10b8271",
+        "population_examined": 6,
+        "proofs_examined": 6,
+        "sample_distinct_proofs": 6,
+        "sample_size": 6,
+        "states": 18,
+        "stop_reason": null,
+        "termination": "exhaustif"
+      },
+      "rdf_sampling": {
+        "median_seconds": 0.00041979200250352733,
+        "seconds": [
+          0.00041979200250352733
+        ]
+      },
+      "root_orbits": 34,
+      "scenarios": {
+        "A": {
+          "allocation_with_validation": {
+            "median_seconds": 0.010328208001737949,
+            "seconds": [
+              0.010974624998198124,
+              0.010328208001737949,
+              0.010164667000935879
+            ]
+          },
+          "composition_quota": 14,
+          "distribution_table_preparation": {
+            "median_seconds": 5.616600174107589e-05,
+            "seconds": [
+              7.745800030534156e-05,
+              5.616600174107589e-05,
+              5.470800169860013e-05
+            ]
+          },
+          "distributions": {
+            "arcs": {
+              "1": {
+                "allocated": 1,
+                "catalogue": 9,
+                "generated": 0,
+                "selected": 9,
+                "target_share": "9/185"
+              },
+              "2": {
+                "allocated": 1,
+                "catalogue": 16,
+                "generated": 0,
+                "selected": 16,
+                "target_share": "16/185"
+              },
+              "3": {
+                "allocated": 0,
+                "catalogue": 28,
+                "generated": 0,
+                "selected": 28,
+                "target_share": "28/185"
+              },
+              "4": {
+                "allocated": 10,
+                "catalogue": 56,
+                "generated": 0,
+                "selected": 56,
+                "target_share": "56/185"
+              },
+              "5": {
+                "allocated": 5,
+                "catalogue": 76,
+                "generated": 0,
+                "selected": 76,
+                "target_share": "76/185"
+              }
+            },
+            "family": {
+              "chain": {
+                "allocated": 6,
+                "catalogue": 60,
+                "generated": 0,
+                "selected": 60,
+                "target_share": "12/37"
+              },
+              "cycle": {
+                "allocated": 0,
+                "catalogue": 5,
+                "generated": 0,
+                "selected": 5,
+                "target_share": "1/37"
+              },
+              "direct": {
+                "allocated": 1,
+                "catalogue": 9,
+                "generated": 0,
+                "selected": 9,
+                "target_share": "9/185"
+              },
+              "star": {
+                "allocated": 1,
+                "catalogue": 14,
+                "generated": 0,
+                "selected": 14,
+                "target_share": "14/185"
+              },
+              "tree": {
+                "allocated": 9,
+                "catalogue": 97,
+                "generated": 0,
+                "selected": 97,
+                "target_share": "97/185"
+              }
+            }
+          },
+          "patterns_with_quota": 17
+        },
+        "B": {
+          "allocation_with_validation": {
+            "median_seconds": 0.010281792001478607,
+            "seconds": [
+              0.010281792001478607,
+              0.01040508400183171,
+              0.010240042000077665
+            ]
+          },
+          "composition_quota": 10,
+          "distribution_table_preparation": {
+            "median_seconds": 5.616600174107589e-05,
+            "seconds": [
+              6.966599903535098e-05,
+              5.616600174107589e-05,
+              5.4750002163928e-05
+            ]
+          },
+          "distributions": {
+            "arcs": {
+              "1": {
+                "allocated": 3,
+                "catalogue": 9,
+                "generated": 0,
+                "selected": 9,
+                "target_share": "1/5"
+              },
+              "2": {
+                "allocated": 1,
+                "catalogue": 16,
+                "generated": 0,
+                "selected": 16,
+                "target_share": "4/75"
+              },
+              "3": {
+                "allocated": 1,
+                "catalogue": 28,
+                "generated": 0,
+                "selected": 28,
+                "target_share": "403/2100"
+              },
+              "4": {
+                "allocated": 6,
+                "catalogue": 56,
+                "generated": 0,
+                "selected": 56,
+                "target_share": "47683/203700"
+              },
+              "5": {
+                "allocated": 6,
+                "catalogue": 76,
+                "generated": 0,
+                "selected": 76,
+                "target_share": "10887/33950"
+              }
+            },
+            "family": {
+              "chain": {
+                "allocated": 4,
+                "catalogue": 60,
+                "generated": 0,
+                "selected": 60,
+                "target_share": "1/5"
+              },
+              "cycle": {
+                "allocated": 4,
+                "catalogue": 5,
+                "generated": 0,
+                "selected": 5,
+                "target_share": "1/5"
+              },
+              "direct": {
+                "allocated": 3,
+                "catalogue": 9,
+                "generated": 0,
+                "selected": 9,
+                "target_share": "1/5"
+              },
+              "star": {
+                "allocated": 3,
+                "catalogue": 14,
+                "generated": 0,
+                "selected": 14,
+                "target_share": "1/5"
+              },
+              "tree": {
+                "allocated": 3,
+                "catalogue": 97,
+                "generated": 0,
+                "selected": 97,
+                "target_share": "1/5"
+              }
+            }
+          },
+          "patterns_with_quota": 17
+        },
+        "C": {
+          "allocation_with_validation": {
+            "median_seconds": 0.010889583001699066,
+            "seconds": [
+              0.011198166997928638,
+              0.010889583001699066,
+              0.010868917001062073
+            ]
+          },
+          "composition_quota": 14,
+          "distribution_table_preparation": {
+            "median_seconds": 5.5917000281624496e-05,
+            "seconds": [
+              7.829199967090972e-05,
+              5.5917000281624496e-05,
+              5.525000233319588e-05
+            ]
+          },
+          "distributions": {
+            "arcs": {
+              "1": {
+                "allocated": 2,
+                "catalogue": 9,
+                "generated": 0,
+                "selected": 9,
+                "target_share": "1/11"
+              },
+              "2": {
+                "allocated": 0,
+                "catalogue": 16,
+                "generated": 0,
+                "selected": 16,
+                "target_share": "4/649"
+              },
+              "3": {
+                "allocated": 0,
+                "catalogue": 28,
+                "generated": 0,
+                "selected": 28,
+                "target_share": "157/1652"
+              },
+              "4": {
+                "allocated": 6,
+                "catalogue": 56,
+                "generated": 0,
+                "selected": 56,
+                "target_share": "2153311/8813420"
+              },
+              "5": {
+                "allocated": 9,
+                "catalogue": 76,
+                "generated": 0,
+                "selected": 76,
+                "target_share": "42093/74690"
+              }
+            },
+            "family": {
+              "chain": {
+                "allocated": 2,
+                "catalogue": 60,
+                "generated": 0,
+                "selected": 60,
+                "target_share": "1/11"
+              },
+              "cycle": {
+                "allocated": 6,
+                "catalogue": 5,
+                "generated": 0,
+                "selected": 5,
+                "target_share": "4/11"
+              },
+              "direct": {
+                "allocated": 2,
+                "catalogue": 9,
+                "generated": 0,
+                "selected": 9,
+                "target_share": "1/11"
+              },
+              "star": {
+                "allocated": 1,
+                "catalogue": 14,
+                "generated": 0,
+                "selected": 14,
+                "target_share": "1/11"
+              },
+              "tree": {
+                "allocated": 6,
+                "catalogue": 97,
+                "generated": 0,
+                "selected": 97,
+                "target_share": "4/11"
+              }
+            }
+          },
+          "patterns_with_quota": 16
+        }
+      },
+      "source_support_statuses": {
+        "unknown": 185
+      },
+      "support_recount": {
+        "median_seconds": 0.0003001670011144597,
+        "seconds": [
+          0.0003001670011144597
+        ]
+      },
+      "support_weighting": {
+        "excluded": [
+          "str-020a4c1ce91a80b0a0efb03b"
+        ],
+        "quotas": {
+          "str-020a4c1ce91a80b0a0efb03b": 0,
+          "str-8ff4dea1f109124ae10b8271": 17
+        }
+      },
+      "validate_selection": {
+        "median_seconds": 0.006253124996874249,
+        "seconds": [
+          0.00619320799887646,
+          0.006306709001364652,
+          0.006253124996874249
+        ]
+      }
+    },
+    "org-negatif": {
+      "distinct_semantic_ids": 234,
+      "distinct_topologies": 64,
+      "hamilton_1000_equal_motif_weights": {
+        "median_seconds": 0.0006470420012192335,
+        "seconds": [
+          0.0007234590011648834,
+          0.0006419589990400709,
+          0.0006470420012192335
+        ]
+      },
+      "hash_seed_replay": {
+        "1": {
+          "plan_sha256": "d13dd287581af1cfaa0e90642326dcc5e78b25cf5c15c62209b098f69b58ca17",
+          "samples_sha256": "68c55acf3d3be64054b381d734c6712f1572901bb72378d4cd6735501a5136e7"
+        },
+        "777": {
+          "plan_sha256": "d13dd287581af1cfaa0e90642326dcc5e78b25cf5c15c62209b098f69b58ca17",
+          "samples_sha256": "68c55acf3d3be64054b381d734c6712f1572901bb72378d4cd6735501a5136e7"
+        }
+      },
+      "legacy_selection": [
+        "str-8ff4dea1f109124ae10b8271"
+      ],
+      "motifs_with_composition_provenance": 186,
+      "population": 234,
+      "prepare_selection": {
+        "median_seconds": 0.007874957998865284,
+        "seconds": [
+          0.007848332999856211,
+          0.007874957998865284,
+          0.008008875000086846
+        ]
+      },
+      "rdf": {
+        "exhaustive": true,
+        "graph_sha256": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+        "pattern_id": "str-8ff4dea1f109124ae10b8271",
+        "population_examined": 7,
+        "proofs_examined": 7,
+        "sample_distinct_proofs": 7,
+        "sample_size": 7,
+        "states": 21,
+        "stop_reason": null,
+        "termination": "exhaustif"
+      },
+      "rdf_sampling": {
+        "median_seconds": 0.00047412500134669244,
+        "seconds": [
+          0.00047412500134669244
+        ]
+      },
+      "root_orbits": 34,
+      "scenarios": {
+        "A": {
+          "allocation_with_validation": {
+            "median_seconds": 0.013258416001917794,
+            "seconds": [
+              0.01415245899988804,
+              0.013211499997851206,
+              0.013258416001917794
+            ]
+          },
+          "composition_quota": 13,
+          "distribution_table_preparation": {
+            "median_seconds": 6.26660003035795e-05,
+            "seconds": [
+              8.175000039045699e-05,
+              5.620900265057571e-05,
+              6.26660003035795e-05
+            ]
+          },
+          "distributions": {
+            "arcs": {
+              "1": {
+                "allocated": 1,
+                "catalogue": 9,
+                "generated": 0,
+                "selected": 9,
+                "target_share": "1/26"
+              },
+              "2": {
+                "allocated": 1,
+                "catalogue": 17,
+                "generated": 0,
+                "selected": 17,
+                "target_share": "17/234"
+              },
+              "3": {
+                "allocated": 2,
+                "catalogue": 33,
+                "generated": 0,
+                "selected": 33,
+                "target_share": "11/78"
+              },
+              "4": {
+                "allocated": 7,
+                "catalogue": 73,
+                "generated": 0,
+                "selected": 73,
+                "target_share": "73/234"
+              },
+              "5": {
+                "allocated": 6,
+                "catalogue": 102,
+                "generated": 0,
+                "selected": 102,
+                "target_share": "17/39"
+              }
+            },
+            "family": {
+              "chain": {
+                "allocated": 5,
+                "catalogue": 68,
+                "generated": 0,
+                "selected": 68,
+                "target_share": "34/117"
+              },
+              "cycle": {
+                "allocated": 0,
+                "catalogue": 5,
+                "generated": 0,
+                "selected": 5,
+                "target_share": "5/234"
+              },
+              "direct": {
+                "allocated": 1,
+                "catalogue": 9,
+                "generated": 0,
+                "selected": 9,
+                "target_share": "1/26"
+              },
+              "star": {
+                "allocated": 2,
+                "catalogue": 22,
+                "generated": 0,
+                "selected": 22,
+                "target_share": "11/117"
+              },
+              "tree": {
+                "allocated": 9,
+                "catalogue": 130,
+                "generated": 0,
+                "selected": 130,
+                "target_share": "5/9"
+              }
+            }
+          },
+          "patterns_with_quota": 17
+        },
+        "B": {
+          "allocation_with_validation": {
+            "median_seconds": 0.013367916999413865,
+            "seconds": [
+              0.013367916999413865,
+              0.013197000000218395,
+              0.013413000000582542
+            ]
+          },
+          "composition_quota": 10,
+          "distribution_table_preparation": {
+            "median_seconds": 5.708300159312785e-05,
+            "seconds": [
+              7.399999958579428e-05,
+              5.708300159312785e-05,
+              5.58339997951407e-05
+            ]
+          },
+          "distributions": {
+            "arcs": {
+              "1": {
+                "allocated": 3,
+                "catalogue": 9,
+                "generated": 0,
+                "selected": 9,
+                "target_share": "1/5"
+              },
+              "2": {
+                "allocated": 1,
+                "catalogue": 17,
+                "generated": 0,
+                "selected": 17,
+                "target_share": "1/20"
+              },
+              "3": {
+                "allocated": 2,
+                "catalogue": 33,
+                "generated": 0,
+                "selected": 33,
+                "target_share": "639/3740"
+              },
+              "4": {
+                "allocated": 6,
+                "catalogue": 73,
+                "generated": 0,
+                "selected": 73,
+                "target_share": "6157/24310"
+              },
+              "5": {
+                "allocated": 5,
+                "catalogue": 102,
+                "generated": 0,
+                "selected": 102,
+                "target_share": "233/715"
+              }
+            },
+            "family": {
+              "chain": {
+                "allocated": 4,
+                "catalogue": 68,
+                "generated": 0,
+                "selected": 68,
+                "target_share": "1/5"
+              },
+              "cycle": {
+                "allocated": 4,
+                "catalogue": 5,
+                "generated": 0,
+                "selected": 5,
+                "target_share": "1/5"
+              },
+              "direct": {
+                "allocated": 3,
+                "catalogue": 9,
+                "generated": 0,
+                "selected": 9,
+                "target_share": "1/5"
+              },
+              "star": {
+                "allocated": 3,
+                "catalogue": 22,
+                "generated": 0,
+                "selected": 22,
+                "target_share": "1/5"
+              },
+              "tree": {
+                "allocated": 3,
+                "catalogue": 130,
+                "generated": 0,
+                "selected": 130,
+                "target_share": "1/5"
+              }
+            }
+          },
+          "patterns_with_quota": 17
+        },
+        "C": {
+          "allocation_with_validation": {
+            "median_seconds": 0.01425050000034389,
+            "seconds": [
+              0.014176333002978936,
+              0.01425050000034389,
+              0.016893000003619818
+            ]
+          },
+          "composition_quota": 14,
+          "distribution_table_preparation": {
+            "median_seconds": 5.750000127591193e-05,
+            "seconds": [
+              7.216700032586232e-05,
+              5.750000127591193e-05,
+              5.537500328500755e-05
+            ]
+          },
+          "distributions": {
+            "arcs": {
+              "1": {
+                "allocated": 2,
+                "catalogue": 9,
+                "generated": 0,
+                "selected": 9,
+                "target_share": "1/11"
+              },
+              "2": {
+                "allocated": 0,
+                "catalogue": 17,
+                "generated": 0,
+                "selected": 17,
+                "target_share": "1/176"
+              },
+              "3": {
+                "allocated": 0,
+                "catalogue": 33,
+                "generated": 0,
+                "selected": 33,
+                "target_share": "2787/32912"
+              },
+              "4": {
+                "allocated": 6,
+                "catalogue": 73,
+                "generated": 0,
+                "selected": 73,
+                "target_share": "53701/213928"
+              },
+              "5": {
+                "allocated": 9,
+                "catalogue": 102,
+                "generated": 0,
+                "selected": 102,
+                "target_share": "893/1573"
+              }
+            },
+            "family": {
+              "chain": {
+                "allocated": 2,
+                "catalogue": 68,
+                "generated": 0,
+                "selected": 68,
+                "target_share": "1/11"
+              },
+              "cycle": {
+                "allocated": 6,
+                "catalogue": 5,
+                "generated": 0,
+                "selected": 5,
+                "target_share": "4/11"
+              },
+              "direct": {
+                "allocated": 2,
+                "catalogue": 9,
+                "generated": 0,
+                "selected": 9,
+                "target_share": "1/11"
+              },
+              "star": {
+                "allocated": 1,
+                "catalogue": 22,
+                "generated": 0,
+                "selected": 22,
+                "target_share": "1/11"
+              },
+              "tree": {
+                "allocated": 6,
+                "catalogue": 130,
+                "generated": 0,
+                "selected": 130,
+                "target_share": "4/11"
+              }
+            }
+          },
+          "patterns_with_quota": 16
+        }
+      },
+      "source_support_statuses": {
+        "unknown": 234
+      },
+      "support_recount": {
+        "median_seconds": 0.0003054169974348042,
+        "seconds": [
+          0.0003054169974348042
+        ]
+      },
+      "support_weighting": {
+        "excluded": [
+          "str-020a4c1ce91a80b0a0efb03b"
+        ],
+        "quotas": {
+          "str-020a4c1ce91a80b0a0efb03b": 0,
+          "str-8ff4dea1f109124ae10b8271": 17
+        }
+      },
+      "validate_selection": {
+        "median_seconds": 0.007868208002037136,
+        "seconds": [
+          0.0077767910006514285,
+          0.008027249998121988,
+          0.007868208002037136
+        ]
+      }
+    }
+  },
+  "python_peak_rss_bytes": 646643712,
+  "timing_repetitions_light": 3,
+  "timing_repetitions_rdf": 1
+}

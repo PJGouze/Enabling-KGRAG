@@ -1,0 +1,9 @@
+SELECT * WHERE {
+  ?centre <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .
+  ?centre <http://www.w3.org/2006/vcard/ns#hasAddress> ?v2 .
+  ?v2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/2006/vcard/ns#Home> .
+  ?centre <http://xmlns.com/foaf/0.1/firstName> ?v3 .
+  ?centre <http://xmlns.com/foaf/0.1/surname> ?v4 .
+  FILTER (isLiteral(?v3) && DATATYPE(?v3) = <http://www.w3.org/2001/XMLSchema#string>)
+  FILTER (isLiteral(?v4) && DATATYPE(?v4) = <http://www.w3.org/2001/XMLSchema#string>)
+}

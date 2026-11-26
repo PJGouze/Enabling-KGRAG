@@ -1,0 +1,92 @@
+[
+  [
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/charles"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/charles"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/surname"
+      },
+      {
+        "type": "literal",
+        "value": "Turner"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/deborah"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/deborah"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/surname"
+      },
+      {
+        "type": "literal",
+        "value": "Jackson"
+      }
+    ]
+  ],
+  [
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/edward"
+      },
+      {
+        "type": "uri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/Person"
+      }
+    ],
+    [
+      {
+        "type": "uri",
+        "value": "https://abc.def/ghi/edward"
+      },
+      {
+        "type": "uri",
+        "value": "http://xmlns.com/foaf/0.1/surname"
+      },
+      {
+        "type": "literal",
+        "value": "Johnson"
+      }
+    ]
+  ]
+]

@@ -1,0 +1,16 @@
+SELECT * WHERE {
+  ?centre <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.nobelprize.org/terms/NobelPrize> .
+  ?centre <http://data.nobelprize.org/terms/category> ?v1 .
+  ?centre <http://data.nobelprize.org/terms/categoryOrder> ?v2 .
+  ?centre <http://data.nobelprize.org/terms/laureate> ?v3 .
+  ?v3 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.nobelprize.org/terms/Laureate> .
+  ?centre <http://data.nobelprize.org/terms/year> ?v4 .
+  ?centre <http://purl.org/dc/terms/hasPart> ?v5 .
+  ?v5 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.nobelprize.org/terms/LaureateAward> .
+  ?centre <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://dbpedia.org/ontology/Award> .
+  ?centre <http://www.w3.org/2000/01/rdf-schema#label> ?v8 .
+  FILTER (isIRI(?v1))
+  FILTER (isLiteral(?v2) && DATATYPE(?v2) = <http://www.w3.org/2001/XMLSchema#integer>)
+  FILTER (isLiteral(?v4) && DATATYPE(?v4) = <http://www.w3.org/2001/XMLSchema#integer>)
+  FILTER (isLiteral(?v8) && DATATYPE(?v8) = <http://www.w3.org/2001/XMLSchema#string>)
+}

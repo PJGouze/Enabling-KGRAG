@@ -1,0 +1,11 @@
+PREFIX : <http://weso.es/shapes/>
+
+<http://example.org/Group>
+{
+   <http://www.w3.org/2006/vcard/ns#hasAddress>  BNode  ;          # 100.0 %
+   <http://xmlns.com/foaf/0.1/surname>  <http://www.w3.org/2001/XMLSchema#string>  ;          # 100.0 %
+   <http://xmlns.com/foaf/0.1/firstName>  <http://www.w3.org/2001/XMLSchema#string>  ;          # 100.0 %
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [<http://xmlns.com/foaf/0.1/Person>]            # 100.0 %
+}  
+
+

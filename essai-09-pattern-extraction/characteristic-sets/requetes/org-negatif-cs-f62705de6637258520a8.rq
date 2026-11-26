@@ -1,0 +1,15 @@
+SELECT (COUNT(DISTINCT ?centre) AS ?centres) (COUNT(*) AS ?liaisons) WHERE {
+  ?centre a <http://xmlns.com/foaf/0.1/Person> .
+  ?v1 <http://www.w3.org/ns/org#member> ?centre .
+  ?v1 a <http://www.w3.org/ns/org#Membership> .
+  ?centre <http://www.w3.org/2006/vcard/ns#hasAddress> ?v2 .
+  ?v2 a <http://www.w3.org/2006/vcard/ns#Home> .
+  ?centre <http://xmlns.com/foaf/0.1/firstName> ?v3 .
+  ?centre <http://xmlns.com/foaf/0.1/surname> ?v4 .
+  FILTER (isBlank(?v1))
+  FILTER (isBlank(?v2))
+  FILTER (isLiteral(?v3))
+  FILTER (DATATYPE(?v3) = <http://www.w3.org/2001/XMLSchema#string>)
+  FILTER (isLiteral(?v4))
+  FILTER (DATATYPE(?v4) = <http://www.w3.org/2001/XMLSchema#string>)
+}

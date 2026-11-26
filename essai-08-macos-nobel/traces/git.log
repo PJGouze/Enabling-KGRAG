@@ -1,0 +1,25 @@
++zsh:3> git status --short --branch
+## main...origin/main
+?? essai-08-macos-nobel/
++zsh:4> git remote -v
+origin	https://github.com/PJGouze/Enabling-KGRAG.git (fetch)
+origin	https://github.com/PJGouze/Enabling-KGRAG.git (push)
++zsh:5> git branch --show-current
+main
++zsh:6> git branch -vv
+* main 5563e16 [origin/main] feat(kgqa): add semantic evidence reconstruction and Q2Forge experiments
++zsh:7> git log -5 --oneline
+5563e16 feat(kgqa): add semantic evidence reconstruction and Q2Forge experiments
+0a4d7d5 ajout des avancements du 20/11
+4d25440 Archive les essais locaux Queryfy et l’audit des six questions
+288c8e3 ajout du readme
++zsh:8> git diff --stat
++zsh:9> git rev-parse HEAD origin/main FETCH_HEAD
+5563e16359e20a2da90bb6da8871eacf70cad1ba
+5563e16359e20a2da90bb6da8871eacf70cad1ba
+5563e16359e20a2da90bb6da8871eacf70cad1ba
++zsh:10> git rev-list --left-right --count HEAD...origin/main
+0	0
++zsh:11> git branch -r --contains HEAD
+  origin/main
++zsh:12> git diff --exit-code HEAD --

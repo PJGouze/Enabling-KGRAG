@@ -1,0 +1,14 @@
+digraph formes {
+  rankdir=LR;
+  "http://www.w3.org/2006/vcard/ns#Home" [shape=box];
+  "http://www.w3.org/ns/org#Membership" -> "http://www.w3.org/ns/org#OrganizationalUnit" [label="http://www.w3.org/ns/org#organization"];
+  "http://www.w3.org/ns/org#Membership" -> "http://www.w3.org/ns/org#Role" [label="http://www.w3.org/ns/org#role"];
+  "http://www.w3.org/ns/org#Membership" -> "http://xmlns.com/foaf/0.1/Person" [label="http://www.w3.org/ns/org#member"];
+  "http://www.w3.org/ns/org#Membership" [shape=box];
+  "http://www.w3.org/ns/org#Organization" [shape=box];
+  "http://www.w3.org/ns/org#OrganizationalUnit" -> "http://www.w3.org/ns/org#Organization" [label="http://www.w3.org/ns/org#unitOf"];
+  "http://www.w3.org/ns/org#OrganizationalUnit" [shape=box];
+  "http://www.w3.org/ns/org#Role" [shape=box];
+  "http://xmlns.com/foaf/0.1/Person" -> "http://www.w3.org/2006/vcard/ns#Home" [label="http://www.w3.org/2006/vcard/ns#hasAddress"];
+  "http://xmlns.com/foaf/0.1/Person" [shape=box];
+}

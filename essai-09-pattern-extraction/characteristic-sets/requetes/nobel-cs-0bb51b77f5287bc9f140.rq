@@ -1,0 +1,18 @@
+SELECT (COUNT(DISTINCT ?centre) AS ?centres) (COUNT(*) AS ?liaisons) WHERE {
+  ?centre a <http://data.nobelprize.org/terms/Laureate> .
+  ?centre a <http://xmlns.com/foaf/0.1/Person> .
+  ?v1 <http://data.nobelprize.org/terms/laureate> ?centre .
+  ?v1 a <http://data.nobelprize.org/terms/LaureateAward> .
+  ?v1 a <http://dbpedia.org/ontology/Award> .
+  ?centre <http://data.nobelprize.org/terms/laureateAward> ?v2 .
+  ?v2 a <http://data.nobelprize.org/terms/LaureateAward> .
+  ?v2 a <http://dbpedia.org/ontology/Award> .
+  ?centre <http://dbpedia.org/ontology/affiliation> ?v3 .
+  ?v3 a <http://dbpedia.org/ontology/University> .
+  ?centre <http://dbpedia.org/property/dateOfBirth> ?v4 .
+  FILTER (isIRI(?v1))
+  FILTER (isIRI(?v2))
+  FILTER (isIRI(?v3))
+  FILTER (isLiteral(?v4))
+  FILTER (DATATYPE(?v4) = <http://www.w3.org/2001/XMLSchema#date>)
+}

@@ -1,0 +1,12 @@
+{
+  "boucle": {
+    "edges": 1,
+    "edge_selection": true,
+    "pan": true
+  },
+  "paralleles": {
+    "edges": 2,
+    "edge_selection": true,
+    "pan": true
+  }
+}

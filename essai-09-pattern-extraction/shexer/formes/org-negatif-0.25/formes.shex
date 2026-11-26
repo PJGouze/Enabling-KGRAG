@@ -1,0 +1,53 @@
+PREFIX : <http://weso.es/shapes/>
+PREFIX : <https://abc.def/ghi/>
+PREFIX foaf: <http://xmlns.com/foaf/0.1/>
+PREFIX org: <http://www.w3.org/ns/org#>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX vcard: <http://www.w3.org/2006/vcard/ns#>
+
+:Role
+{
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [org:Role]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  
+}  
+
+
+:Home
+{
+   vcard:country-name  <http://www.w3.org/2001/XMLSchema#string>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [vcard:Home]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  
+}  
+
+
+:Person
+{
+   foaf:surname  <http://www.w3.org/2001/XMLSchema#string>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   foaf:firstName  <http://www.w3.org/2001/XMLSchema#string>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   vcard:hasAddress  @:Home    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000
+    //  rdfs:comment  " 100.0 % obj: BNode. Cardinality: {1}"  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [foaf:Person]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  
+}  
+
+
+:Organization
+{
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [org:Organization]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  
+}  
+
+
+:OrganizationalUnit
+{
+   org:unitOf  @:Organization    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   rdfs:label  <http://www.w3.org/2001/XMLSchema#string>    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [org:OrganizationalUnit]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  
+}  
+
+
+:Membership
+{
+   org:role  @:Role    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   org:organization  @:OrganizationalUnit    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   org:member  @:Person    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  ;
+   <http://www.w3.org/1999/02/22-rdf-syntax-ns#type>  [org:Membership]    //  <http://weso.es/shexer/ontology/ratio_property_usage>  1.000  
+}  
+
+

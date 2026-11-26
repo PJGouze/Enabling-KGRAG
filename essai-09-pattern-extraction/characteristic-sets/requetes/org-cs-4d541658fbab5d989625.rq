@@ -1,0 +1,6 @@
+SELECT (COUNT(DISTINCT ?centre) AS ?centres) (COUNT(*) AS ?liaisons) WHERE {
+  ?v1 <http://www.w3.org/ns/org#member> ?centre .
+  ?centre <http://www.w3.org/2006/vcard/ns#hasAddress> ?v2 .
+  ?centre <http://xmlns.com/foaf/0.1/firstName> ?v3 .
+  ?centre <http://xmlns.com/foaf/0.1/surname> ?v4 .
+}

@@ -1,0 +1,12 @@
+{
+  "instances": {
+    "pic_rss_processus_octets": 90062848,
+    "secondes": 0.5159484579999116,
+    "triplets": 43881
+  },
+  "ontologie": {
+    "pic_rss_processus_octets": 278429696,
+    "secondes": 0.009257333000277868,
+    "triplets": 96
+  }
+}

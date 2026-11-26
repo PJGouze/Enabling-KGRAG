@@ -1,0 +1,5 @@
+SELECT ?type ?categorie (COUNT(DISTINCT ?ressource) AS ?effectif) WHERE {
+        VALUES ?type { <http://data.nobelprize.org/terms/NobelPrize> <http://data.nobelprize.org/terms/LaureateAward> }
+        ?ressource a ?type ; <http://data.nobelprize.org/terms/category> ?categorie .
+    } GROUP BY ?type ?categorie ORDER BY ?type ?categorie
+    

@@ -1,0 +1,4 @@
+SELECT (COUNT(DISTINCT ?centre) AS ?centres) (COUNT(*) AS ?liaisons) WHERE {
+  ?centre <urn:cs:p> ?v1 .
+  ?centre <urn:cs:q> ?v2 .
+}

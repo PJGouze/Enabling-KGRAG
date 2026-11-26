@@ -1,0 +1,5 @@
+SELECT * WHERE {
+  ?centre <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://xmlns.com/foaf/0.1/Person> .
+  ?centre <http://dbpedia.org/ontology/birthPlace> ?v1 .
+  FILTER (isIRI(?v1))
+}

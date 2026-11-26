@@ -1,0 +1,541 @@
+{
+  "annotations": [
+    [
+      "<http://data.nobelprize.org/terms/>",
+      "<http://purl.org/dc/terms/description>",
+      "\"Linked Nobelprizes\"@en"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Category>",
+      "<http://www.w3.org/2000/01/rdf-schema#comment>",
+      "\"The Nobel Prize is given in six different categories.\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Category>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"Nobel Prize category\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Chemistry>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"Chemistry\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Economic_Sciences>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"Economic sciences\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Laureate>",
+      "<http://www.w3.org/2000/01/rdf-schema#comment>",
+      "\"A laureate is a person or organization who recieves one or several Nobel Prizes.\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Laureate>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"Laureate\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/LaureateAward>",
+      "<http://www.w3.org/2000/01/rdf-schema#comment>",
+      "\"The Nobel Prize is often divided to several laureates. LaureateAward captures the details of the award given to each laureate, such as share of the Nobel Prize, motivation etc.\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/LaureateAward>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"Laureate Award\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Litterature>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"Litterature\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/NobelPrize>",
+      "<http://www.w3.org/2000/01/rdf-schema#comment>",
+      "\"The Nobel Prize is a set of annual international awards bestowed in a number of categories by Scandinavian committees in recognition of cultural and scientific advances. The will of the Swedish chemist Alfred Nobel, the inventor of dynamite, established the prizes in 1895. The prizes in Physics, Chemistry, Physiology or Medicine, Literature, and Peace were first awarded in 1901. The Peace Prize is awarded in Oslo, Norway, while the other prizes are awarded in Stockholm, Sweden.\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/NobelPrize>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"Nobel Prize\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Peace>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"Peace\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Physics>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"Physics\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Physiology_or_Medicin>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"Physiology or Medicin\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/category>",
+      "<http://www.w3.org/2000/01/rdf-schema#comment>",
+      "\"The category this Nobel Prize belongs to.\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/category>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"category\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/laureate>",
+      "<http://www.w3.org/2000/01/rdf-schema#comment>",
+      "\"Which laureates that recieve an award.\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/laureate>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"laureate\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/laureateAward>",
+      "<http://www.w3.org/2000/01/rdf-schema#comment>",
+      "\"Connects each laureate with the part of the Nobel Prize, that is the LaureateAward, he or she recieved.\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/laureateAward>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"laureateAward\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/motivation>",
+      "<http://www.w3.org/2000/01/rdf-schema#comment>",
+      "\"The motivation for why the laureate or was given the Nobel Prize or the motivation for the whole prize.\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/motivation>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"motivation\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/nobelPrize>",
+      "<http://www.w3.org/2000/01/rdf-schema#comment>",
+      "\"Points to the Nobel Prize recieved by a Laureate.\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/nobelPrize>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"nobelPrize\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/share>",
+      "<http://www.w3.org/2000/01/rdf-schema#comment>",
+      "\"The share of a Nobel Prize given to a Laureate, may be 1, 2, 3 or 4 corresponding to the whole prize, half the prize, third of the priza and a quarter of the prize.\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/share>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"share\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/sortOrder>",
+      "<http://www.w3.org/2000/01/rdf-schema#comment>",
+      "\"The sort order of laureates.\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/sortOrder>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"sort order\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/university>",
+      "<http://www.w3.org/2000/01/rdf-schema#comment>",
+      "\"Points to the universities the Laureate was affiliated with during the period he did his contribution that laid the ground for the award.\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/university>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"university\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/year>",
+      "<http://www.w3.org/2000/01/rdf-schema#comment>",
+      "\"The year a given Nobel Prize was given.\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/year>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"year\""
+    ],
+    [
+      "<http://www.nobelprize.org/>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "\"Nobelprize.org\""
+    ]
+  ],
+  "axiomes_owl": [
+    [
+      "<http://data.nobelprize.org/terms/>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#Ontology>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/>",
+      "<http://www.w3.org/2002/07/owl#versionInfo>",
+      "\"version 0.1\""
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Category>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#Class>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Category>",
+      "<http://www.w3.org/2002/07/owl#oneOf>",
+      "_:cb12aff58c18c91e481dd86c95026518dc4ada1278f2a64d822efde9f428765df95"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Chemistry>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#Thing>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Economic_Sciences>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#Thing>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Laureate>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#Class>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/LaureateAward>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#Class>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Litterature>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#Thing>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/NobelPrize>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#Class>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Peace>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#Thing>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Physics>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#Thing>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Physiology_or_Medicin>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#Thing>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/category>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#ObjectProperty>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/laureate>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#ObjectProperty>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/laureateAward>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#ObjectProperty>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/motivation>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#DatatypeProperty>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/nobelPrize>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#ObjectProperty>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/share>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#DatatypeProperty>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/sortOrder>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#DatatypeProperty>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/university>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#ObjectProperty>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/year>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2002/07/owl#DatatypeProperty>"
+    ]
+  ],
+  "classes": [
+    "<http://data.nobelprize.org/terms/Category>",
+    "<http://data.nobelprize.org/terms/Laureate>",
+    "<http://data.nobelprize.org/terms/LaureateAward>",
+    "<http://data.nobelprize.org/terms/NobelPrize>"
+  ],
+  "couverture_classes": {
+    "avec_label_instances": 0,
+    "avec_label_schema": 3,
+    "declares_parmi_utilises": 3,
+    "sans_declaration_locale": [
+      "<http://dbpedia.org/ontology/Award>",
+      "<http://dbpedia.org/ontology/City>",
+      "<http://dbpedia.org/ontology/Country>",
+      "<http://dbpedia.org/ontology/University>",
+      "<http://xmlns.com/foaf/0.1/Organization>",
+      "<http://xmlns.com/foaf/0.1/Person>"
+    ],
+    "utilises": 9
+  },
+  "couverture_predicats": {
+    "avec_label_instances": 0,
+    "avec_label_schema": 9,
+    "declares_parmi_utilises": 9,
+    "sans_declaration_locale": [
+      "<http://data.nobelprize.org/terms/categoryOrder>",
+      "<http://dbpedia.org/ontology/affiliation>",
+      "<http://dbpedia.org/ontology/birthPlace>",
+      "<http://dbpedia.org/ontology/city>",
+      "<http://dbpedia.org/ontology/country>",
+      "<http://dbpedia.org/ontology/deathPlace>",
+      "<http://dbpedia.org/property/dateOfBirth>",
+      "<http://dbpedia.org/property/dateOfDeath>",
+      "<http://purl.org/dc/terms/created>",
+      "<http://purl.org/dc/terms/hasPart>",
+      "<http://purl.org/dc/terms/isPartOf>",
+      "<http://schema.org/foundingDate>",
+      "<http://schema.org/foundingLocation>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+      "<http://www.w3.org/2000/01/rdf-schema#label>",
+      "<http://xmlns.com/foaf/0.1/birthday>",
+      "<http://xmlns.com/foaf/0.1/familyName>",
+      "<http://xmlns.com/foaf/0.1/gender>",
+      "<http://xmlns.com/foaf/0.1/givenName>",
+      "<http://xmlns.com/foaf/0.1/name>"
+    ],
+    "utilises": 29
+  },
+  "domaines_ranges": [
+    [
+      "<http://data.nobelprize.org/terms/category>",
+      "<http://www.w3.org/2000/01/rdf-schema#domain>",
+      "<http://data.nobelprize.org/terms/NobelPrize>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/category>",
+      "<http://www.w3.org/2000/01/rdf-schema#range>",
+      "<http://data.nobelprize.org/terms/Category>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/laureate>",
+      "<http://www.w3.org/2000/01/rdf-schema#domain>",
+      "<http://data.nobelprize.org/terms/LaureateAward>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/laureate>",
+      "<http://www.w3.org/2000/01/rdf-schema#range>",
+      "<http://data.nobelprize.org/terms/Laureate>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/laureateAward>",
+      "<http://www.w3.org/2000/01/rdf-schema#domain>",
+      "<http://data.nobelprize.org/terms/Laureate>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/laureateAward>",
+      "<http://www.w3.org/2000/01/rdf-schema#range>",
+      "<http://data.nobelprize.org/terms/LaureateAward>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/motivation>",
+      "<http://www.w3.org/2000/01/rdf-schema#domain>",
+      "<http://data.nobelprize.org/terms/LaureateAward>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/motivation>",
+      "<http://www.w3.org/2000/01/rdf-schema#domain>",
+      "<http://data.nobelprize.org/terms/NobelPrize>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/motivation>",
+      "<http://www.w3.org/2000/01/rdf-schema#range>",
+      "<http://www.w3.org/1999/02/22-rdf-syntax-ns#PlainLiteral>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/nobelPrize>",
+      "<http://www.w3.org/2000/01/rdf-schema#domain>",
+      "<http://data.nobelprize.org/terms/Laureate>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/nobelPrize>",
+      "<http://www.w3.org/2000/01/rdf-schema#range>",
+      "<http://data.nobelprize.org/terms/NobelPrize>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/share>",
+      "<http://www.w3.org/2000/01/rdf-schema#domain>",
+      "<http://dbpedia.org/ontology/LaureateAward>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/share>",
+      "<http://www.w3.org/2000/01/rdf-schema#range>",
+      "<http://www.w3.org/2001/XMLSchema#Integer>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/sortOrder>",
+      "<http://www.w3.org/2000/01/rdf-schema#domain>",
+      "<http://dbpedia.org/ontology/LaureateAward>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/sortOrder>",
+      "<http://www.w3.org/2000/01/rdf-schema#range>",
+      "<http://www.w3.org/2001/XMLSchema#Integer>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/university>",
+      "<http://www.w3.org/2000/01/rdf-schema#domain>",
+      "<http://data.nobelprize.org/terms/LaureateAward>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/university>",
+      "<http://www.w3.org/2000/01/rdf-schema#range>",
+      "<http://dbpedia.org/ontology/University>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/year>",
+      "<http://www.w3.org/2000/01/rdf-schema#domain>",
+      "<http://dbpedia.org/ontology/Award>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/year>",
+      "<http://www.w3.org/2000/01/rdf-schema#range>",
+      "<http://www.w3.org/2001/XMLSchema#Integer>"
+    ]
+  ],
+  "domaines_usages_explicites": [
+    {
+      "domaine": "<http://data.nobelprize.org/terms/NobelPrize>",
+      "propriete": "<http://data.nobelprize.org/terms/category>",
+      "usages": {
+        "autres types explicites": 1022,
+        "type explicite concordant": 636
+      }
+    },
+    {
+      "domaine": "<http://data.nobelprize.org/terms/LaureateAward>",
+      "propriete": "<http://data.nobelprize.org/terms/laureate>",
+      "usages": {
+        "autres types explicites": 1029,
+        "type explicite concordant": 1022
+      }
+    },
+    {
+      "domaine": "<http://data.nobelprize.org/terms/Laureate>",
+      "propriete": "<http://data.nobelprize.org/terms/laureateAward>",
+      "usages": {
+        "type explicite concordant": 1011
+      }
+    },
+    {
+      "domaine": "<http://data.nobelprize.org/terms/LaureateAward>",
+      "propriete": "<http://data.nobelprize.org/terms/motivation>",
+      "usages": {
+        "autres types explicites": 13,
+        "type explicite concordant": 2034
+      }
+    },
+    {
+      "domaine": "<http://data.nobelprize.org/terms/NobelPrize>",
+      "propriete": "<http://data.nobelprize.org/terms/motivation>",
+      "usages": {
+        "autres types explicites": 2034,
+        "type explicite concordant": 13
+      }
+    },
+    {
+      "domaine": "<http://data.nobelprize.org/terms/Laureate>",
+      "propriete": "<http://data.nobelprize.org/terms/nobelPrize>",
+      "usages": {
+        "type explicite concordant": 1011
+      }
+    },
+    {
+      "domaine": "<http://dbpedia.org/ontology/LaureateAward>",
+      "propriete": "<http://data.nobelprize.org/terms/share>",
+      "usages": {
+        "autres types explicites": 1022
+      }
+    },
+    {
+      "domaine": "<http://dbpedia.org/ontology/LaureateAward>",
+      "propriete": "<http://data.nobelprize.org/terms/sortOrder>",
+      "usages": {
+        "autres types explicites": 1022
+      }
+    },
+    {
+      "domaine": "<http://data.nobelprize.org/terms/LaureateAward>",
+      "propriete": "<http://data.nobelprize.org/terms/university>",
+      "usages": {
+        "type explicite concordant": 840
+      }
+    },
+    {
+      "domaine": "<http://dbpedia.org/ontology/Award>",
+      "propriete": "<http://data.nobelprize.org/terms/year>",
+      "usages": {
+        "type explicite concordant": 1658
+      }
+    }
+  ],
+  "imports": [],
+  "proprietes": [
+    "<http://data.nobelprize.org/terms/category>",
+    "<http://data.nobelprize.org/terms/laureate>",
+    "<http://data.nobelprize.org/terms/laureateAward>",
+    "<http://data.nobelprize.org/terms/motivation>",
+    "<http://data.nobelprize.org/terms/nobelPrize>",
+    "<http://data.nobelprize.org/terms/share>",
+    "<http://data.nobelprize.org/terms/sortOrder>",
+    "<http://data.nobelprize.org/terms/university>",
+    "<http://data.nobelprize.org/terms/year>"
+  ],
+  "sous_classes": [
+    [
+      "<http://data.nobelprize.org/terms/Category>",
+      "<http://www.w3.org/2000/01/rdf-schema#subClassOf>",
+      "<http://www.w3.org/2004/02/skos/core#Concept>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/Laureate>",
+      "<http://www.w3.org/2000/01/rdf-schema#subClassOf>",
+      "<http://xmlns.com/foaf/0.1/Agent>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/LaureateAward>",
+      "<http://www.w3.org/2000/01/rdf-schema#subClassOf>",
+      "<http://dbpedia.org/ontology/Award>"
+    ],
+    [
+      "<http://data.nobelprize.org/terms/NobelPrize>",
+      "<http://www.w3.org/2000/01/rdf-schema#subClassOf>",
+      "<http://dbpedia.org/ontology/Award>"
+    ]
+  ]
+}

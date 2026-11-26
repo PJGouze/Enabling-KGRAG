@@ -1,0 +1,324 @@
+{
+  "essai": "08-B",
+  "date_locale": "2026-11-26",
+  "commit_historique": "5563e16359e20a2da90bb6da8871eacf70cad1ba",
+  "environnement": "../environnement.json",
+  "verrou": {
+    "octets": 174244,
+    "sha256": "36deb22ca195ee394d7e934577786559369471ba96f023b2f8c987fb76a019eb"
+  },
+  "consultes": [
+    "https://data.nobelprize.org/",
+    "https://data.nobelprize.org/specification/",
+    "https://data.nobelprize.org/specification/2.0/",
+    "https://data.nobelprize.org/sparql",
+    "https://lod-cloud.net/dataset/nobelprizes/"
+  ],
+  "recherche_locale": {
+    "versions_nobel_preexistantes": [],
+    "repertoires_associes": [
+      "../Enabling_KGRAG",
+      "../cluster"
+    ]
+  },
+  "alternatives": {
+    "dump": {
+      "annonce": "http://data.nobelprize.org/dump.nt",
+      "test": "https://data.nobelprize.org/dump.nt",
+      "http": 200,
+      "contenu": "text/html"
+    },
+    "construct": {
+      "url": "https://data.nobelprize.org/store/sparql",
+      "requete": "sources/instances.rq",
+      "http": 406,
+      "formats": [
+        "text/turtle",
+        "application/rdf+xml",
+        "application/n-triples",
+        "application/ld+json"
+      ]
+    }
+  },
+  "compteurs_endpoint": {
+    "defaut": 43937,
+    "instances": 43881,
+    "catalogue": 56
+  },
+  "ressources": {
+    "sources/instances-select.json": {
+      "url_source": "https://data.nobelprize.org/store/sparql?query=SELECT+%3Fs+%3Fp+%3Fo+WHERE+%7B+GRAPH+%3Chttps%3A%2F%2Fdata.nobelprize.org%2Fstore%2F6%3E+%7B+%3Fs+%3Fp+%3Fo+%7D+%7D%0A",
+      "url_finale": "https://data.nobelprize.org/store/sparql?query=SELECT+%3Fs+%3Fp+%3Fo+WHERE+%7B+GRAPH+%3Chttps%3A%2F%2Fdata.nobelprize.org%2Fstore%2F6%3E+%7B+%3Fs+%3Fp+%3Fo+%7D+%7D%0A",
+      "date_recuperation": "2026-11-26T10:43:07+01:00",
+      "version": "store/6, capture datée, prix 1901–2026",
+      "licence": "CC0 1.0 selon DCAT, distribution store/7/resource/5",
+      "format": "SPARQL Results JSON",
+      "triplets": 43881,
+      "requete": "sources/instances-select.rq",
+      "octets": 17635339,
+      "sha256": "2cb5b40341da4afac54e04cc9af0b34ff60622b5ebdf86f8e62fbfc70ab5ef89"
+    },
+    "sources/graphe-7.json": {
+      "url_source": "https://data.nobelprize.org/store/sparql?query=SELECT+%3Fs+%3Fp+%3Fo+WHERE+%7B+GRAPH+%3Chttps%3A%2F%2Fdata.nobelprize.org%2Fstore%2F7%3E+%7B+%3Fs+%3Fp+%3Fo+%7D+%7D%0A",
+      "url_finale": "https://data.nobelprize.org/store/sparql?query=SELECT+%3Fs+%3Fp+%3Fo+WHERE+%7B+GRAPH+%3Chttps%3A%2F%2Fdata.nobelprize.org%2Fstore%2F7%3E+%7B+%3Fs+%3Fp+%3Fo+%7D+%7D%0A",
+      "date_recuperation": "2026-11-26T10:43:08+01:00",
+      "version": "store/7, catalogue DCAT, capture datée",
+      "licence": "Licence propre du catalogue non déclarée dans la capture",
+      "format": "SPARQL Results JSON",
+      "triplets": 56,
+      "requete": "sources/graphe-7.rq",
+      "octets": 21012,
+      "sha256": "156975b664ec3ea7cddfa2084b4bdcf5881bfb6ded52c16ae317bfa3abe66cb0"
+    },
+    "ontologies/nobel.rdf": {
+      "url_source": "https://data.nobelprize.org/terms",
+      "url_finale": "https://data.nobelprize.org/terms",
+      "date_recuperation": "2026-11-26T10:41:55+01:00",
+      "version": "version 0.1",
+      "licence": "Aucune déclaration de licence dans le fichier OWL",
+      "format": "RDF/XML",
+      "triplets": 96,
+      "requete": null,
+      "octets": 7306,
+      "sha256": "dd8c700505145a2a484eca0669866076fe02942fba25d0010bb2610d8f2c3bec"
+    },
+    "sources/nobel.nt": {
+      "derive_de": "sources/instances-select.json",
+      "format": "N-Triples",
+      "triplets": 43881,
+      "octets": 6854865,
+      "sha256": "65318db066dcb0ce62094679f064102b3eff9149fcf98ba93614543a6685b5d5"
+    },
+    "extraits/nobel-small.nt": {
+      "derive_de": "sources/nobel.nt",
+      "format": "N-Triples",
+      "triplets": 3997,
+      "octets": 616102,
+      "sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0"
+    }
+  },
+  "licence_documentation": {
+    "version": "2.0",
+    "licence": "CC BY 4.0",
+    "date": "2021-06-29",
+    "source": "https://data.nobelprize.org/specification/2.0/"
+  },
+  "locaux_ignores_par_git": [
+    "sources/instances-select.json",
+    "sources/nobel.nt",
+    "ontologies/nobel.rdf"
+  ],
+  "tests": {
+    "nobel": 4,
+    "historiques": 13,
+    "exemples_sparql_rejoues": 6,
+    "nouvelle_acquisition_rdf_identique": true
+  },
+  "verdict_08c": "favorable, sur le RDF expérimental explicite",
+  "fichiers": {
+    "COMPTE-RENDU.md": {
+      "octets": 9691,
+      "sha256": "7cca3f3cc399e0a859f8e2e90be87094fe0b059b02541e32a7898bb7c7caa11c"
+    },
+    "TABLEAU.md": {
+      "octets": 1676,
+      "sha256": "c15fdac49eebd90ff1883d02b518d214a9ab1a5209de0a87529adfcb3cf3bf49"
+    },
+    "acquisition.py": {
+      "octets": 4164,
+      "sha256": "9c5e1a948117b0259650c5b6d50ca2ab13db49bfc05274c5270a72c411d96961"
+    },
+    "analyser.py": {
+      "octets": 5443,
+      "sha256": "9fe7f4a7e41db8e81f78d2d3d97ec99059daca2b4c4d2c660630154a61b83d48"
+    },
+    "controles/chaine.rq": {
+      "octets": 304,
+      "sha256": "f4828e8ff48f8d18d22c0f125d57bd854708c584fd848b9027c1090e97e80041"
+    },
+    "controles/conjonction.rq": {
+      "octets": 473,
+      "sha256": "bbfde348611907195d059368000f6d72ea796e807bf88fdd8d0ae86aeea21e43"
+    },
+    "controles/directe.rq": {
+      "octets": 238,
+      "sha256": "19911f20a0a8911b2aa0cc7274c97a23bf8824b169bfb89bc39430cff9ff05fd"
+    },
+    "controles/etoile.rq": {
+      "octets": 327,
+      "sha256": "abe78a2b2437d75e1b7dc54d2f1e232cdce0bbff5de88fac2c1902f316d8316b"
+    },
+    "controles/preuves_alternatives.rq": {
+      "octets": 442,
+      "sha256": "683cdb916744eefeefe3943b348253b3d0add535870b909e30a6e16860d27aef"
+    },
+    "controles/reponses_multiples.rq": {
+      "octets": 287,
+      "sha256": "5ce6f796a5334ab22f8a21bd4bea5f907b9bd8957825cfda7f03ac6dd2b2924a"
+    },
+    "controles/resultats.json": {
+      "octets": 8668,
+      "sha256": "396a56fb47544ce956a4a10824de760b5081e7cf4d5dd4377a2a1f0c9329b9b0"
+    },
+    "echantillonner.py": {
+      "octets": 3628,
+      "sha256": "ee98e1a086d5757c1c94fd23ee74c207d28aac78419d70347945dfbf82b3f466"
+    },
+    "extraits/echantillonnage.json": {
+      "octets": 1714,
+      "sha256": "a243cacfd11c9829d939c0f7aa2ea40c61a5bd2ec8891d3ace8efcfe93cf03d3"
+    },
+    "extraits/nobel-small.nt": {
+      "octets": 616102,
+      "sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0"
+    },
+    "inventorier.py": {
+      "octets": 6612,
+      "sha256": "8de9fa22d4a14c2165ebe049befb0cfd509151c024aa7e94914cb0f181c640ba"
+    },
+    "ontologies/.gitignore": {
+      "octets": 11,
+      "sha256": "a00b1df3fc8ae4d3f1bf23b4e889f9f5ae7b82edb2e99440ec6e84b6e847d85a"
+    },
+    "ontologies/nobel.rdf": {
+      "octets": 7306,
+      "sha256": "dd8c700505145a2a484eca0669866076fe02942fba25d0010bb2610d8f2c3bec"
+    },
+    "sources/.gitignore": {
+      "octets": 33,
+      "sha256": "7d4f9de95d2bc6b941471b8eb9d6a3a2c7f085c3c105246c5862b077fe9be957"
+    },
+    "sources/count.rq": {
+      "octets": 50,
+      "sha256": "bd64ad7c15afa2667fdb2ff6c2da84f8baae195f4cb0e802a0398fc49022e536"
+    },
+    "sources/graphe-7.json": {
+      "octets": 21012,
+      "sha256": "156975b664ec3ea7cddfa2084b4bdcf5881bfb6ded52c16ae317bfa3abe66cb0"
+    },
+    "sources/graphe-7.rq": {
+      "octets": 83,
+      "sha256": "f65d306fb952c82e67f70375d867c94d6c21a2620b0795d27e94be1546bfdb2e"
+    },
+    "sources/graphes.rq": {
+      "octets": 90,
+      "sha256": "db368759de5bcfe0e644a75befcb29b6b3aae1a7768c65e91d77080d1d70acdd"
+    },
+    "sources/instances-select.json": {
+      "octets": 17635339,
+      "sha256": "2cb5b40341da4afac54e04cc9af0b34ff60622b5ebdf86f8e62fbfc70ab5ef89"
+    },
+    "sources/instances-select.rq": {
+      "octets": 83,
+      "sha256": "bb806d8dff2cb2c5976283bb87fc530d5e6e20fb76446e0fac371cd77752f15c"
+    },
+    "sources/instances.rq": {
+      "octets": 42,
+      "sha256": "d978dee17e03a406a762bdc2ebf4d6dba8448747a9fbc3a6b6d16053a01f30e1"
+    },
+    "sources/nobel.nt": {
+      "octets": 6854865,
+      "sha256": "65318db066dcb0ce62094679f064102b3eff9149fcf98ba93614543a6685b5d5"
+    },
+    "statistiques/chargement.json": {
+      "octets": 247,
+      "sha256": "9dead1bc5ddfe1be9bc8cf7bfced808addd8da989f42f30e890b90bc78e44411"
+    },
+    "statistiques/comparaison.json": {
+      "octets": 7211,
+      "sha256": "4aac2ea93500c9ebaf707e5b16cf2b19b4f1c9325048337cacd07aea042a6304"
+    },
+    "statistiques/complet.json": {
+      "octets": 15868,
+      "sha256": "480f09860414889874ea45b87a1bae0f75d767c8beede2f370202f6e3f2b32b7"
+    },
+    "statistiques/extrait.json": {
+      "octets": 15035,
+      "sha256": "ebce3aa80428d287e867ea1d46d7de9f5345b9b0b117b664affa46036249401b"
+    },
+    "statistiques/ontologie.json": {
+      "octets": 18926,
+      "sha256": "8083d694b9e8984cdc02aab3137e68217c10c6fc08e1837b56a667894e70ef40"
+    },
+    "test_nobel.py": {
+      "octets": 4071,
+      "sha256": "7f0e6d7d31458bce8761b3da1cb344c1ec6e316f0d1d7c00fa4c016e55827181"
+    },
+    "traces/acquisition-rejeu.log": {
+      "octets": 64313,
+      "sha256": "dbd3b918cc8c01f4a5565341aa52b53bc0a33113cff25c8d83e9f92f7b8b0ce9"
+    },
+    "traces/analyse.log": {
+      "octets": 132966,
+      "sha256": "9f7cb94f950fa1443ffaa243e75e6247f54e55f652e7cbbec6488bcbfcfc6f5d"
+    },
+    "traces/commandes.md": {
+      "octets": 2403,
+      "sha256": "02ee5b3f9f33c9b8042187f919aca1380832905cb142dc8da33c34ad2f3c00dc"
+    },
+    "traces/construct-ld+json.http": {
+      "octets": 711,
+      "sha256": "b8a8370491c13c69aec8447a40901bd240e67627930ddcf28865e2ca8b25362a"
+    },
+    "traces/construct-n-triples.http": {
+      "octets": 711,
+      "sha256": "b8a8370491c13c69aec8447a40901bd240e67627930ddcf28865e2ca8b25362a"
+    },
+    "traces/construct-rdf+xml.http": {
+      "octets": 711,
+      "sha256": "b8a8370491c13c69aec8447a40901bd240e67627930ddcf28865e2ca8b25362a"
+    },
+    "traces/conversion.log": {
+      "octets": 64242,
+      "sha256": "8c3f8ae9b3f819d28eb9723ae6e08d04f53f77b99a9ab43c9572204e1ad02192"
+    },
+    "traces/count.json": {
+      "octets": 278,
+      "sha256": "538a267e2dfe51e53c8e68ad01aef42454b7354afc166ec32b60336244532d92"
+    },
+    "traces/dataset.http": {
+      "octets": 1206,
+      "sha256": "c78cdd8224c66d9f7818906cd82a779b33c1d47394f109b969bcd7275e5de078"
+    },
+    "traces/dump-reponse.html": {
+      "octets": 663,
+      "sha256": "b6733fbdc3b35b5cf9e847074f21331b5bffd83b6212c1e854063e9b75c2b2a8"
+    },
+    "traces/dump.nt.http": {
+      "octets": 1206,
+      "sha256": "c78cdd8224c66d9f7818906cd82a779b33c1d47394f109b969bcd7275e5de078"
+    },
+    "traces/graphe-7.http": {
+      "octets": 726,
+      "sha256": "665b84a6599bed5c5f2ee1347fcadf1021bb4a4931a2abf93c28c05d76ab5952"
+    },
+    "traces/graphes.json": {
+      "octets": 683,
+      "sha256": "6c89ae541e9f6e19229c703b1e82fd2b29c078b0bbce255520a950f7d5121df6"
+    },
+    "traces/historique.log": {
+      "octets": 1813,
+      "sha256": "d8f9c4153ef9eb209e77fe70619e90e8ce10bfeeabb00ac950a2e329eea93913"
+    },
+    "traces/instances-select.http": {
+      "octets": 726,
+      "sha256": "9080b7cd2329041538d10a4c9340c29f0f87ae6d35758ba4d6d38e0e872384a3"
+    },
+    "traces/instances.http": {
+      "octets": 711,
+      "sha256": "422d7d32b38077538949cbe8db89c3dfaec16f60d0d804a0ab137c19a5ae363c"
+    },
+    "traces/ontologie.http": {
+      "octets": 645,
+      "sha256": "53a041436939164e3a608682aa00ebad831004ed003acf53f6a99824f1503bee"
+    },
+    "traces/reproductibilite.log": {
+      "octets": 498,
+      "sha256": "169fa296670eedd22daca1c890d4340e5b7362777feacb0229126f6f9635afdb"
+    },
+    "traces/tests.log": {
+      "octets": 128936,
+      "sha256": "3b46f30291cd9537767168322da0f740ad0dcaa280b8274f9684f684dfa4147a"
+    }
+  }
+}
