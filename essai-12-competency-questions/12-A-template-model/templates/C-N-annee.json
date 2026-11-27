@@ -1,0 +1,89 @@
+{
+  "answer_variables": [
+    "laureat"
+  ],
+  "compatibility": {
+    "historical_proof": true,
+    "internal_validation": "bgp-and-rdf-guards",
+    "scope": "parameterized"
+  },
+  "compilation_status": "supported",
+  "effective_constraints": [],
+  "existential_variables": [
+    "attribution"
+  ],
+  "lexical_annotations": {},
+  "parameter_variables": [
+    "categorie"
+  ],
+  "pattern": {
+    "guards": [],
+    "root": null,
+    "triples": [
+      [
+        {
+          "kind": "variable",
+          "value": "attribution"
+        },
+        {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/category"
+        },
+        {
+          "kind": "variable",
+          "value": "categorie"
+        }
+      ],
+      [
+        {
+          "kind": "variable",
+          "value": "attribution"
+        },
+        {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/laureate"
+        },
+        {
+          "kind": "variable",
+          "value": "laureat"
+        }
+      ]
+    ],
+    "types": [
+      {
+        "provenance": "essai-08-macos-nobel/reconstruction-nobel/requetes/contraintes.rq",
+        "triple": [
+          {
+            "kind": "variable",
+            "value": "attribution"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/LaureateAward"
+          }
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "case": "C-N-annee",
+    "reference": "essai-09-pattern-extraction/revont/entrees/cas.json"
+  },
+  "schema_version": "0.1.0",
+  "semantic_pattern_id": "sem-437ce4f5c09eaa2fb68a3306",
+  "structural_pattern_id": "str-6b5b9e6cb8714645510e8c53",
+  "template_id": "tpl-e0949f88e65eb77a70e65da1",
+  "validation_status": {
+    "compilation": "supported",
+    "constraints": "valid",
+    "formal": "valid",
+    "linguistic": "not_evaluated",
+    "partition": "valid",
+    "source_pattern": "not_checked",
+    "witness": "not_evaluated"
+  }
+}

@@ -1,0 +1,494 @@
+{
+  "N01": {
+    "catalogue": "nobel-small-exhaustive_bounded-references.json.gz",
+    "family": "direct",
+    "portability": {
+      "answer": "portable_observed",
+      "joint_portable_kinds_observed": true,
+      "linguistic_feasibility": "not_evaluated",
+      "parameters": {
+        "v0": "portable_observed"
+      },
+      "sampled_anchor": true
+    },
+    "ranking": null,
+    "routes": [
+      {
+        "answer": "v1",
+        "compilation": "supported",
+        "decision": "selected",
+        "existentials": [],
+        "multiplicity": 1,
+        "parameters": [
+          "v0"
+        ],
+        "portability": {
+          "answer": "portable_observed",
+          "joint_portable_kinds_observed": true,
+          "linguistic_feasibility": "not_evaluated",
+          "parameters": {
+            "v0": "portable_observed"
+          },
+          "sampled_anchor": true
+        },
+        "ranking": null,
+        "source": "sem-9b8c9d8a7504454421b2fe09",
+        "template_id": "tpl-e665a16a6c70e1ef330a753e"
+      }
+    ],
+    "source": "sem-9b8c9d8a7504454421b2fe09",
+    "template": {
+      "answer_variables": [
+        "v1"
+      ],
+      "compatibility": {
+        "historical_proof": true,
+        "internal_validation": "bgp-and-rdf-guards",
+        "scope": "parameterized"
+      },
+      "compilation_status": "supported",
+      "effective_constraints": [],
+      "existential_variables": [],
+      "lexical_annotations": {},
+      "parameter_variables": [
+        "v0"
+      ],
+      "pattern": {
+        "guards": [],
+        "root": null,
+        "triples": [
+          [
+            {
+              "kind": "variable",
+              "value": "v0"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "v1"
+            }
+          ]
+        ],
+        "types": []
+      },
+      "provenance": {
+        "assignment": "automatic",
+        "representative_source": "sem-9b8c9d8a7504454421b2fe09"
+      },
+      "schema_version": "0.1.0",
+      "semantic_pattern_id": "sem-9b8c9d8a7504454421b2fe09",
+      "structural_pattern_id": "str-9786621b0085a793390a7f64",
+      "template_id": "tpl-e665a16a6c70e1ef330a753e",
+      "validation_status": {
+        "compilation": "supported",
+        "constraints": "valid",
+        "formal": "valid",
+        "linguistic": "not_evaluated",
+        "partition": "valid",
+        "source_pattern": "not_checked",
+        "witness": "not_evaluated"
+      }
+    }
+  },
+  "N02": {
+    "catalogue": "nobel-small-exhaustive_bounded-references.json.gz",
+    "family": "chain",
+    "portability": {
+      "answer": "portable_observed",
+      "joint_portable_kinds_observed": true,
+      "linguistic_feasibility": "not_evaluated",
+      "parameters": {
+        "v1": "portable_observed"
+      },
+      "sampled_anchor": true
+    },
+    "ranking": null,
+    "routes": [
+      {
+        "answer": "v2",
+        "compilation": "supported",
+        "decision": "selected",
+        "existentials": [
+          "v0"
+        ],
+        "multiplicity": 1,
+        "parameters": [
+          "v1"
+        ],
+        "portability": {
+          "answer": "portable_observed",
+          "joint_portable_kinds_observed": true,
+          "linguistic_feasibility": "not_evaluated",
+          "parameters": {
+            "v1": "portable_observed"
+          },
+          "sampled_anchor": true
+        },
+        "ranking": null,
+        "source": "sem-35384338d4372f75773b9089",
+        "template_id": "tpl-7c02659837a74b8f56338cd3"
+      }
+    ],
+    "source": "sem-35384338d4372f75773b9089",
+    "template": {
+      "answer_variables": [
+        "v2"
+      ],
+      "compatibility": {
+        "historical_proof": true,
+        "internal_validation": "bgp-and-rdf-guards",
+        "scope": "parameterized"
+      },
+      "compilation_status": "supported",
+      "effective_constraints": [],
+      "existential_variables": [
+        "v0"
+      ],
+      "lexical_annotations": {},
+      "parameter_variables": [
+        "v1"
+      ],
+      "pattern": {
+        "guards": [],
+        "root": null,
+        "triples": [
+          [
+            {
+              "kind": "variable",
+              "value": "v0"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "v2"
+            }
+          ],
+          [
+            {
+              "kind": "variable",
+              "value": "v1"
+            },
+            {
+              "kind": "iri",
+              "value": "http://purl.org/dc/terms/hasPart"
+            },
+            {
+              "kind": "variable",
+              "value": "v0"
+            }
+          ]
+        ],
+        "types": []
+      },
+      "provenance": {
+        "assignment": "automatic",
+        "representative_source": "sem-35384338d4372f75773b9089"
+      },
+      "schema_version": "0.1.0",
+      "semantic_pattern_id": "sem-35384338d4372f75773b9089",
+      "structural_pattern_id": "str-c1457d4b443da1a86878d288",
+      "template_id": "tpl-7c02659837a74b8f56338cd3",
+      "validation_status": {
+        "compilation": "supported",
+        "constraints": "valid",
+        "formal": "valid",
+        "linguistic": "not_evaluated",
+        "partition": "valid",
+        "source_pattern": "not_checked",
+        "witness": "not_evaluated"
+      }
+    }
+  },
+  "N03": {
+    "catalogue": "nobel-small-exhaustive_bounded-references.json.gz",
+    "family": "star",
+    "portability": {
+      "answer": "portable_observed",
+      "joint_portable_kinds_observed": true,
+      "linguistic_feasibility": "not_evaluated",
+      "parameters": {
+        "v0": "portable_observed"
+      },
+      "sampled_anchor": true
+    },
+    "ranking": null,
+    "routes": [
+      {
+        "answer": "v2",
+        "compilation": "supported",
+        "decision": "selected",
+        "existentials": [
+          "v1",
+          "v3"
+        ],
+        "multiplicity": 1,
+        "parameters": [
+          "v0"
+        ],
+        "portability": {
+          "answer": "portable_observed",
+          "joint_portable_kinds_observed": true,
+          "linguistic_feasibility": "not_evaluated",
+          "parameters": {
+            "v0": "portable_observed"
+          },
+          "sampled_anchor": true
+        },
+        "ranking": null,
+        "source": "sem-422da9c7006cf11b1cee1b2e",
+        "template_id": "tpl-9b2b5046c00402bc4620f02c"
+      }
+    ],
+    "source": "sem-422da9c7006cf11b1cee1b2e",
+    "template": {
+      "answer_variables": [
+        "v2"
+      ],
+      "compatibility": {
+        "historical_proof": true,
+        "internal_validation": "bgp-and-rdf-guards",
+        "scope": "parameterized"
+      },
+      "compilation_status": "supported",
+      "effective_constraints": [],
+      "existential_variables": [
+        "v1",
+        "v3"
+      ],
+      "lexical_annotations": {},
+      "parameter_variables": [
+        "v0"
+      ],
+      "pattern": {
+        "guards": [],
+        "root": null,
+        "triples": [
+          [
+            {
+              "kind": "variable",
+              "value": "v0"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/category"
+            },
+            {
+              "kind": "variable",
+              "value": "v1"
+            }
+          ],
+          [
+            {
+              "kind": "variable",
+              "value": "v0"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/year"
+            },
+            {
+              "kind": "variable",
+              "value": "v2"
+            }
+          ],
+          [
+            {
+              "kind": "variable",
+              "value": "v0"
+            },
+            {
+              "kind": "iri",
+              "value": "http://purl.org/dc/terms/hasPart"
+            },
+            {
+              "kind": "variable",
+              "value": "v3"
+            }
+          ]
+        ],
+        "types": []
+      },
+      "provenance": {
+        "assignment": "automatic",
+        "representative_source": "sem-422da9c7006cf11b1cee1b2e"
+      },
+      "schema_version": "0.1.0",
+      "semantic_pattern_id": "sem-422da9c7006cf11b1cee1b2e",
+      "structural_pattern_id": "str-060d976fd8a6faaa42424295",
+      "template_id": "tpl-9b2b5046c00402bc4620f02c",
+      "validation_status": {
+        "compilation": "supported",
+        "constraints": "valid",
+        "formal": "valid",
+        "linguistic": "not_evaluated",
+        "partition": "valid",
+        "source_pattern": "not_checked",
+        "witness": "not_evaluated"
+      }
+    }
+  },
+  "N04": {
+    "catalogue": "nobel-small-exhaustive_bounded-references.json.gz",
+    "family": "cycle",
+    "portability": {
+      "answer": "portable_observed",
+      "joint_portable_kinds_observed": true,
+      "linguistic_feasibility": "not_evaluated",
+      "parameters": {
+        "v0": "portable_observed"
+      },
+      "sampled_anchor": true
+    },
+    "ranking": null,
+    "routes": [
+      {
+        "answer": "v3",
+        "compilation": "supported",
+        "decision": "selected",
+        "existentials": [
+          "v1",
+          "v2",
+          "v4"
+        ],
+        "multiplicity": 1,
+        "parameters": [
+          "v0"
+        ],
+        "portability": {
+          "answer": "portable_observed",
+          "joint_portable_kinds_observed": true,
+          "linguistic_feasibility": "not_evaluated",
+          "parameters": {
+            "v0": "portable_observed"
+          },
+          "sampled_anchor": true
+        },
+        "ranking": null,
+        "source": "sem-16f881fc87c6118d3242564c",
+        "template_id": "tpl-d6324f2d37d329c3c49b6519"
+      }
+    ],
+    "source": "sem-16f881fc87c6118d3242564c",
+    "template": {
+      "answer_variables": [
+        "v3"
+      ],
+      "compatibility": {
+        "historical_proof": true,
+        "internal_validation": "bgp-and-rdf-guards",
+        "scope": "parameterized"
+      },
+      "compilation_status": "supported",
+      "effective_constraints": [],
+      "existential_variables": [
+        "v1",
+        "v2",
+        "v4"
+      ],
+      "lexical_annotations": {},
+      "parameter_variables": [
+        "v0"
+      ],
+      "pattern": {
+        "guards": [],
+        "root": null,
+        "triples": [
+          [
+            {
+              "kind": "variable",
+              "value": "v0"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/category"
+            },
+            {
+              "kind": "variable",
+              "value": "v2"
+            }
+          ],
+          [
+            {
+              "kind": "variable",
+              "value": "v0"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "v3"
+            }
+          ],
+          [
+            {
+              "kind": "variable",
+              "value": "v0"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/year"
+            },
+            {
+              "kind": "variable",
+              "value": "v4"
+            }
+          ],
+          [
+            {
+              "kind": "variable",
+              "value": "v0"
+            },
+            {
+              "kind": "iri",
+              "value": "http://purl.org/dc/terms/hasPart"
+            },
+            {
+              "kind": "variable",
+              "value": "v1"
+            }
+          ],
+          [
+            {
+              "kind": "variable",
+              "value": "v1"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "v3"
+            }
+          ]
+        ],
+        "types": []
+      },
+      "provenance": {
+        "assignment": "automatic",
+        "representative_source": "sem-16f881fc87c6118d3242564c"
+      },
+      "schema_version": "0.1.0",
+      "semantic_pattern_id": "sem-16f881fc87c6118d3242564c",
+      "structural_pattern_id": "str-f1b2ca26aaf7e3ca96b203b3",
+      "template_id": "tpl-d6324f2d37d329c3c49b6519",
+      "validation_status": {
+        "compilation": "supported",
+        "constraints": "valid",
+        "formal": "valid",
+        "linguistic": "not_evaluated",
+        "partition": "valid",
+        "source_pattern": "not_checked",
+        "witness": "not_evaluated"
+      }
+    }
+  }
+}

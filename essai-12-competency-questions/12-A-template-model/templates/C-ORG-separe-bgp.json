@@ -1,0 +1,138 @@
+{
+  "answer_variables": [
+    "x"
+  ],
+  "compatibility": {
+    "historical_proof": true,
+    "internal_validation": "bgp-and-rdf-guards",
+    "scope": "parameterized"
+  },
+  "compilation_status": "supported",
+  "effective_constraints": [],
+  "existential_variables": [
+    "m",
+    "m2"
+  ],
+  "lexical_annotations": {},
+  "parameter_variables": [
+    "unit",
+    "role"
+  ],
+  "pattern": {
+    "guards": [],
+    "root": null,
+    "triples": [
+      [
+        {
+          "kind": "variable",
+          "value": "m"
+        },
+        {
+          "kind": "iri",
+          "value": "http://www.w3.org/ns/org#member"
+        },
+        {
+          "kind": "variable",
+          "value": "x"
+        }
+      ],
+      [
+        {
+          "kind": "variable",
+          "value": "m2"
+        },
+        {
+          "kind": "iri",
+          "value": "http://www.w3.org/ns/org#member"
+        },
+        {
+          "kind": "variable",
+          "value": "x"
+        }
+      ],
+      [
+        {
+          "kind": "variable",
+          "value": "m"
+        },
+        {
+          "kind": "iri",
+          "value": "http://www.w3.org/ns/org#organization"
+        },
+        {
+          "kind": "variable",
+          "value": "unit"
+        }
+      ],
+      [
+        {
+          "kind": "variable",
+          "value": "m2"
+        },
+        {
+          "kind": "iri",
+          "value": "http://www.w3.org/ns/org#role"
+        },
+        {
+          "kind": "variable",
+          "value": "role"
+        }
+      ]
+    ],
+    "types": [
+      {
+        "provenance": "essai-09-pattern-extraction/revont/entrees/cas.json",
+        "triple": [
+          {
+            "kind": "variable",
+            "value": "m"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#Membership"
+          }
+        ]
+      },
+      {
+        "provenance": "essai-09-pattern-extraction/revont/entrees/cas.json",
+        "triple": [
+          {
+            "kind": "variable",
+            "value": "m2"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#Membership"
+          }
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "assignment": "manual_fixture",
+    "catalogue": null,
+    "catalogue_structural_id": null,
+    "reference": "essai-09-pattern-extraction/revont/entrees/cas.json"
+  },
+  "schema_version": "0.1.0",
+  "semantic_pattern_id": "sem-12ed02854e4856c9331f370a",
+  "structural_pattern_id": "str-4bb516db4332f17e473a16c3",
+  "template_id": "tpl-ff7fee1ad21ba06a2dfa8e87",
+  "validation_status": {
+    "compilation": "supported",
+    "constraints": "valid",
+    "formal": "valid",
+    "linguistic": "not_evaluated",
+    "partition": "valid",
+    "source_pattern": "not_checked",
+    "witness": "not_evaluated"
+  }
+}

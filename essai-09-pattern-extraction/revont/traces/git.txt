@@ -1,0 +1,11 @@
+État avant l’expérience, 27 novembre 2026
+$ git status --short
+?? docs/checkpoints/2026-11-26-git-report.md
+$ git log -5 --oneline
+98b9295 feat: integrate RDF pattern discovery, visual exploration and controlled sampling
+5563e16 feat(kgqa): add semantic evidence reconstruction and Q2Forge experiments
+0a4d7d5 ajout des avancements du 20/11
+4d25440 Archive les essais locaux Queryfy et l’audit des six questions
+288c8e3 ajout du readme
+$ git tag --points-at HEAD
+checkpoint-2026-11-26

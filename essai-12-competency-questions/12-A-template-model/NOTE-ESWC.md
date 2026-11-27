@@ -1,0 +1,7 @@
+# Formal question templates for evidence-backed KGQA
+
+Let P be a finite RDF basic graph pattern and let V = vars(P) be the set of its variables. We represent a question template as T = (P, A, I, Z, C), where V = A ⊔ I ⊔ Z, |A| = 1, and vars(C) ⊆ V. The roles are the projected answer A, bound inputs I, and existential variables Z. P includes explicitly selected type triples. C is a conjunction of additional constraints with recorded provenance. An empty I gives a global template.
+
+For a graph G and an assignment i on I, let W(T, G, i) contain the bindings μ on V that extend i, map P to triples in G and satisfy C. The answer set is {μ|A : μ ∈ W(T, G, i)}. Each μ retains the evidence subgraph μ(P). The projection may remove duplicate answers while leaving distinct bindings and evidence available for evaluation. RDF blank nodes are scoped to G. Two different variables may bind to the same RDF term.
+
+The template identity is obtained by canonicalizing the role-colored directed pattern with RDF constants and effective constraints fixed. Isomorphic role assignments share an identity. The equivalence is structural, so it makes no claim about general query equivalence or equivalence on a particular graph. A surface question or a graph-specific parameter assignment belongs to a subsequent stage. The proof-compatible SPARQL fragment uses a local SELECT over a BGP, optionally joined with a complete VALUES row. Unary RDF guards remain evaluable in the internal validation engine.

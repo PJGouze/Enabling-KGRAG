@@ -1,0 +1,9 @@
+{
+  "seed": 12,
+  "stratified_size": 8,
+  "policy_size": 4,
+  "reference": {"discovery": {"bindings": 4200, "states": 32000}, "max_tuples": 2048},
+  "bounded": {"discovery": {"bindings": 240, "states": 4000}, "max_tuples": 96},
+  "common": {"evidence": {"bindings": 128, "states": 12500}, "max_instances_per_template": 3,
+             "max_evidence_bindings": 24, "max_instances": 32, "max_artifact_bytes": 1800000}
+}

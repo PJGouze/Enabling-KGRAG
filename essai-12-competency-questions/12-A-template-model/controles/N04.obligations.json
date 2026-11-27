@@ -1,0 +1,250 @@
+[
+  {
+    "id": "obl-8dfd62883360bfdd1dc39073",
+    "kind": "answer",
+    "value": {
+      "kind": "variable",
+      "value": "v2"
+    }
+  },
+  {
+    "id": "obl-2b7c42925031f71c1281628e",
+    "kind": "parameter",
+    "value": {
+      "kind": "variable",
+      "value": "v0"
+    }
+  },
+  {
+    "id": "obl-5f681fc726cf75e79dad2524",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/terms/category"
+      },
+      {
+        "kind": "variable",
+        "value": "v3"
+      }
+    ]
+  },
+  {
+    "id": "obl-995c2bccbee23c1be41ef641",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/terms/laureate"
+      },
+      {
+        "kind": "variable",
+        "value": "v2"
+      }
+    ]
+  },
+  {
+    "id": "obl-8453d827fe1bdb0fe5f02701",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/terms/year"
+      },
+      {
+        "kind": "variable",
+        "value": "v4"
+      }
+    ]
+  },
+  {
+    "id": "obl-405cbe63753b89082e836da3",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://purl.org/dc/terms/hasPart"
+      },
+      {
+        "kind": "variable",
+        "value": "v1"
+      }
+    ]
+  },
+  {
+    "id": "obl-4abaa1011d17374fe0feb07d",
+    "kind": "type",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/terms/NobelPrize"
+      }
+    ]
+  },
+  {
+    "id": "obl-fa0ba0196aeb075cbd8a8c3f",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v1"
+      },
+      {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/terms/laureate"
+      },
+      {
+        "kind": "variable",
+        "value": "v2"
+      }
+    ]
+  },
+  {
+    "id": "obl-f8f4851a427d24755c2d2ad3",
+    "kind": "type",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v1"
+      },
+      {
+        "kind": "iri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/terms/LaureateAward"
+      }
+    ]
+  },
+  {
+    "id": "obl-c9d8bfd08eb81c8eb3037b8a",
+    "kind": "type",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v2"
+      },
+      {
+        "kind": "iri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/terms/Laureate"
+      }
+    ]
+  },
+  {
+    "id": "obl-e75933ae0670ee7e324e3b12",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/terms/Laureate"
+    }
+  },
+  {
+    "id": "obl-cd6d74796d8bc8b7e2b92642",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/terms/LaureateAward"
+    }
+  },
+  {
+    "id": "obl-7a7603b5990ed520de6805c5",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/terms/NobelPrize"
+    }
+  },
+  {
+    "id": "obl-a7f812f3b76886b753009c71",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/terms/category"
+    }
+  },
+  {
+    "id": "obl-78615f7eb3330e09988a9090",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/terms/laureate"
+    }
+  },
+  {
+    "id": "obl-7a885a0a5dbe8cefe8363263",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/terms/year"
+    }
+  },
+  {
+    "id": "obl-90a3f7bb25e24af5d469603a",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://purl.org/dc/terms/hasPart"
+    }
+  },
+  {
+    "id": "obl-ffffd773d1d4b64c8a1b5dd7",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+    }
+  },
+  {
+    "id": "obl-75a18aeb43e7a0ce08a8e182",
+    "kind": "shared_variable",
+    "value": {
+      "occurrences": 5,
+      "variable": "v0"
+    }
+  },
+  {
+    "id": "obl-1b060c826de90e6111dbe1e7",
+    "kind": "shared_variable",
+    "value": {
+      "occurrences": 3,
+      "variable": "v1"
+    }
+  },
+  {
+    "id": "obl-b978ba335a0cc4024a4ece28",
+    "kind": "shared_variable",
+    "value": {
+      "occurrences": 3,
+      "variable": "v2"
+    }
+  }
+]

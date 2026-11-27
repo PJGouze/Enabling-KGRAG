@@ -1,0 +1,5 @@
+Checkpoint de référence
+98b9295733007b686ecc95b062e7c84081a7c737
+checkpoint-2026-11-26
+
+Les travaux 09-D, 12-A et 12-B existaient dans l’arbre de travail au départ.

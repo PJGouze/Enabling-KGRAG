@@ -1,0 +1,106 @@
+{
+  "answer_variables": [
+    "personne"
+  ],
+  "compatibility": {
+    "historical_proof": true,
+    "internal_validation": "bgp-and-rdf-guards",
+    "scope": "parameterized"
+  },
+  "compilation_status": "supported",
+  "effective_constraints": [],
+  "existential_variables": [
+    "affectation"
+  ],
+  "lexical_annotations": {},
+  "parameter_variables": [
+    "role",
+    "departement"
+  ],
+  "pattern": {
+    "guards": [],
+    "root": null,
+    "triples": [
+      [
+        {
+          "kind": "variable",
+          "value": "affectation"
+        },
+        {
+          "kind": "iri",
+          "value": "http://www.w3.org/ns/org#member"
+        },
+        {
+          "kind": "variable",
+          "value": "personne"
+        }
+      ],
+      [
+        {
+          "kind": "variable",
+          "value": "affectation"
+        },
+        {
+          "kind": "iri",
+          "value": "http://www.w3.org/ns/org#organization"
+        },
+        {
+          "kind": "variable",
+          "value": "departement"
+        }
+      ],
+      [
+        {
+          "kind": "variable",
+          "value": "affectation"
+        },
+        {
+          "kind": "iri",
+          "value": "http://www.w3.org/ns/org#role"
+        },
+        {
+          "kind": "variable",
+          "value": "role"
+        }
+      ]
+    ],
+    "types": [
+      {
+        "provenance": "essai-05-q2forge/requetes/reference.rq",
+        "triple": [
+          {
+            "kind": "variable",
+            "value": "affectation"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#Membership"
+          }
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "assignment": "manual_fixture",
+    "catalogue": "org",
+    "catalogue_structural_id": "str-8ff4dea1f109124ae10b8271",
+    "reference": "essai-05-q2forge/requetes/reference.rq"
+  },
+  "schema_version": "0.1.0",
+  "semantic_pattern_id": "sem-dcdef1957a6a7a6c67ee8369",
+  "structural_pattern_id": "str-8ff4dea1f109124ae10b8271",
+  "template_id": "tpl-f2042a55dcffaf46f94b00dd",
+  "validation_status": {
+    "compilation": "supported",
+    "constraints": "valid",
+    "formal": "valid",
+    "linguistic": "not_evaluated",
+    "partition": "valid",
+    "source_pattern": "not_checked",
+    "witness": "not_evaluated"
+  }
+}

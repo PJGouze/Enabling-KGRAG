@@ -1,0 +1,11 @@
+{
+  "checkpoint": "98b9295733007b686ecc95b062e7c84081a7c737",
+  "tag": "checkpoint-2026-11-26",
+  "python": "3.12.3",
+  "poetry": "2.5.2",
+  "rdflib": "7.6.0",
+  "jsonschema": "4.26.0",
+  "hash_seeds": ["1", "417", "823"],
+  "source_graphs": ["org", "org-negatif", "nobel-small", "nobel"],
+  "http_model_calls": 0
+}

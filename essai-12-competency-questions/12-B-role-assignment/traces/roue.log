@@ -1,0 +1,10 @@
+Building enabling-kgrag (0.1.0)
+Building wheel
+  - Building wheel
+  - Built enabling_kgrag-0.1.0-py3-none-any.whl
+enabling_kgrag/templates/catalogue.py
+enabling_kgrag/templates/role_assignment.py
+enabling_kgrag/templates/ranking.py
+enabling_kgrag/templates/catalogue.schema.json
+enabling_kgrag/templates/schema.json
+All set!

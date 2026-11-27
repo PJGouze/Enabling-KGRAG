@@ -1,12 +1,23 @@
 """Identités exactes des petits BGP modulo renommage des variables."""
 from collections import defaultdict
-from hashlib import sha256
+from functools import cmp_to_key
 from itertools import permutations, product
 
 from rdflib import Variable
 
 
-def canonical(triples, root=None, guards=(), *, with_mapping=False):
+def _lexical_tiebreak(left, right):
+    for a, b in zip(left, right):
+        if a != b:
+            if a < b:
+                return -1
+            if b < a:
+                return 1
+            return (a.n3() > b.n3()) - (a.n3() < b.n3())
+    return 0
+
+
+def canonical(triples, root=None, guards=(), *, with_mapping=False, lexical_tiebreak=False):
     triples = set(triples)
     variables = {x for t in triples for x in t if isinstance(x, Variable)}
     if root is not None and root not in variables:
@@ -23,10 +34,11 @@ def canonical(triples, root=None, guards=(), *, with_mapping=False):
         key = (v == root, tuple(sorted(incident)), tuple(c for x, c in guards if x == v))
         colors[key].append(v)
 
+    row_order = cmp_to_key(_lexical_tiebreak) if lexical_tiebreak else None
     best_key, best_value, best_names = None, None, None
     for order in product(*(permutations(colors[k]) for k in sorted(colors))):
         names = {v: Variable(f"v{i}") for i, v in enumerate(x for group in order for x in group)}
-        rows = tuple(sorted(tuple(names.get(x, x) for x in row) for row in triples))
+        rows = tuple(sorted((tuple(names.get(x, x) for x in row) for row in triples), key=row_order))
         guard_rows = tuple(sorted((names[v], code) for v, code in guards))
         renamed_root = names.get(root)
         key = (tuple(tuple(x.n3() for x in t) for t in rows),

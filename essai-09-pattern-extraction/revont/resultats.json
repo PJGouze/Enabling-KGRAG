@@ -1,0 +1,2091 @@
+{
+  "annotations": "Diagnostics Codex préliminaires, sans validation humaine indépendante.",
+  "mesures": [
+    {
+      "chargement_secondes": 2.736141917000168,
+      "pic_rss_octets": 1135132672,
+      "generation_min": 0.22823804100062262,
+      "generation_mediane": 0.2924091249997218,
+      "generation_max": 0.5725293340001372,
+      "questions": 21,
+      "echecs": 0
+    },
+    {
+      "chargement_secondes": 2.2140526670000327,
+      "pic_rss_octets": 1290027008,
+      "generation_min": 0.2481524590002664,
+      "generation_mediane": 0.32945633300005284,
+      "generation_max": 0.5686910000003991,
+      "questions": 21,
+      "echecs": 0
+    }
+  ],
+  "sorties_identiques": 21,
+  "structurellement_fideles": 4,
+  "revue_humaine": 17,
+  "generations": [
+    {
+      "id": "WDV-subject",
+      "protocole": "WDV",
+      "graphe": "WDV",
+      "graph_sha256": null,
+      "empreinte_source": "50d22c1270fab7f37520b7977fe9e87cb34d79c0f9e70376d320bdf3995faf94",
+      "motif": "WDV:Q20451714$49CB1F7A-FC51-41CF-81EA-3EC1EC81AB5D",
+      "triplets_sources": null,
+      "liaisons": {
+        "subject_id": "Q20451714",
+        "property_id": "P366",
+        "object": {
+          "value": {
+            "entity-type": "item",
+            "numeric-id": 1571929,
+            "id": "Q1571929"
+          },
+          "type": "wikibase-entityid"
+        },
+        "subject_label": "Livramento Do Brumado Airport",
+        "property_label": "use",
+        "object_label": "general aviation"
+      },
+      "source_graphe": "Data/WDV_dataset.json",
+      "verbalisation": "Livramento Do Brumado Airport is used by general aviation.",
+      "origine_verbalisation": "verbalisation préparée WDV, importée telle quelle",
+      "reponse_designee": {
+        "variable": "subject",
+        "texte": "Livramento Do Brumado Airport"
+      },
+      "parametres_question": {
+        "orientation": "subject",
+        "restriction_sparql": null
+      },
+      "contraintes_attendues": [
+        "use",
+        "orientation subject"
+      ],
+      "question_brute": "<pad> question: What airport is used by general aviation?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.5725293340001372,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "use",
+        "orientation subject"
+      ],
+      "contraintes_omises_ou_ambigues": [],
+      "contraintes_inventees": [],
+      "repondabilite": "claim_WDV",
+      "structurellement_fidele": true,
+      "diagnostic_codex": "L’aéroport demandé correspond au sujet. Le contexte d’aviation générale est conservé.",
+      "revue_humaine_necessaire": false,
+      "repetition": {
+        "id": "WDV-subject",
+        "question_brute": "<pad> question: What airport is used by general aviation?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.5431617499998538,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "WDV-property",
+      "protocole": "WDV",
+      "graphe": "WDV",
+      "graph_sha256": null,
+      "empreinte_source": "50d22c1270fab7f37520b7977fe9e87cb34d79c0f9e70376d320bdf3995faf94",
+      "motif": "WDV:Q20451714$49CB1F7A-FC51-41CF-81EA-3EC1EC81AB5D",
+      "triplets_sources": null,
+      "liaisons": {
+        "subject_id": "Q20451714",
+        "property_id": "P366",
+        "object": {
+          "value": {
+            "entity-type": "item",
+            "numeric-id": 1571929,
+            "id": "Q1571929"
+          },
+          "type": "wikibase-entityid"
+        },
+        "subject_label": "Livramento Do Brumado Airport",
+        "property_label": "use",
+        "object_label": "general aviation"
+      },
+      "source_graphe": "Data/WDV_dataset.json",
+      "verbalisation": "Livramento Do Brumado Airport is used by general aviation.",
+      "origine_verbalisation": "verbalisation préparée WDV, importée telle quelle",
+      "reponse_designee": {
+        "variable": "property",
+        "texte": "use"
+      },
+      "parametres_question": {
+        "orientation": "property",
+        "restriction_sparql": null
+      },
+      "contraintes_attendues": [
+        "use",
+        "orientation property"
+      ],
+      "question_brute": "<pad> question: What is the main purpose of Livramento Do Brumado Airport?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.487189125000441,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [],
+      "contraintes_omises_ou_ambigues": [
+        "use",
+        "orientation property"
+      ],
+      "contraintes_inventees": [
+        "main purpose"
+      ],
+      "repondabilite": "claim_WDV_non_alignee",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "La question vise un but principal absent du claim et invite à répondre general aviation, pas use.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "WDV-property",
+        "question_brute": "<pad> question: What is the main purpose of Livramento Do Brumado Airport?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.5686910000003991,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "WDV-object",
+      "protocole": "WDV",
+      "graphe": "WDV",
+      "graph_sha256": null,
+      "empreinte_source": "50d22c1270fab7f37520b7977fe9e87cb34d79c0f9e70376d320bdf3995faf94",
+      "motif": "WDV:Q20451714$49CB1F7A-FC51-41CF-81EA-3EC1EC81AB5D",
+      "triplets_sources": null,
+      "liaisons": {
+        "subject_id": "Q20451714",
+        "property_id": "P366",
+        "object": {
+          "value": {
+            "entity-type": "item",
+            "numeric-id": 1571929,
+            "id": "Q1571929"
+          },
+          "type": "wikibase-entityid"
+        },
+        "subject_label": "Livramento Do Brumado Airport",
+        "property_label": "use",
+        "object_label": "general aviation"
+      },
+      "source_graphe": "Data/WDV_dataset.json",
+      "verbalisation": "Livramento Do Brumado Airport is used by general aviation.",
+      "origine_verbalisation": "verbalisation préparée WDV, importée telle quelle",
+      "reponse_designee": {
+        "variable": "object",
+        "texte": "general aviation"
+      },
+      "parametres_question": {
+        "orientation": "object",
+        "restriction_sparql": null
+      },
+      "contraintes_attendues": [
+        "use",
+        "orientation object"
+      ],
+      "question_brute": "<pad> question: What type of aviation uses the airport?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.24689624999973603,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "use",
+        "orientation object"
+      ],
+      "contraintes_omises_ou_ambigues": [],
+      "contraintes_inventees": [],
+      "repondabilite": "claim_WDV",
+      "structurellement_fidele": true,
+      "diagnostic_codex": "Demande le type d’aviation. La référence the airport dépend du contexte WDV.",
+      "revue_humaine_necessaire": false,
+      "repetition": {
+        "id": "WDV-object",
+        "question_brute": "<pad> question: What type of aviation uses the airport?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.34558983399983845,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "A-ORG-1",
+      "protocole": "A",
+      "graphe": "org",
+      "graph_sha256": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+      "source_graphe": "essai-02-queryfy-local/upstream/org.ttl",
+      "motif": "unitOf",
+      "catalogue_id": null,
+      "triplets_sources": [
+        [
+          "<https://abc.def/ghi/researchDep>",
+          "<http://www.w3.org/ns/org#unitOf>",
+          "<https://abc.def/ghi/wonderOrg>"
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "<https://abc.def/ghi/researchDep>",
+          "<http://www.w3.org/ns/org#unitOf>",
+          "?x"
+        ]
+      ],
+      "liaisons": {
+        "x": "<https://abc.def/ghi/wonderOrg>"
+      },
+      "verbalisation": "The Research Department is an organizational unit of Wonder Organization.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "x",
+        "rdf": "<https://abc.def/ghi/wonderOrg>",
+        "texte": "Wonder Organization"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ex:researchDep o:unitOf ?x .  }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ex:researchDep o:unitOf ?x .   }",
+      "parametres_question": {
+        "orientation": "x",
+        "restriction_sparql": ""
+      },
+      "reponses_reference": [
+        "<https://abc.def/ghi/wonderOrg>"
+      ],
+      "contraintes_attendues": [
+        "Research Department",
+        "unitOf"
+      ],
+      "parent": null,
+      "question_brute": "<pad> question: What organization is the Research Department a part of?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.3141924999999901,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "Research Department",
+        "unitOf"
+      ],
+      "contraintes_omises_ou_ambigues": [],
+      "contraintes_inventees": [],
+      "repondabilite": "alignement_RDF",
+      "structurellement_fidele": true,
+      "diagnostic_codex": "L’organisation parente du département est le bon objet.",
+      "revue_humaine_necessaire": false,
+      "repetition": {
+        "id": "A-ORG-1",
+        "question_brute": "<pad> question: What organization is the Research Department a part of?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.3717032909999034,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "A-ORG-2",
+      "protocole": "A",
+      "graphe": "org",
+      "graph_sha256": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+      "source_graphe": "essai-02-queryfy-local/upstream/org.ttl",
+      "motif": "surname",
+      "catalogue_id": null,
+      "triplets_sources": [
+        [
+          "<https://abc.def/ghi/charles>",
+          "<http://xmlns.com/foaf/0.1/surname>",
+          "\"Turner\""
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "<https://abc.def/ghi/charles>",
+          "<http://xmlns.com/foaf/0.1/surname>",
+          "?x"
+        ]
+      ],
+      "liaisons": {
+        "x": "\"Turner\""
+      },
+      "verbalisation": "Charles has the surname Turner.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "x",
+        "rdf": "\"Turner\"",
+        "texte": "Turner"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ex:charles f:surname ?x .  }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ex:charles f:surname ?x .   }",
+      "parametres_question": {
+        "orientation": "x",
+        "restriction_sparql": ""
+      },
+      "reponses_reference": [
+        "\"Turner\""
+      ],
+      "contraintes_attendues": [
+        "Charles",
+        "surname"
+      ],
+      "parent": null,
+      "question_brute": "<pad> question: What is Charles' surname?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.2347015420000389,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "Charles",
+        "surname"
+      ],
+      "contraintes_omises_ou_ambigues": [],
+      "contraintes_inventees": [],
+      "repondabilite": "alignement_RDF",
+      "structurellement_fidele": true,
+      "diagnostic_codex": "Le patronyme demeure la réponse. Dans ORG, Charles identifie la personne ici.",
+      "revue_humaine_necessaire": false,
+      "repetition": {
+        "id": "A-ORG-2",
+        "question_brute": "<pad> question: What is Charles' surname?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.2676783750002869,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "A-ORG-3",
+      "protocole": "A",
+      "graphe": "org",
+      "graph_sha256": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+      "source_graphe": "essai-02-queryfy-local/upstream/org.ttl",
+      "motif": "member",
+      "catalogue_id": null,
+      "triplets_sources": [
+        [
+          "_:cb124b560403ec15d3346e349d6c668ade9b780fbdc0bff8ca8305c593514d724f9",
+          "<http://www.w3.org/ns/org#member>",
+          "<https://abc.def/ghi/deborah>"
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "?m",
+          "<http://www.w3.org/ns/org#member>",
+          "?x"
+        ]
+      ],
+      "liaisons": {
+        "m": "_:cb124b560403ec15d3346e349d6c668ade9b780fbdc0bff8ca8305c593514d724f9",
+        "x": "<https://abc.def/ghi/deborah>"
+      },
+      "verbalisation": "Deborah is the member named in this membership record.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "x",
+        "rdf": "<https://abc.def/ghi/deborah>",
+        "texte": "Deborah"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?m o:member ?x .  }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?m o:member ?x .  VALUES ?x { ex:deborah } }",
+      "parametres_question": {
+        "orientation": "x",
+        "restriction_sparql": ""
+      },
+      "reponses_reference": [
+        "<https://abc.def/ghi/charles>",
+        "<https://abc.def/ghi/deborah>",
+        "<https://abc.def/ghi/edward>",
+        "<https://abc.def/ghi/francine>",
+        "<https://abc.def/ghi/gerald>",
+        "<https://abc.def/ghi/hannah>"
+      ],
+      "contraintes_attendues": [
+        "membership record",
+        "member"
+      ],
+      "parent": null,
+      "question_brute": "<pad> question: Who is the member named in this membership record?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.2818400409996684,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "member"
+      ],
+      "contraintes_omises_ou_ambigues": [
+        "membership record"
+      ],
+      "contraintes_inventees": [],
+      "repondabilite": "referent_indetermine",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "Le démonstratif this ne fixe aucune affectation en question autonome. Le témoin Deborah est un membre parmi six.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "A-ORG-3",
+        "question_brute": "<pad> question: Who is the member named in this membership record?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.3022577920000913,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "A-N-1",
+      "protocole": "A",
+      "graphe": "nobel-small",
+      "graph_sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "source_graphe": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "motif": "laureate",
+      "catalogue_id": null,
+      "triplets_sources": [
+        [
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "<http://data.nobelprize.org/terms/laureate>",
+          "<http://data.nobelprize.org/resource/laureate/909>"
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "<http://data.nobelprize.org/terms/laureate>",
+          "?x"
+        ]
+      ],
+      "liaisons": {
+        "x": "<http://data.nobelprize.org/resource/laureate/909>"
+      },
+      "verbalisation": "The individual 2014 Chemistry award record identifies Eric Betzig as its laureate.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "x",
+        "rdf": "<http://data.nobelprize.org/resource/laureate/909>",
+        "texte": "Eric Betzig"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { <http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909> n:laureate ?x .  }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { <http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909> n:laureate ?x .   }",
+      "parametres_question": {
+        "orientation": "x",
+        "restriction_sparql": ""
+      },
+      "reponses_reference": [
+        "<http://data.nobelprize.org/resource/laureate/909>"
+      ],
+      "contraintes_attendues": [
+        "individual award record",
+        "laureate"
+      ],
+      "parent": null,
+      "question_brute": "<pad> question: Who is the individual 2014 Chemistry award record naming as its laureate?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.39064570799928333,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "individual award record",
+        "laureate"
+      ],
+      "contraintes_omises_ou_ambigues": [],
+      "contraintes_inventees": [],
+      "repondabilite": "referent_indetermine",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "Lauréat correctement demandé, mais plusieurs attributions individuelles 2014/chimie existent. L’IRI du dossier est connu du pilote seulement.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "A-N-1",
+        "question_brute": "<pad> question: Who is the individual 2014 Chemistry award record naming as its laureate?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.5254522499999439,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "A-N-2",
+      "protocole": "A",
+      "graphe": "nobel-small",
+      "graph_sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "source_graphe": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "motif": "year",
+      "catalogue_id": null,
+      "triplets_sources": [
+        [
+          "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+          "<http://data.nobelprize.org/terms/year>",
+          "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+          "<http://data.nobelprize.org/terms/year>",
+          "?x"
+        ]
+      ],
+      "liaisons": {
+        "x": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+      },
+      "verbalisation": "This Nobel Prize in Chemistry was awarded in 2014.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "x",
+        "rdf": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+        "texte": "2014"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { <http://data.nobelprize.org/resource/nobelprize/Chemistry/2014> n:year ?x .  }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { <http://data.nobelprize.org/resource/nobelprize/Chemistry/2014> n:year ?x .   }",
+      "parametres_question": {
+        "orientation": "x",
+        "restriction_sparql": ""
+      },
+      "reponses_reference": [
+        "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+      ],
+      "contraintes_attendues": [
+        "Nobel Prize in Chemistry",
+        "year"
+      ],
+      "parent": null,
+      "question_brute": "<pad> question: When was the Nobel Prize in Chemistry awarded?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.2763928340000348,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "Nobel Prize in Chemistry",
+        "year"
+      ],
+      "contraintes_omises_ou_ambigues": [],
+      "contraintes_inventees": [],
+      "repondabilite": "referent_indetermine",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "L’année est le bon rôle. Le prix de chimie n’est pas désambiguïsé parmi les millésimes. 2014 est vérifié pour l’IRI fixé.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "A-N-2",
+        "question_brute": "<pad> question: When was the Nobel Prize in Chemistry awarded?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.2982484590002059,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "A-N-3",
+      "protocole": "A",
+      "graphe": "nobel-small",
+      "graph_sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "source_graphe": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "motif": "hasPart",
+      "catalogue_id": null,
+      "triplets_sources": [
+        [
+          "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+          "<http://purl.org/dc/terms/hasPart>",
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>"
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+          "<http://purl.org/dc/terms/hasPart>",
+          "?x"
+        ]
+      ],
+      "liaisons": {
+        "x": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>"
+      },
+      "verbalisation": "The 2014 nobel prize in chemistry includes Eric Betzig's individual award record.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "x",
+        "rdf": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+        "texte": "Eric Betzig's individual award record"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { <http://data.nobelprize.org/resource/nobelprize/Chemistry/2014> d:hasPart ?x .  }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { <http://data.nobelprize.org/resource/nobelprize/Chemistry/2014> d:hasPart ?x .  VALUES ?x { <http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909> } }",
+      "parametres_question": {
+        "orientation": "x",
+        "restriction_sparql": ""
+      },
+      "reponses_reference": [
+        "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+        "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910>",
+        "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911>"
+      ],
+      "contraintes_attendues": [
+        "2014",
+        "Chemistry",
+        "individual award record",
+        "hasPart"
+      ],
+      "parent": null,
+      "question_brute": "<pad> question: What is included in the 2014 nobel prize in chemistry?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.33438404200023797,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "2014",
+        "Chemistry",
+        "hasPart"
+      ],
+      "contraintes_omises_ou_ambigues": [
+        "individual award record"
+      ],
+      "contraintes_inventees": [],
+      "repondabilite": "projection_elargie",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "Le prix est identifiable. Included ne fixe pas la classe d’objet attendue, même si les trois valeurs de hasPart sont récupérables.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "A-N-3",
+        "question_brute": "<pad> question: What is included in the 2014 nobel prize in chemistry?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.37842258399996354,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "B-ORG",
+      "protocole": "B",
+      "graphe": "org",
+      "graph_sha256": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+      "source_graphe": "essai-02-queryfy-local/upstream/org.ttl",
+      "motif": "ORG",
+      "catalogue_id": "str-8ff4dea1f109124ae10b8271",
+      "triplets_sources": [
+        [
+          "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://www.w3.org/ns/org#Membership>"
+        ],
+        [
+          "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+          "<http://www.w3.org/ns/org#member>",
+          "<https://abc.def/ghi/charles>"
+        ],
+        [
+          "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+          "<http://www.w3.org/ns/org#organization>",
+          "<https://abc.def/ghi/researchDep>"
+        ],
+        [
+          "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+          "<http://www.w3.org/ns/org#role>",
+          "<https://abc.def/ghi/chiefResearchOfficer>"
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "?m",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://www.w3.org/ns/org#Membership>"
+        ],
+        [
+          "?m",
+          "<http://www.w3.org/ns/org#member>",
+          "?x"
+        ],
+        [
+          "?m",
+          "<http://www.w3.org/ns/org#organization>",
+          "?unit"
+        ],
+        [
+          "?m",
+          "<http://www.w3.org/ns/org#role>",
+          "?role"
+        ]
+      ],
+      "liaisons": {
+        "m": "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+        "role": "<https://abc.def/ghi/chiefResearchOfficer>",
+        "unit": "<https://abc.def/ghi/researchDep>",
+        "x": "<https://abc.def/ghi/charles>"
+      },
+      "verbalisation": "A single Membership record names Charles as the member, the Research Department as the organization, and Chief Research Officer as the role.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "x",
+        "rdf": "<https://abc.def/ghi/charles>",
+        "texte": "Charles"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?m o:member ?x . ?m o:organization ?unit . ?m o:role ?role . ?m a o:Membership . VALUES (?unit ?role) { (ex:researchDep ex:chiefResearchOfficer) } }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?m o:member ?x . ?m o:organization ?unit . ?m o:role ?role . ?m a o:Membership . VALUES (?unit ?role) { (ex:researchDep ex:chiefResearchOfficer) }  }",
+      "parametres_question": {
+        "orientation": "x",
+        "restriction_sparql": "VALUES (?unit ?role) { (ex:researchDep ex:chiefResearchOfficer) }"
+      },
+      "reponses_reference": [
+        "<https://abc.def/ghi/charles>"
+      ],
+      "contraintes_attendues": [
+        "member",
+        "Research Department",
+        "Chief Research Officer",
+        "same membership",
+        "Membership type"
+      ],
+      "parent": null,
+      "question_brute": "<pad> question: Who is the member of the Research Department?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.2560089170001447,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "member",
+        "Research Department"
+      ],
+      "contraintes_omises_ou_ambigues": [
+        "Chief Research Officer",
+        "same membership",
+        "Membership type"
+      ],
+      "contraintes_inventees": [],
+      "repondabilite": "projection_elargie",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "La question peut recevoir Charles, Deborah ou Edward. Le rôle, le type et l’unicité de l’affectation conjointe ne sont pas exprimés.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "B-ORG",
+        "question_brute": "<pad> question: Who is the member of the Research Department?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.29337520799981576,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "B-ORG-role",
+      "protocole": "B",
+      "graphe": "org",
+      "graph_sha256": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+      "source_graphe": "essai-02-queryfy-local/upstream/org.ttl",
+      "motif": "ORG",
+      "catalogue_id": "str-8ff4dea1f109124ae10b8271",
+      "triplets_sources": [
+        [
+          "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://www.w3.org/ns/org#Membership>"
+        ],
+        [
+          "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+          "<http://www.w3.org/ns/org#member>",
+          "<https://abc.def/ghi/charles>"
+        ],
+        [
+          "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+          "<http://www.w3.org/ns/org#organization>",
+          "<https://abc.def/ghi/researchDep>"
+        ],
+        [
+          "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+          "<http://www.w3.org/ns/org#role>",
+          "<https://abc.def/ghi/chiefResearchOfficer>"
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "?m",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://www.w3.org/ns/org#Membership>"
+        ],
+        [
+          "?m",
+          "<http://www.w3.org/ns/org#member>",
+          "?x"
+        ],
+        [
+          "?m",
+          "<http://www.w3.org/ns/org#organization>",
+          "?unit"
+        ],
+        [
+          "?m",
+          "<http://www.w3.org/ns/org#role>",
+          "?role"
+        ]
+      ],
+      "liaisons": {
+        "m": "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+        "role": "<https://abc.def/ghi/chiefResearchOfficer>",
+        "unit": "<https://abc.def/ghi/researchDep>",
+        "x": "<https://abc.def/ghi/charles>"
+      },
+      "verbalisation": "A single Membership record names Charles as the member, the Research Department as the organization, and Chief Research Officer as the role.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "role",
+        "rdf": "<https://abc.def/ghi/chiefResearchOfficer>",
+        "texte": "Chief Research Officer"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?m o:member ?x . ?m o:organization ?unit . ?m o:role ?role . ?m a o:Membership . VALUES (?unit ?x) { (ex:researchDep ex:charles) } }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?m o:member ?x . ?m o:organization ?unit . ?m o:role ?role . ?m a o:Membership . VALUES (?unit ?x) { (ex:researchDep ex:charles) }  }",
+      "parametres_question": {
+        "orientation": "role",
+        "restriction_sparql": "VALUES (?unit ?x) { (ex:researchDep ex:charles) }"
+      },
+      "reponses_reference": [
+        "<https://abc.def/ghi/chiefResearchOfficer>"
+      ],
+      "contraintes_attendues": [
+        "role",
+        "Research Department",
+        "Charles",
+        "same membership",
+        "Membership type"
+      ],
+      "parent": "B-ORG",
+      "question_brute": "<pad> question: What is the role of the Research Department?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.26874354099982156,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "role",
+        "Research Department"
+      ],
+      "contraintes_omises_ou_ambigues": [
+        "Charles",
+        "same membership",
+        "Membership type"
+      ],
+      "contraintes_inventees": [
+        "rôle attribué au département"
+      ],
+      "repondabilite": "cible_deplacee",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "Role est présent lexicalement mais le possesseur grammatical devient le département. Charles et son affectation disparaissent.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "B-ORG-role",
+        "question_brute": "<pad> question: What is the role of the Research Department?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.2979400000003807,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "B-N02",
+      "protocole": "B",
+      "graphe": "nobel-small",
+      "graph_sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "source_graphe": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "motif": "N02",
+      "catalogue_id": "str-c1457d4b443da1a86878d288",
+      "triplets_sources": [
+        [
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "<http://data.nobelprize.org/terms/laureate>",
+          "<http://data.nobelprize.org/resource/laureate/909>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+          "<http://purl.org/dc/terms/hasPart>",
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>"
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "?award",
+          "<http://data.nobelprize.org/terms/laureate>",
+          "?person"
+        ],
+        [
+          "?prize",
+          "<http://purl.org/dc/terms/hasPart>",
+          "?award"
+        ]
+      ],
+      "liaisons": {
+        "award": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+        "person": "<http://data.nobelprize.org/resource/laureate/909>",
+        "prize": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>"
+      },
+      "verbalisation": "The 2014 nobel prize in chemistry includes an individual award record whose laureate is Eric Betzig.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "person",
+        "rdf": "<http://data.nobelprize.org/resource/laureate/909>",
+        "texte": "Eric Betzig"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?prize d:hasPart ?award . ?award n:laureate ?person . VALUES ?prize { <http://data.nobelprize.org/resource/nobelprize/Chemistry/2014> } }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?prize d:hasPart ?award . ?award n:laureate ?person . VALUES ?prize { <http://data.nobelprize.org/resource/nobelprize/Chemistry/2014> } VALUES ?award { <http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909> } }",
+      "parametres_question": {
+        "orientation": "person",
+        "restriction_sparql": "VALUES ?prize { <http://data.nobelprize.org/resource/nobelprize/Chemistry/2014> }"
+      },
+      "reponses_reference": [
+        "<http://data.nobelprize.org/resource/laureate/909>",
+        "<http://data.nobelprize.org/resource/laureate/910>",
+        "<http://data.nobelprize.org/resource/laureate/911>"
+      ],
+      "contraintes_attendues": [
+        "2014",
+        "Chemistry",
+        "hasPart",
+        "laureate",
+        "same award"
+      ],
+      "parent": null,
+      "question_brute": "<pad> question: Who is the 2014 nobel prize in chemistry laureate?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.35090854200007016,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "2014",
+        "Chemistry",
+        "laureate"
+      ],
+      "contraintes_omises_ou_ambigues": [
+        "hasPart",
+        "same award"
+      ],
+      "contraintes_inventees": [],
+      "repondabilite": "projection_elargie",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "La question vise le lauréat du prix; elle autorise le lien direct et omet la chaîne hasPart puis laureate. Le nombre de réponses peut être identique.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "B-N02",
+        "question_brute": "<pad> question: Who is the 2014 nobel prize in chemistry laureate?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.4676071249996312,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "B-N03",
+      "protocole": "B",
+      "graphe": "nobel-small",
+      "graph_sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "source_graphe": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "motif": "N03",
+      "catalogue_id": "str-060d976fd8a6faaa42424295",
+      "triplets_sources": [
+        [
+          "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+          "<http://data.nobelprize.org/terms/category>",
+          "<http://data.nobelprize.org/terms/Chemistry>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+          "<http://data.nobelprize.org/terms/year>",
+          "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+          "<http://purl.org/dc/terms/hasPart>",
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>"
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "?prize",
+          "<http://data.nobelprize.org/terms/category>",
+          "?category"
+        ],
+        [
+          "?prize",
+          "<http://data.nobelprize.org/terms/year>",
+          "?year"
+        ],
+        [
+          "?prize",
+          "<http://purl.org/dc/terms/hasPart>",
+          "?award"
+        ]
+      ],
+      "liaisons": {
+        "award": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+        "category": "<http://data.nobelprize.org/terms/Chemistry>",
+        "prize": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "year": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+      },
+      "verbalisation": "The Nobel Prize in Chemistry whose parts include Eric Betzig's individual award record has award year 2014.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "year",
+        "rdf": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+        "texte": "2014"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?prize n:year ?year . ?prize n:category ?category . ?prize d:hasPart ?award . VALUES ?prize { <http://data.nobelprize.org/resource/nobelprize/Chemistry/2014> } }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?prize n:year ?year . ?prize n:category ?category . ?prize d:hasPart ?award . VALUES ?prize { <http://data.nobelprize.org/resource/nobelprize/Chemistry/2014> } VALUES ?award { <http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909> } }",
+      "parametres_question": {
+        "orientation": "year",
+        "restriction_sparql": "VALUES ?prize { <http://data.nobelprize.org/resource/nobelprize/Chemistry/2014> }"
+      },
+      "reponses_reference": [
+        "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+      ],
+      "contraintes_attendues": [
+        "Chemistry",
+        "award year",
+        "hasPart",
+        "same prize"
+      ],
+      "parent": null,
+      "question_brute": "<pad> question: What year does Eric Betzig receive his award?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.2924091249997218,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "award year"
+      ],
+      "contraintes_omises_ou_ambigues": [
+        "Chemistry",
+        "hasPart",
+        "same prize"
+      ],
+      "contraintes_inventees": [
+        "Eric Betzig reçoit son award"
+      ],
+      "repondabilite": "cible_deplacee",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "Interroge une année d’attribution d’une personne au lieu de l’année du prix ayant ce dossier comme partie. Le nom est contextualisé différemment.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "B-N03",
+        "question_brute": "<pad> question: What year does Eric Betzig receive his award?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.3757877499992901,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "B-N04",
+      "protocole": "B",
+      "graphe": "nobel-small",
+      "graph_sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "source_graphe": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "motif": "N04",
+      "catalogue_id": "str-f1b2ca26aaf7e3ca96b203b3",
+      "triplets_sources": [
+        [
+          "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://data.nobelprize.org/terms/NobelPrize>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+          "<http://data.nobelprize.org/terms/laureate>",
+          "<http://data.nobelprize.org/resource/laureate/909>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+          "<http://purl.org/dc/terms/hasPart>",
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "<http://data.nobelprize.org/terms/laureate>",
+          "<http://data.nobelprize.org/resource/laureate/909>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://data.nobelprize.org/terms/LaureateAward>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/laureate/909>",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://data.nobelprize.org/terms/Laureate>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+          "<http://data.nobelprize.org/terms/category>",
+          "<http://data.nobelprize.org/terms/Chemistry>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+          "<http://data.nobelprize.org/terms/year>",
+          "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "?prize",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://data.nobelprize.org/terms/NobelPrize>"
+        ],
+        [
+          "?prize",
+          "<http://data.nobelprize.org/terms/laureate>",
+          "?person"
+        ],
+        [
+          "?prize",
+          "<http://purl.org/dc/terms/hasPart>",
+          "?award"
+        ],
+        [
+          "?award",
+          "<http://data.nobelprize.org/terms/laureate>",
+          "?person"
+        ],
+        [
+          "?award",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://data.nobelprize.org/terms/LaureateAward>"
+        ],
+        [
+          "?person",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://data.nobelprize.org/terms/Laureate>"
+        ],
+        [
+          "?prize",
+          "<http://data.nobelprize.org/terms/category>",
+          "?category"
+        ],
+        [
+          "?prize",
+          "<http://data.nobelprize.org/terms/year>",
+          "?year"
+        ]
+      ],
+      "liaisons": {
+        "award": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+        "category": "<http://data.nobelprize.org/terms/Chemistry>",
+        "person": "<http://data.nobelprize.org/resource/laureate/909>",
+        "prize": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "year": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+      },
+      "verbalisation": "One Nobel Prize, in the Chemistry category and awarded in 2014, lists the laureate Eric Betzig directly. That same prize also includes an individual Laureate Award record, which names the same laureate, Eric Betzig.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "person",
+        "rdf": "<http://data.nobelprize.org/resource/laureate/909>",
+        "texte": "Eric Betzig"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?prize d:hasPart ?award . ?award n:laureate ?person . ?prize n:year ?year . ?prize n:category ?category . ?prize n:laureate ?person . ?prize a n:NobelPrize . ?award a n:LaureateAward . ?person a n:Laureate . VALUES ?prize { <http://data.nobelprize.org/resource/nobelprize/Chemistry/2014> } }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?prize d:hasPart ?award . ?award n:laureate ?person . ?prize n:year ?year . ?prize n:category ?category . ?prize n:laureate ?person . ?prize a n:NobelPrize . ?award a n:LaureateAward . ?person a n:Laureate . VALUES ?prize { <http://data.nobelprize.org/resource/nobelprize/Chemistry/2014> } VALUES ?award { <http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909> } }",
+      "parametres_question": {
+        "orientation": "person",
+        "restriction_sparql": "VALUES ?prize { <http://data.nobelprize.org/resource/nobelprize/Chemistry/2014> }"
+      },
+      "reponses_reference": [
+        "<http://data.nobelprize.org/resource/laureate/909>",
+        "<http://data.nobelprize.org/resource/laureate/910>",
+        "<http://data.nobelprize.org/resource/laureate/911>"
+      ],
+      "contraintes_attendues": [
+        "2014",
+        "Chemistry",
+        "direct laureate",
+        "hasPart",
+        "award laureate",
+        "same laureate",
+        "same prize",
+        "NobelPrize type",
+        "LaureateAward type",
+        "Laureate type"
+      ],
+      "parent": null,
+      "question_brute": "<pad> question: Who is the laureate of the 2014 Nobel Prize?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.31945033299962233,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "2014",
+        "direct laureate",
+        "NobelPrize type"
+      ],
+      "contraintes_omises_ou_ambigues": [
+        "Chemistry",
+        "hasPart",
+        "award laureate",
+        "same laureate",
+        "same prize",
+        "LaureateAward type",
+        "Laureate type"
+      ],
+      "contraintes_inventees": [],
+      "repondabilite": "projection_elargie",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "Seul le lien prix–lauréat direct et l’année survivent. La catégorie, les trois contraintes de la branche indirecte et leurs identités sont perdues.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "B-N04",
+        "question_brute": "<pad> question: Who is the laureate of the 2014 Nobel Prize?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.32945633300005284,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "B-N-YC",
+      "protocole": "B",
+      "graphe": "nobel-small",
+      "graph_sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "source_graphe": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "motif": "year-category",
+      "catalogue_id": "str-d52237da12ebd12a44cfc389",
+      "triplets_sources": [
+        [
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://data.nobelprize.org/terms/LaureateAward>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "<http://data.nobelprize.org/terms/category>",
+          "<http://data.nobelprize.org/resource/category/Chemistry>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "<http://data.nobelprize.org/terms/laureate>",
+          "<http://data.nobelprize.org/resource/laureate/909>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "<http://data.nobelprize.org/terms/year>",
+          "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "?award",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://data.nobelprize.org/terms/LaureateAward>"
+        ],
+        [
+          "?award",
+          "<http://data.nobelprize.org/terms/category>",
+          "?category"
+        ],
+        [
+          "?award",
+          "<http://data.nobelprize.org/terms/laureate>",
+          "?person"
+        ],
+        [
+          "?award",
+          "<http://data.nobelprize.org/terms/year>",
+          "?year"
+        ]
+      ],
+      "liaisons": {
+        "award": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+        "category": "<http://data.nobelprize.org/resource/category/Chemistry>",
+        "person": "<http://data.nobelprize.org/resource/laureate/909>",
+        "year": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+      },
+      "verbalisation": "One individual Laureate Award record names Eric Betzig as the laureate, gives 2014 as its year and Chemistry as its category.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "person",
+        "rdf": "<http://data.nobelprize.org/resource/laureate/909>",
+        "texte": "Eric Betzig"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?award a n:LaureateAward . ?award n:year ?year . ?award n:category ?category . ?award n:laureate ?person . VALUES (?year ?category) { (2014 c:Chemistry) } }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?award a n:LaureateAward . ?award n:year ?year . ?award n:category ?category . ?award n:laureate ?person . VALUES (?year ?category) { (2014 c:Chemistry) } VALUES ?award { <http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909> } }",
+      "parametres_question": {
+        "orientation": "person",
+        "restriction_sparql": "VALUES (?year ?category) { (2014 c:Chemistry) }"
+      },
+      "reponses_reference": [
+        "<http://data.nobelprize.org/resource/laureate/909>",
+        "<http://data.nobelprize.org/resource/laureate/910>",
+        "<http://data.nobelprize.org/resource/laureate/911>"
+      ],
+      "contraintes_attendues": [
+        "laureate",
+        "2014",
+        "Chemistry",
+        "same award",
+        "LaureateAward type"
+      ],
+      "parent": null,
+      "question_brute": "<pad> question: Who is the 2014 Laureate Award laureate?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.40805379199991876,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "laureate",
+        "2014",
+        "LaureateAward type"
+      ],
+      "contraintes_omises_ou_ambigues": [
+        "Chemistry",
+        "same award"
+      ],
+      "contraintes_inventees": [],
+      "repondabilite": "projection_elargie",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "La catégorie Chimie est omise. L’expression Laureate Award laureate ne rend pas la portée commune année–catégorie–lauréat.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "B-N-YC",
+        "question_brute": "<pad> question: Who is the 2014 Laureate Award laureate?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.35776125000029424,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "C-ORG-branche",
+      "protocole": "C",
+      "graphe": "org",
+      "graph_sha256": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+      "source_graphe": "essai-02-queryfy-local/upstream/org.ttl",
+      "motif": "ORG-branche",
+      "catalogue_id": null,
+      "triplets_sources": [
+        [
+          "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://www.w3.org/ns/org#Membership>"
+        ],
+        [
+          "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+          "<http://www.w3.org/ns/org#member>",
+          "<https://abc.def/ghi/charles>"
+        ],
+        [
+          "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+          "<http://www.w3.org/ns/org#organization>",
+          "<https://abc.def/ghi/researchDep>"
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "?m",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://www.w3.org/ns/org#Membership>"
+        ],
+        [
+          "?m",
+          "<http://www.w3.org/ns/org#member>",
+          "?x"
+        ],
+        [
+          "?m",
+          "<http://www.w3.org/ns/org#organization>",
+          "?unit"
+        ]
+      ],
+      "liaisons": {
+        "m": "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+        "unit": "<https://abc.def/ghi/researchDep>",
+        "x": "<https://abc.def/ghi/charles>"
+      },
+      "verbalisation": "A single Membership record names Charles as the member and the Research Department as the organization.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "x",
+        "rdf": "<https://abc.def/ghi/charles>",
+        "texte": "Charles"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?m o:member ?x . ?m o:organization ?unit . ?m a o:Membership . VALUES ?unit { ex:researchDep } }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?m o:member ?x . ?m o:organization ?unit . ?m a o:Membership . VALUES ?unit { ex:researchDep } VALUES ?x { ex:charles } }",
+      "parametres_question": {
+        "orientation": "x",
+        "restriction_sparql": "VALUES ?unit { ex:researchDep }"
+      },
+      "reponses_reference": [
+        "<https://abc.def/ghi/charles>",
+        "<https://abc.def/ghi/deborah>",
+        "<https://abc.def/ghi/edward>"
+      ],
+      "contraintes_attendues": [
+        "member",
+        "Research Department",
+        "same membership",
+        "Membership type"
+      ],
+      "parent": "B-ORG",
+      "question_brute": "<pad> question: Who is the member of the Research Department?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.2912881660004132,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "member",
+        "Research Department"
+      ],
+      "contraintes_omises_ou_ambigues": [
+        "same membership",
+        "Membership type"
+      ],
+      "contraintes_inventees": [],
+      "repondabilite": "projection_elargie",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "Sortie strictement égale à celle du motif complet. Le type et l’affectation ne sont pas explicités.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "C-ORG-branche",
+        "question_brute": "<pad> question: Who is the member of the Research Department?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.25246241700006067,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "C-ORG-jointure",
+      "protocole": "C",
+      "graphe": "org-negatif",
+      "graph_sha256": "1eb439b495de31d19be5ca5860aca40ed993c6806b4763183649e0a2c92be6c2",
+      "source_graphe": "essai-05-q2forge/org-jointure-negative.ttl",
+      "motif": "ORG-jointure",
+      "catalogue_id": null,
+      "triplets_sources": [
+        [
+          "_:cb1caf09f78469abe188e1ae0116ae16b3032fbe62f301748530ad4e696e48d1a7e",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://www.w3.org/ns/org#Membership>"
+        ],
+        [
+          "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://www.w3.org/ns/org#Membership>"
+        ],
+        [
+          "_:cb1caf09f78469abe188e1ae0116ae16b3032fbe62f301748530ad4e696e48d1a7e",
+          "<http://www.w3.org/ns/org#member>",
+          "<https://abc.def/ghi/charles>"
+        ],
+        [
+          "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+          "<http://www.w3.org/ns/org#member>",
+          "<https://abc.def/ghi/charles>"
+        ],
+        [
+          "_:cb1caf09f78469abe188e1ae0116ae16b3032fbe62f301748530ad4e696e48d1a7e",
+          "<http://www.w3.org/ns/org#organization>",
+          "<https://abc.def/ghi/researchDep>"
+        ],
+        [
+          "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+          "<http://www.w3.org/ns/org#role>",
+          "<https://abc.def/ghi/chiefResearchOfficer>"
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "?m",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://www.w3.org/ns/org#Membership>"
+        ],
+        [
+          "?m2",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://www.w3.org/ns/org#Membership>"
+        ],
+        [
+          "?m",
+          "<http://www.w3.org/ns/org#member>",
+          "?x"
+        ],
+        [
+          "?m2",
+          "<http://www.w3.org/ns/org#member>",
+          "?x"
+        ],
+        [
+          "?m",
+          "<http://www.w3.org/ns/org#organization>",
+          "?unit"
+        ],
+        [
+          "?m2",
+          "<http://www.w3.org/ns/org#role>",
+          "?role"
+        ]
+      ],
+      "liaisons": {
+        "m": "_:cb1caf09f78469abe188e1ae0116ae16b3032fbe62f301748530ad4e696e48d1a7e",
+        "m2": "_:cb27f4b401dc0093e4bb0bc528ffb1179519f74270ce7e025f4f39a758d9b939d64",
+        "role": "<https://abc.def/ghi/chiefResearchOfficer>",
+        "unit": "<https://abc.def/ghi/researchDep>",
+        "x": "<https://abc.def/ghi/charles>"
+      },
+      "verbalisation": "One Membership record names Charles as a member of the Research Department. A separate Membership record names the same member Charles as Chief Research Officer.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "x",
+        "rdf": "<https://abc.def/ghi/charles>",
+        "texte": "Charles"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?m o:member ?x . ?m o:organization ?unit . ?m a o:Membership . ?m2 o:member ?x . ?m2 o:role ?role . ?m2 a o:Membership . VALUES (?unit ?role) { (ex:researchDep ex:chiefResearchOfficer) } FILTER (?m != ?m2) }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?m o:member ?x . ?m o:organization ?unit . ?m a o:Membership . ?m2 o:member ?x . ?m2 o:role ?role . ?m2 a o:Membership . VALUES (?unit ?role) { (ex:researchDep ex:chiefResearchOfficer) } FILTER (?m != ?m2)  }",
+      "parametres_question": {
+        "orientation": "x",
+        "restriction_sparql": "VALUES (?unit ?role) { (ex:researchDep ex:chiefResearchOfficer) } FILTER (?m != ?m2)"
+      },
+      "reponses_reference": [
+        "<https://abc.def/ghi/charles>"
+      ],
+      "contraintes_attendues": [
+        "Research Department",
+        "Chief Research Officer",
+        "two distinct records",
+        "same member",
+        "Membership type"
+      ],
+      "parent": "B-ORG",
+      "question_brute": "<pad> question: Who is the Chief Research Officer?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.22823804100062262,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "Chief Research Officer"
+      ],
+      "contraintes_omises_ou_ambigues": [
+        "Research Department",
+        "two distinct records",
+        "same member",
+        "Membership type"
+      ],
+      "contraintes_inventees": [],
+      "repondabilite": "projection_elargie",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "Le titre est conservé mais l’organisation et la séparation des deux affectations disparaissent.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "C-ORG-jointure",
+        "question_brute": "<pad> question: Who is the Chief Research Officer?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.2481524590002664,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "C-N-categorie",
+      "protocole": "C",
+      "graphe": "nobel-small",
+      "graph_sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "source_graphe": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "motif": "year-category-sans-categorie",
+      "catalogue_id": null,
+      "triplets_sources": [
+        [
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://data.nobelprize.org/terms/LaureateAward>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "<http://data.nobelprize.org/terms/laureate>",
+          "<http://data.nobelprize.org/resource/laureate/909>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "<http://data.nobelprize.org/terms/year>",
+          "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "?award",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://data.nobelprize.org/terms/LaureateAward>"
+        ],
+        [
+          "?award",
+          "<http://data.nobelprize.org/terms/laureate>",
+          "?person"
+        ],
+        [
+          "?award",
+          "<http://data.nobelprize.org/terms/year>",
+          "?year"
+        ]
+      ],
+      "liaisons": {
+        "award": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+        "person": "<http://data.nobelprize.org/resource/laureate/909>",
+        "year": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+      },
+      "verbalisation": "One individual Laureate Award record names Eric Betzig as its laureate and gives 2014 as its year.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "person",
+        "rdf": "<http://data.nobelprize.org/resource/laureate/909>",
+        "texte": "Eric Betzig"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?award a n:LaureateAward . ?award n:year ?year . ?award n:laureate ?person . VALUES ?year { 2014 } }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?award a n:LaureateAward . ?award n:year ?year . ?award n:laureate ?person . VALUES ?year { 2014 } VALUES ?award { <http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909> } }",
+      "parametres_question": {
+        "orientation": "person",
+        "restriction_sparql": "VALUES ?year { 2014 }"
+      },
+      "reponses_reference": [
+        "<http://data.nobelprize.org/resource/laureate/909>",
+        "<http://data.nobelprize.org/resource/laureate/910>",
+        "<http://data.nobelprize.org/resource/laureate/911>"
+      ],
+      "contraintes_attendues": [
+        "laureate",
+        "2014",
+        "same award",
+        "LaureateAward type"
+      ],
+      "parent": "B-N-YC",
+      "question_brute": "<pad> question: Who is the 2014 winner of the Laureate Award?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.31021216600038315,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "laureate",
+        "2014",
+        "LaureateAward type"
+      ],
+      "contraintes_omises_ou_ambigues": [
+        "same award"
+      ],
+      "contraintes_inventees": [],
+      "repondabilite": "projection_elargie",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "Le millésime reste. Winner conserve approximativement la projection laureate, mais l’articulation au même dossier est implicite.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "C-N-categorie",
+        "question_brute": "<pad> question: Who is the 2014 winner of the Laureate Award?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.30962662499950966,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "C-N-annee",
+      "protocole": "C",
+      "graphe": "nobel-small",
+      "graph_sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "source_graphe": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "motif": "year-category-sans-annee",
+      "catalogue_id": null,
+      "triplets_sources": [
+        [
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://data.nobelprize.org/terms/LaureateAward>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "<http://data.nobelprize.org/terms/category>",
+          "<http://data.nobelprize.org/resource/category/Chemistry>"
+        ],
+        [
+          "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+          "<http://data.nobelprize.org/terms/laureate>",
+          "<http://data.nobelprize.org/resource/laureate/909>"
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "?award",
+          "<http://www.w3.org/1999/02/22-rdf-syntax-ns#type>",
+          "<http://data.nobelprize.org/terms/LaureateAward>"
+        ],
+        [
+          "?award",
+          "<http://data.nobelprize.org/terms/category>",
+          "?category"
+        ],
+        [
+          "?award",
+          "<http://data.nobelprize.org/terms/laureate>",
+          "?person"
+        ]
+      ],
+      "liaisons": {
+        "award": "<http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909>",
+        "category": "<http://data.nobelprize.org/resource/category/Chemistry>",
+        "person": "<http://data.nobelprize.org/resource/laureate/909>"
+      },
+      "verbalisation": "One individual Laureate Award record names Eric Betzig as its laureate and gives Chemistry as its category.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "person",
+        "rdf": "<http://data.nobelprize.org/resource/laureate/909>",
+        "texte": "Eric Betzig"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?award a n:LaureateAward . ?award n:category ?category . ?award n:laureate ?person . VALUES ?category { c:Chemistry } }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?award a n:LaureateAward . ?award n:category ?category . ?award n:laureate ?person . VALUES ?category { c:Chemistry } VALUES ?award { <http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909> } }",
+      "parametres_question": {
+        "orientation": "person",
+        "restriction_sparql": "VALUES ?category { c:Chemistry }"
+      },
+      "reponses_reference": [
+        "<http://data.nobelprize.org/resource/laureate/164>",
+        "<http://data.nobelprize.org/resource/laureate/186>",
+        "<http://data.nobelprize.org/resource/laureate/204>",
+        "<http://data.nobelprize.org/resource/laureate/217>",
+        "<http://data.nobelprize.org/resource/laureate/218>",
+        "<http://data.nobelprize.org/resource/laureate/228>",
+        "<http://data.nobelprize.org/resource/laureate/242>",
+        "<http://data.nobelprize.org/resource/laureate/243>",
+        "<http://data.nobelprize.org/resource/laureate/258>",
+        "<http://data.nobelprize.org/resource/laureate/261>",
+        "<http://data.nobelprize.org/resource/laureate/268>",
+        "<http://data.nobelprize.org/resource/laureate/770>",
+        "<http://data.nobelprize.org/resource/laureate/909>",
+        "<http://data.nobelprize.org/resource/laureate/910>",
+        "<http://data.nobelprize.org/resource/laureate/911>"
+      ],
+      "contraintes_attendues": [
+        "laureate",
+        "Chemistry",
+        "same award",
+        "LaureateAward type"
+      ],
+      "parent": "B-N-YC",
+      "question_brute": "<pad> question: Who is the laureate of the Laureate Award?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.3364210420004383,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "laureate",
+        "LaureateAward type"
+      ],
+      "contraintes_omises_ou_ambigues": [
+        "Chemistry",
+        "same award"
+      ],
+      "contraintes_inventees": [],
+      "repondabilite": "projection_elargie",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "La catégorie, seule contrainte paramétrique de ce contrôle, est omise.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "C-N-annee",
+        "question_brute": "<pad> question: Who is the laureate of the Laureate Award?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.39990816700083087,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "C-N-alias-1037",
+      "protocole": "C",
+      "graphe": "nobel-small",
+      "graph_sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "source_graphe": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "motif": "alias-prenom",
+      "catalogue_id": null,
+      "triplets_sources": [
+        [
+          "<http://data.nobelprize.org/resource/laureate/1037>",
+          "<http://xmlns.com/foaf/0.1/familyName>",
+          "\"Hopfield\""
+        ],
+        [
+          "<http://data.nobelprize.org/resource/laureate/1037>",
+          "<http://xmlns.com/foaf/0.1/givenName>",
+          "\"John\""
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "?person",
+          "<http://xmlns.com/foaf/0.1/familyName>",
+          "?surname"
+        ],
+        [
+          "?person",
+          "<http://xmlns.com/foaf/0.1/givenName>",
+          "?label"
+        ]
+      ],
+      "liaisons": {
+        "label": "\"John\"",
+        "person": "<http://data.nobelprize.org/resource/laureate/1037>",
+        "surname": "\"Hopfield\""
+      },
+      "verbalisation": "John has the surname Hopfield.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "surname",
+        "rdf": "\"Hopfield\"",
+        "texte": "Hopfield"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?person f:givenName ?label . ?person f:familyName ?surname . VALUES ?person { l:1037 } }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?person f:givenName ?label . ?person f:familyName ?surname . VALUES ?person { l:1037 }  }",
+      "parametres_question": {
+        "orientation": "surname",
+        "restriction_sparql": "VALUES ?person { l:1037 }"
+      },
+      "reponses_reference": [
+        "\"Hopfield\""
+      ],
+      "contraintes_attendues": [
+        "URI de John",
+        "surname"
+      ],
+      "parent": null,
+      "question_brute": "<pad> question: What is John's surname?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.23967858300056832,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "surname"
+      ],
+      "contraintes_omises_ou_ambigues": [
+        "URI de John"
+      ],
+      "contraintes_inventees": [],
+      "repondabilite": "referent_indetermine",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "John ne désigne pas un lauréat unique. La question peut pointer vers Hopfield ou Cornforth.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "C-N-alias-1037",
+        "question_brute": "<pad> question: What is John's surname?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.30606916599936085,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    },
+    {
+      "id": "C-N-alias-247",
+      "protocole": "C",
+      "graphe": "nobel-small",
+      "graph_sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "source_graphe": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "motif": "alias-prenom",
+      "catalogue_id": null,
+      "triplets_sources": [
+        [
+          "<http://data.nobelprize.org/resource/laureate/247>",
+          "<http://xmlns.com/foaf/0.1/familyName>",
+          "\"Cornforth\""
+        ],
+        [
+          "<http://data.nobelprize.org/resource/laureate/247>",
+          "<http://xmlns.com/foaf/0.1/givenName>",
+          "\"John\""
+        ]
+      ],
+      "triplets_motif": [
+        [
+          "?person",
+          "<http://xmlns.com/foaf/0.1/familyName>",
+          "?surname"
+        ],
+        [
+          "?person",
+          "<http://xmlns.com/foaf/0.1/givenName>",
+          "?label"
+        ]
+      ],
+      "liaisons": {
+        "label": "\"John\"",
+        "person": "<http://data.nobelprize.org/resource/laureate/247>",
+        "surname": "\"Cornforth\""
+      },
+      "verbalisation": "John has the surname Cornforth.",
+      "origine_verbalisation": "manuelle",
+      "reponse_designee": {
+        "variable": "surname",
+        "rdf": "\"Cornforth\"",
+        "texte": "Cornforth"
+      },
+      "requete_verification": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?person f:givenName ?label . ?person f:familyName ?surname . VALUES ?person { l:247 } }",
+      "requete_temoin": "\nPREFIX o: <http://www.w3.org/ns/org#>\nPREFIX ex: <https://abc.def/ghi/>\nPREFIX f: <http://xmlns.com/foaf/0.1/>\nPREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>\nPREFIX n: <http://data.nobelprize.org/terms/>\nPREFIX l: <http://data.nobelprize.org/resource/laureate/>\nPREFIX p: <http://data.nobelprize.org/resource/nobelprize/>\nPREFIX c: <http://data.nobelprize.org/resource/category/>\nPREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>\nPREFIX d: <http://purl.org/dc/terms/>\nSELECT * WHERE { ?person f:givenName ?label . ?person f:familyName ?surname . VALUES ?person { l:247 }  }",
+      "parametres_question": {
+        "orientation": "surname",
+        "restriction_sparql": "VALUES ?person { l:247 }"
+      },
+      "reponses_reference": [
+        "\"Cornforth\""
+      ],
+      "contraintes_attendues": [
+        "URI de John",
+        "surname"
+      ],
+      "parent": "C-N-alias-1037",
+      "question_brute": "<pad> question: What is John's surname?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.24683812500006752,
+      "erreur": null,
+      "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+      "revision_modele": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+      "parametres_generation": {
+        "max_length": 64,
+        "do_sample": false,
+        "num_beams": 1,
+        "device": "cpu"
+      },
+      "contraintes_exprimees": [
+        "surname"
+      ],
+      "contraintes_omises_ou_ambigues": [
+        "URI de John"
+      ],
+      "contraintes_inventees": [],
+      "repondabilite": "referent_indetermine",
+      "structurellement_fidele": false,
+      "diagnostic_codex": "Sortie textuelle identique au cas Hopfield et référence RDF différente.",
+      "revue_humaine_necessaire": true,
+      "repetition": {
+        "id": "C-N-alias-247",
+        "question_brute": "<pad> question: What is John's surname?</s>",
+        "question_corrigee": null,
+        "temps_secondes": 0.28646458399998664,
+        "erreur": null
+      },
+      "sortie_identique_au_rejeu": true
+    }
+  ]
+}

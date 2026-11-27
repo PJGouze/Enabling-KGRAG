@@ -1,0 +1,176 @@
+{
+  "ORG-departement:deterministic": {
+    "formal": {
+      "observed_lower_bound": 6,
+      "status": "exact",
+      "value": 6
+    },
+    "parameters": [
+      {
+        "personne": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/charles"
+        },
+        "role": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/chiefResearchOfficer"
+        }
+      },
+      {
+        "personne": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/deborah"
+        },
+        "role": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researcher"
+        }
+      }
+    ]
+  },
+  "ORG-departement:sample_distinct": {
+    "formal": {
+      "observed_lower_bound": 6,
+      "status": "exact",
+      "value": 6
+    },
+    "parameters": [
+      {
+        "personne": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/edward"
+        },
+        "role": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researcher"
+        }
+      },
+      {
+        "personne": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/francine"
+        },
+        "role": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/marketingManager"
+        }
+      }
+    ]
+  },
+  "ORG-personne:deterministic": {
+    "formal": {
+      "observed_lower_bound": 4,
+      "status": "exact",
+      "value": 4
+    },
+    "parameters": [
+      {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/marketingDep"
+        },
+        "role": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/marketingEmployee"
+        }
+      },
+      {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/marketingDep"
+        },
+        "role": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/marketingManager"
+        }
+      }
+    ]
+  },
+  "ORG-personne:sample_distinct": {
+    "formal": {
+      "observed_lower_bound": 4,
+      "status": "exact",
+      "value": 4
+    },
+    "parameters": [
+      {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/marketingDep"
+        },
+        "role": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/marketingManager"
+        }
+      },
+      {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researchDep"
+        },
+        "role": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researcher"
+        }
+      }
+    ]
+  },
+  "ORG-role:deterministic": {
+    "formal": {
+      "observed_lower_bound": 6,
+      "status": "exact",
+      "value": 6
+    },
+    "parameters": [
+      {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/marketingDep"
+        },
+        "personne": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/francine"
+        }
+      },
+      {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/marketingDep"
+        },
+        "personne": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/gerald"
+        }
+      }
+    ]
+  },
+  "ORG-role:sample_distinct": {
+    "formal": {
+      "observed_lower_bound": 6,
+      "status": "exact",
+      "value": 6
+    },
+    "parameters": [
+      {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/marketingDep"
+        },
+        "personne": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/hannah"
+        }
+      },
+      {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researchDep"
+        },
+        "personne": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/charles"
+        }
+      }
+    ]
+  }
+}

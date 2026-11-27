@@ -1,0 +1,93 @@
+[
+  {
+    "answer": {
+      "kind": "iri",
+      "value": "https://abc.def/ghi/charles"
+    },
+    "binding_count": 1,
+    "bindings": [
+      {
+        "proof_index": 0,
+        "values": {
+          "affectation": {
+            "kind": "bnode",
+            "value": "c6"
+          },
+          "departement": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/researchDep"
+          },
+          "personne": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/charles"
+          },
+          "role": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/chiefResearchOfficer"
+          }
+        }
+      }
+    ],
+    "distinct_proof_count": 1,
+    "proofs": [
+      [
+        [
+          {
+            "kind": "bnode",
+            "value": "c6"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#Membership"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c6"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#member"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/charles"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c6"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#organization"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/researchDep"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c6"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#role"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/chiefResearchOfficer"
+          }
+        ]
+      ]
+    ]
+  }
+]

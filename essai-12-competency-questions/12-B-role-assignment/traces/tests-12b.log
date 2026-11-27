@@ -1,0 +1,15 @@
+test_automorphism_and_asymmetry (test_role_assignment.RoleAssignmentTests.test_automorphism_and_asymmetry) ... ok
+test_budgets_and_catalogue_roundtrip (test_role_assignment.RoleAssignmentTests.test_budgets_and_catalogue_roundtrip) ... ok
+test_cli_on_demand (test_role_assignment.RoleAssignmentTests.test_cli_on_demand) ... ok
+test_duplicate_paths_keep_provenance (test_role_assignment.RoleAssignmentTests.test_duplicate_paths_keep_provenance) ... ok
+test_explicit_types_and_incompatible_guards (test_role_assignment.RoleAssignmentTests.test_explicit_types_and_incompatible_guards) ... ok
+test_formula_and_global (test_role_assignment.RoleAssignmentTests.test_formula_and_global) ... ok
+test_loop_parallel_and_central_answer (test_role_assignment.RoleAssignmentTests.test_loop_parallel_and_central_answer) ... ok
+test_profiles_and_anchoring (test_role_assignment.RoleAssignmentTests.test_profiles_and_anchoring) ... ok
+test_rank_decomposition_and_unknown (test_role_assignment.RoleAssignmentTests.test_rank_decomposition_and_unknown) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.658s
+
+OK
+{"theoretical": 32, "eligible": 32, "examined": 32, "invalid": 0, "duplicates": 0, "patterns_requested": 1, "patterns_processed": 1, "patterns_unprocessed": 0, "canonical": 32, "canonical_duplicates": 0, "compatible": 32, "policy_eligible": 32, "selected": 16, "after_per_pattern_limits": 16, "decisions_by_source": {"per_pattern_limit": 16, "selected": 16}}

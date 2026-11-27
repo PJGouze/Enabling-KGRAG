@@ -1,0 +1,57 @@
+{
+  "answer_variables": [
+    "laureat"
+  ],
+  "compatibility": {
+    "historical_proof": true,
+    "internal_validation": "bgp-and-rdf-guards",
+    "scope": "parameterized"
+  },
+  "compilation_status": "supported",
+  "effective_constraints": [],
+  "existential_variables": [],
+  "lexical_annotations": {},
+  "parameter_variables": [
+    "prix"
+  ],
+  "pattern": {
+    "guards": [],
+    "root": null,
+    "triples": [
+      [
+        {
+          "kind": "variable",
+          "value": "prix"
+        },
+        {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/laureate"
+        },
+        {
+          "kind": "variable",
+          "value": "laureat"
+        }
+      ]
+    ],
+    "types": []
+  },
+  "provenance": {
+    "assignment": "manual_fixture",
+    "catalogue": "nobel-small",
+    "catalogue_structural_id": "str-9786621b0085a793390a7f64",
+    "reference": "essai-08-macos-nobel/reconstruction-nobel/requetes/directe.rq"
+  },
+  "schema_version": "0.1.0",
+  "semantic_pattern_id": "sem-9b8c9d8a7504454421b2fe09",
+  "structural_pattern_id": "str-9786621b0085a793390a7f64",
+  "template_id": "tpl-e665a16a6c70e1ef330a753e",
+  "validation_status": {
+    "compilation": "supported",
+    "constraints": "valid",
+    "formal": "valid",
+    "linguistic": "not_evaluated",
+    "partition": "valid",
+    "source_pattern": "not_checked",
+    "witness": "not_evaluated"
+  }
+}

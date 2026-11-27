@@ -1,0 +1,357 @@
+[
+  {
+    "answers": 3,
+    "bindings": 3,
+    "compilation_status": "supported",
+    "configuration": {
+      "discovery": {
+        "bindings": 240,
+        "seconds": null,
+        "states": 4000
+      },
+      "evidence": {
+        "bindings": 128,
+        "seconds": null,
+        "states": 12500
+      },
+      "max_artifact_bytes": 1800000,
+      "max_evidence_bindings": 24,
+      "max_instances": 32,
+      "max_instances_per_template": 3,
+      "max_templates": 16,
+      "max_tuples": 96,
+      "seed": 12,
+      "strategy": "deterministic"
+    },
+    "discovery": {
+      "bindings_observed": 9,
+      "exhaustive": true,
+      "states": 28,
+      "stop_reason": null
+    },
+    "excluded_by_byte_limit": 0,
+    "excluded_by_instance_limit": 4,
+    "formal": {
+      "observed_lower_bound": 7,
+      "status": "exact",
+      "value": 7
+    },
+    "fully_verified": 0,
+    "graph_fingerprint": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+    "instance_exclusions": {
+      "ineligible": 3
+    },
+    "instance_ids": [
+      "inst-4301cd661f51536db135539b",
+      "inst-5394ee8e0f7abec839aa4b7c",
+      "inst-f85fbfb823db6479cdd0c58a"
+    ],
+    "instance_payload_bytes": 6789,
+    "instances_attempted": 3,
+    "instances_emitted": 3,
+    "label": "tpl-1921bf08eb789a80d105f923",
+    "parameter_variables": [
+      "v0",
+      "v4"
+    ],
+    "portability_reasons": {
+      "unsupported_parameters": 7
+    },
+    "portable": {
+      "observed_lower_bound": 0,
+      "status": "exact",
+      "value": 0
+    },
+    "portable_complete_instances": 0,
+    "portable_decisions": {
+      "ineligible": 7
+    },
+    "proofs": 3,
+    "selection_population": "exact",
+    "sizes": {
+      "3": 3
+    },
+    "strategy": "deterministic",
+    "stratum": [
+      "star",
+      2,
+      [
+        "literal"
+      ]
+    ],
+    "symmetry_reduced_formal": {
+      "observed_lower_bound": 7,
+      "status": "exact",
+      "value": 7
+    },
+    "template_id": "tpl-1921bf08eb789a80d105f923",
+    "tuples_observed": 7
+  },
+  {
+    "answers": 5,
+    "bindings": 5,
+    "compilation_status": "supported",
+    "configuration": {
+      "discovery": {
+        "bindings": 240,
+        "seconds": null,
+        "states": 4000
+      },
+      "evidence": {
+        "bindings": 128,
+        "seconds": null,
+        "states": 12500
+      },
+      "max_artifact_bytes": 1800000,
+      "max_evidence_bindings": 24,
+      "max_instances": 32,
+      "max_instances_per_template": 3,
+      "max_templates": 16,
+      "max_tuples": 96,
+      "seed": 12,
+      "strategy": "deterministic"
+    },
+    "discovery": {
+      "bindings_observed": 15,
+      "exhaustive": true,
+      "states": 31,
+      "stop_reason": null
+    },
+    "excluded_by_byte_limit": 0,
+    "excluded_by_instance_limit": 4,
+    "formal": {
+      "observed_lower_bound": 7,
+      "status": "exact",
+      "value": 7
+    },
+    "fully_verified": 0,
+    "graph_fingerprint": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+    "instance_exclusions": {
+      "ineligible": 3
+    },
+    "instance_ids": [
+      "inst-62366d33ee141cf9ac312486",
+      "inst-94bed90722bea9421d53e0c0",
+      "inst-b20151b10a1627c8084df8bf"
+    ],
+    "instance_payload_bytes": 9578,
+    "instances_attempted": 3,
+    "instances_emitted": 3,
+    "label": "tpl-0756fe35f245fe23ad38714e",
+    "parameter_variables": [
+      "v1",
+      "v3",
+      "v4"
+    ],
+    "portability_reasons": {
+      "unsupported_parameters": 7
+    },
+    "portable": {
+      "observed_lower_bound": 0,
+      "status": "exact",
+      "value": 0
+    },
+    "portable_complete_instances": 0,
+    "portable_decisions": {
+      "ineligible": 7
+    },
+    "proofs": 5,
+    "selection_population": "exact",
+    "sizes": {
+      "3": 3,
+      "4": 2
+    },
+    "strategy": "deterministic",
+    "stratum": [
+      "chain",
+      3,
+      [
+        "bnode"
+      ]
+    ],
+    "symmetry_reduced_formal": {
+      "observed_lower_bound": 7,
+      "status": "exact",
+      "value": 7
+    },
+    "template_id": "tpl-0756fe35f245fe23ad38714e",
+    "tuples_observed": 7
+  },
+  {
+    "answers": 4,
+    "bindings": 15,
+    "compilation_status": "supported",
+    "configuration": {
+      "discovery": {
+        "bindings": 240,
+        "seconds": null,
+        "states": 4000
+      },
+      "evidence": {
+        "bindings": 128,
+        "seconds": null,
+        "states": 12500
+      },
+      "max_artifact_bytes": 1800000,
+      "max_evidence_bindings": 24,
+      "max_instances": 32,
+      "max_instances_per_template": 3,
+      "max_templates": 16,
+      "max_tuples": 96,
+      "seed": 12,
+      "strategy": "deterministic"
+    },
+    "discovery": {
+      "bindings_observed": 15,
+      "exhaustive": true,
+      "states": 56,
+      "stop_reason": null
+    },
+    "excluded_by_byte_limit": 0,
+    "excluded_by_instance_limit": 0,
+    "formal": {
+      "observed_lower_bound": 2,
+      "status": "exact",
+      "value": 2
+    },
+    "fully_verified": 2,
+    "graph_fingerprint": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+    "instance_exclusions": {
+      "eligible": 2
+    },
+    "instance_ids": [
+      "inst-c07cbc5067aca9f3d8bb082b",
+      "inst-c8a2ba4916f9e1358d79eedc"
+    ],
+    "instance_payload_bytes": 15775,
+    "instances_attempted": 2,
+    "instances_emitted": 2,
+    "label": "tpl-323ede87427f7c2d0668ae64",
+    "parameter_variables": [
+      "v0"
+    ],
+    "portability_reasons": {
+      "complete_portable_answers": 2
+    },
+    "portable": {
+      "observed_lower_bound": 2,
+      "status": "exact",
+      "value": 2
+    },
+    "portable_complete_instances": 2,
+    "portable_decisions": {
+      "eligible": 2
+    },
+    "proofs": 11,
+    "selection_population": "exact",
+    "sizes": {
+      "3": 7,
+      "5": 4
+    },
+    "strategy": "deterministic",
+    "stratum": [
+      "cycle",
+      1,
+      [
+        "iri"
+      ]
+    ],
+    "symmetry_reduced_formal": {
+      "observed_lower_bound": 2,
+      "status": "exact",
+      "value": 2
+    },
+    "template_id": "tpl-323ede87427f7c2d0668ae64",
+    "tuples_observed": 2
+  },
+  {
+    "answers": 12,
+    "bindings": 12,
+    "compilation_status": "supported",
+    "configuration": {
+      "discovery": {
+        "bindings": 240,
+        "seconds": null,
+        "states": 4000
+      },
+      "evidence": {
+        "bindings": 128,
+        "seconds": null,
+        "states": 12500
+      },
+      "max_artifact_bytes": 1800000,
+      "max_evidence_bindings": 24,
+      "max_instances": 32,
+      "max_instances_per_template": 3,
+      "max_templates": 16,
+      "max_tuples": 96,
+      "seed": 12,
+      "strategy": "deterministic"
+    },
+    "discovery": {
+      "bindings_observed": 25,
+      "exhaustive": true,
+      "states": 36,
+      "stop_reason": null
+    },
+    "excluded_by_byte_limit": 0,
+    "excluded_by_instance_limit": 4,
+    "formal": {
+      "observed_lower_bound": 7,
+      "status": "exact",
+      "value": 7
+    },
+    "fully_verified": 0,
+    "graph_fingerprint": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+    "instance_exclusions": {
+      "ineligible": 3
+    },
+    "instance_ids": [
+      "inst-1b5a63f542d076c1ff380e8f",
+      "inst-54194b4213b54fb504bb28cb",
+      "inst-ec7e1dc29baf608b062e8404"
+    ],
+    "instance_payload_bytes": 17655,
+    "instances_attempted": 3,
+    "instances_emitted": 3,
+    "label": "tpl-0a3d4556c7ed9b1ba70823b0",
+    "parameter_variables": [
+      "v2",
+      "v3",
+      "v4"
+    ],
+    "portability_reasons": {
+      "unsupported_parameters": 7
+    },
+    "portable": {
+      "observed_lower_bound": 0,
+      "status": "exact",
+      "value": 0
+    },
+    "portable_complete_instances": 0,
+    "portable_decisions": {
+      "ineligible": 7
+    },
+    "proofs": 12,
+    "selection_population": "exact",
+    "sizes": {
+      "3": 3,
+      "4": 9
+    },
+    "strategy": "deterministic",
+    "stratum": [
+      "star",
+      3,
+      [
+        "bnode"
+      ]
+    ],
+    "symmetry_reduced_formal": {
+      "observed_lower_bound": 7,
+      "status": "exact",
+      "value": 7
+    },
+    "template_id": "tpl-0a3d4556c7ed9b1ba70823b0",
+    "tuples_observed": 7
+  }
+]

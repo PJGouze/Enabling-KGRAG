@@ -1,0 +1,7 @@
+SELECT ?annee ?attribution ?categorie ?laureat WHERE {
+  VALUES (?annee ?categorie) { ("2014"^^<http://www.w3.org/2001/XMLSchema#integer> <http://data.nobelprize.org/resource/category/Chemistry>) }
+  ?attribution <http://data.nobelprize.org/terms/category> ?categorie .
+  ?attribution <http://data.nobelprize.org/terms/laureate> ?laureat .
+  ?attribution <http://data.nobelprize.org/terms/year> ?annee .
+  ?attribution <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.nobelprize.org/terms/LaureateAward> .
+}

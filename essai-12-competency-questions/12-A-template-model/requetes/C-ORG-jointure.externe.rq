@@ -1,0 +1,12 @@
+
+PREFIX o: <http://www.w3.org/ns/org#>
+PREFIX ex: <https://abc.def/ghi/>
+PREFIX f: <http://xmlns.com/foaf/0.1/>
+PREFIX rdfs: <http://www.w3.org/2000/01/rdf-schema#>
+PREFIX n: <http://data.nobelprize.org/terms/>
+PREFIX l: <http://data.nobelprize.org/resource/laureate/>
+PREFIX p: <http://data.nobelprize.org/resource/nobelprize/>
+PREFIX c: <http://data.nobelprize.org/resource/category/>
+PREFIX aw: <http://data.nobelprize.org/resource/laureateaward/>
+PREFIX d: <http://purl.org/dc/terms/>
+SELECT * WHERE { ?m o:member ?x . ?m o:organization ?unit . ?m a o:Membership . ?m2 o:member ?x . ?m2 o:role ?role . ?m2 a o:Membership . VALUES (?unit ?role) { (ex:researchDep ex:chiefResearchOfficer) } FILTER (?m != ?m2) }

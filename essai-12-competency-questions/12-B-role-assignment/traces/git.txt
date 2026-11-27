@@ -1,0 +1,7 @@
+Point de départ, 27 novembre 2026
+$ git rev-parse HEAD
+98b9295733007b686ecc95b062e7c84081a7c737
+$ git tag --points-at HEAD
+checkpoint-2026-11-26
+
+Les travaux 09-D et 12-A étaient déjà présents dans l’arbre de travail.

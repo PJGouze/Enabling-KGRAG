@@ -1,0 +1,6 @@
+SELECT ?laureat WHERE {
+  VALUES (?categorie) { (<http://data.nobelprize.org/resource/category/Chemistry>) }
+  ?attribution <http://data.nobelprize.org/terms/category> ?categorie .
+  ?attribution <http://data.nobelprize.org/terms/laureate> ?laureat .
+  ?attribution <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://data.nobelprize.org/terms/LaureateAward> .
+}

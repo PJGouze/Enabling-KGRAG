@@ -1,0 +1,7 @@
+{
+  "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+  "revision": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+  "max_length": 64,
+  "appareil": "cpu",
+  "threads": 2
+}

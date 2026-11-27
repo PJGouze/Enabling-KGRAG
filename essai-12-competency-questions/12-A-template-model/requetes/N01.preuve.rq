@@ -1,0 +1,4 @@
+SELECT ?laureat ?prix WHERE {
+  VALUES (?prix) { (<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>) }
+  ?prix <http://data.nobelprize.org/terms/laureate> ?laureat .
+}

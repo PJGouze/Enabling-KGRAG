@@ -1,0 +1,73 @@
+{
+  "answer_variables": [
+    "laureat"
+  ],
+  "compatibility": {
+    "historical_proof": true,
+    "internal_validation": "bgp-and-rdf-guards",
+    "scope": "parameterized"
+  },
+  "compilation_status": "supported",
+  "effective_constraints": [],
+  "existential_variables": [
+    "attribution"
+  ],
+  "lexical_annotations": {},
+  "parameter_variables": [
+    "prix"
+  ],
+  "pattern": {
+    "guards": [],
+    "root": null,
+    "triples": [
+      [
+        {
+          "kind": "variable",
+          "value": "attribution"
+        },
+        {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/terms/laureate"
+        },
+        {
+          "kind": "variable",
+          "value": "laureat"
+        }
+      ],
+      [
+        {
+          "kind": "variable",
+          "value": "prix"
+        },
+        {
+          "kind": "iri",
+          "value": "http://purl.org/dc/terms/hasPart"
+        },
+        {
+          "kind": "variable",
+          "value": "attribution"
+        }
+      ]
+    ],
+    "types": []
+  },
+  "provenance": {
+    "assignment": "manual_fixture",
+    "catalogue": "nobel-small",
+    "catalogue_structural_id": "str-c1457d4b443da1a86878d288",
+    "reference": "essai-08-macos-nobel/reconstruction-nobel/requetes/chaine.rq"
+  },
+  "schema_version": "0.1.0",
+  "semantic_pattern_id": "sem-35384338d4372f75773b9089",
+  "structural_pattern_id": "str-c1457d4b443da1a86878d288",
+  "template_id": "tpl-7c02659837a74b8f56338cd3",
+  "validation_status": {
+    "compilation": "supported",
+    "constraints": "valid",
+    "formal": "valid",
+    "linguistic": "not_evaluated",
+    "partition": "valid",
+    "source_pattern": "not_checked",
+    "witness": "not_evaluated"
+  }
+}

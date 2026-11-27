@@ -1,0 +1,73 @@
+{
+  "answer_variables": [
+    "surname"
+  ],
+  "compatibility": {
+    "historical_proof": true,
+    "internal_validation": "bgp-and-rdf-guards",
+    "scope": "parameterized"
+  },
+  "compilation_status": "supported",
+  "effective_constraints": [],
+  "existential_variables": [
+    "label"
+  ],
+  "lexical_annotations": {},
+  "parameter_variables": [
+    "person"
+  ],
+  "pattern": {
+    "guards": [],
+    "root": null,
+    "triples": [
+      [
+        {
+          "kind": "variable",
+          "value": "person"
+        },
+        {
+          "kind": "iri",
+          "value": "http://xmlns.com/foaf/0.1/familyName"
+        },
+        {
+          "kind": "variable",
+          "value": "surname"
+        }
+      ],
+      [
+        {
+          "kind": "variable",
+          "value": "person"
+        },
+        {
+          "kind": "iri",
+          "value": "http://xmlns.com/foaf/0.1/givenName"
+        },
+        {
+          "kind": "variable",
+          "value": "label"
+        }
+      ]
+    ],
+    "types": []
+  },
+  "provenance": {
+    "assignment": "manual_fixture",
+    "catalogue": null,
+    "catalogue_structural_id": null,
+    "reference": "essai-09-pattern-extraction/revont/entrees/cas.json"
+  },
+  "schema_version": "0.1.0",
+  "semantic_pattern_id": "sem-7d7691b4a221cdb7c69a3ef2",
+  "structural_pattern_id": "str-7403878d2260a771476792cd",
+  "template_id": "tpl-100366de196fde2560316135",
+  "validation_status": {
+    "compilation": "supported",
+    "constraints": "valid",
+    "formal": "valid",
+    "linguistic": "not_evaluated",
+    "partition": "valid",
+    "source_pattern": "not_checked",
+    "witness": "not_evaluated"
+  }
+}

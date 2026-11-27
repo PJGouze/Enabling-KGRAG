@@ -1,0 +1,198 @@
+[
+  {
+    "id": "obl-ae23db2102377078f0f25ccf",
+    "kind": "answer",
+    "value": {
+      "kind": "variable",
+      "value": "v2"
+    }
+  },
+  {
+    "id": "obl-063c9fcd7c8e73f3dc2d726e",
+    "kind": "parameter",
+    "value": {
+      "kind": "variable",
+      "value": "v3"
+    }
+  },
+  {
+    "id": "obl-497421ec14bd4474e82a8703",
+    "kind": "parameter",
+    "value": {
+      "kind": "variable",
+      "value": "v4"
+    }
+  },
+  {
+    "id": "obl-84a3bb5897403d66d5c22d0f",
+    "kind": "type",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "kind": "iri",
+        "value": "http://www.w3.org/ns/org#Membership"
+      }
+    ]
+  },
+  {
+    "id": "obl-7473f4039961538700c54a2f",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://www.w3.org/ns/org#member"
+      },
+      {
+        "kind": "variable",
+        "value": "v2"
+      }
+    ]
+  },
+  {
+    "id": "obl-b1688534eae397b6cdf5c38c",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://www.w3.org/ns/org#organization"
+      },
+      {
+        "kind": "variable",
+        "value": "v3"
+      }
+    ]
+  },
+  {
+    "id": "obl-8bf2d547bd67b3172e970159",
+    "kind": "type",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v1"
+      },
+      {
+        "kind": "iri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "kind": "iri",
+        "value": "http://www.w3.org/ns/org#Membership"
+      }
+    ]
+  },
+  {
+    "id": "obl-69a2eaac6e065e80ee5b63dd",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v1"
+      },
+      {
+        "kind": "iri",
+        "value": "http://www.w3.org/ns/org#member"
+      },
+      {
+        "kind": "variable",
+        "value": "v2"
+      }
+    ]
+  },
+  {
+    "id": "obl-c912172258cb23aad28b3eca",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v1"
+      },
+      {
+        "kind": "iri",
+        "value": "http://www.w3.org/ns/org#role"
+      },
+      {
+        "kind": "variable",
+        "value": "v4"
+      }
+    ]
+  },
+  {
+    "id": "obl-cf80af610f261a97cb58ea7b",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+    }
+  },
+  {
+    "id": "obl-76f485d109718d4e9a60fa3b",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://www.w3.org/ns/org#Membership"
+    }
+  },
+  {
+    "id": "obl-f3f0ea6e5cafdd5235d005f7",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://www.w3.org/ns/org#member"
+    }
+  },
+  {
+    "id": "obl-21d33b3e7b0b6e0709309f4f",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://www.w3.org/ns/org#organization"
+    }
+  },
+  {
+    "id": "obl-c639f9dcaf39dc802e50a30d",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://www.w3.org/ns/org#role"
+    }
+  },
+  {
+    "id": "obl-209dfc1ca51260c12caf42cd",
+    "kind": "shared_variable",
+    "value": {
+      "occurrences": 3,
+      "variable": "v0"
+    }
+  },
+  {
+    "id": "obl-0362334e346d3e78b6564a39",
+    "kind": "shared_variable",
+    "value": {
+      "occurrences": 3,
+      "variable": "v1"
+    }
+  },
+  {
+    "id": "obl-d081c26783d4c49b90c36733",
+    "kind": "shared_variable",
+    "value": {
+      "occurrences": 2,
+      "variable": "v2"
+    }
+  }
+]

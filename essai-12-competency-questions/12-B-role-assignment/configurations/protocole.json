@@ -1,0 +1,10 @@
+{
+  "main": {"max_patterns": 192, "max_assignments": 4096, "max_per_pattern": 8,
+           "max_parameters": 3, "max_templates": 320, "include_global": true},
+  "tight": {"max_patterns": 48, "max_assignments": 768, "max_per_pattern": 4,
+            "max_parameters": 2, "max_templates": 96, "include_global": true},
+  "references": {"max_patterns": 12, "max_assignments": 2048, "max_per_pattern": 128,
+                 "max_parameters": 7, "max_templates": 1024, "include_global": true},
+  "feasibility_checks_per_main_run": 3,
+  "hash_seeds": ["31", "271"]
+}

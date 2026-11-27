@@ -1,0 +1,6 @@
+{"id":"sentence-transformers/all-MiniLM-L6-v2","sha":"1110a243fdf4706b3f48f1d95db1a4f5529b4d41","licence":"apache-2.0","weights":[{"file":"model.safetensors","bytes":90868376},{"file":"pytorch_model.bin","bytes":90888945}]}
+{"id":"Jean-Baptiste/camembert-ner","sha":"ef35fe7767c1dad71f5c853838cdd80d0b3441ed","licence":"mit","weights":[{"file":"model.safetensors","bytes":440168896},{"file":"pytorch_model.bin","bytes":440227047}]}
+{"id":"vennify/t5-base-grammar-correction","sha":"9e4a09d21dca1072a69302df9261289d03c3ed78","licence":"cc-by-nc-sa-4.0","weights":[{"file":"pytorch_model.bin","bytes":891730879}]}
+{"id":"sentence-transformers/all-mpnet-base-v2","sha":"e8c3b32edf5434bc2275fc9bab85f82640a19130","licence":"apache-2.0","weights":[{"file":"model.safetensors","bytes":437971872},{"file":"pytorch_model.bin","bytes":438011953}]}
+{"id":"sentence-transformers/paraphrase-mpnet-base-v2","sha":"6cc9279c672dc57f94445ef259b28a1b736fec8f","licence":"apache-2.0","weights":[{"file":"model.safetensors","bytes":437971872},{"file":"pytorch_model.bin","bytes":438022897}]}
+{"id":"sentence-transformers/paraphrase-MiniLM-L3-v2","sha":"4ca70771034acceecb2e72475f72050fcdde4ddc","licence":"apache-2.0","weights":[{"file":"model.safetensors","bytes":69569488},{"file":"pytorch_model.bin","bytes":69583549}]}

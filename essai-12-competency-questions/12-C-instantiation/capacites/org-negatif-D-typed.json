@@ -1,0 +1,275 @@
+[
+  {
+    "answers": 4,
+    "bindings": 4,
+    "compilation_status": "supported",
+    "configuration": {
+      "discovery": {
+        "bindings": 4200,
+        "seconds": null,
+        "states": 32000
+      },
+      "evidence": {
+        "bindings": 128,
+        "seconds": null,
+        "states": 12500
+      },
+      "max_artifact_bytes": 1800000,
+      "max_evidence_bindings": 24,
+      "max_instances": 32,
+      "max_instances_per_template": 3,
+      "max_templates": 16,
+      "max_tuples": 2048,
+      "seed": 12,
+      "strategy": "deterministic"
+    },
+    "discovery": {
+      "bindings_observed": 7,
+      "exhaustive": true,
+      "states": 28,
+      "stop_reason": null
+    },
+    "excluded_by_byte_limit": 0,
+    "excluded_by_instance_limit": 1,
+    "formal": {
+      "observed_lower_bound": 4,
+      "status": "exact",
+      "value": 4
+    },
+    "fully_verified": 3,
+    "graph_fingerprint": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+    "independent_rdflib": {
+      "bindings": 7,
+      "method": "RDFLib SELECT",
+      "tuples": 4
+    },
+    "instance_exclusions": {
+      "eligible": 3
+    },
+    "instance_ids": [
+      "inst-5fd1c83669e86df7391552da",
+      "inst-7f09446aef829af42db19e1c",
+      "inst-df461cda428c22bd4577929c"
+    ],
+    "instance_payload_bytes": 11789,
+    "instances_attempted": 3,
+    "instances_emitted": 3,
+    "label": "ORG-personne",
+    "parameter_variables": [
+      "departement",
+      "role"
+    ],
+    "portability_reasons": {
+      "complete_portable_answers": 4
+    },
+    "portable": {
+      "observed_lower_bound": 4,
+      "status": "exact",
+      "value": 4
+    },
+    "portable_complete_instances": 3,
+    "portable_decisions": {
+      "eligible": 4
+    },
+    "proofs": 4,
+    "selection_population": "exact",
+    "sizes": {
+      "4": 4
+    },
+    "strategy": "deterministic",
+    "stratum": [
+      "explicit_types",
+      2,
+      []
+    ],
+    "symmetry_reduced_formal": {
+      "observed_lower_bound": 4,
+      "status": "exact",
+      "value": 4
+    },
+    "template_id": "tpl-f2042a55dcffaf46f94b00dd",
+    "tuples_observed": 4
+  },
+  {
+    "answers": 3,
+    "bindings": 3,
+    "compilation_status": "supported",
+    "configuration": {
+      "discovery": {
+        "bindings": 4200,
+        "seconds": null,
+        "states": 32000
+      },
+      "evidence": {
+        "bindings": 128,
+        "seconds": null,
+        "states": 12500
+      },
+      "max_artifact_bytes": 1800000,
+      "max_evidence_bindings": 24,
+      "max_instances": 32,
+      "max_instances_per_template": 3,
+      "max_templates": 16,
+      "max_tuples": 2048,
+      "seed": 12,
+      "strategy": "deterministic"
+    },
+    "discovery": {
+      "bindings_observed": 7,
+      "exhaustive": true,
+      "states": 28,
+      "stop_reason": null
+    },
+    "excluded_by_byte_limit": 0,
+    "excluded_by_instance_limit": 4,
+    "formal": {
+      "observed_lower_bound": 7,
+      "status": "exact",
+      "value": 7
+    },
+    "fully_verified": 3,
+    "graph_fingerprint": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+    "independent_rdflib": {
+      "bindings": 7,
+      "method": "RDFLib SELECT",
+      "tuples": 7
+    },
+    "instance_exclusions": {
+      "eligible": 3
+    },
+    "instance_ids": [
+      "inst-2ce1f7e6eb142d3f9143516a",
+      "inst-50b0254b3bddac5bba781127",
+      "inst-59da555e636c1957b0a8bfbc"
+    ],
+    "instance_payload_bytes": 10655,
+    "instances_attempted": 3,
+    "instances_emitted": 3,
+    "label": "ORG-role",
+    "parameter_variables": [
+      "departement",
+      "personne"
+    ],
+    "portability_reasons": {
+      "complete_portable_answers": 7
+    },
+    "portable": {
+      "observed_lower_bound": 7,
+      "status": "exact",
+      "value": 7
+    },
+    "portable_complete_instances": 3,
+    "portable_decisions": {
+      "eligible": 7
+    },
+    "proofs": 3,
+    "selection_population": "exact",
+    "sizes": {
+      "4": 3
+    },
+    "strategy": "deterministic",
+    "stratum": [
+      "explicit_types",
+      2,
+      []
+    ],
+    "symmetry_reduced_formal": {
+      "observed_lower_bound": 7,
+      "status": "exact",
+      "value": 7
+    },
+    "template_id": "tpl-fefbfd0d79f789fa56936496",
+    "tuples_observed": 7
+  },
+  {
+    "answers": 3,
+    "bindings": 3,
+    "compilation_status": "supported",
+    "configuration": {
+      "discovery": {
+        "bindings": 4200,
+        "seconds": null,
+        "states": 32000
+      },
+      "evidence": {
+        "bindings": 128,
+        "seconds": null,
+        "states": 12500
+      },
+      "max_artifact_bytes": 1800000,
+      "max_evidence_bindings": 24,
+      "max_instances": 32,
+      "max_instances_per_template": 3,
+      "max_templates": 16,
+      "max_tuples": 2048,
+      "seed": 12,
+      "strategy": "deterministic"
+    },
+    "discovery": {
+      "bindings_observed": 7,
+      "exhaustive": true,
+      "states": 28,
+      "stop_reason": null
+    },
+    "excluded_by_byte_limit": 0,
+    "excluded_by_instance_limit": 4,
+    "formal": {
+      "observed_lower_bound": 7,
+      "status": "exact",
+      "value": 7
+    },
+    "fully_verified": 3,
+    "graph_fingerprint": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+    "independent_rdflib": {
+      "bindings": 7,
+      "method": "RDFLib SELECT",
+      "tuples": 7
+    },
+    "instance_exclusions": {
+      "eligible": 3
+    },
+    "instance_ids": [
+      "inst-ad5d02ccee5b0d5129c8c4e1",
+      "inst-dd583c7e1699e8ab5ed8ba97",
+      "inst-edc56be6b89a94020379de50"
+    ],
+    "instance_payload_bytes": 10528,
+    "instances_attempted": 3,
+    "instances_emitted": 3,
+    "label": "ORG-departement",
+    "parameter_variables": [
+      "personne",
+      "role"
+    ],
+    "portability_reasons": {
+      "complete_portable_answers": 7
+    },
+    "portable": {
+      "observed_lower_bound": 7,
+      "status": "exact",
+      "value": 7
+    },
+    "portable_complete_instances": 3,
+    "portable_decisions": {
+      "eligible": 7
+    },
+    "proofs": 3,
+    "selection_population": "exact",
+    "sizes": {
+      "4": 3
+    },
+    "strategy": "deterministic",
+    "stratum": [
+      "explicit_types",
+      2,
+      []
+    ],
+    "symmetry_reduced_formal": {
+      "observed_lower_bound": 7,
+      "status": "exact",
+      "value": 7
+    },
+    "template_id": "tpl-dd342a28e4f0cba8c21abc00",
+    "tuples_observed": 7
+  }
+]

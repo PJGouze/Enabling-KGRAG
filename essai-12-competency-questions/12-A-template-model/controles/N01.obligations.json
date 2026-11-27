@@ -1,0 +1,44 @@
+[
+  {
+    "id": "obl-45b5cca231487af6adf64fd4",
+    "kind": "answer",
+    "value": {
+      "kind": "variable",
+      "value": "v1"
+    }
+  },
+  {
+    "id": "obl-b9ef0c435c2936370190b920",
+    "kind": "parameter",
+    "value": {
+      "kind": "variable",
+      "value": "v0"
+    }
+  },
+  {
+    "id": "obl-f7576907d9eb2a17c740530d",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/terms/laureate"
+      },
+      {
+        "kind": "variable",
+        "value": "v1"
+      }
+    ]
+  },
+  {
+    "id": "obl-1b5fd5c762c62e20450f1833",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/terms/laureate"
+    }
+  }
+]

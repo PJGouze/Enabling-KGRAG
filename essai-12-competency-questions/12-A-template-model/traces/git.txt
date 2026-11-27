@@ -1,0 +1,8 @@
+Point de départ avant l’essai, 27 novembre 2026
+$ git status --short
+?? docs/checkpoints/2026-11-26-git-report.md
+?? essai-09-pattern-extraction/revont/
+$ git rev-parse HEAD
+98b9295733007b686ecc95b062e7c84081a7c737
+$ git tag --points-at HEAD
+checkpoint-2026-11-26

@@ -1,0 +1,156 @@
+[
+  {
+    "answer": {
+      "kind": "iri",
+      "value": "https://abc.def/ghi/gerald"
+    },
+    "binding_count": 1,
+    "bindings": [
+      {
+        "proof_index": 0,
+        "values": {
+          "v0": {
+            "kind": "bnode",
+            "value": "c10"
+          },
+          "v1": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/gerald"
+          },
+          "v2": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/marketingDep"
+          },
+          "v3": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/marketingEmployee"
+          }
+        }
+      }
+    ],
+    "distinct_proof_count": 1,
+    "proofs": [
+      [
+        [
+          {
+            "kind": "bnode",
+            "value": "c10"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#member"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/gerald"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c10"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#organization"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/marketingDep"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c10"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#role"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/marketingEmployee"
+          }
+        ]
+      ]
+    ]
+  },
+  {
+    "answer": {
+      "kind": "iri",
+      "value": "https://abc.def/ghi/hannah"
+    },
+    "binding_count": 1,
+    "bindings": [
+      {
+        "proof_index": 0,
+        "values": {
+          "v0": {
+            "kind": "bnode",
+            "value": "c11"
+          },
+          "v1": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/hannah"
+          },
+          "v2": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/marketingDep"
+          },
+          "v3": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/marketingEmployee"
+          }
+        }
+      }
+    ],
+    "distinct_proof_count": 1,
+    "proofs": [
+      [
+        [
+          {
+            "kind": "bnode",
+            "value": "c11"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#member"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/hannah"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c11"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#organization"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/marketingDep"
+          }
+        ],
+        [
+          {
+            "kind": "bnode",
+            "value": "c11"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#role"
+          },
+          {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/marketingEmployee"
+          }
+        ]
+      ]
+    ]
+  }
+]

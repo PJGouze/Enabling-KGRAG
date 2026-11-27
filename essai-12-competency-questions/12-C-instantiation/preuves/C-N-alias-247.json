@@ -1,0 +1,61 @@
+[
+  {
+    "answer": {
+      "kind": "literal",
+      "value": "Cornforth"
+    },
+    "binding_count": 1,
+    "bindings": [
+      {
+        "proof_index": 0,
+        "values": {
+          "label": {
+            "kind": "literal",
+            "value": "John"
+          },
+          "person": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/247"
+          },
+          "surname": {
+            "kind": "literal",
+            "value": "Cornforth"
+          }
+        }
+      }
+    ],
+    "distinct_proof_count": 1,
+    "proofs": [
+      [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/247"
+          },
+          {
+            "kind": "iri",
+            "value": "http://xmlns.com/foaf/0.1/familyName"
+          },
+          {
+            "kind": "literal",
+            "value": "Cornforth"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/247"
+          },
+          {
+            "kind": "iri",
+            "value": "http://xmlns.com/foaf/0.1/givenName"
+          },
+          {
+            "kind": "literal",
+            "value": "John"
+          }
+        ]
+      ]
+    ]
+  }
+]

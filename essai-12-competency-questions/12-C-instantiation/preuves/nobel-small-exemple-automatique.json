@@ -1,0 +1,43 @@
+[
+  {
+    "answer": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/resource/laureate/164"
+    },
+    "binding_count": 1,
+    "bindings": [
+      {
+        "proof_index": 0,
+        "values": {
+          "v0": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1905/164"
+          },
+          "v1": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/164"
+          }
+        }
+      }
+    ],
+    "distinct_proof_count": 1,
+    "proofs": [
+      [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1905/164"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/164"
+          }
+        ]
+      ]
+    ]
+  }
+]

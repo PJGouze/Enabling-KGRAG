@@ -1,0 +1,10 @@
+Building enabling-kgrag (0.1.0)
+Building wheel
+  - Building wheel
+  - Built enabling_kgrag-0.1.0-py3-none-any.whl
+enabling_kgrag/templates/instantiation.py
+enabling_kgrag/templates/capacity.py
+enabling_kgrag/templates/instance_model.py
+enabling_kgrag/templates/instance.schema.json
+enabling_kgrag/templates/instantiate_cli.py
+All set!

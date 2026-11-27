@@ -73,16 +73,17 @@ class Pattern:
         if self.root is not None and self.root not in variables or any(g.variable not in variables for g in self.guards):
             raise ValueError("Unknown variable in root or guard")
 
-    def ids(self):
-        structural = canonical(self.triples)[0]
+    def ids(self, *, lexical_tiebreak=False):
+        ordering = {"lexical_tiebreak": lexical_tiebreak}
+        structural = canonical(self.triples, **ordering)[0]
         topology = _topology(self.triples)
         effective = self.triples + self.types
         guards = tuple((g.variable, g.key) for g in self.guards)
         return {
             "topology_id": _hash("top", topology),
             "structural_pattern_id": _hash("str", structural),
-            "semantic_pattern_id": _hash("sem", canonical(effective, guards=guards)),
-            "rooted_pattern_id": _hash("root", canonical(effective, self.root, guards)) if self.root is not None else None,
+            "semantic_pattern_id": _hash("sem", canonical(effective, guards=guards, **ordering)),
+            "rooted_pattern_id": _hash("root", canonical(effective, self.root, guards, **ordering)) if self.root is not None else None,
             "template_id": None,
         }
 

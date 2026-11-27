@@ -1,5 +1,13 @@
 # Changelog
 
+## 2026-11-27 — Formal KGQA development checkpoint (v0.1.0)
+
+- Audited RevOnt and retained it as an experimental linguistic baseline.
+- Added formal template contracts, role-aware canonicalization, distinct answer and evidence projections, and local SPARQL compilation.
+- Added bounded automatic role assignment, configurable ranking and versioned template catalogues.
+- Added satisfiable RDF parameter discovery, formal and portable capacity, graph-scoped instance identities, and answer and evidence grouping.
+- Replayed 119 cumulative tests and preserved the sixteen historical Composer plans. The next experiment is canonical question verbalisation.
+
 ## 2026-11-26 — v0.1.0 development checkpoint
 
 - Validated the macOS ARM64 environment and generalized RDF evidence reconstruction from ORG to Nobel. Archived the Nobel-small construction and reference checks.

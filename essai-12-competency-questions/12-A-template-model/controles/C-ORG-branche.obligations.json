@@ -1,0 +1,112 @@
+[
+  {
+    "id": "obl-5350160fc3fd625aa1765ab5",
+    "kind": "answer",
+    "value": {
+      "kind": "variable",
+      "value": "v1"
+    }
+  },
+  {
+    "id": "obl-3d9f739d6df3d3c2f531a5dc",
+    "kind": "parameter",
+    "value": {
+      "kind": "variable",
+      "value": "v2"
+    }
+  },
+  {
+    "id": "obl-617dde082e2483a7a05017a0",
+    "kind": "type",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "kind": "iri",
+        "value": "http://www.w3.org/ns/org#Membership"
+      }
+    ]
+  },
+  {
+    "id": "obl-e72a1fd18da9eb9e1c4f3813",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://www.w3.org/ns/org#member"
+      },
+      {
+        "kind": "variable",
+        "value": "v1"
+      }
+    ]
+  },
+  {
+    "id": "obl-0425b0cc018e07ef954db7b8",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://www.w3.org/ns/org#organization"
+      },
+      {
+        "kind": "variable",
+        "value": "v2"
+      }
+    ]
+  },
+  {
+    "id": "obl-186fb5154711ff3effb9f652",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+    }
+  },
+  {
+    "id": "obl-ef77294bc8a6feaa3d947901",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://www.w3.org/ns/org#Membership"
+    }
+  },
+  {
+    "id": "obl-49b11ca6e63e209ee3fb2f99",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://www.w3.org/ns/org#member"
+    }
+  },
+  {
+    "id": "obl-f01f0480e24ffaf94fa07e4d",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://www.w3.org/ns/org#organization"
+    }
+  },
+  {
+    "id": "obl-de893e13a4e714524a8c3fcf",
+    "kind": "shared_variable",
+    "value": {
+      "occurrences": 3,
+      "variable": "v0"
+    }
+  }
+]

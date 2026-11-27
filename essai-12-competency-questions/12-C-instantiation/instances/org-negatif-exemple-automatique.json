@@ -1,0 +1,153 @@
+{
+  "answer_cardinality": 1,
+  "answer_query": "SELECT ?v1 WHERE {\n  VALUES (?v2 ?v3) { (<https://abc.def/ghi/marketingDep> <https://abc.def/ghi/chiefResearchOfficer>) }\n  ?v0 <http://www.w3.org/ns/org#member> ?v1 .\n  ?v0 <http://www.w3.org/ns/org#organization> ?v2 .\n  ?v0 <http://www.w3.org/ns/org#role> ?v3 .\n}\n",
+  "answer_rows_before_deduplication": 1,
+  "answer_variable": "v1",
+  "answers": [
+    {
+      "kind": "iri",
+      "value": "https://abc.def/ghi/charles"
+    }
+  ],
+  "compilation_status": "supported",
+  "completeness_status": {
+    "answers": "exact",
+    "evidence_export": "exact",
+    "evidence_search": "exact",
+    "parameter_discovery": "exact",
+    "sparql_replay": "exact",
+    "stop_reason": null
+  },
+  "distinct_evidence_count": 1,
+  "error": null,
+  "evidence_binding_count": 1,
+  "evidence_bindings_exported": 1,
+  "evidence_by_answer": [
+    {
+      "answer": {
+        "kind": "iri",
+        "value": "https://abc.def/ghi/charles"
+      },
+      "binding_count": 1,
+      "bindings": [
+        {
+          "proof_index": 0,
+          "values": {
+            "v0": {
+              "kind": "bnode",
+              "value": "c6"
+            },
+            "v1": {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/charles"
+            },
+            "v2": {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/marketingDep"
+            },
+            "v3": {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/chiefResearchOfficer"
+            }
+          }
+        }
+      ],
+      "distinct_proof_count": 1,
+      "proofs": [
+        [
+          [
+            {
+              "kind": "bnode",
+              "value": "c6"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/charles"
+            }
+          ],
+          [
+            {
+              "kind": "bnode",
+              "value": "c6"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#organization"
+            },
+            {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/marketingDep"
+            }
+          ],
+          [
+            {
+              "kind": "bnode",
+              "value": "c6"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#role"
+            },
+            {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/chiefResearchOfficer"
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "evidence_query": "SELECT ?v0 ?v1 ?v2 ?v3 WHERE {\n  VALUES (?v2 ?v3) { (<https://abc.def/ghi/marketingDep> <https://abc.def/ghi/chiefResearchOfficer>) }\n  ?v0 <http://www.w3.org/ns/org#member> ?v1 .\n  ?v0 <http://www.w3.org/ns/org#organization> ?v2 .\n  ?v0 <http://www.w3.org/ns/org#role> ?v3 .\n}\n",
+  "graph_fingerprint": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+  "instance_id": "inst-5102c4626f963585998126a8",
+  "parameters": {
+    "v2": {
+      "kind": "iri",
+      "value": "https://abc.def/ghi/marketingDep"
+    },
+    "v3": {
+      "kind": "iri",
+      "value": "https://abc.def/ghi/chiefResearchOfficer"
+    }
+  },
+  "portability_status": {
+    "answers": [
+      {
+        "status": "portable",
+        "term": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/charles"
+        }
+      }
+    ],
+    "has_nonportable_answer": false,
+    "has_portable_answer": true,
+    "parameters": {
+      "v2": "portable",
+      "v3": "portable"
+    },
+    "parameters_portable": true,
+    "profile": "eligible",
+    "reason": "complete_portable_answers"
+  },
+  "proof_size_histogram": {
+    "3": 1
+  },
+  "proof_union_triple_count": 3,
+  "provenance": {
+    "parameter_origin": "discovery",
+    "template": {
+      "assignment": "automatic",
+      "representative_source": "sem-336427ab8eb48d5b3a608629"
+    }
+  },
+  "schema_version": "0.1.0",
+  "semantic_pattern_id": "sem-336427ab8eb48d5b3a608629",
+  "structural_pattern_id": "str-8ff4dea1f109124ae10b8271",
+  "template_id": "tpl-3afd62afaecd8a2dd4e8deee",
+  "validation_status": "verified"
+}

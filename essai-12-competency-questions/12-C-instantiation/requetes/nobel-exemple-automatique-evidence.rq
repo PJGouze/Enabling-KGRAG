@@ -1,0 +1,4 @@
+SELECT ?v0 ?v1 WHERE {
+  VALUES (?v0) { (<http://data.nobelprize.org/resource/laureateaward/Chemistry/1901/160>) }
+  ?v0 <http://data.nobelprize.org/terms/laureate> ?v1 .
+}

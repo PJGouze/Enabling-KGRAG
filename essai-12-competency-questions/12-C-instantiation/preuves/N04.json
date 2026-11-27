@@ -1,0 +1,461 @@
+[
+  {
+    "answer": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/resource/laureate/909"
+    },
+    "binding_count": 1,
+    "bindings": [
+      {
+        "proof_index": 0,
+        "values": {
+          "annee": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2014"
+          },
+          "attribution": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909"
+          },
+          "categorie": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Chemistry"
+          },
+          "laureat": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/909"
+          },
+          "prix": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          }
+        }
+      }
+    ],
+    "distinct_proof_count": 1,
+    "proofs": [
+      [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/909"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Laureate"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/909"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/LaureateAward"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Chemistry"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/909"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2014"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/909"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/NobelPrize"
+          }
+        ]
+      ]
+    ]
+  },
+  {
+    "answer": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/resource/laureate/910"
+    },
+    "binding_count": 1,
+    "bindings": [
+      {
+        "proof_index": 0,
+        "values": {
+          "annee": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2014"
+          },
+          "attribution": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910"
+          },
+          "categorie": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Chemistry"
+          },
+          "laureat": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/910"
+          },
+          "prix": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          }
+        }
+      }
+    ],
+    "distinct_proof_count": 1,
+    "proofs": [
+      [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/910"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Laureate"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/910"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/LaureateAward"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Chemistry"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/910"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2014"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/910"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/NobelPrize"
+          }
+        ]
+      ]
+    ]
+  },
+  {
+    "answer": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/resource/laureate/911"
+    },
+    "binding_count": 1,
+    "bindings": [
+      {
+        "proof_index": 0,
+        "values": {
+          "annee": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2014"
+          },
+          "attribution": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911"
+          },
+          "categorie": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Chemistry"
+          },
+          "laureat": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/911"
+          },
+          "prix": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          }
+        }
+      }
+    ],
+    "distinct_proof_count": 1,
+    "proofs": [
+      [
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/911"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Laureate"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/911"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/LaureateAward"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/category"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/Chemistry"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/laureate"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/911"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/year"
+          },
+          {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2014"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          {
+            "kind": "iri",
+            "value": "http://purl.org/dc/terms/hasPart"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/2014/911"
+          }
+        ],
+        [
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/terms/NobelPrize"
+          }
+        ]
+      ]
+    ]
+  }
+]

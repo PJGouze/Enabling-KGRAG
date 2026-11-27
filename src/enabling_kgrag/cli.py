@@ -51,6 +51,13 @@ def main(argv=None):
     sample.add_argument("--kg", type=Path, help="Matching local graph for optional RDF sampling")
     sample.add_argument("--pattern", help="Selected structural ID for RDF sampling")
     sample.add_argument("--instances", type=Path, help="Separate output for sampled RDF evidence")
+    templates = commands.add_parser("templates", help="Generate a bounded formal question template catalogue")
+    templates.add_argument("--catalogue", required=True)
+    templates.add_argument("--output", required=True, help="JSON or JSON.gz")
+    templates.add_argument("--pattern", action="append", help="Structural or semantic ID, repeatable")
+    templates.add_argument("--config", type=Path, help="JSON RoleConfig")
+    templates.add_argument("--policy", choices=("exhaustive_bounded", "anchored", "ranked"))
+    templates.add_argument("--raw", action="store_true", help="Include every examined assignment")
     explore = commands.add_parser("explore", help="Launch the optional local Semantic Pattern Explorer")
     explore.add_argument("--port", type=int, default=8501)
     explore.add_argument("--kg", type=Path, help="Local RDF file to open at startup")
@@ -73,6 +80,19 @@ def main(argv=None):
             print(json.dumps(catalogue.document["statistics"], ensure_ascii=False))
             return 0
         catalogue = Catalogue.load(args.catalogue)
+        if args.command == "templates":
+            from .templates.catalogue import generate_template_catalogue
+            from .templates.role_assignment import RoleConfig
+
+            config = json.loads(args.config.read_text()) if args.config else {}
+            if args.policy:
+                config["policy"] = args.policy
+            if Path(args.catalogue).resolve() == Path(args.output).resolve():
+                raise ValueError("Use a distinct destination for the template catalogue")
+            result = generate_template_catalogue(catalogue, args.pattern, RoleConfig(**config), raw=args.raw)
+            result.export(args.output)
+            print(json.dumps(result.document["statistics"], ensure_ascii=False))
+            return 0
         if args.command == "sample":
             from .sampling import build_plan, config_from_dict, load_plan, sample_instantiations, save_plan
 

@@ -1,0 +1,112 @@
+{
+  "answer_cardinality": 1,
+  "answer_query": "SELECT ?v1 WHERE {\n  VALUES (?v0) { (<http://data.nobelprize.org/resource/laureateaward/Chemistry/1905/164>) }\n  ?v0 <http://data.nobelprize.org/terms/laureate> ?v1 .\n}\n",
+  "answer_rows_before_deduplication": 1,
+  "answer_variable": "v1",
+  "answers": [
+    {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/resource/laureate/164"
+    }
+  ],
+  "compilation_status": "supported",
+  "completeness_status": {
+    "answers": "exact",
+    "evidence_export": "exact",
+    "evidence_search": "exact",
+    "parameter_discovery": "exact",
+    "sparql_replay": "exact",
+    "stop_reason": null
+  },
+  "distinct_evidence_count": 1,
+  "error": null,
+  "evidence_binding_count": 1,
+  "evidence_bindings_exported": 1,
+  "evidence_by_answer": [
+    {
+      "answer": {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/resource/laureate/164"
+      },
+      "binding_count": 1,
+      "bindings": [
+        {
+          "proof_index": 0,
+          "values": {
+            "v0": {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1905/164"
+            },
+            "v1": {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/resource/laureate/164"
+            }
+          }
+        }
+      ],
+      "distinct_proof_count": 1,
+      "proofs": [
+        [
+          [
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1905/164"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/resource/laureate/164"
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "evidence_query": "SELECT ?v0 ?v1 WHERE {\n  VALUES (?v0) { (<http://data.nobelprize.org/resource/laureateaward/Chemistry/1905/164>) }\n  ?v0 <http://data.nobelprize.org/terms/laureate> ?v1 .\n}\n",
+  "graph_fingerprint": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+  "instance_id": "inst-44828a11e41e2ae7fb37f67c",
+  "parameters": {
+    "v0": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/resource/laureateaward/Chemistry/1905/164"
+    }
+  },
+  "portability_status": {
+    "answers": [
+      {
+        "status": "portable",
+        "term": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/164"
+        }
+      }
+    ],
+    "has_nonportable_answer": false,
+    "has_portable_answer": true,
+    "parameters": {
+      "v0": "portable"
+    },
+    "parameters_portable": true,
+    "profile": "eligible",
+    "reason": "complete_portable_answers"
+  },
+  "proof_size_histogram": {
+    "1": 1
+  },
+  "proof_union_triple_count": 1,
+  "provenance": {
+    "parameter_origin": "discovery",
+    "template": {
+      "assignment": "automatic",
+      "representative_source": "sem-9b8c9d8a7504454421b2fe09"
+    }
+  },
+  "schema_version": "0.1.0",
+  "semantic_pattern_id": "sem-9b8c9d8a7504454421b2fe09",
+  "structural_pattern_id": "str-9786621b0085a793390a7f64",
+  "template_id": "tpl-e665a16a6c70e1ef330a753e",
+  "validation_status": "verified"
+}

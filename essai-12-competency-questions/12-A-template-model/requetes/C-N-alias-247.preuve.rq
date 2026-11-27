@@ -1,0 +1,5 @@
+SELECT ?label ?person ?surname WHERE {
+  VALUES (?person) { (<http://data.nobelprize.org/resource/laureate/247>) }
+  ?person <http://xmlns.com/foaf/0.1/familyName> ?surname .
+  ?person <http://xmlns.com/foaf/0.1/givenName> ?label .
+}

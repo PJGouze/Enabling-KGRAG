@@ -1,0 +1,230 @@
+{
+  "configuration": {
+    "modele": "mrm8488/t5-base-finetuned-question-generation-ap",
+    "revision": "c81cbaf0ec96cc3623719e3d8b0f238da5456ca8",
+    "max_length": 64,
+    "appareil": "cpu",
+    "threads": 2
+  },
+  "generation_config": {
+    "max_length": 20,
+    "max_new_tokens": null,
+    "min_length": 0,
+    "min_new_tokens": null,
+    "early_stopping": false,
+    "max_time": null,
+    "stop_strings": null,
+    "do_sample": false,
+    "num_beams": 1,
+    "num_beam_groups": 1,
+    "penalty_alpha": null,
+    "dola_layers": null,
+    "use_cache": true,
+    "cache_implementation": null,
+    "cache_config": null,
+    "return_legacy_cache": null,
+    "temperature": 1.0,
+    "top_k": 50,
+    "top_p": 1.0,
+    "min_p": null,
+    "typical_p": 1.0,
+    "epsilon_cutoff": 0.0,
+    "eta_cutoff": 0.0,
+    "diversity_penalty": 0.0,
+    "repetition_penalty": 1.0,
+    "encoder_repetition_penalty": 1.0,
+    "length_penalty": 1.0,
+    "no_repeat_ngram_size": 0,
+    "bad_words_ids": null,
+    "force_words_ids": null,
+    "renormalize_logits": false,
+    "constraints": null,
+    "forced_bos_token_id": null,
+    "forced_eos_token_id": null,
+    "remove_invalid_values": false,
+    "exponential_decay_length_penalty": null,
+    "suppress_tokens": null,
+    "begin_suppress_tokens": null,
+    "forced_decoder_ids": null,
+    "sequence_bias": null,
+    "token_healing": false,
+    "guidance_scale": null,
+    "low_memory": null,
+    "watermarking_config": null,
+    "num_return_sequences": 1,
+    "output_attentions": false,
+    "output_hidden_states": false,
+    "output_scores": false,
+    "output_logits": null,
+    "return_dict_in_generate": false,
+    "pad_token_id": 0,
+    "bos_token_id": null,
+    "eos_token_id": 1,
+    "encoder_no_repeat_ngram_size": 0,
+    "decoder_start_token_id": 0,
+    "is_assistant": false,
+    "num_assistant_tokens": 20,
+    "num_assistant_tokens_schedule": "constant",
+    "assistant_confidence_threshold": 0.4,
+    "prompt_lookup_num_tokens": null,
+    "max_matching_ngram_size": null,
+    "assistant_early_exit": null,
+    "assistant_lookbehind": 10,
+    "target_lookbehind": 10,
+    "disable_compile": false,
+    "generation_kwargs": {},
+    "_from_model_config": true,
+    "transformers_version": "4.49.0"
+  },
+  "chargement_secondes": 2.736141917000168,
+  "pic_rss_octets": 1135132672,
+  "generations": [
+    {
+      "id": "WDV-subject",
+      "question_brute": "<pad> question: What airport is used by general aviation?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.5725293340001372,
+      "erreur": null
+    },
+    {
+      "id": "WDV-property",
+      "question_brute": "<pad> question: What is the main purpose of Livramento Do Brumado Airport?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.487189125000441,
+      "erreur": null
+    },
+    {
+      "id": "WDV-object",
+      "question_brute": "<pad> question: What type of aviation uses the airport?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.24689624999973603,
+      "erreur": null
+    },
+    {
+      "id": "A-ORG-1",
+      "question_brute": "<pad> question: What organization is the Research Department a part of?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.3141924999999901,
+      "erreur": null
+    },
+    {
+      "id": "A-ORG-2",
+      "question_brute": "<pad> question: What is Charles' surname?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.2347015420000389,
+      "erreur": null
+    },
+    {
+      "id": "A-ORG-3",
+      "question_brute": "<pad> question: Who is the member named in this membership record?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.2818400409996684,
+      "erreur": null
+    },
+    {
+      "id": "A-N-1",
+      "question_brute": "<pad> question: Who is the individual 2014 Chemistry award record naming as its laureate?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.39064570799928333,
+      "erreur": null
+    },
+    {
+      "id": "A-N-2",
+      "question_brute": "<pad> question: When was the Nobel Prize in Chemistry awarded?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.2763928340000348,
+      "erreur": null
+    },
+    {
+      "id": "A-N-3",
+      "question_brute": "<pad> question: What is included in the 2014 nobel prize in chemistry?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.33438404200023797,
+      "erreur": null
+    },
+    {
+      "id": "B-ORG",
+      "question_brute": "<pad> question: Who is the member of the Research Department?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.2560089170001447,
+      "erreur": null
+    },
+    {
+      "id": "B-ORG-role",
+      "question_brute": "<pad> question: What is the role of the Research Department?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.26874354099982156,
+      "erreur": null
+    },
+    {
+      "id": "B-N02",
+      "question_brute": "<pad> question: Who is the 2014 nobel prize in chemistry laureate?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.35090854200007016,
+      "erreur": null
+    },
+    {
+      "id": "B-N03",
+      "question_brute": "<pad> question: What year does Eric Betzig receive his award?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.2924091249997218,
+      "erreur": null
+    },
+    {
+      "id": "B-N04",
+      "question_brute": "<pad> question: Who is the laureate of the 2014 Nobel Prize?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.31945033299962233,
+      "erreur": null
+    },
+    {
+      "id": "B-N-YC",
+      "question_brute": "<pad> question: Who is the 2014 Laureate Award laureate?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.40805379199991876,
+      "erreur": null
+    },
+    {
+      "id": "C-ORG-branche",
+      "question_brute": "<pad> question: Who is the member of the Research Department?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.2912881660004132,
+      "erreur": null
+    },
+    {
+      "id": "C-ORG-jointure",
+      "question_brute": "<pad> question: Who is the Chief Research Officer?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.22823804100062262,
+      "erreur": null
+    },
+    {
+      "id": "C-N-categorie",
+      "question_brute": "<pad> question: Who is the 2014 winner of the Laureate Award?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.31021216600038315,
+      "erreur": null
+    },
+    {
+      "id": "C-N-annee",
+      "question_brute": "<pad> question: Who is the laureate of the Laureate Award?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.3364210420004383,
+      "erreur": null
+    },
+    {
+      "id": "C-N-alias-1037",
+      "question_brute": "<pad> question: What is John's surname?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.23967858300056832,
+      "erreur": null
+    },
+    {
+      "id": "C-N-alias-247",
+      "question_brute": "<pad> question: What is John's surname?</s>",
+      "question_corrigee": null,
+      "temps_secondes": 0.24683812500006752,
+      "erreur": null
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "WDV-subject": [[0, 1], [], "claim_WDV", true, "L’aéroport demandé correspond au sujet. Le contexte d’aviation générale est conservé."],
+  "WDV-property": [[], ["main purpose"], "claim_WDV_non_alignee", false, "La question vise un but principal absent du claim et invite à répondre general aviation, pas use."],
+  "WDV-object": [[0, 1], [], "claim_WDV", true, "Demande le type d’aviation. La référence the airport dépend du contexte WDV."],
+  "A-ORG-1": [[0, 1], [], "alignement_RDF", true, "L’organisation parente du département est le bon objet."],
+  "A-ORG-2": [[0, 1], [], "alignement_RDF", true, "Le patronyme demeure la réponse. Dans ORG, Charles identifie la personne ici."],
+  "A-ORG-3": [[1], [], "referent_indetermine", false, "Le démonstratif this ne fixe aucune affectation en question autonome. Le témoin Deborah est un membre parmi six."],
+  "A-N-1": [[0, 1], [], "referent_indetermine", false, "Lauréat correctement demandé, mais plusieurs attributions individuelles 2014/chimie existent. L’IRI du dossier est connu du pilote seulement."],
+  "A-N-2": [[0, 1], [], "referent_indetermine", false, "L’année est le bon rôle. Le prix de chimie n’est pas désambiguïsé parmi les millésimes. 2014 est vérifié pour l’IRI fixé."],
+  "A-N-3": [[0, 1, 3], [], "projection_elargie", false, "Le prix est identifiable. Included ne fixe pas la classe d’objet attendue, même si les trois valeurs de hasPart sont récupérables."],
+  "B-ORG": [[0, 1], [], "projection_elargie", false, "La question peut recevoir Charles, Deborah ou Edward. Le rôle, le type et l’unicité de l’affectation conjointe ne sont pas exprimés."],
+  "B-ORG-role": [[0, 1], ["rôle attribué au département"], "cible_deplacee", false, "Role est présent lexicalement mais le possesseur grammatical devient le département. Charles et son affectation disparaissent."],
+  "B-N02": [[0, 1, 3], [], "projection_elargie", false, "La question vise le lauréat du prix; elle autorise le lien direct et omet la chaîne hasPart puis laureate. Le nombre de réponses peut être identique."],
+  "B-N03": [[1], ["Eric Betzig reçoit son award"], "cible_deplacee", false, "Interroge une année d’attribution d’une personne au lieu de l’année du prix ayant ce dossier comme partie. Le nom est contextualisé différemment."],
+  "B-N04": [[0, 2, 7], [], "projection_elargie", false, "Seul le lien prix–lauréat direct et l’année survivent. La catégorie, les trois contraintes de la branche indirecte et leurs identités sont perdues."],
+  "B-N-YC": [[0, 1, 4], [], "projection_elargie", false, "La catégorie Chimie est omise. L’expression Laureate Award laureate ne rend pas la portée commune année–catégorie–lauréat."],
+  "C-ORG-branche": [[0, 1], [], "projection_elargie", false, "Sortie strictement égale à celle du motif complet. Le type et l’affectation ne sont pas explicités."],
+  "C-ORG-jointure": [[1], [], "projection_elargie", false, "Le titre est conservé mais l’organisation et la séparation des deux affectations disparaissent."],
+  "C-N-categorie": [[0, 1, 3], [], "projection_elargie", false, "Le millésime reste. Winner conserve approximativement la projection laureate, mais l’articulation au même dossier est implicite."],
+  "C-N-annee": [[0, 3], [], "projection_elargie", false, "La catégorie, seule contrainte paramétrique de ce contrôle, est omise."],
+  "C-N-alias-1037": [[1], [], "referent_indetermine", false, "John ne désigne pas un lauréat unique. La question peut pointer vers Hopfield ou Cornforth."],
+  "C-N-alias-247": [[1], [], "referent_indetermine", false, "Sortie textuelle identique au cas Hopfield et référence RDF différente."]
+}

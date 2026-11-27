@@ -1,0 +1,241 @@
+{
+  "answer_cardinality": 2,
+  "answer_query": "SELECT ?v1 WHERE {\n  VALUES (?v2 ?v3) { (<https://abc.def/ghi/marketingDep> <https://abc.def/ghi/marketingEmployee>) }\n  ?v0 <http://www.w3.org/ns/org#member> ?v1 .\n  ?v0 <http://www.w3.org/ns/org#organization> ?v2 .\n  ?v0 <http://www.w3.org/ns/org#role> ?v3 .\n}\n",
+  "answer_rows_before_deduplication": 2,
+  "answer_variable": "v1",
+  "answers": [
+    {
+      "kind": "iri",
+      "value": "https://abc.def/ghi/gerald"
+    },
+    {
+      "kind": "iri",
+      "value": "https://abc.def/ghi/hannah"
+    }
+  ],
+  "compilation_status": "supported",
+  "completeness_status": {
+    "answers": "exact",
+    "evidence_export": "exact",
+    "evidence_search": "exact",
+    "parameter_discovery": "exact",
+    "sparql_replay": "exact",
+    "stop_reason": null
+  },
+  "distinct_evidence_count": 2,
+  "error": null,
+  "evidence_binding_count": 2,
+  "evidence_bindings_exported": 2,
+  "evidence_by_answer": [
+    {
+      "answer": {
+        "kind": "iri",
+        "value": "https://abc.def/ghi/gerald"
+      },
+      "binding_count": 1,
+      "bindings": [
+        {
+          "proof_index": 0,
+          "values": {
+            "v0": {
+              "kind": "bnode",
+              "value": "c10"
+            },
+            "v1": {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/gerald"
+            },
+            "v2": {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/marketingDep"
+            },
+            "v3": {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/marketingEmployee"
+            }
+          }
+        }
+      ],
+      "distinct_proof_count": 1,
+      "proofs": [
+        [
+          [
+            {
+              "kind": "bnode",
+              "value": "c10"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/gerald"
+            }
+          ],
+          [
+            {
+              "kind": "bnode",
+              "value": "c10"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#organization"
+            },
+            {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/marketingDep"
+            }
+          ],
+          [
+            {
+              "kind": "bnode",
+              "value": "c10"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#role"
+            },
+            {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/marketingEmployee"
+            }
+          ]
+        ]
+      ]
+    },
+    {
+      "answer": {
+        "kind": "iri",
+        "value": "https://abc.def/ghi/hannah"
+      },
+      "binding_count": 1,
+      "bindings": [
+        {
+          "proof_index": 0,
+          "values": {
+            "v0": {
+              "kind": "bnode",
+              "value": "c11"
+            },
+            "v1": {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/hannah"
+            },
+            "v2": {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/marketingDep"
+            },
+            "v3": {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/marketingEmployee"
+            }
+          }
+        }
+      ],
+      "distinct_proof_count": 1,
+      "proofs": [
+        [
+          [
+            {
+              "kind": "bnode",
+              "value": "c11"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/hannah"
+            }
+          ],
+          [
+            {
+              "kind": "bnode",
+              "value": "c11"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#organization"
+            },
+            {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/marketingDep"
+            }
+          ],
+          [
+            {
+              "kind": "bnode",
+              "value": "c11"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#role"
+            },
+            {
+              "kind": "iri",
+              "value": "https://abc.def/ghi/marketingEmployee"
+            }
+          ]
+        ]
+      ]
+    }
+  ],
+  "evidence_query": "SELECT ?v0 ?v1 ?v2 ?v3 WHERE {\n  VALUES (?v2 ?v3) { (<https://abc.def/ghi/marketingDep> <https://abc.def/ghi/marketingEmployee>) }\n  ?v0 <http://www.w3.org/ns/org#member> ?v1 .\n  ?v0 <http://www.w3.org/ns/org#organization> ?v2 .\n  ?v0 <http://www.w3.org/ns/org#role> ?v3 .\n}\n",
+  "graph_fingerprint": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+  "instance_id": "inst-a0fec690138a3406d587c699",
+  "parameters": {
+    "v2": {
+      "kind": "iri",
+      "value": "https://abc.def/ghi/marketingDep"
+    },
+    "v3": {
+      "kind": "iri",
+      "value": "https://abc.def/ghi/marketingEmployee"
+    }
+  },
+  "portability_status": {
+    "answers": [
+      {
+        "status": "portable",
+        "term": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/gerald"
+        }
+      },
+      {
+        "status": "portable",
+        "term": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/hannah"
+        }
+      }
+    ],
+    "has_nonportable_answer": false,
+    "has_portable_answer": true,
+    "parameters": {
+      "v2": "portable",
+      "v3": "portable"
+    },
+    "parameters_portable": true,
+    "profile": "eligible",
+    "reason": "complete_portable_answers"
+  },
+  "proof_size_histogram": {
+    "3": 2
+  },
+  "proof_union_triple_count": 6,
+  "provenance": {
+    "parameter_origin": "discovery",
+    "template": {
+      "assignment": "automatic",
+      "representative_source": "sem-336427ab8eb48d5b3a608629"
+    }
+  },
+  "schema_version": "0.1.0",
+  "semantic_pattern_id": "sem-336427ab8eb48d5b3a608629",
+  "structural_pattern_id": "str-8ff4dea1f109124ae10b8271",
+  "template_id": "tpl-3afd62afaecd8a2dd4e8deee",
+  "validation_status": "verified"
+}

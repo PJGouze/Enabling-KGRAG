@@ -1,0 +1,89 @@
+{
+  "answer_variables": [
+    "personne"
+  ],
+  "compatibility": {
+    "historical_proof": true,
+    "internal_validation": "bgp-and-rdf-guards",
+    "scope": "parameterized"
+  },
+  "compilation_status": "supported",
+  "effective_constraints": [],
+  "existential_variables": [
+    "affectation"
+  ],
+  "lexical_annotations": {},
+  "parameter_variables": [
+    "departement"
+  ],
+  "pattern": {
+    "guards": [],
+    "root": null,
+    "triples": [
+      [
+        {
+          "kind": "variable",
+          "value": "affectation"
+        },
+        {
+          "kind": "iri",
+          "value": "http://www.w3.org/ns/org#member"
+        },
+        {
+          "kind": "variable",
+          "value": "personne"
+        }
+      ],
+      [
+        {
+          "kind": "variable",
+          "value": "affectation"
+        },
+        {
+          "kind": "iri",
+          "value": "http://www.w3.org/ns/org#organization"
+        },
+        {
+          "kind": "variable",
+          "value": "departement"
+        }
+      ]
+    ],
+    "types": [
+      {
+        "provenance": "essai-05-q2forge/requetes/reference.rq",
+        "triple": [
+          {
+            "kind": "variable",
+            "value": "affectation"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+          },
+          {
+            "kind": "iri",
+            "value": "http://www.w3.org/ns/org#Membership"
+          }
+        ]
+      }
+    ]
+  },
+  "provenance": {
+    "case": "C-ORG-branche",
+    "reference": "essai-09-pattern-extraction/revont/entrees/cas.json"
+  },
+  "schema_version": "0.1.0",
+  "semantic_pattern_id": "sem-9aef1454f868af7e18fc087b",
+  "structural_pattern_id": "str-ca13ddc5e3e37f59e487ff44",
+  "template_id": "tpl-4a6dee1f6dbd109df62711c6",
+  "validation_status": {
+    "compilation": "supported",
+    "constraints": "valid",
+    "formal": "valid",
+    "linguistic": "not_evaluated",
+    "partition": "valid",
+    "source_pattern": "not_checked",
+    "witness": "not_evaluated"
+  }
+}

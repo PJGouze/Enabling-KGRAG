@@ -1,0 +1,112 @@
+[
+  {
+    "id": "obl-627159e16f8e2d46a13a3f32",
+    "kind": "answer",
+    "value": {
+      "kind": "variable",
+      "value": "v1"
+    }
+  },
+  {
+    "id": "obl-b8821556fe14fcb6541f1661",
+    "kind": "parameter",
+    "value": {
+      "kind": "variable",
+      "value": "v2"
+    }
+  },
+  {
+    "id": "obl-fbcdaf8ff9fac79c28a79a0d",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/terms/laureate"
+      },
+      {
+        "kind": "variable",
+        "value": "v1"
+      }
+    ]
+  },
+  {
+    "id": "obl-810feb76f850afd4ab1e1555",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/terms/year"
+      },
+      {
+        "kind": "variable",
+        "value": "v2"
+      }
+    ]
+  },
+  {
+    "id": "obl-867f3577bf2f33954b4e577e",
+    "kind": "type",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+      },
+      {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/terms/LaureateAward"
+      }
+    ]
+  },
+  {
+    "id": "obl-66b5dbbcea6787e0b37a0228",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/terms/LaureateAward"
+    }
+  },
+  {
+    "id": "obl-f0d1cc6d4b67923ae9da97b1",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/terms/laureate"
+    }
+  },
+  {
+    "id": "obl-ed05455cc57aa4a681f79bf4",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/terms/year"
+    }
+  },
+  {
+    "id": "obl-dd44cdeff58991745199ea35",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+    }
+  },
+  {
+    "id": "obl-0b7379398adc0216949eeaa1",
+    "kind": "shared_variable",
+    "value": {
+      "occurrences": 3,
+      "variable": "v0"
+    }
+  }
+]

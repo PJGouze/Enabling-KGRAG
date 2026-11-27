@@ -1,0 +1,133 @@
+{
+  "org_negatif": {
+    "liaisons_meme_affectation": 0,
+    "liaisons_affectations_distinctes": 1
+  },
+  "modele_minilm": "c9745ed1d9f207416be6d2e6f8de32d1f16199bf",
+  "comparaison_sorties": [
+    {
+      "paire": [
+        "B-ORG",
+        "C-ORG-branche"
+      ],
+      "textes": [
+        "<pad> question: Who is the member of the Research Department?</s>",
+        "<pad> question: Who is the member of the Research Department?</s>"
+      ],
+      "identiques": true,
+      "cosinus": 1.0
+    },
+    {
+      "paire": [
+        "B-ORG",
+        "C-ORG-jointure"
+      ],
+      "textes": [
+        "<pad> question: Who is the member of the Research Department?</s>",
+        "<pad> question: Who is the Chief Research Officer?</s>"
+      ],
+      "identiques": false,
+      "cosinus": 0.812685
+    },
+    {
+      "paire": [
+        "B-ORG",
+        "B-ORG-role"
+      ],
+      "textes": [
+        "<pad> question: Who is the member of the Research Department?</s>",
+        "<pad> question: What is the role of the Research Department?</s>"
+      ],
+      "identiques": false,
+      "cosinus": 0.82794
+    },
+    {
+      "paire": [
+        "B-N-YC",
+        "C-N-categorie"
+      ],
+      "textes": [
+        "<pad> question: Who is the 2014 Laureate Award laureate?</s>",
+        "<pad> question: Who is the 2014 winner of the Laureate Award?</s>"
+      ],
+      "identiques": false,
+      "cosinus": 0.951408
+    },
+    {
+      "paire": [
+        "B-N-YC",
+        "C-N-annee"
+      ],
+      "textes": [
+        "<pad> question: Who is the 2014 Laureate Award laureate?</s>",
+        "<pad> question: Who is the laureate of the Laureate Award?</s>"
+      ],
+      "identiques": false,
+      "cosinus": 0.93401
+    },
+    {
+      "paire": [
+        "C-N-alias-1037",
+        "C-N-alias-247"
+      ],
+      "textes": [
+        "<pad> question: What is John's surname?</s>",
+        "<pad> question: What is John's surname?</s>"
+      ],
+      "identiques": true,
+      "cosinus": 1.0
+    }
+  ],
+  "comparaison_paires_manuelles": [
+    {
+      "textes": [
+        "Which member is Chief Research Officer in the Research Department under the same membership?",
+        "Which member is in the Research Department?"
+      ],
+      "identiques": false,
+      "cosinus": 0.872352
+    },
+    {
+      "textes": [
+        "Which member is Chief Research Officer in the Research Department under the same membership?",
+        "Which member is in the Research Department and is Chief Research Officer under a separate membership?"
+      ],
+      "identiques": false,
+      "cosinus": 0.973186
+    },
+    {
+      "textes": [
+        "Who was a Nobel laureate in Chemistry in 2014?",
+        "Who was a Nobel laureate in 2014?"
+      ],
+      "identiques": false,
+      "cosinus": 0.895677
+    },
+    {
+      "textes": [
+        "Who was a Nobel laureate in Chemistry in 2014?",
+        "Who was a Nobel laureate in Chemistry?"
+      ],
+      "identiques": false,
+      "cosinus": 0.881397
+    }
+  ],
+  "bigcq": {
+    "taille_catalogue": 549,
+    "indices": [
+      1,
+      2,
+      3
+    ],
+    "question": "Who is the laureate of the 2014 Nobel Prize?",
+    "question_brute": "<pad> question: Who is the laureate of the 2014 Nobel Prize?</s>",
+    "template": "SELECT (COUNT(?x) AS ?cnt) WHERE { ?x rdfs:subClassOf ?x . }",
+    "resultats_nobel": 1,
+    "liaisons_nobel": [
+      {
+        "cnt": "\"0\"^^<http://www.w3.org/2001/XMLSchema#integer>"
+      }
+    ],
+    "erreur": null
+  }
+}

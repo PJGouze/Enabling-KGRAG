@@ -1,0 +1,6 @@
+SELECT ?v0 ?v1 ?v2 ?v3 WHERE {
+  VALUES (?v2 ?v3) { (<https://abc.def/ghi/marketingDep> <https://abc.def/ghi/chiefResearchOfficer>) }
+  ?v0 <http://www.w3.org/ns/org#member> ?v1 .
+  ?v0 <http://www.w3.org/ns/org#organization> ?v2 .
+  ?v0 <http://www.w3.org/ns/org#role> ?v3 .
+}

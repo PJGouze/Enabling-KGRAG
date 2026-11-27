@@ -1,0 +1,14 @@
+test_blank_nodes_in_all_roles (test_template_instantiation.InstantiationTests.test_blank_nodes_in_all_roles) ... ok
+test_distinct_calculation_and_retention_budgets (test_template_instantiation.InstantiationTests.test_distinct_calculation_and_retention_budgets) ... ok
+test_global_and_zero (test_template_instantiation.InstantiationTests.test_global_and_zero) ... ok
+test_guard_internal_and_unsupported_serialization (test_template_instantiation.InstantiationTests.test_guard_internal_and_unsupported_serialization) ... ok
+test_lexical_form_and_language (test_template_instantiation.InstantiationTests.test_lexical_form_and_language) ... ok
+test_multiple_bindings_same_evidence (test_template_instantiation.InstantiationTests.test_multiple_bindings_same_evidence) ... ok
+test_parameter_projection_excludes_cross_products (test_template_instantiation.InstantiationTests.test_parameter_projection_excludes_cross_products) ... ok
+test_schema_and_seeded_cli (test_template_instantiation.InstantiationTests.test_schema_and_seeded_cli) ... ok
+test_symmetry_and_renaming (test_template_instantiation.InstantiationTests.test_symmetry_and_renaming) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.823s
+
+OK

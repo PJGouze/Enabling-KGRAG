@@ -1,0 +1,1369 @@
+{
+  "external_filter_on_org_negative": "one RDFLib solution, unsupported historically",
+  "frozen_and_relational_controls": 27,
+  "runs": [
+    {
+      "by_parameter_scope": {
+        "parameterized": {
+          "answers": 10,
+          "bindings": 10,
+          "confirmed_portable_tuples": 16,
+          "discovery_stops": {
+            "exhausted": 3
+          },
+          "distinct_emitted_ids": 9,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 7,
+          "formal_statuses": {
+            "exact": 3
+          },
+          "fully_verified": 9,
+          "instances_emitted": 9,
+          "portability_reasons": {
+            "complete_portable_answers": 16
+          },
+          "portable_complete_instances": 9,
+          "portable_statuses": {
+            "exact": 3
+          },
+          "proof_sizes": {
+            "3": 10
+          },
+          "proofs": 10,
+          "templates": 3,
+          "tuples_observed": 16
+        }
+      },
+      "capacity_file": "capacites/org-A.json",
+      "elapsed_seconds": 0.2181805419986631,
+      "examined": 3,
+      "graph": "org",
+      "graph_sha256": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "instances_file": "instances/org-A.jsonl",
+      "peak_rss_bytes": 45858816,
+      "portfolio": "A",
+      "selected": 3
+    },
+    {
+      "by_parameter_scope": {
+        "global": {
+          "answers": 14,
+          "bindings": 66,
+          "confirmed_portable_tuples": 1,
+          "discovery_stops": {
+            "exhausted": 3
+          },
+          "distinct_emitted_ids": 3,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 0,
+          "formal_statuses": {
+            "exact": 3
+          },
+          "fully_verified": 2,
+          "instances_emitted": 3,
+          "portability_reasons": {
+            "complete_portable_answers": 1,
+            "nonportable_answer_observed": 2
+          },
+          "portable_complete_instances": 0,
+          "portable_statuses": {
+            "exact": 3
+          },
+          "proof_sizes": {
+            "1": 6,
+            "3": 12,
+            "4": 24,
+            "5": 12
+          },
+          "proofs": 54,
+          "templates": 3,
+          "tuples_observed": 3
+        },
+        "parameterized": {
+          "answers": 20,
+          "bindings": 31,
+          "confirmed_portable_tuples": 6,
+          "discovery_stops": {
+            "exhausted": 5
+          },
+          "distinct_emitted_ids": 14,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 10,
+          "formal_statuses": {
+            "exact": 5
+          },
+          "fully_verified": 11,
+          "instances_emitted": 14,
+          "portability_reasons": {
+            "complete_portable_answers": 6,
+            "nonportable_answer_observed": 12,
+            "unsupported_parameters": 6
+          },
+          "portable_complete_instances": 5,
+          "portable_statuses": {
+            "exact": 5
+          },
+          "proof_sizes": {
+            "3": 16,
+            "4": 6,
+            "5": 6
+          },
+          "proofs": 28,
+          "templates": 5,
+          "tuples_observed": 24
+        }
+      },
+      "capacity_file": "capacites/org-B.json",
+      "elapsed_seconds": 1.1045202920013253,
+      "examined": 8,
+      "graph": "org",
+      "graph_sha256": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "instances_file": "instances/org-B.jsonl",
+      "peak_rss_bytes": 61964288,
+      "portfolio": "B",
+      "selected": 8
+    },
+    {
+      "by_parameter_scope": {
+        "global": {
+          "answers": 6,
+          "bindings": 6,
+          "confirmed_portable_tuples": 1,
+          "discovery_stops": {
+            "exhausted": 1
+          },
+          "distinct_emitted_ids": 1,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 0,
+          "formal_statuses": {
+            "exact": 1
+          },
+          "fully_verified": 1,
+          "instances_emitted": 1,
+          "portability_reasons": {
+            "complete_portable_answers": 1
+          },
+          "portable_complete_instances": 1,
+          "portable_statuses": {
+            "exact": 1
+          },
+          "proof_sizes": {
+            "3": 6
+          },
+          "proofs": 6,
+          "templates": 1,
+          "tuples_observed": 1
+        },
+        "parameterized": {
+          "answers": 12,
+          "bindings": 16,
+          "confirmed_portable_tuples": 0,
+          "discovery_stops": {
+            "exhausted": 3
+          },
+          "distinct_emitted_ids": 8,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 6,
+          "formal_statuses": {
+            "exact": 3
+          },
+          "fully_verified": 5,
+          "instances_emitted": 8,
+          "portability_reasons": {
+            "nonportable_answer_observed": 8,
+            "unsupported_parameters": 6
+          },
+          "portable_complete_instances": 0,
+          "portable_statuses": {
+            "exact": 3
+          },
+          "proof_sizes": {
+            "3": 6,
+            "4": 6,
+            "5": 2
+          },
+          "proofs": 14,
+          "templates": 3,
+          "tuples_observed": 14
+        }
+      },
+      "capacity_file": "capacites/org-C-exhaustive_bounded.json",
+      "elapsed_seconds": 0.7515166670000326,
+      "examined": 4,
+      "graph": "org",
+      "graph_sha256": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "instances_file": "instances/org-C-exhaustive_bounded.jsonl",
+      "peak_rss_bytes": 55410688,
+      "portfolio": "C-exhaustive_bounded",
+      "selected": 4
+    },
+    {
+      "by_parameter_scope": {
+        "parameterized": {
+          "answers": 15,
+          "bindings": 43,
+          "confirmed_portable_tuples": 0,
+          "discovery_stops": {
+            "exhausted": 4
+          },
+          "distinct_emitted_ids": 11,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 9,
+          "formal_statuses": {
+            "exact": 4
+          },
+          "fully_verified": 5,
+          "instances_emitted": 11,
+          "portability_reasons": {
+            "nonportable_answer_observed": 8,
+            "unsupported_parameters": 12
+          },
+          "portable_complete_instances": 0,
+          "portable_statuses": {
+            "exact": 4
+          },
+          "proof_sizes": {
+            "3": 9,
+            "4": 12,
+            "5": 5
+          },
+          "proofs": 26,
+          "templates": 4,
+          "tuples_observed": 20
+        }
+      },
+      "capacity_file": "capacites/org-C-anchored.json",
+      "elapsed_seconds": 0.7488062909997097,
+      "examined": 4,
+      "graph": "org",
+      "graph_sha256": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "instances_file": "instances/org-C-anchored.jsonl",
+      "peak_rss_bytes": 54673408,
+      "portfolio": "C-anchored",
+      "selected": 4
+    },
+    {
+      "by_parameter_scope": {
+        "global": {
+          "answers": 2,
+          "bindings": 6,
+          "confirmed_portable_tuples": 1,
+          "discovery_stops": {
+            "exhausted": 1
+          },
+          "distinct_emitted_ids": 1,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 0,
+          "formal_statuses": {
+            "exact": 1
+          },
+          "fully_verified": 1,
+          "instances_emitted": 1,
+          "portability_reasons": {
+            "complete_portable_answers": 1
+          },
+          "portable_complete_instances": 1,
+          "portable_statuses": {
+            "exact": 1
+          },
+          "proof_sizes": {
+            "5": 6
+          },
+          "proofs": 6,
+          "templates": 1,
+          "tuples_observed": 1
+        },
+        "parameterized": {
+          "answers": 12,
+          "bindings": 12,
+          "confirmed_portable_tuples": 14,
+          "discovery_stops": {
+            "exhausted": 3
+          },
+          "distinct_emitted_ids": 8,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 6,
+          "formal_statuses": {
+            "exact": 3
+          },
+          "fully_verified": 8,
+          "instances_emitted": 8,
+          "portability_reasons": {
+            "complete_portable_answers": 14
+          },
+          "portable_complete_instances": 8,
+          "portable_statuses": {
+            "exact": 3
+          },
+          "proof_sizes": {
+            "2": 3,
+            "3": 3,
+            "5": 6
+          },
+          "proofs": 12,
+          "templates": 3,
+          "tuples_observed": 14
+        }
+      },
+      "capacity_file": "capacites/org-C-ranked.json",
+      "elapsed_seconds": 0.8012692089996563,
+      "examined": 4,
+      "graph": "org",
+      "graph_sha256": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "instances_file": "instances/org-C-ranked.jsonl",
+      "peak_rss_bytes": 57917440,
+      "portfolio": "C-ranked",
+      "selected": 4
+    },
+    {
+      "by_parameter_scope": {
+        "parameterized": {
+          "answers": 10,
+          "bindings": 10,
+          "confirmed_portable_tuples": 16,
+          "discovery_stops": {
+            "exhausted": 3
+          },
+          "distinct_emitted_ids": 9,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 7,
+          "formal_statuses": {
+            "exact": 3
+          },
+          "fully_verified": 9,
+          "instances_emitted": 9,
+          "portability_reasons": {
+            "complete_portable_answers": 16
+          },
+          "portable_complete_instances": 9,
+          "portable_statuses": {
+            "exact": 3
+          },
+          "proof_sizes": {
+            "4": 10
+          },
+          "proofs": 10,
+          "templates": 3,
+          "tuples_observed": 16
+        }
+      },
+      "capacity_file": "capacites/org-D-typed.json",
+      "elapsed_seconds": 0.17546962499909569,
+      "examined": 3,
+      "graph": "org",
+      "graph_sha256": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "instances_file": "instances/org-D-typed.jsonl",
+      "peak_rss_bytes": 45957120,
+      "portfolio": "D-typed",
+      "selected": 3
+    },
+    {
+      "by_parameter_scope": {
+        "parameterized": {
+          "answers": 10,
+          "bindings": 10,
+          "confirmed_portable_tuples": 18,
+          "discovery_stops": {
+            "exhausted": 3
+          },
+          "distinct_emitted_ids": 9,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 9,
+          "formal_statuses": {
+            "exact": 3
+          },
+          "fully_verified": 9,
+          "instances_emitted": 9,
+          "portability_reasons": {
+            "complete_portable_answers": 18
+          },
+          "portable_complete_instances": 9,
+          "portable_statuses": {
+            "exact": 3
+          },
+          "proof_sizes": {
+            "3": 10
+          },
+          "proofs": 10,
+          "templates": 3,
+          "tuples_observed": 18
+        }
+      },
+      "capacity_file": "capacites/org-negatif-A.json",
+      "elapsed_seconds": 0.21170512500066252,
+      "examined": 3,
+      "graph": "org-negatif",
+      "graph_sha256": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+      "instances_file": "instances/org-negatif-A.jsonl",
+      "peak_rss_bytes": 47218688,
+      "portfolio": "A",
+      "selected": 3
+    },
+    {
+      "by_parameter_scope": {
+        "global": {
+          "answers": 7,
+          "bindings": 7,
+          "confirmed_portable_tuples": 0,
+          "discovery_stops": {
+            "exhausted": 1
+          },
+          "distinct_emitted_ids": 1,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 0,
+          "formal_statuses": {
+            "exact": 1
+          },
+          "fully_verified": 1,
+          "instances_emitted": 1,
+          "portability_reasons": {
+            "nonportable_answer_observed": 1
+          },
+          "portable_complete_instances": 0,
+          "portable_statuses": {
+            "exact": 1
+          },
+          "proof_sizes": {
+            "1": 7
+          },
+          "proofs": 7,
+          "templates": 1,
+          "tuples_observed": 1
+        },
+        "parameterized": {
+          "answers": 45,
+          "bindings": 160,
+          "confirmed_portable_tuples": 0,
+          "discovery_stops": {
+            "exhausted": 7
+          },
+          "distinct_emitted_ids": 20,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 57,
+          "formal_statuses": {
+            "exact": 7
+          },
+          "fully_verified": 4,
+          "instances_emitted": 20,
+          "portability_reasons": {
+            "nonportable_answer_observed": 6,
+            "unsupported_parameters": 71
+          },
+          "portable_complete_instances": 0,
+          "portable_statuses": {
+            "exact": 7
+          },
+          "proof_sizes": {
+            "2": 8,
+            "3": 37,
+            "4": 38,
+            "5": 42
+          },
+          "proofs": 125,
+          "templates": 7,
+          "tuples_observed": 77
+        }
+      },
+      "capacity_file": "capacites/org-negatif-B.json",
+      "elapsed_seconds": 1.1703988330009452,
+      "examined": 8,
+      "graph": "org-negatif",
+      "graph_sha256": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+      "instances_file": "instances/org-negatif-B.jsonl",
+      "peak_rss_bytes": 64585728,
+      "portfolio": "B",
+      "selected": 8
+    },
+    {
+      "by_parameter_scope": {
+        "parameterized": {
+          "answers": 17,
+          "bindings": 71,
+          "confirmed_portable_tuples": 0,
+          "discovery_stops": {
+            "exhausted": 4
+          },
+          "distinct_emitted_ids": 11,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 9,
+          "formal_statuses": {
+            "exact": 4
+          },
+          "fully_verified": 8,
+          "instances_emitted": 11,
+          "portability_reasons": {
+            "nonportable_answer_observed": 13,
+            "unsupported_parameters": 7
+          },
+          "portable_complete_instances": 0,
+          "portable_statuses": {
+            "exact": 4
+          },
+          "proof_sizes": {
+            "3": 10,
+            "4": 13,
+            "5": 17
+          },
+          "proofs": 40,
+          "templates": 4,
+          "tuples_observed": 20
+        }
+      },
+      "capacity_file": "capacites/org-negatif-C-exhaustive_bounded.json",
+      "elapsed_seconds": 0.9493830419996812,
+      "examined": 4,
+      "graph": "org-negatif",
+      "graph_sha256": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+      "instances_file": "instances/org-negatif-C-exhaustive_bounded.jsonl",
+      "peak_rss_bytes": 55033856,
+      "portfolio": "C-exhaustive_bounded",
+      "selected": 4
+    },
+    {
+      "by_parameter_scope": {
+        "parameterized": {
+          "answers": 24,
+          "bindings": 35,
+          "confirmed_portable_tuples": 2,
+          "discovery_stops": {
+            "exhausted": 4
+          },
+          "distinct_emitted_ids": 11,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 12,
+          "formal_statuses": {
+            "exact": 4
+          },
+          "fully_verified": 2,
+          "instances_emitted": 11,
+          "portability_reasons": {
+            "complete_portable_answers": 2,
+            "unsupported_parameters": 21
+          },
+          "portable_complete_instances": 2,
+          "portable_statuses": {
+            "exact": 4
+          },
+          "proof_sizes": {
+            "3": 16,
+            "4": 11,
+            "5": 4
+          },
+          "proofs": 31,
+          "templates": 4,
+          "tuples_observed": 23
+        }
+      },
+      "capacity_file": "capacites/org-negatif-C-anchored.json",
+      "elapsed_seconds": 0.7013946669994766,
+      "examined": 4,
+      "graph": "org-negatif",
+      "graph_sha256": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+      "instances_file": "instances/org-negatif-C-anchored.jsonl",
+      "peak_rss_bytes": 53985280,
+      "portfolio": "C-anchored",
+      "selected": 4
+    },
+    {
+      "by_parameter_scope": {
+        "parameterized": {
+          "answers": 11,
+          "bindings": 79,
+          "confirmed_portable_tuples": 2,
+          "discovery_stops": {
+            "exhausted": 4
+          },
+          "distinct_emitted_ids": 11,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 10,
+          "formal_statuses": {
+            "exact": 4
+          },
+          "fully_verified": 8,
+          "instances_emitted": 11,
+          "portability_reasons": {
+            "complete_portable_answers": 2,
+            "nonportable_answer_observed": 12,
+            "unsupported_parameters": 7
+          },
+          "portable_complete_instances": 2,
+          "portable_statuses": {
+            "exact": 4
+          },
+          "proof_sizes": {
+            "1": 3,
+            "2": 3,
+            "3": 10,
+            "4": 18,
+            "5": 9
+          },
+          "proofs": 43,
+          "templates": 4,
+          "tuples_observed": 21
+        }
+      },
+      "capacity_file": "capacites/org-negatif-C-ranked.json",
+      "elapsed_seconds": 0.8539081660001102,
+      "examined": 4,
+      "graph": "org-negatif",
+      "graph_sha256": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+      "instances_file": "instances/org-negatif-C-ranked.jsonl",
+      "peak_rss_bytes": 57982976,
+      "portfolio": "C-ranked",
+      "selected": 4
+    },
+    {
+      "by_parameter_scope": {
+        "parameterized": {
+          "answers": 10,
+          "bindings": 10,
+          "confirmed_portable_tuples": 18,
+          "discovery_stops": {
+            "exhausted": 3
+          },
+          "distinct_emitted_ids": 9,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 9,
+          "formal_statuses": {
+            "exact": 3
+          },
+          "fully_verified": 9,
+          "instances_emitted": 9,
+          "portability_reasons": {
+            "complete_portable_answers": 18
+          },
+          "portable_complete_instances": 9,
+          "portable_statuses": {
+            "exact": 3
+          },
+          "proof_sizes": {
+            "4": 10
+          },
+          "proofs": 10,
+          "templates": 3,
+          "tuples_observed": 18
+        }
+      },
+      "capacity_file": "capacites/org-negatif-D-typed.json",
+      "elapsed_seconds": 0.18292237499917974,
+      "examined": 3,
+      "graph": "org-negatif",
+      "graph_sha256": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+      "instances_file": "instances/org-negatif-D-typed.jsonl",
+      "peak_rss_bytes": 46940160,
+      "portfolio": "D-typed",
+      "selected": 3
+    },
+    {
+      "by_parameter_scope": {
+        "parameterized": {
+          "answers": 15,
+          "bindings": 15,
+          "confirmed_portable_tuples": 387,
+          "discovery_stops": {
+            "exhausted": 5
+          },
+          "distinct_emitted_ids": 15,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 372,
+          "formal_statuses": {
+            "exact": 5
+          },
+          "fully_verified": 15,
+          "instances_emitted": 15,
+          "portability_reasons": {
+            "complete_portable_answers": 387
+          },
+          "portable_complete_instances": 15,
+          "portable_statuses": {
+            "exact": 5
+          },
+          "proof_sizes": {
+            "1": 3,
+            "2": 3,
+            "3": 6,
+            "5": 3
+          },
+          "proofs": 15,
+          "templates": 5,
+          "tuples_observed": 387
+        }
+      },
+      "capacity_file": "capacites/nobel-small-A.json",
+      "elapsed_seconds": 1.7273599580003065,
+      "examined": 5,
+      "graph": "nobel-small",
+      "graph_sha256": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instances_file": "instances/nobel-small-A.jsonl",
+      "peak_rss_bytes": 58556416,
+      "portfolio": "A",
+      "selected": 5
+    },
+    {
+      "by_parameter_scope": {
+        "global": {
+          "answers": 191,
+          "bindings": 451,
+          "confirmed_portable_tuples": 2,
+          "discovery_stops": {
+            "bindings": 2,
+            "exhausted": 2
+          },
+          "distinct_emitted_ids": 4,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 0,
+          "formal_statuses": {
+            "exact": 4
+          },
+          "fully_verified": 0,
+          "instances_emitted": 4,
+          "portability_reasons": {
+            "complete_portable_answers": 2,
+            "incomplete_answers": 2
+          },
+          "portable_complete_instances": 0,
+          "portable_statuses": {
+            "exact": 2,
+            "unknown": 2
+          },
+          "proof_sizes": {
+            "1": 128,
+            "2": 67,
+            "4": 256
+          },
+          "proofs": 451,
+          "templates": 4,
+          "tuples_observed": 4
+        },
+        "parameterized": {
+          "answers": 12,
+          "bindings": 18,
+          "confirmed_portable_tuples": 155,
+          "discovery_stops": {
+            "exhausted": 3,
+            "parameter_tuples": 1
+          },
+          "distinct_emitted_ids": 12,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 236,
+          "formal_statuses": {
+            "exact": 3,
+            "lower_bound": 1
+          },
+          "fully_verified": 12,
+          "instances_emitted": 12,
+          "portability_reasons": {
+            "complete_portable_answers": 155,
+            "incomplete_answers": 93
+          },
+          "portable_complete_instances": 12,
+          "portable_statuses": {
+            "exact": 3,
+            "lower_bound": 1
+          },
+          "proof_sizes": {
+            "1": 3,
+            "4": 6,
+            "5": 9
+          },
+          "proofs": 18,
+          "templates": 4,
+          "tuples_observed": 248
+        }
+      },
+      "capacity_file": "capacites/nobel-small-B.json",
+      "elapsed_seconds": 2.8777843749994645,
+      "examined": 8,
+      "graph": "nobel-small",
+      "graph_sha256": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instances_file": "instances/nobel-small-B.jsonl",
+      "peak_rss_bytes": 237387776,
+      "portfolio": "B",
+      "selected": 8
+    },
+    {
+      "by_parameter_scope": {
+        "parameterized": {
+          "answers": 20,
+          "bindings": 83,
+          "confirmed_portable_tuples": 242,
+          "discovery_stops": {
+            "bindings": 1,
+            "exhausted": 3
+          },
+          "distinct_emitted_ids": 12,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 260,
+          "formal_statuses": {
+            "exact": 3,
+            "lower_bound": 1
+          },
+          "fully_verified": 11,
+          "instances_emitted": 12,
+          "portability_reasons": {
+            "complete_portable_answers": 242,
+            "incomplete_answers": 30
+          },
+          "portable_complete_instances": 11,
+          "portable_statuses": {
+            "exact": 3,
+            "lower_bound": 1
+          },
+          "proof_sizes": {
+            "4": 80,
+            "5": 3
+          },
+          "proofs": 83,
+          "templates": 4,
+          "tuples_observed": 272
+        }
+      },
+      "capacity_file": "capacites/nobel-small-C-exhaustive_bounded.json",
+      "elapsed_seconds": 2.2563657499995315,
+      "examined": 4,
+      "graph": "nobel-small",
+      "graph_sha256": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instances_file": "instances/nobel-small-C-exhaustive_bounded.jsonl",
+      "peak_rss_bytes": 62226432,
+      "portfolio": "C-exhaustive_bounded",
+      "selected": 4
+    },
+    {
+      "by_parameter_scope": {
+        "parameterized": {
+          "answers": 45,
+          "bindings": 48,
+          "confirmed_portable_tuples": 87,
+          "discovery_stops": {
+            "bindings": 1,
+            "exhausted": 2,
+            "parameter_tuples": 1
+          },
+          "distinct_emitted_ids": 12,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 231,
+          "formal_statuses": {
+            "exact": 2,
+            "lower_bound": 2
+          },
+          "fully_verified": 12,
+          "instances_emitted": 12,
+          "portability_reasons": {
+            "complete_portable_answers": 87,
+            "incomplete_answers": 156
+          },
+          "portable_complete_instances": 12,
+          "portable_statuses": {
+            "exact": 2,
+            "lower_bound": 2
+          },
+          "proof_sizes": {
+            "3": 27,
+            "4": 18,
+            "5": 3
+          },
+          "proofs": 48,
+          "templates": 4,
+          "tuples_observed": 243
+        }
+      },
+      "capacity_file": "capacites/nobel-small-C-anchored.json",
+      "elapsed_seconds": 2.240668958000242,
+      "examined": 4,
+      "graph": "nobel-small",
+      "graph_sha256": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instances_file": "instances/nobel-small-C-anchored.jsonl",
+      "peak_rss_bytes": 65519616,
+      "portfolio": "C-anchored",
+      "selected": 4
+    },
+    {
+      "by_parameter_scope": {
+        "global": {
+          "answers": 115,
+          "bindings": 115,
+          "confirmed_portable_tuples": 1,
+          "discovery_stops": {
+            "exhausted": 1
+          },
+          "distinct_emitted_ids": 1,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 0,
+          "formal_statuses": {
+            "exact": 1
+          },
+          "fully_verified": 0,
+          "instances_emitted": 1,
+          "portability_reasons": {
+            "complete_portable_answers": 1
+          },
+          "portable_complete_instances": 0,
+          "portable_statuses": {
+            "exact": 1
+          },
+          "proof_sizes": {
+            "3": 115
+          },
+          "proofs": 115,
+          "templates": 1,
+          "tuples_observed": 1
+        },
+        "parameterized": {
+          "answers": 17,
+          "bindings": 105,
+          "confirmed_portable_tuples": 108,
+          "discovery_stops": {
+            "bindings": 1,
+            "exhausted": 2
+          },
+          "distinct_emitted_ids": 9,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 111,
+          "formal_statuses": {
+            "exact": 2,
+            "lower_bound": 1
+          },
+          "fully_verified": 7,
+          "instances_emitted": 9,
+          "portability_reasons": {
+            "complete_portable_answers": 108,
+            "incomplete_answers": 12
+          },
+          "portable_complete_instances": 7,
+          "portable_statuses": {
+            "exact": 2,
+            "lower_bound": 1
+          },
+          "proof_sizes": {
+            "3": 3,
+            "4": 102
+          },
+          "proofs": 105,
+          "templates": 3,
+          "tuples_observed": 120
+        }
+      },
+      "capacity_file": "capacites/nobel-small-C-ranked.json",
+      "elapsed_seconds": 1.637962916998731,
+      "examined": 4,
+      "graph": "nobel-small",
+      "graph_sha256": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instances_file": "instances/nobel-small-C-ranked.jsonl",
+      "peak_rss_bytes": 66224128,
+      "portfolio": "C-ranked",
+      "selected": 4
+    },
+    {
+      "by_parameter_scope": {
+        "parameterized": {
+          "answers": 7,
+          "bindings": 7,
+          "confirmed_portable_tuples": 74,
+          "discovery_stops": {
+            "exhausted": 2
+          },
+          "distinct_emitted_ids": 6,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 68,
+          "formal_statuses": {
+            "exact": 2
+          },
+          "fully_verified": 6,
+          "instances_emitted": 6,
+          "portability_reasons": {
+            "complete_portable_answers": 74
+          },
+          "portable_complete_instances": 6,
+          "portable_statuses": {
+            "exact": 2
+          },
+          "proof_sizes": {
+            "4": 4,
+            "8": 3
+          },
+          "proofs": 7,
+          "templates": 2,
+          "tuples_observed": 74
+        }
+      },
+      "capacity_file": "capacites/nobel-small-D-typed.json",
+      "elapsed_seconds": 0.6534346249991358,
+      "examined": 2,
+      "graph": "nobel-small",
+      "graph_sha256": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instances_file": "instances/nobel-small-D-typed.jsonl",
+      "peak_rss_bytes": 56147968,
+      "portfolio": "D-typed",
+      "selected": 2
+    },
+    {
+      "by_parameter_scope": {
+        "parameterized": {
+          "answers": 15,
+          "bindings": 15,
+          "confirmed_portable_tuples": 4834,
+          "discovery_stops": {
+            "exhausted": 5
+          },
+          "distinct_emitted_ids": 15,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 4819,
+          "formal_statuses": {
+            "exact": 5
+          },
+          "fully_verified": 15,
+          "instances_emitted": 15,
+          "portability_reasons": {
+            "complete_portable_answers": 4834
+          },
+          "portable_complete_instances": 15,
+          "portable_statuses": {
+            "exact": 5
+          },
+          "proof_sizes": {
+            "1": 3,
+            "2": 3,
+            "3": 6,
+            "5": 3
+          },
+          "proofs": 15,
+          "templates": 5,
+          "tuples_observed": 4834
+        }
+      },
+      "capacity_file": "capacites/nobel-A.json",
+      "elapsed_seconds": 23.07745595799861,
+      "examined": 5,
+      "graph": "nobel",
+      "graph_sha256": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+      "instances_file": "instances/nobel-A.jsonl",
+      "peak_rss_bytes": 192872448,
+      "portfolio": "A",
+      "selected": 5
+    },
+    {
+      "by_parameter_scope": {
+        "global": {
+          "answers": 121,
+          "bindings": 384,
+          "confirmed_portable_tuples": 0,
+          "discovery_stops": {
+            "bindings": 3
+          },
+          "distinct_emitted_ids": 3,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 0,
+          "formal_statuses": {
+            "exact": 3
+          },
+          "fully_verified": 0,
+          "instances_emitted": 3,
+          "portability_reasons": {
+            "incomplete_answers": 3
+          },
+          "portable_complete_instances": 0,
+          "portable_statuses": {
+            "unknown": 3
+          },
+          "proof_sizes": {
+            "1": 128,
+            "3": 23,
+            "4": 167,
+            "5": 66
+          },
+          "proofs": 384,
+          "templates": 3,
+          "tuples_observed": 3
+        },
+        "parameterized": {
+          "answers": 22,
+          "bindings": 22,
+          "confirmed_portable_tuples": 12,
+          "discovery_stops": {
+            "parameter_tuples": 5
+          },
+          "distinct_emitted_ids": 15,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 465,
+          "formal_statuses": {
+            "lower_bound": 5
+          },
+          "fully_verified": 12,
+          "instances_emitted": 15,
+          "portability_reasons": {
+            "complete_portable_answers": 12,
+            "incomplete_answers": 458,
+            "nonportable_answer_observed": 4,
+            "unsupported_parameters": 6
+          },
+          "portable_complete_instances": 12,
+          "portable_statuses": {
+            "lower_bound": 4,
+            "unknown": 1
+          },
+          "proof_sizes": {
+            "1": 7,
+            "4": 12,
+            "5": 3
+          },
+          "proofs": 22,
+          "templates": 5,
+          "tuples_observed": 480
+        }
+      },
+      "capacity_file": "capacites/nobel-B.json",
+      "elapsed_seconds": 4.9484599999996135,
+      "examined": 8,
+      "graph": "nobel",
+      "graph_sha256": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+      "instances_file": "instances/nobel-B.jsonl",
+      "peak_rss_bytes": 350781440,
+      "portfolio": "B",
+      "selected": 8
+    },
+    {
+      "by_parameter_scope": {
+        "global": {
+          "answers": 153,
+          "bindings": 256,
+          "confirmed_portable_tuples": 1,
+          "discovery_stops": {
+            "bindings": 1,
+            "exhausted": 1
+          },
+          "distinct_emitted_ids": 2,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 0,
+          "formal_statuses": {
+            "exact": 2
+          },
+          "fully_verified": 0,
+          "instances_emitted": 2,
+          "portability_reasons": {
+            "complete_portable_answers": 1,
+            "incomplete_answers": 1
+          },
+          "portable_complete_instances": 0,
+          "portable_statuses": {
+            "exact": 1,
+            "unknown": 1
+          },
+          "proof_sizes": {
+            "4": 128,
+            "5": 128
+          },
+          "proofs": 256,
+          "templates": 2,
+          "tuples_observed": 2
+        },
+        "parameterized": {
+          "answers": 93,
+          "bindings": 410,
+          "confirmed_portable_tuples": 3,
+          "discovery_stops": {
+            "bindings": 1,
+            "parameter_tuples": 1
+          },
+          "distinct_emitted_ids": 6,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 93,
+          "formal_statuses": {
+            "lower_bound": 2
+          },
+          "fully_verified": 3,
+          "instances_emitted": 6,
+          "portability_reasons": {
+            "complete_portable_answers": 3,
+            "incomplete_answers": 96
+          },
+          "portable_complete_instances": 3,
+          "portable_statuses": {
+            "lower_bound": 1,
+            "unknown": 1
+          },
+          "proof_sizes": {
+            "3": 3,
+            "4": 407
+          },
+          "proofs": 410,
+          "templates": 2,
+          "tuples_observed": 99
+        }
+      },
+      "capacity_file": "capacites/nobel-C-exhaustive_bounded.json",
+      "elapsed_seconds": 3.0081785839993245,
+      "examined": 4,
+      "graph": "nobel",
+      "graph_sha256": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+      "instances_file": "instances/nobel-C-exhaustive_bounded.jsonl",
+      "peak_rss_bytes": 190955520,
+      "portfolio": "C-exhaustive_bounded",
+      "selected": 4
+    },
+    {
+      "by_parameter_scope": {
+        "parameterized": {
+          "answers": 17,
+          "bindings": 135,
+          "confirmed_portable_tuples": 11,
+          "discovery_stops": {
+            "bindings": 3,
+            "parameter_tuples": 1
+          },
+          "distinct_emitted_ids": 12,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 261,
+          "formal_statuses": {
+            "lower_bound": 4
+          },
+          "fully_verified": 9,
+          "instances_emitted": 12,
+          "portability_reasons": {
+            "complete_portable_answers": 11,
+            "incomplete_answers": 261,
+            "unsupported_parameters": 1
+          },
+          "portable_complete_instances": 9,
+          "portable_statuses": {
+            "lower_bound": 4
+          },
+          "proof_sizes": {
+            "3": 3,
+            "4": 131,
+            "5": 1
+          },
+          "proofs": 135,
+          "templates": 4,
+          "tuples_observed": 273
+        }
+      },
+      "capacity_file": "capacites/nobel-C-anchored.json",
+      "elapsed_seconds": 3.343207166999491,
+      "examined": 4,
+      "graph": "nobel",
+      "graph_sha256": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+      "instances_file": "instances/nobel-C-anchored.jsonl",
+      "peak_rss_bytes": 198934528,
+      "portfolio": "C-anchored",
+      "selected": 4
+    },
+    {
+      "by_parameter_scope": {
+        "global": {
+          "answers": 30,
+          "bindings": 128,
+          "confirmed_portable_tuples": 0,
+          "discovery_stops": {
+            "bindings": 1
+          },
+          "distinct_emitted_ids": 1,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 0,
+          "formal_statuses": {
+            "exact": 1
+          },
+          "fully_verified": 0,
+          "instances_emitted": 1,
+          "portability_reasons": {
+            "incomplete_answers": 1
+          },
+          "portable_complete_instances": 0,
+          "portable_statuses": {
+            "unknown": 1
+          },
+          "proof_sizes": {
+            "3": 10,
+            "4": 118
+          },
+          "proofs": 128,
+          "templates": 1,
+          "tuples_observed": 1
+        },
+        "parameterized": {
+          "answers": 14,
+          "bindings": 81,
+          "confirmed_portable_tuples": 8,
+          "discovery_stops": {
+            "bindings": 3
+          },
+          "distinct_emitted_ids": 9,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 115,
+          "formal_statuses": {
+            "lower_bound": 3
+          },
+          "fully_verified": 6,
+          "instances_emitted": 9,
+          "portability_reasons": {
+            "complete_portable_answers": 8,
+            "incomplete_answers": 115,
+            "unsupported_parameters": 1
+          },
+          "portable_complete_instances": 6,
+          "portable_statuses": {
+            "lower_bound": 3
+          },
+          "proof_sizes": {
+            "4": 80,
+            "5": 1
+          },
+          "proofs": 81,
+          "templates": 3,
+          "tuples_observed": 124
+        }
+      },
+      "capacity_file": "capacites/nobel-C-ranked.json",
+      "elapsed_seconds": 2.8912460829997144,
+      "examined": 4,
+      "graph": "nobel",
+      "graph_sha256": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+      "instances_file": "instances/nobel-C-ranked.jsonl",
+      "peak_rss_bytes": 197099520,
+      "portfolio": "C-ranked",
+      "selected": 4
+    },
+    {
+      "by_parameter_scope": {
+        "parameterized": {
+          "answers": 7,
+          "bindings": 7,
+          "confirmed_portable_tuples": 1268,
+          "discovery_stops": {
+            "exhausted": 2
+          },
+          "distinct_emitted_ids": 6,
+          "excluded_by_byte_limit": 0,
+          "excluded_by_instance_limit": 1262,
+          "formal_statuses": {
+            "exact": 2
+          },
+          "fully_verified": 6,
+          "instances_emitted": 6,
+          "portability_reasons": {
+            "complete_portable_answers": 1268
+          },
+          "portable_complete_instances": 6,
+          "portable_statuses": {
+            "exact": 2
+          },
+          "proof_sizes": {
+            "4": 4,
+            "8": 3
+          },
+          "proofs": 7,
+          "templates": 2,
+          "tuples_observed": 1268
+        }
+      },
+      "capacity_file": "capacites/nobel-D-typed.json",
+      "elapsed_seconds": 7.939919083999484,
+      "examined": 2,
+      "graph": "nobel",
+      "graph_sha256": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+      "instances_file": "instances/nobel-D-typed.jsonl",
+      "peak_rss_bytes": 191791104,
+      "portfolio": "D-typed",
+      "selected": 2
+    }
+  ]
+}

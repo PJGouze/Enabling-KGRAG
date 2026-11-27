@@ -1,0 +1,104 @@
+[
+  {
+    "id": "obl-3ed8862c16d830c52bcbc0b1",
+    "kind": "answer",
+    "value": {
+      "kind": "variable",
+      "value": "v2"
+    }
+  },
+  {
+    "id": "obl-ef4e6208cf97265a7630a4a7",
+    "kind": "parameter",
+    "value": {
+      "kind": "variable",
+      "value": "v0"
+    }
+  },
+  {
+    "id": "obl-572dd33f23ec43256e1f77f0",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/terms/category"
+      },
+      {
+        "kind": "variable",
+        "value": "v1"
+      }
+    ]
+  },
+  {
+    "id": "obl-30252edb1e4fc5bafe59dbfa",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/terms/year"
+      },
+      {
+        "kind": "variable",
+        "value": "v2"
+      }
+    ]
+  },
+  {
+    "id": "obl-b4ff4137e6da5717f14a7222",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://purl.org/dc/terms/hasPart"
+      },
+      {
+        "kind": "variable",
+        "value": "v3"
+      }
+    ]
+  },
+  {
+    "id": "obl-0aa8441937a35684217ea95c",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/terms/category"
+    }
+  },
+  {
+    "id": "obl-68805ffb38df2358082e5e25",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/terms/year"
+    }
+  },
+  {
+    "id": "obl-0232037957955a58d490285b",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://purl.org/dc/terms/hasPart"
+    }
+  },
+  {
+    "id": "obl-ce0039c642c010719da6b5b3",
+    "kind": "shared_variable",
+    "value": {
+      "occurrences": 3,
+      "variable": "v0"
+    }
+  }
+]

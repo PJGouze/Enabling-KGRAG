@@ -1,0 +1,15 @@
+test_alpha_renaming_and_incident_obligations (test_templates.TemplateTests.test_alpha_renaming_and_incident_obligations) ... ok
+test_automorphisms_and_role_colors (test_templates.TemplateTests.test_automorphisms_and_role_colors) ... ok
+test_bnodes_and_projected_answer_uniqueness (test_templates.TemplateTests.test_bnodes_and_projected_answer_uniqueness) ... ok
+test_catalogue_and_schema_roundtrip (test_templates.TemplateTests.test_catalogue_and_schema_roundtrip) ... ok
+test_exact_rdf_constants (test_templates.TemplateTests.test_exact_rdf_constants) ... ok
+test_guards_and_no_solution (test_templates.TemplateTests.test_guards_and_no_solution) ... ok
+test_hash_seed_processes (test_templates.TemplateTests.test_hash_seed_processes) ... ok
+test_json_schema_and_tampering (test_templates.TemplateTests.test_json_schema_and_tampering) ... ok
+test_loops_parallel_and_shared_variables (test_templates.TemplateTests.test_loops_parallel_and_shared_variables) ... ok
+test_partition_and_explicit_type_provenance (test_templates.TemplateTests.test_partition_and_explicit_type_provenance) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.546s
+
+OK

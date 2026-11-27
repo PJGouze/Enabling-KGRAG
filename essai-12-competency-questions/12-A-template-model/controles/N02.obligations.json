@@ -1,0 +1,78 @@
+[
+  {
+    "id": "obl-562a906183e0742821f751d2",
+    "kind": "answer",
+    "value": {
+      "kind": "variable",
+      "value": "v2"
+    }
+  },
+  {
+    "id": "obl-b40f4b071d3a8d20777fc5f7",
+    "kind": "parameter",
+    "value": {
+      "kind": "variable",
+      "value": "v1"
+    }
+  },
+  {
+    "id": "obl-195b9fe7b289c1a48bf9be2f",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://data.nobelprize.org/terms/laureate"
+      },
+      {
+        "kind": "variable",
+        "value": "v2"
+      }
+    ]
+  },
+  {
+    "id": "obl-87d0a3cfef60a6b9e201d8bf",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v1"
+      },
+      {
+        "kind": "iri",
+        "value": "http://purl.org/dc/terms/hasPart"
+      },
+      {
+        "kind": "variable",
+        "value": "v0"
+      }
+    ]
+  },
+  {
+    "id": "obl-6ae5ae42c44e2d6b5a77dc1c",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://data.nobelprize.org/terms/laureate"
+    }
+  },
+  {
+    "id": "obl-44cef6ce64fcb2c7b2bb8221",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://purl.org/dc/terms/hasPart"
+    }
+  },
+  {
+    "id": "obl-1beaedba1c0e78eee24e74cb",
+    "kind": "shared_variable",
+    "value": {
+      "occurrences": 2,
+      "variable": "v0"
+    }
+  }
+]

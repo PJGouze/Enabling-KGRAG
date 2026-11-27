@@ -1,0 +1,9 @@
+SELECT ?x WHERE {
+  VALUES (?role ?unit) { (<https://abc.def/ghi/chiefResearchOfficer> <https://abc.def/ghi/researchDep>) }
+  ?m <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/org#Membership> .
+  ?m <http://www.w3.org/ns/org#member> ?x .
+  ?m <http://www.w3.org/ns/org#organization> ?unit .
+  ?m2 <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/org#Membership> .
+  ?m2 <http://www.w3.org/ns/org#member> ?x .
+  ?m2 <http://www.w3.org/ns/org#role> ?role .
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "id": "obl-ca11dac6317d66677b8055ed",
+    "kind": "answer",
+    "value": {
+      "kind": "variable",
+      "value": "v1"
+    }
+  },
+  {
+    "id": "obl-5f436b53fba1cb38cae5df4e",
+    "kind": "parameter",
+    "value": {
+      "kind": "variable",
+      "value": "v0"
+    }
+  },
+  {
+    "id": "obl-47f7f7566b8c15a7e15cc663",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://xmlns.com/foaf/0.1/familyName"
+      },
+      {
+        "kind": "variable",
+        "value": "v1"
+      }
+    ]
+  },
+  {
+    "id": "obl-f9f5ea5543872141c7988b95",
+    "kind": "relation",
+    "value": [
+      {
+        "kind": "variable",
+        "value": "v0"
+      },
+      {
+        "kind": "iri",
+        "value": "http://xmlns.com/foaf/0.1/givenName"
+      },
+      {
+        "kind": "variable",
+        "value": "v2"
+      }
+    ]
+  },
+  {
+    "id": "obl-e2ae9c28fc407030bd6cb492",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://xmlns.com/foaf/0.1/familyName"
+    }
+  },
+  {
+    "id": "obl-a618a58c24d294e552dd2262",
+    "kind": "constant",
+    "value": {
+      "kind": "iri",
+      "value": "http://xmlns.com/foaf/0.1/givenName"
+    }
+  },
+  {
+    "id": "obl-7015e95cc4bac7a20133765d",
+    "kind": "shared_variable",
+    "value": {
+      "occurrences": 2,
+      "variable": "v0"
+    }
+  }
+]

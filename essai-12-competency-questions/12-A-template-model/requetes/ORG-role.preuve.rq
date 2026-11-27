@@ -1,0 +1,7 @@
+SELECT ?affectation ?departement ?personne ?role WHERE {
+  VALUES (?departement ?personne) { (<https://abc.def/ghi/researchDep> <https://abc.def/ghi/charles>) }
+  ?affectation <http://www.w3.org/1999/02/22-rdf-syntax-ns#type> <http://www.w3.org/ns/org#Membership> .
+  ?affectation <http://www.w3.org/ns/org#member> ?personne .
+  ?affectation <http://www.w3.org/ns/org#organization> ?departement .
+  ?affectation <http://www.w3.org/ns/org#role> ?role .
+}
