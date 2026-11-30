@@ -1,0 +1,207 @@
+{
+  "graphs": {
+    "nobel": {
+      "archived_graph_fingerprint": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+      "archived_records": 69,
+      "completeness_statuses_by_instance_id": {
+        "answers": {
+          "exact": 51,
+          "lower_bound": 9
+        },
+        "evidence_export": {
+          "exact": 49,
+          "lower_bound": 11
+        },
+        "evidence_search": {
+          "exact": 51,
+          "lower_bound": 9
+        },
+        "sparql_replay": {
+          "exact": 47,
+          "unknown": 9,
+          "unsupported": 4
+        }
+      },
+      "distinct_archive_instance_ids": 60,
+      "graph_path": "essai-08-macos-nobel/nobel/sources/nobel.nt",
+      "portfolios": {
+        "A": {
+          "records": 15,
+          "sha256": "2b026ad04b27544f34bae32b2ad8f14607f97d16f9abd762f227e35ee59e7936"
+        },
+        "B": {
+          "records": 18,
+          "sha256": "a66e1ff875c20097bf8a22f5abb9c4d6f60c819383ff885fee3317c06f4c5c14"
+        },
+        "C-anchored": {
+          "records": 12,
+          "sha256": "2bfdbcfba31d8311f8e203b23032e924f3c854c404843a972e543ce1ae860800"
+        },
+        "C-exhaustive_bounded": {
+          "records": 8,
+          "sha256": "50899ab7c4c39c55d9166fae83d88cb68ebafb74167eaa9e601a25939427af66"
+        },
+        "C-ranked": {
+          "records": 10,
+          "sha256": "09ab4ca77e9b869cf79b5a33eea4a1254634b946f408586669089aa959801e21"
+        },
+        "D-typed": {
+          "records": 6,
+          "sha256": "531b930391d69c2c5b62c0f0e2e8f350589be0f0a9c0accba17fe8824e7da9c0"
+        }
+      },
+      "source_file_present": true
+    },
+    "nobel-small": {
+      "archived_graph_fingerprint": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "archived_records": 71,
+      "completeness_statuses_by_instance_id": {
+        "answers": {
+          "exact": 68,
+          "lower_bound": 3
+        },
+        "evidence_export": {
+          "exact": 63,
+          "lower_bound": 8
+        },
+        "evidence_search": {
+          "exact": 68,
+          "lower_bound": 3
+        },
+        "sparql_replay": {
+          "exact": 68,
+          "unknown": 3
+        }
+      },
+      "distinct_archive_instance_ids": 71,
+      "graph_path": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "portfolios": {
+        "A": {
+          "records": 15,
+          "sha256": "d9ebdebc6d9786e185693135fb33b25848cc50c4d7b78456f544c0f596d723be"
+        },
+        "B": {
+          "records": 16,
+          "sha256": "060aff8b54e773783e6b49cabbed310ddf76b4108af0b608dbc1759401ed037b"
+        },
+        "C-anchored": {
+          "records": 12,
+          "sha256": "f99f328dcbb564c679968675ccf9a81556a3f658ac8ab03fe07329f2c0e4dd90"
+        },
+        "C-exhaustive_bounded": {
+          "records": 12,
+          "sha256": "c57e70fa8caac3e991cd7c8d23d437eeb1b2507eb85c96df427cff54a13648f7"
+        },
+        "C-ranked": {
+          "records": 10,
+          "sha256": "feba1298c4d3404c3637604253fbd602d77a9458da5af3fbb62987e41fbc87f1"
+        },
+        "D-typed": {
+          "records": 6,
+          "sha256": "a945f5883c672a2d1088e3c7914c73e4c30451caf5e8ceecc33f003435b9ff3f"
+        }
+      },
+      "source_file_present": true
+    },
+    "org": {
+      "archived_graph_fingerprint": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "archived_records": 64,
+      "completeness_statuses_by_instance_id": {
+        "answers": {
+          "exact": 59
+        },
+        "evidence_export": {
+          "exact": 58,
+          "lower_bound": 1
+        },
+        "evidence_search": {
+          "exact": 59
+        },
+        "sparql_replay": {
+          "exact": 50,
+          "unsupported": 9
+        }
+      },
+      "distinct_archive_instance_ids": 59,
+      "graph_path": "essai-02-queryfy-local/upstream/org.ttl",
+      "portfolios": {
+        "A": {
+          "records": 9,
+          "sha256": "716612fa170d659d890823213bfa1d945e6ec6950283bb72aae039c13da2b64d"
+        },
+        "B": {
+          "records": 17,
+          "sha256": "a3a8918faa62aab2317a6202169e393ca138aa0f3e2f7dd8cc627b8e5c7c0759"
+        },
+        "C-anchored": {
+          "records": 11,
+          "sha256": "e418178939e8d5adb8b8a730c687756024f790e3483c05743591c3bc7f5c5889"
+        },
+        "C-exhaustive_bounded": {
+          "records": 9,
+          "sha256": "9fd6f64a89d9ecbdfbde897c867008500d470dee3ef42dbfbc80546e4700aa35"
+        },
+        "C-ranked": {
+          "records": 9,
+          "sha256": "b14f5e2659f40c166351ac52c2e31481a32a00c8ff7e58605615f16d2df49c89"
+        },
+        "D-typed": {
+          "records": 9,
+          "sha256": "e7da7901a5f645a0de3c5d02426756a0a8093b4895c3f7a2e10e05914eb023d3"
+        }
+      },
+      "source_file_present": true
+    },
+    "org-negatif": {
+      "archived_graph_fingerprint": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+      "archived_records": 72,
+      "completeness_statuses_by_instance_id": {
+        "answers": {
+          "exact": 72
+        },
+        "evidence_export": {
+          "exact": 71,
+          "lower_bound": 1
+        },
+        "evidence_search": {
+          "exact": 72
+        },
+        "sparql_replay": {
+          "exact": 42,
+          "unsupported": 30
+        }
+      },
+      "distinct_archive_instance_ids": 72,
+      "graph_path": "essai-05-q2forge/org-jointure-negative.ttl",
+      "portfolios": {
+        "A": {
+          "records": 9,
+          "sha256": "30f158bf8fef80fca444cd15ddde9305e9e57d6895d66952811bd79792c532ba"
+        },
+        "B": {
+          "records": 21,
+          "sha256": "4074eaa3b3d3c992a9d594fc7fb217811357b6e7e3c5582034233c1c6a187291"
+        },
+        "C-anchored": {
+          "records": 11,
+          "sha256": "b29dcc9bf5a7dacdf17d6508e9b0c7eef0098cc62d5b788fdb3d9d4c7be424f5"
+        },
+        "C-exhaustive_bounded": {
+          "records": 11,
+          "sha256": "d6bb0f0ffc2da6b76a06e1dd89bf1d3ffc5338b26ce5da28fe04a9de97ee598e"
+        },
+        "C-ranked": {
+          "records": 11,
+          "sha256": "25c3f6173282d57a5d3ca286cf82b424ae88137ef04867cf665f27d96679d8b9"
+        },
+        "D-typed": {
+          "records": 9,
+          "sha256": "43bde8648bf50aed960c3387fc0fa8aa6a361d1f55d037d0298bdde8b6a16bc1"
+        }
+      },
+      "source_file_present": true
+    }
+  },
+  "kind": "archive_inventory",
+  "schema_version": "0.1.0"
+}

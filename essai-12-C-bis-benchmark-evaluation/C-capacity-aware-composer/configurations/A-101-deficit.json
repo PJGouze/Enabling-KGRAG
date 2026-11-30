@@ -1,0 +1,1 @@
+{"budget":{"discovery_states":7500,"evidence_bindings":48,"evidence_states":5500,"export_bytes":12000000,"instances_per_template":8,"templates":12,"tuples":520},"family_weights":{"chain":689,"cycle":1041,"direct":28,"star":2283,"tree":180,"triangle":39},"policy":"deficit","schema_version":"0.1.0","seed":101,"target":1000}

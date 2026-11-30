@@ -1,0 +1,4354 @@
+[
+  {
+    "answer_count_stratum": "single",
+    "family": "star",
+    "frame": {
+      "answer_variable": "personne",
+      "contract_source": "answer_query",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "affectation"
+      ],
+      "graph_fingerprint": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "instance_id": "inst-6e31e00e46de9bad84995dba",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "personne"
+        },
+        {
+          "contract_path": "parameters.departement",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/researchDep"
+          },
+          "variable": "departement"
+        },
+        {
+          "contract_path": "parameters.role",
+          "id": "o3",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/chiefResearchOfficer"
+          },
+          "variable": "role"
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "kind": "variable",
+              "value": "personne"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#organization"
+            },
+            {
+              "kind": "variable",
+              "value": "departement"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o6",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#role"
+            },
+            {
+              "kind": "variable",
+              "value": "role"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.shared_variable",
+          "id": "o7",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            },
+            {
+              "obligation": "o6",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "affectation"
+        }
+      ],
+      "parameters": {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researchDep"
+        },
+        "role": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/chiefResearchOfficer"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-3afd62afaecd8a2dd4e8deee"
+    },
+    "graph": "org",
+    "instance_id": "inst-6e31e00e46de9bad84995dba",
+    "orientation": "parameterized",
+    "origin": "relational_control",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-3afd62afaecd8a2dd4e8deee"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "star",
+    "frame": {
+      "answer_variable": "personne",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "affectation"
+      ],
+      "graph_fingerprint": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "instance_id": "inst-f296a3e16403ad808139a597",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "personne"
+        },
+        {
+          "contract_path": "parameters.departement",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/researchDep"
+          },
+          "variable": "departement"
+        },
+        {
+          "contract_path": "parameters.role",
+          "id": "o3",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/chiefResearchOfficer"
+          },
+          "variable": "role"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "kind": "variable",
+              "value": "personne"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#organization"
+            },
+            {
+              "kind": "variable",
+              "value": "departement"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o6",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#role"
+            },
+            {
+              "kind": "variable",
+              "value": "role"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o7",
+          "kind": "type",
+          "provenance": "essai-05-q2forge/requetes/reference.rq",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#Membership"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o8",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            },
+            {
+              "obligation": "o6",
+              "position": 0
+            },
+            {
+              "obligation": "o7",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "affectation"
+        }
+      ],
+      "parameters": {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researchDep"
+        },
+        "role": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/chiefResearchOfficer"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-f2042a55dcffaf46f94b00dd"
+    },
+    "graph": "org",
+    "instance_id": "inst-f296a3e16403ad808139a597",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-f2042a55dcffaf46f94b00dd"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "star",
+    "frame": {
+      "answer_variable": "role",
+      "contract_source": "answer_query",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "affectation"
+      ],
+      "graph_fingerprint": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "instance_id": "inst-6411d205096714e0cc3f8650",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "role"
+        },
+        {
+          "contract_path": "parameters.departement",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/researchDep"
+          },
+          "variable": "departement"
+        },
+        {
+          "contract_path": "parameters.personne",
+          "id": "o3",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/charles"
+          },
+          "variable": "personne"
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "kind": "variable",
+              "value": "personne"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#organization"
+            },
+            {
+              "kind": "variable",
+              "value": "departement"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o6",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#role"
+            },
+            {
+              "kind": "variable",
+              "value": "role"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.shared_variable",
+          "id": "o7",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            },
+            {
+              "obligation": "o6",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "affectation"
+        }
+      ],
+      "parameters": {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researchDep"
+        },
+        "personne": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/charles"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-eccd9429a5fd23dae33701b9"
+    },
+    "graph": "org",
+    "instance_id": "inst-6411d205096714e0cc3f8650",
+    "orientation": "parameterized",
+    "origin": "relational_control",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-eccd9429a5fd23dae33701b9"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "star",
+    "frame": {
+      "answer_variable": "role",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "affectation"
+      ],
+      "graph_fingerprint": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "instance_id": "inst-6b99952e82fcfeba3e759300",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "role"
+        },
+        {
+          "contract_path": "parameters.departement",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/researchDep"
+          },
+          "variable": "departement"
+        },
+        {
+          "contract_path": "parameters.personne",
+          "id": "o3",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/charles"
+          },
+          "variable": "personne"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "kind": "variable",
+              "value": "personne"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#organization"
+            },
+            {
+              "kind": "variable",
+              "value": "departement"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o6",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#role"
+            },
+            {
+              "kind": "variable",
+              "value": "role"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o7",
+          "kind": "type",
+          "provenance": "essai-05-q2forge/requetes/reference.rq",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#Membership"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o8",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            },
+            {
+              "obligation": "o6",
+              "position": 0
+            },
+            {
+              "obligation": "o7",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "affectation"
+        }
+      ],
+      "parameters": {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researchDep"
+        },
+        "personne": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/charles"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-fefbfd0d79f789fa56936496"
+    },
+    "graph": "org",
+    "instance_id": "inst-6b99952e82fcfeba3e759300",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-fefbfd0d79f789fa56936496"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "star",
+    "frame": {
+      "answer_variable": "departement",
+      "contract_source": "answer_query",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "affectation"
+      ],
+      "graph_fingerprint": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "instance_id": "inst-00ea7801a936f5c5ec2a186d",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "departement"
+        },
+        {
+          "contract_path": "parameters.personne",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/charles"
+          },
+          "variable": "personne"
+        },
+        {
+          "contract_path": "parameters.role",
+          "id": "o3",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/chiefResearchOfficer"
+          },
+          "variable": "role"
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "kind": "variable",
+              "value": "personne"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#organization"
+            },
+            {
+              "kind": "variable",
+              "value": "departement"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o6",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#role"
+            },
+            {
+              "kind": "variable",
+              "value": "role"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.shared_variable",
+          "id": "o7",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            },
+            {
+              "obligation": "o6",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "affectation"
+        }
+      ],
+      "parameters": {
+        "personne": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/charles"
+        },
+        "role": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/chiefResearchOfficer"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-dfa836b10637070745016780"
+    },
+    "graph": "org",
+    "instance_id": "inst-00ea7801a936f5c5ec2a186d",
+    "orientation": "parameterized",
+    "origin": "relational_control",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-dfa836b10637070745016780"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "star",
+    "frame": {
+      "answer_variable": "departement",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "affectation"
+      ],
+      "graph_fingerprint": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "instance_id": "inst-922cf0685bb9ff4529b736b5",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "departement"
+        },
+        {
+          "contract_path": "parameters.personne",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/charles"
+          },
+          "variable": "personne"
+        },
+        {
+          "contract_path": "parameters.role",
+          "id": "o3",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/chiefResearchOfficer"
+          },
+          "variable": "role"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "kind": "variable",
+              "value": "personne"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#organization"
+            },
+            {
+              "kind": "variable",
+              "value": "departement"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o6",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#role"
+            },
+            {
+              "kind": "variable",
+              "value": "role"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o7",
+          "kind": "type",
+          "provenance": "essai-05-q2forge/requetes/reference.rq",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#Membership"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o8",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            },
+            {
+              "obligation": "o6",
+              "position": 0
+            },
+            {
+              "obligation": "o7",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "affectation"
+        }
+      ],
+      "parameters": {
+        "personne": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/charles"
+        },
+        "role": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/chiefResearchOfficer"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-dd342a28e4f0cba8c21abc00"
+    },
+    "graph": "org",
+    "instance_id": "inst-922cf0685bb9ff4529b736b5",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-dd342a28e4f0cba8c21abc00"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "direct",
+    "frame": {
+      "answer_variable": "laureat",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [],
+      "graph_fingerprint": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instance_id": "inst-c9af27c5f6a3743712dc90fb",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "parameters.prix",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          "variable": "prix"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o3",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        }
+      ],
+      "parameters": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-e665a16a6c70e1ef330a753e"
+    },
+    "graph": "nobel-small",
+    "instance_id": "inst-c9af27c5f6a3743712dc90fb",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-e665a16a6c70e1ef330a753e"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "direct",
+    "frame": {
+      "answer_variable": "laureat",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [],
+      "graph_fingerprint": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+      "instance_id": "inst-83f9b948e6a0588abe72c4b7",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "parameters.prix",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          "variable": "prix"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o3",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        }
+      ],
+      "parameters": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-e665a16a6c70e1ef330a753e"
+    },
+    "graph": "nobel",
+    "instance_id": "inst-83f9b948e6a0588abe72c4b7",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-e665a16a6c70e1ef330a753e"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "chain",
+    "frame": {
+      "answer_variable": "laureat",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "attribution"
+      ],
+      "graph_fingerprint": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instance_id": "inst-2462080532225de3a8e5542a",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "parameters.prix",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          "variable": "prix"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o3",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://purl.org/dc/terms/hasPart"
+            },
+            {
+              "kind": "variable",
+              "value": "attribution"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o5",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 0
+            },
+            {
+              "obligation": "o4",
+              "position": 2
+            }
+          ],
+          "scope": "semantic",
+          "variable": "attribution"
+        }
+      ],
+      "parameters": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-7c02659837a74b8f56338cd3"
+    },
+    "graph": "nobel-small",
+    "instance_id": "inst-2462080532225de3a8e5542a",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-7c02659837a74b8f56338cd3"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "chain",
+    "frame": {
+      "answer_variable": "laureat",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "attribution"
+      ],
+      "graph_fingerprint": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+      "instance_id": "inst-4df91e0527c0e04da5064ef8",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "parameters.prix",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          "variable": "prix"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o3",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://purl.org/dc/terms/hasPart"
+            },
+            {
+              "kind": "variable",
+              "value": "attribution"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o5",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 0
+            },
+            {
+              "obligation": "o4",
+              "position": 2
+            }
+          ],
+          "scope": "semantic",
+          "variable": "attribution"
+        }
+      ],
+      "parameters": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-7c02659837a74b8f56338cd3"
+    },
+    "graph": "nobel",
+    "instance_id": "inst-4df91e0527c0e04da5064ef8",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-7c02659837a74b8f56338cd3"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "star",
+    "frame": {
+      "answer_variable": "annee",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "attribution",
+        "categorie"
+      ],
+      "graph_fingerprint": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instance_id": "inst-311ed473bc6e440082f330a7",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "annee"
+        },
+        {
+          "contract_path": "parameters.prix",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          "variable": "prix"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o3",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/category"
+            },
+            {
+              "kind": "variable",
+              "value": "categorie"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/year"
+            },
+            {
+              "kind": "variable",
+              "value": "annee"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://purl.org/dc/terms/hasPart"
+            },
+            {
+              "kind": "variable",
+              "value": "attribution"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o6",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 0
+            },
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "prix"
+        }
+      ],
+      "parameters": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-9b2b5046c00402bc4620f02c"
+    },
+    "graph": "nobel-small",
+    "instance_id": "inst-311ed473bc6e440082f330a7",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-9b2b5046c00402bc4620f02c"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "star",
+    "frame": {
+      "answer_variable": "annee",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "attribution",
+        "categorie"
+      ],
+      "graph_fingerprint": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+      "instance_id": "inst-b4037e09c5d4e0b5f540fe53",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "annee"
+        },
+        {
+          "contract_path": "parameters.prix",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          "variable": "prix"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o3",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/category"
+            },
+            {
+              "kind": "variable",
+              "value": "categorie"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/year"
+            },
+            {
+              "kind": "variable",
+              "value": "annee"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://purl.org/dc/terms/hasPart"
+            },
+            {
+              "kind": "variable",
+              "value": "attribution"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o6",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 0
+            },
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "prix"
+        }
+      ],
+      "parameters": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-9b2b5046c00402bc4620f02c"
+    },
+    "graph": "nobel",
+    "instance_id": "inst-b4037e09c5d4e0b5f540fe53",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-9b2b5046c00402bc4620f02c"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "cycle",
+    "frame": {
+      "answer_variable": "laureat",
+      "contract_source": "answer_query",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "annee",
+        "attribution",
+        "categorie"
+      ],
+      "graph_fingerprint": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instance_id": "inst-2ba91634a344148cf4b34e19",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "parameters.prix",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          "variable": "prix"
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o3",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/category"
+            },
+            {
+              "kind": "variable",
+              "value": "categorie"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o6",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/year"
+            },
+            {
+              "kind": "variable",
+              "value": "annee"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o7",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://purl.org/dc/terms/hasPart"
+            },
+            {
+              "kind": "variable",
+              "value": "attribution"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.shared_variable",
+          "id": "o8",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 0
+            },
+            {
+              "obligation": "o7",
+              "position": 2
+            }
+          ],
+          "scope": "semantic",
+          "variable": "attribution"
+        },
+        {
+          "contract_path": "answer_query.shared_variable",
+          "id": "o9",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 2
+            },
+            {
+              "obligation": "o5",
+              "position": 2
+            }
+          ],
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "answer_query.shared_variable",
+          "id": "o10",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            },
+            {
+              "obligation": "o6",
+              "position": 0
+            },
+            {
+              "obligation": "o7",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "prix"
+        }
+      ],
+      "parameters": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-d6324f2d37d329c3c49b6519"
+    },
+    "graph": "nobel-small",
+    "instance_id": "inst-2ba91634a344148cf4b34e19",
+    "orientation": "parameterized",
+    "origin": "relational_control",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-d6324f2d37d329c3c49b6519"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "cycle",
+    "frame": {
+      "answer_variable": "laureat",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "annee",
+        "attribution",
+        "categorie"
+      ],
+      "graph_fingerprint": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instance_id": "inst-76f1856d9b96f075065e911f",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "parameters.prix",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          "variable": "prix"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o3",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/category"
+            },
+            {
+              "kind": "variable",
+              "value": "categorie"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o6",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/year"
+            },
+            {
+              "kind": "variable",
+              "value": "annee"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o7",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://purl.org/dc/terms/hasPart"
+            },
+            {
+              "kind": "variable",
+              "value": "attribution"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o8",
+          "kind": "type",
+          "provenance": "essai-08-macos-nobel/reconstruction-nobel/requetes/conjonction.rq",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/LaureateAward"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o9",
+          "kind": "type",
+          "provenance": "essai-08-macos-nobel/reconstruction-nobel/requetes/conjonction.rq",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "laureat"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/Laureate"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o10",
+          "kind": "type",
+          "provenance": "essai-08-macos-nobel/reconstruction-nobel/requetes/conjonction.rq",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/NobelPrize"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o11",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 0
+            },
+            {
+              "obligation": "o7",
+              "position": 2
+            },
+            {
+              "obligation": "o8",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "attribution"
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o12",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 2
+            },
+            {
+              "obligation": "o5",
+              "position": 2
+            },
+            {
+              "obligation": "o9",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o13",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            },
+            {
+              "obligation": "o6",
+              "position": 0
+            },
+            {
+              "obligation": "o7",
+              "position": 0
+            },
+            {
+              "obligation": "o10",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "prix"
+        }
+      ],
+      "parameters": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-a84020f51c3e64660c293731"
+    },
+    "graph": "nobel-small",
+    "instance_id": "inst-76f1856d9b96f075065e911f",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-a84020f51c3e64660c293731"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "cycle",
+    "frame": {
+      "answer_variable": "laureat",
+      "contract_source": "answer_query",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "annee",
+        "attribution",
+        "categorie"
+      ],
+      "graph_fingerprint": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+      "instance_id": "inst-2151b95b0264e18fdd258ded",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "parameters.prix",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          "variable": "prix"
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o3",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/category"
+            },
+            {
+              "kind": "variable",
+              "value": "categorie"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o6",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/year"
+            },
+            {
+              "kind": "variable",
+              "value": "annee"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o7",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://purl.org/dc/terms/hasPart"
+            },
+            {
+              "kind": "variable",
+              "value": "attribution"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.shared_variable",
+          "id": "o8",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 0
+            },
+            {
+              "obligation": "o7",
+              "position": 2
+            }
+          ],
+          "scope": "semantic",
+          "variable": "attribution"
+        },
+        {
+          "contract_path": "answer_query.shared_variable",
+          "id": "o9",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 2
+            },
+            {
+              "obligation": "o5",
+              "position": 2
+            }
+          ],
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "answer_query.shared_variable",
+          "id": "o10",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            },
+            {
+              "obligation": "o6",
+              "position": 0
+            },
+            {
+              "obligation": "o7",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "prix"
+        }
+      ],
+      "parameters": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-d6324f2d37d329c3c49b6519"
+    },
+    "graph": "nobel",
+    "instance_id": "inst-2151b95b0264e18fdd258ded",
+    "orientation": "parameterized",
+    "origin": "relational_control",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-d6324f2d37d329c3c49b6519"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "cycle",
+    "frame": {
+      "answer_variable": "laureat",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "annee",
+        "attribution",
+        "categorie"
+      ],
+      "graph_fingerprint": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+      "instance_id": "inst-d01a168d3c4d78d1e54999dd",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "parameters.prix",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+          },
+          "variable": "prix"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o3",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/category"
+            },
+            {
+              "kind": "variable",
+              "value": "categorie"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o6",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/year"
+            },
+            {
+              "kind": "variable",
+              "value": "annee"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o7",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://purl.org/dc/terms/hasPart"
+            },
+            {
+              "kind": "variable",
+              "value": "attribution"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o8",
+          "kind": "type",
+          "provenance": "essai-08-macos-nobel/reconstruction-nobel/requetes/conjonction.rq",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/LaureateAward"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o9",
+          "kind": "type",
+          "provenance": "essai-08-macos-nobel/reconstruction-nobel/requetes/conjonction.rq",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "laureat"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/Laureate"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o10",
+          "kind": "type",
+          "provenance": "essai-08-macos-nobel/reconstruction-nobel/requetes/conjonction.rq",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "prix"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/NobelPrize"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o11",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 0
+            },
+            {
+              "obligation": "o7",
+              "position": 2
+            },
+            {
+              "obligation": "o8",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "attribution"
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o12",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 2
+            },
+            {
+              "obligation": "o5",
+              "position": 2
+            },
+            {
+              "obligation": "o9",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o13",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            },
+            {
+              "obligation": "o6",
+              "position": 0
+            },
+            {
+              "obligation": "o7",
+              "position": 0
+            },
+            {
+              "obligation": "o10",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "prix"
+        }
+      ],
+      "parameters": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-a84020f51c3e64660c293731"
+    },
+    "graph": "nobel",
+    "instance_id": "inst-d01a168d3c4d78d1e54999dd",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-a84020f51c3e64660c293731"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "star",
+    "frame": {
+      "answer_variable": "laureat",
+      "contract_source": "answer_query",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "attribution"
+      ],
+      "graph_fingerprint": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instance_id": "inst-cd6e4d27cb5c42ddef7d62f4",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "parameters.annee",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2014"
+          },
+          "variable": "annee"
+        },
+        {
+          "contract_path": "parameters.categorie",
+          "id": "o3",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/category/Chemistry"
+          },
+          "variable": "categorie"
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/category"
+            },
+            {
+              "kind": "variable",
+              "value": "categorie"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o6",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/year"
+            },
+            {
+              "kind": "variable",
+              "value": "annee"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.shared_variable",
+          "id": "o7",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            },
+            {
+              "obligation": "o6",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "attribution"
+        }
+      ],
+      "parameters": {
+        "annee": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "2014"
+        },
+        "categorie": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/category/Chemistry"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-3abba4cd97705f20889c22f7"
+    },
+    "graph": "nobel-small",
+    "instance_id": "inst-cd6e4d27cb5c42ddef7d62f4",
+    "orientation": "parameterized",
+    "origin": "relational_control",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-3abba4cd97705f20889c22f7"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "star",
+    "frame": {
+      "answer_variable": "laureat",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "attribution"
+      ],
+      "graph_fingerprint": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instance_id": "inst-068e45cae97bf9f555d5249e",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "parameters.annee",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2014"
+          },
+          "variable": "annee"
+        },
+        {
+          "contract_path": "parameters.categorie",
+          "id": "o3",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/category/Chemistry"
+          },
+          "variable": "categorie"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/category"
+            },
+            {
+              "kind": "variable",
+              "value": "categorie"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o6",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/year"
+            },
+            {
+              "kind": "variable",
+              "value": "annee"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o7",
+          "kind": "type",
+          "provenance": "essai-08-macos-nobel/reconstruction-nobel/requetes/contraintes.rq",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/LaureateAward"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o8",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            },
+            {
+              "obligation": "o6",
+              "position": 0
+            },
+            {
+              "obligation": "o7",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "attribution"
+        }
+      ],
+      "parameters": {
+        "annee": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "2014"
+        },
+        "categorie": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/category/Chemistry"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-13826a265604c06be693b9cb"
+    },
+    "graph": "nobel-small",
+    "instance_id": "inst-068e45cae97bf9f555d5249e",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-13826a265604c06be693b9cb"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "star",
+    "frame": {
+      "answer_variable": "laureat",
+      "contract_source": "answer_query",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "attribution"
+      ],
+      "graph_fingerprint": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+      "instance_id": "inst-12565f34600bc2159cabec21",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "parameters.annee",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2014"
+          },
+          "variable": "annee"
+        },
+        {
+          "contract_path": "parameters.categorie",
+          "id": "o3",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/category/Chemistry"
+          },
+          "variable": "categorie"
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/category"
+            },
+            {
+              "kind": "variable",
+              "value": "categorie"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.relations",
+          "direction": "subject_to_object",
+          "id": "o6",
+          "kind": "relation",
+          "provenance": "answer_query",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/year"
+            },
+            {
+              "kind": "variable",
+              "value": "annee"
+            }
+          ]
+        },
+        {
+          "contract_path": "answer_query.shared_variable",
+          "id": "o7",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            },
+            {
+              "obligation": "o6",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "attribution"
+        }
+      ],
+      "parameters": {
+        "annee": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "2014"
+        },
+        "categorie": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/category/Chemistry"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-3abba4cd97705f20889c22f7"
+    },
+    "graph": "nobel",
+    "instance_id": "inst-12565f34600bc2159cabec21",
+    "orientation": "parameterized",
+    "origin": "relational_control",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-3abba4cd97705f20889c22f7"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "star",
+    "frame": {
+      "answer_variable": "laureat",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "attribution"
+      ],
+      "graph_fingerprint": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+      "instance_id": "inst-d2ff7d2984f36de5e7044d5b",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "parameters.annee",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2014"
+          },
+          "variable": "annee"
+        },
+        {
+          "contract_path": "parameters.categorie",
+          "id": "o3",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/category/Chemistry"
+          },
+          "variable": "categorie"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/category"
+            },
+            {
+              "kind": "variable",
+              "value": "categorie"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o6",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/year"
+            },
+            {
+              "kind": "variable",
+              "value": "annee"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o7",
+          "kind": "type",
+          "provenance": "essai-08-macos-nobel/reconstruction-nobel/requetes/contraintes.rq",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/LaureateAward"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o8",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            },
+            {
+              "obligation": "o6",
+              "position": 0
+            },
+            {
+              "obligation": "o7",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "attribution"
+        }
+      ],
+      "parameters": {
+        "annee": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "2014"
+        },
+        "categorie": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/category/Chemistry"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-13826a265604c06be693b9cb"
+    },
+    "graph": "nobel",
+    "instance_id": "inst-d2ff7d2984f36de5e7044d5b",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-13826a265604c06be693b9cb"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "chain",
+    "frame": {
+      "answer_variable": "personne",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "affectation"
+      ],
+      "graph_fingerprint": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "instance_id": "inst-e69cb498ed5edda2dd1b5e2c",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "personne"
+        },
+        {
+          "contract_path": "parameters.departement",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/researchDep"
+          },
+          "variable": "departement"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o3",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "kind": "variable",
+              "value": "personne"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#organization"
+            },
+            {
+              "kind": "variable",
+              "value": "departement"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "type",
+          "provenance": "essai-05-q2forge/requetes/reference.rq",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#Membership"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o6",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 0
+            },
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "affectation"
+        }
+      ],
+      "parameters": {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researchDep"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-4a6dee1f6dbd109df62711c6"
+    },
+    "graph": "org",
+    "instance_id": "inst-e69cb498ed5edda2dd1b5e2c",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-4a6dee1f6dbd109df62711c6"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "chain",
+    "frame": {
+      "answer_variable": "laureat",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "attribution"
+      ],
+      "graph_fingerprint": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instance_id": "inst-f3d2226e75fc6e1fdcd5ea22",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "parameters.annee",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "kind": "literal",
+            "value": "2014"
+          },
+          "variable": "annee"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o3",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/year"
+            },
+            {
+              "kind": "variable",
+              "value": "annee"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "type",
+          "provenance": "essai-08-macos-nobel/reconstruction-nobel/requetes/contraintes.rq",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/LaureateAward"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o6",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 0
+            },
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "attribution"
+        }
+      ],
+      "parameters": {
+        "annee": {
+          "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+          "kind": "literal",
+          "value": "2014"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-bb5a3c7bf51434b18b77c12e"
+    },
+    "graph": "nobel-small",
+    "instance_id": "inst-f3d2226e75fc6e1fdcd5ea22",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-bb5a3c7bf51434b18b77c12e"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "chain",
+    "frame": {
+      "answer_variable": "laureat",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "attribution"
+      ],
+      "graph_fingerprint": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instance_id": "inst-c6dae5e57ac368b85bcec30a",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "laureat"
+        },
+        {
+          "contract_path": "parameters.categorie",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/category/Chemistry"
+          },
+          "variable": "categorie"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o3",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/category"
+            },
+            {
+              "kind": "variable",
+              "value": "categorie"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/laureate"
+            },
+            {
+              "kind": "variable",
+              "value": "laureat"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "type",
+          "provenance": "essai-08-macos-nobel/reconstruction-nobel/requetes/contraintes.rq",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "attribution"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://data.nobelprize.org/terms/LaureateAward"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o6",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 0
+            },
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "attribution"
+        }
+      ],
+      "parameters": {
+        "categorie": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/category/Chemistry"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-e0949f88e65eb77a70e65da1"
+    },
+    "graph": "nobel-small",
+    "instance_id": "inst-c6dae5e57ac368b85bcec30a",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-e0949f88e65eb77a70e65da1"
+  },
+  {
+    "answer_count_stratum": "empty",
+    "family": "star",
+    "frame": {
+      "answer_variable": "personne",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "affectation"
+      ],
+      "graph_fingerprint": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+      "instance_id": "inst-5d7ac559b6949d376ce17230",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "personne"
+        },
+        {
+          "contract_path": "parameters.departement",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/researchDep"
+          },
+          "variable": "departement"
+        },
+        {
+          "contract_path": "parameters.role",
+          "id": "o3",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/chiefResearchOfficer"
+          },
+          "variable": "role"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "kind": "variable",
+              "value": "personne"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#organization"
+            },
+            {
+              "kind": "variable",
+              "value": "departement"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o6",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#role"
+            },
+            {
+              "kind": "variable",
+              "value": "role"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o7",
+          "kind": "type",
+          "provenance": "essai-05-q2forge/requetes/reference.rq",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "affectation"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#Membership"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o8",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            },
+            {
+              "obligation": "o6",
+              "position": 0
+            },
+            {
+              "obligation": "o7",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "affectation"
+        }
+      ],
+      "parameters": {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researchDep"
+        },
+        "role": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/chiefResearchOfficer"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-f2042a55dcffaf46f94b00dd"
+    },
+    "graph": "org-negatif",
+    "instance_id": "inst-5d7ac559b6949d376ce17230",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-f2042a55dcffaf46f94b00dd"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "chain",
+    "frame": {
+      "answer_variable": "x",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "m",
+        "m2"
+      ],
+      "graph_fingerprint": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+      "instance_id": "inst-9deb3e1e4ca709412d09e4d1",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "x"
+        },
+        {
+          "contract_path": "parameters.role",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/chiefResearchOfficer"
+          },
+          "variable": "role"
+        },
+        {
+          "contract_path": "parameters.unit",
+          "id": "o3",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "https://abc.def/ghi/researchDep"
+          },
+          "variable": "unit"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "m"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "kind": "variable",
+              "value": "x"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o5",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "m"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#organization"
+            },
+            {
+              "kind": "variable",
+              "value": "unit"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o6",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "m2"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#member"
+            },
+            {
+              "kind": "variable",
+              "value": "x"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o7",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "m2"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#role"
+            },
+            {
+              "kind": "variable",
+              "value": "role"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o8",
+          "kind": "type",
+          "provenance": "essai-09-pattern-extraction/revont/entrees/cas.json",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "m"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#Membership"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.types",
+          "direction": "subject_to_object",
+          "id": "o9",
+          "kind": "type",
+          "provenance": "essai-09-pattern-extraction/revont/entrees/cas.json",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "m2"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/1999/02/22-rdf-syntax-ns#type"
+            },
+            {
+              "kind": "iri",
+              "value": "http://www.w3.org/ns/org#Membership"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o10",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 0
+            },
+            {
+              "obligation": "o5",
+              "position": 0
+            },
+            {
+              "obligation": "o8",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "m"
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o11",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o6",
+              "position": 0
+            },
+            {
+              "obligation": "o7",
+              "position": 0
+            },
+            {
+              "obligation": "o9",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "m2"
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o12",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o4",
+              "position": 2
+            },
+            {
+              "obligation": "o6",
+              "position": 2
+            }
+          ],
+          "scope": "semantic",
+          "variable": "x"
+        }
+      ],
+      "parameters": {
+        "role": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/chiefResearchOfficer"
+        },
+        "unit": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researchDep"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-ff7fee1ad21ba06a2dfa8e87"
+    },
+    "graph": "org-negatif",
+    "instance_id": "inst-9deb3e1e4ca709412d09e4d1",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-ff7fee1ad21ba06a2dfa8e87"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "chain",
+    "frame": {
+      "answer_variable": "surname",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "label"
+      ],
+      "graph_fingerprint": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instance_id": "inst-fc8c7d14536ef700b70573e7",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "surname"
+        },
+        {
+          "contract_path": "parameters.person",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/1037"
+          },
+          "variable": "person"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o3",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "person"
+            },
+            {
+              "kind": "iri",
+              "value": "http://xmlns.com/foaf/0.1/familyName"
+            },
+            {
+              "kind": "variable",
+              "value": "surname"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "person"
+            },
+            {
+              "kind": "iri",
+              "value": "http://xmlns.com/foaf/0.1/givenName"
+            },
+            {
+              "kind": "variable",
+              "value": "label"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o5",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 0
+            },
+            {
+              "obligation": "o4",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "person"
+        }
+      ],
+      "parameters": {
+        "person": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/1037"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-100366de196fde2560316135"
+    },
+    "graph": "nobel-small",
+    "instance_id": "inst-fc8c7d14536ef700b70573e7",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-100366de196fde2560316135"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "chain",
+    "frame": {
+      "answer_variable": "surname",
+      "contract_source": "native_template",
+      "existential_identity": "Independent variables may coincide unless the contract says otherwise.",
+      "existential_variables": [
+        "label"
+      ],
+      "graph_fingerprint": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "instance_id": "inst-27f6a1b0cf88e68cb5cbb46a",
+      "obligations": [
+        {
+          "contract_path": "answer_variable",
+          "id": "o1",
+          "kind": "answer",
+          "scope": "semantic",
+          "variable": "surname"
+        },
+        {
+          "contract_path": "parameters.person",
+          "id": "o2",
+          "kind": "parameter",
+          "scope": "semantic",
+          "term": {
+            "kind": "iri",
+            "value": "http://data.nobelprize.org/resource/laureate/247"
+          },
+          "variable": "person"
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o3",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "person"
+            },
+            {
+              "kind": "iri",
+              "value": "http://xmlns.com/foaf/0.1/familyName"
+            },
+            {
+              "kind": "variable",
+              "value": "surname"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.relations",
+          "direction": "subject_to_object",
+          "id": "o4",
+          "kind": "relation",
+          "provenance": "native_template",
+          "scope": "semantic",
+          "triple": [
+            {
+              "kind": "variable",
+              "value": "person"
+            },
+            {
+              "kind": "iri",
+              "value": "http://xmlns.com/foaf/0.1/givenName"
+            },
+            {
+              "kind": "variable",
+              "value": "label"
+            }
+          ]
+        },
+        {
+          "contract_path": "native_template.shared_variable",
+          "id": "o5",
+          "kind": "coreference",
+          "occurrences": [
+            {
+              "obligation": "o3",
+              "position": 0
+            },
+            {
+              "obligation": "o4",
+              "position": 0
+            }
+          ],
+          "scope": "semantic",
+          "variable": "person"
+        }
+      ],
+      "parameters": {
+        "person": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/laureate/247"
+        }
+      },
+      "schema_version": "0.1.0",
+      "template_id": "tpl-100366de196fde2560316135"
+    },
+    "graph": "nobel-small",
+    "instance_id": "inst-27f6a1b0cf88e68cb5cbb46a",
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-100366de196fde2560316135"
+  }
+]

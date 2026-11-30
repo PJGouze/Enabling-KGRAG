@@ -1,0 +1,26 @@
+{
+  "rdf_iris": {
+    "nobel": [
+      "http://data.nobelprize.org/resource/laureate/1037",
+      "http://data.nobelprize.org/resource/laureate/1041",
+      "http://data.nobelprize.org/resource/laureate/1050",
+      "http://data.nobelprize.org/resource/laureate/247",
+      "http://data.nobelprize.org/resource/laureate/291",
+      "http://data.nobelprize.org/resource/laureate/314",
+      "http://data.nobelprize.org/resource/laureate/510",
+      "http://data.nobelprize.org/resource/laureate/56",
+      "http://data.nobelprize.org/resource/laureate/566",
+      "http://data.nobelprize.org/resource/laureate/605",
+      "http://data.nobelprize.org/resource/laureate/634",
+      "http://data.nobelprize.org/resource/laureate/66",
+      "http://data.nobelprize.org/resource/laureate/903",
+      "http://data.nobelprize.org/resource/laureate/976"
+    ],
+    "nobel-small": [
+      "http://data.nobelprize.org/resource/laureate/1037",
+      "http://data.nobelprize.org/resource/laureate/247",
+      "http://data.nobelprize.org/resource/laureate/291"
+    ]
+  },
+  "surface": "John"
+}

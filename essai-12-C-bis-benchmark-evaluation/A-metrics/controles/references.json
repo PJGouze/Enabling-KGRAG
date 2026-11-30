@@ -1,0 +1,250 @@
+[
+  {
+    "M13_control": {
+      "has_equal_answer_subset": true,
+      "subqueries_enumerated": 3
+    },
+    "answers": 1,
+    "case": "ORG-personne",
+    "graph": "org",
+    "kind": "relational_control",
+    "proofs": 1,
+    "status": "exact"
+  },
+  {
+    "M13_control": {
+      "has_equal_answer_subset": true,
+      "subqueries_enumerated": 7
+    },
+    "answers": 1,
+    "case": "ORG-personne",
+    "graph": "org",
+    "kind": "frozen_reference",
+    "proofs": 1,
+    "status": "exact"
+  },
+  {
+    "M13_control": {
+      "has_equal_answer_subset": true,
+      "subqueries_enumerated": 3
+    },
+    "answers": 1,
+    "case": "ORG-role",
+    "graph": "org",
+    "kind": "relational_control",
+    "proofs": 1,
+    "status": "exact"
+  },
+  {
+    "M13_control": {
+      "has_equal_answer_subset": true,
+      "subqueries_enumerated": 7
+    },
+    "answers": 1,
+    "case": "ORG-role",
+    "graph": "org",
+    "kind": "frozen_reference",
+    "proofs": 1,
+    "status": "exact"
+  },
+  {
+    "M13_control": {
+      "has_equal_answer_subset": true,
+      "subqueries_enumerated": 3
+    },
+    "answers": 1,
+    "case": "ORG-departement",
+    "graph": "org",
+    "kind": "relational_control",
+    "proofs": 1,
+    "status": "exact"
+  },
+  {
+    "M13_control": {
+      "has_equal_answer_subset": true,
+      "subqueries_enumerated": 7
+    },
+    "answers": 1,
+    "case": "ORG-departement",
+    "graph": "org",
+    "kind": "frozen_reference",
+    "proofs": 1,
+    "status": "exact"
+  },
+  {
+    "M13_control": {
+      "has_equal_answer_subset": true,
+      "subqueries_enumerated": 3
+    },
+    "answers": 3,
+    "case": "C-ORG-branche",
+    "graph": "org",
+    "kind": "frozen_reference",
+    "proofs": 3,
+    "status": "exact"
+  },
+  {
+    "answers": 0,
+    "case": "C-ORG-commun-negatif",
+    "graph": "org-negatif",
+    "kind": "frozen_reference",
+    "proofs": 0,
+    "status": "exact"
+  },
+  {
+    "M13_control": {
+      "has_equal_answer_subset": true,
+      "subqueries_enumerated": 47
+    },
+    "answers": 1,
+    "case": "C-ORG-separe-bgp",
+    "graph": "org-negatif",
+    "kind": "frozen_reference",
+    "proofs": 1,
+    "status": "exact"
+  },
+  {
+    "answers": 3,
+    "case": "N01",
+    "graph": "nobel-small",
+    "kind": "frozen_reference",
+    "proofs": 3,
+    "status": "exact"
+  },
+  {
+    "answers": 3,
+    "case": "N02",
+    "graph": "nobel-small",
+    "kind": "frozen_reference",
+    "proofs": 3,
+    "status": "exact"
+  },
+  {
+    "answers": 1,
+    "case": "N03",
+    "graph": "nobel-small",
+    "kind": "frozen_reference",
+    "proofs": 3,
+    "status": "exact"
+  },
+  {
+    "answers": 3,
+    "case": "N04",
+    "graph": "nobel-small",
+    "kind": "relational_control",
+    "proofs": 3,
+    "status": "exact"
+  },
+  {
+    "answers": 3,
+    "case": "N04",
+    "graph": "nobel-small",
+    "kind": "frozen_reference",
+    "proofs": 3,
+    "status": "exact"
+  },
+  {
+    "answers": 3,
+    "case": "year-category",
+    "graph": "nobel-small",
+    "kind": "relational_control",
+    "proofs": 3,
+    "status": "exact"
+  },
+  {
+    "answers": 3,
+    "case": "year-category",
+    "graph": "nobel-small",
+    "kind": "frozen_reference",
+    "proofs": 3,
+    "status": "exact"
+  },
+  {
+    "answers": 3,
+    "case": "C-N-categorie",
+    "graph": "nobel-small",
+    "kind": "frozen_reference",
+    "proofs": 3,
+    "status": "exact"
+  },
+  {
+    "answers": 15,
+    "case": "C-N-annee",
+    "graph": "nobel-small",
+    "kind": "frozen_reference",
+    "proofs": 15,
+    "status": "exact"
+  },
+  {
+    "answers": 1,
+    "case": "C-N-alias-1037",
+    "graph": "nobel-small",
+    "kind": "frozen_reference",
+    "proofs": 1,
+    "status": "exact"
+  },
+  {
+    "answers": 1,
+    "case": "C-N-alias-247",
+    "graph": "nobel-small",
+    "kind": "frozen_reference",
+    "proofs": 1,
+    "status": "exact"
+  },
+  {
+    "answers": 3,
+    "case": "N01",
+    "graph": "nobel",
+    "kind": "frozen_reference",
+    "proofs": 3,
+    "status": "exact"
+  },
+  {
+    "answers": 3,
+    "case": "N02",
+    "graph": "nobel",
+    "kind": "frozen_reference",
+    "proofs": 3,
+    "status": "exact"
+  },
+  {
+    "answers": 1,
+    "case": "N03",
+    "graph": "nobel",
+    "kind": "frozen_reference",
+    "proofs": 3,
+    "status": "exact"
+  },
+  {
+    "answers": 3,
+    "case": "N04",
+    "graph": "nobel",
+    "kind": "relational_control",
+    "proofs": 3,
+    "status": "exact"
+  },
+  {
+    "answers": 3,
+    "case": "N04",
+    "graph": "nobel",
+    "kind": "frozen_reference",
+    "proofs": 3,
+    "status": "exact"
+  },
+  {
+    "answers": 3,
+    "case": "year-category",
+    "graph": "nobel",
+    "kind": "relational_control",
+    "proofs": 3,
+    "status": "exact"
+  },
+  {
+    "answers": 3,
+    "case": "year-category",
+    "graph": "nobel",
+    "kind": "frozen_reference",
+    "proofs": 3,
+    "status": "exact"
+  }
+]

@@ -61,3 +61,21 @@ Open **Dataset Composer**, upload the plan and click **Import JSON**. Compare th
 Use `sample --catalogue … --plan … --output …` to replay any exported plan. Add `--kg … --pattern <selected-id> --instances …` to produce a separate RDF evidence file. A plan represents prospective allocation, so its sampling-performed flag is false. The evidence file carries the actual truncation status even when the RDF draw was initiated through the same CLI command.
 
 The Python API lives in `enabling_kgrag.sampling`. Use `make_selection`, `build_plan`, `validate_plan`, `save_plan` and `load_plan` for portable plans. The schema is bundled as `enabling_kgrag/sampling/schema.json`. Semantic validation rebuilds the plan, including its catalogue identity, exact quotas and all aggregates. The catalogue identity hashes the document with source paths and parser warnings omitted from KG and ontology metadata. The older selection format verifies engine, KG and membership because it carries no catalogue fingerprint. New selections and plans carry both fingerprints.
+
+## Capacity-aware formal benchmark composition
+
+The formal composer runs alongside the structural generation-plan workflow. It keeps historical plans readable and uses a separate versioned objectives document. It takes a frozen motif catalogue, a matching template catalogue and the local RDF snapshot.
+
+```sh
+poetry run enabling-kgrag compose \
+  --kg graph.ttl --catalogue patterns.json.gz --templates templates.json.gz \
+  --config capacity-objectives.json --output composition-report.json
+```
+
+Use `--oracle` to freeze a common coverage universe and `--reference` to override the default motif-catalogue family distribution. The optional inputs follow the [evaluation annotation contract](benchmark-evaluation.md). The Python entry point is `enabling_kgrag.sampling.capacity_composer.compose`. The report records selected IDs, the admitted pool, traversal observations, remaining budgets and the evaluation report.
+
+The objectives JSON has `schema_version: "0.1.0"`, an integer `target`, rational `family_weights`, an integer `seed`, a `policy` of `deficit` or `unguided`, and a `budget` object. Budget fields are `templates`, `tuples`, `instances_per_template`, `discovery_states`, `evidence_states`, `evidence_bindings` and `export_bytes`. The template and export budgets are shared across a run. Export bytes count retained raw instance payloads before admission. Search and tuple limits apply to individual traversals. RDFLib replay has variable cost outside the internal search budgets.
+
+In Dataset Composer, select motifs first. **Generation objectives** displays requested quotas based on family weights. Ranked orientations are prepared under separate per-family limits over the selected motifs. **Capacity assessment** displays observations after exploration, including zero-solution traversals and rejected candidates. Exact capacities apply to the recorded finite template scope. A family missing from that scope has unknown capacity. **Benchmark evaluation** shows the target, selected and admitted distributions and opens each metric with its denominator and limits. Download the objectives and template scope to reproduce the UI run through the CLI.
+
+The deficit scheduler ranks remaining work by relative unmet quota divided by one plus the number of prior family traversals. It applies the same admission checks as unguided exploration. Prioritize quotas when selecting from the admitted pool, then fill any spare slots from the same seeded random order. The selected distribution and exact or bounded capacity are reported separately. See the [Nobel experiment](../essai-12-C-bis-benchmark-evaluation/C-capacity-aware-composer/COMPTE-RENDU.md) for the paired comparison and the catalogue-prefix diagnostic.

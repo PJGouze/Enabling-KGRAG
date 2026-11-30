@@ -1,0 +1,245 @@
+[
+  {
+    "case": "ORG-personne",
+    "graph": "org",
+    "instance_id": "inst-6e31e00e46de9bad84995dba",
+    "origin": "relational_control",
+    "question": "What is a member of something that has both Research Department as an organization and chief research officer as a role?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "ORG-personne",
+    "graph": "org",
+    "instance_id": "inst-f296a3e16403ad808139a597",
+    "origin": "frozen_reference",
+    "question": "What is a member of a membership that has both Research Department as an organization and chief research officer as a role?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "ORG-role",
+    "graph": "org",
+    "instance_id": "inst-6411d205096714e0cc3f8650",
+    "origin": "relational_control",
+    "question": "What is a role of something that has both charles as a member and Research Department as an organization?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "ORG-role",
+    "graph": "org",
+    "instance_id": "inst-6b99952e82fcfeba3e759300",
+    "origin": "frozen_reference",
+    "question": "What is a role of a membership that has both charles as a member and Research Department as an organization?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "ORG-departement",
+    "graph": "org",
+    "instance_id": "inst-00ea7801a936f5c5ec2a186d",
+    "origin": "relational_control",
+    "question": "What is an organization of something that has both charles as a member and chief research officer as a role?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "ORG-departement",
+    "graph": "org",
+    "instance_id": "inst-922cf0685bb9ff4529b736b5",
+    "origin": "frozen_reference",
+    "question": "What is an organization of a membership that has both charles as a member and chief research officer as a role?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "N01",
+    "graph": "nobel-small",
+    "instance_id": "inst-c9af27c5f6a3743712dc90fb",
+    "origin": "frozen_reference",
+    "question": "What is a laureate of The Nobel Prize in Chemistry 2014?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "N01",
+    "graph": "nobel",
+    "instance_id": "inst-83f9b948e6a0588abe72c4b7",
+    "origin": "frozen_reference",
+    "question": "What is a laureate of The Nobel Prize in Chemistry 2014?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "N02",
+    "graph": "nobel-small",
+    "instance_id": "inst-2462080532225de3a8e5542a",
+    "origin": "frozen_reference",
+    "question": "What is a laureate of something that is a part of The Nobel Prize in Chemistry 2014?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "N02",
+    "graph": "nobel",
+    "instance_id": "inst-4df91e0527c0e04da5064ef8",
+    "origin": "frozen_reference",
+    "question": "What is a laureate of something that is a part of The Nobel Prize in Chemistry 2014?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "N03",
+    "graph": "nobel-small",
+    "instance_id": "inst-311ed473bc6e440082f330a7",
+    "origin": "frozen_reference",
+    "question": "What is a year of the entity “The Nobel Prize in Chemistry 2014” that has both something as a category and something as a part?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "N03",
+    "graph": "nobel",
+    "instance_id": "inst-b4037e09c5d4e0b5f540fe53",
+    "origin": "frozen_reference",
+    "question": "What is a year of the entity “The Nobel Prize in Chemistry 2014” that has both something as a category and something as a part?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "N04",
+    "graph": "nobel-small",
+    "instance_id": "inst-2ba91634a344148cf4b34e19",
+    "origin": "relational_control",
+    "question": "What is both a laureate of something that is a part of the entity “The Nobel Prize in Chemistry 2014” and a laureate of the entity “The Nobel Prize in Chemistry 2014” that has both something as a category and something as a year?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "N04",
+    "graph": "nobel-small",
+    "instance_id": "inst-76f1856d9b96f075065e911f",
+    "origin": "frozen_reference",
+    "question": "Which laureate is both a laureate of a Laureate Award that is a part of the entity “The Nobel Prize in Chemistry 2014” and a laureate of the Nobel Prize “The Nobel Prize in Chemistry 2014” that has both something as a category and something as a year?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "N04",
+    "graph": "nobel",
+    "instance_id": "inst-2151b95b0264e18fdd258ded",
+    "origin": "relational_control",
+    "question": "What is both a laureate of something that is a part of the entity “The Nobel Prize in Chemistry 2014” and a laureate of the entity “The Nobel Prize in Chemistry 2014” that has both something as a category and something as a year?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "N04",
+    "graph": "nobel",
+    "instance_id": "inst-d01a168d3c4d78d1e54999dd",
+    "origin": "frozen_reference",
+    "question": "Which laureate is both a laureate of a Laureate Award that is a part of the entity “The Nobel Prize in Chemistry 2014” and a laureate of the Nobel Prize “The Nobel Prize in Chemistry 2014” that has both something as a category and something as a year?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "year-category",
+    "graph": "nobel-small",
+    "instance_id": "inst-cd6e4d27cb5c42ddef7d62f4",
+    "origin": "relational_control",
+    "question": null,
+    "reason": "A selected label denotes multiple RDF IRIs",
+    "status": "ambiguous"
+  },
+  {
+    "case": "year-category",
+    "graph": "nobel-small",
+    "instance_id": "inst-068e45cae97bf9f555d5249e",
+    "origin": "frozen_reference",
+    "question": null,
+    "reason": "A selected label denotes multiple RDF IRIs",
+    "status": "ambiguous"
+  },
+  {
+    "case": "year-category",
+    "graph": "nobel",
+    "instance_id": "inst-12565f34600bc2159cabec21",
+    "origin": "relational_control",
+    "question": null,
+    "reason": "A selected label denotes multiple RDF IRIs",
+    "status": "ambiguous"
+  },
+  {
+    "case": "year-category",
+    "graph": "nobel",
+    "instance_id": "inst-d2ff7d2984f36de5e7044d5b",
+    "origin": "frozen_reference",
+    "question": null,
+    "reason": "A selected label denotes multiple RDF IRIs",
+    "status": "ambiguous"
+  },
+  {
+    "case": "C-ORG-branche",
+    "graph": "org",
+    "instance_id": "inst-e69cb498ed5edda2dd1b5e2c",
+    "origin": "frozen_reference",
+    "question": "What is a member of a membership that has Research Department as an organization?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "C-N-categorie",
+    "graph": "nobel-small",
+    "instance_id": "inst-f3d2226e75fc6e1fdcd5ea22",
+    "origin": "frozen_reference",
+    "question": "What is a laureate of a Laureate Award that has 2014 as a year?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "C-N-annee",
+    "graph": "nobel-small",
+    "instance_id": "inst-c6dae5e57ac368b85bcec30a",
+    "origin": "frozen_reference",
+    "question": null,
+    "reason": "A selected label denotes multiple RDF IRIs",
+    "status": "ambiguous"
+  },
+  {
+    "case": "C-ORG-commun-negatif",
+    "graph": "org-negatif",
+    "instance_id": "inst-5d7ac559b6949d376ce17230",
+    "origin": "frozen_reference",
+    "question": "What is a member of a membership that has both Research Department as an organization and chief research officer as a role?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "C-ORG-separe-bgp",
+    "graph": "org-negatif",
+    "instance_id": "inst-9deb3e1e4ca709412d09e4d1",
+    "origin": "frozen_reference",
+    "question": "What is both a member of a membership that has Research Department as an organization and a member of a membership that has chief research officer as a role?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "C-N-alias-1037",
+    "graph": "nobel-small",
+    "instance_id": "inst-fc8c7d14536ef700b70573e7",
+    "origin": "frozen_reference",
+    "question": "What is a family name of the entity “John J. Hopfield” that has something as a given name?",
+    "reason": null,
+    "status": "generated"
+  },
+  {
+    "case": "C-N-alias-247",
+    "graph": "nobel-small",
+    "instance_id": "inst-27f6a1b0cf88e68cb5cbb46a",
+    "origin": "frozen_reference",
+    "question": "What is a family name of the entity “John Warcup Cornforth” that has something as a given name?",
+    "reason": null,
+    "status": "generated"
+  }
+]

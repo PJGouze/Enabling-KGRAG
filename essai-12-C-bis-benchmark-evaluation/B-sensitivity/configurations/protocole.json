@@ -1,0 +1,23 @@
+{
+  "target_size": 1000,
+  "paired_seeds": [12, 42, 73, 101, 202],
+  "population_seed": 811,
+  "orientation": "ranked-main, effective constraints preserved",
+  "template_limits": {"nobel": 192, "nobel-small": 96, "org": 36, "org-negatif": 36},
+  "configuration": {
+    "discovery": {"bindings": 4200, "states": 32000},
+    "evidence": {"bindings": 128, "states": 12500},
+    "max_templates": 320,
+    "max_tuples": 3000,
+    "max_instances_per_template": 16,
+    "max_instances": 6000,
+    "max_evidence_bindings": 128,
+    "max_artifact_bytes": 100000000,
+    "strategy": "sample_distinct",
+    "seed": 811
+  },
+  "family_weight_C": {"cycle": 4, "tree": 4, "triangle": 4},
+  "default_family_weight_C": 1,
+  "common_size_rule": "min(1000, floor(pool_size/2)), minimum one for a nonempty pool",
+  "eligibility": "supported portable eligible, verified, nonempty and exact answers, evidence search, evidence export and SPARQL replay"
+}

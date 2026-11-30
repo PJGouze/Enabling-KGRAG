@@ -52,3 +52,11 @@
 /essai-10-semantic-pattern-explorer/traces/browser-cache-corrige.log -whitespace -text
 /essai-10-semantic-pattern-explorer/traces/browser-graphs-initial.log -whitespace -text
 /src/enabling_kgrag/patterns/composition.py -whitespace -text
+
+# Preserve the byte-for-byte Work specification and checkpoint archives.
+/docs/benchmark-evaluation/METRICS.md -whitespace -text
+/docs/benchmark-evaluation/PARAMETER-METRIC-MATRIX.md -whitespace -text
+/essai-12-C-bis-benchmark-evaluation/B-sensitivity/figures/nobel-paired.csv whitespace=cr-at-eol -text
+/essai-12-C-bis-benchmark-evaluation/B-sensitivity/traces/figures.log -whitespace -text
+/essai-12-C-bis-benchmark-evaluation/C-capacity-aware-composer/traces/capture-app.log -whitespace -text
+/essai-12-competency-questions/12-D-canonical-verbalisation/annotation-humaine.csv whitespace=cr-at-eol -text

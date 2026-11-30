@@ -1,0 +1,11 @@
+{
+  "target": 1000,
+  "paired_seeds": [12, 42, 73, 101, 202],
+  "freeze_seed": 811,
+  "motifs_per_family": 8,
+  "budget": {
+    "templates": 12, "tuples": 520, "instances_per_template": 8,
+    "discovery_states": 7500, "evidence_states": 5500,
+    "evidence_bindings": 48, "export_bytes": 12000000
+  }
+}

@@ -12,6 +12,10 @@ Enabling-KGRAG builds and evaluates formal RDF query templates for evidence-grou
 - **Automatic role assignment** enumerates canonical orientations under deterministic budgets and offers exhaustive_bounded, anchored and ranked policies. [Role assignment](docs/question-role-assignment.md)
 - **Template instantiation** discovers correlated RDF parameter tuples, measures formal and portable capacity, deduplicates answers, and groups reconstructed evidence by exact RDF answer. [Instantiation and evidence](docs/template-instantiation.md)
 
+- **Benchmark evaluation** reports formal KGQA metrics with explicit completeness and denominators. [Evaluation engine and schema](docs/benchmark-evaluation.md)
+- **Capacity-aware composition** uses observed family capacity and remaining exploration budgets in the API, CLI and visual Composer. [Composer documentation](docs/sampling.md#capacity-aware-formal-benchmark-composition)
+- **Canonical verbalisation** creates deterministic English question candidates from formal contracts and local labels, with traceable frames and explicit abstentions. [Verbalisation documentation](docs/canonical-verbalisation.md)
+
 ## Installation and local use
 
 Use Python **3.12.3**, Poetry **2.5.2**, and the locked RDFLib **7.6.0** environment.
@@ -35,10 +39,11 @@ poetry run enabling-kgrag explore \
 
 ## Validated checkpoints
 
+- [30 November 2026 through 12-D](docs/checkpoints/2026-11-30.md) covers 136 distinct tests, benchmark evaluation, paired sensitivity experiments, capacity-aware composition and the canonical verbalisation pilot.
 - [27 November 2026 through 12-C](docs/checkpoints/2026-11-27.md) covers 119 tests and the formal workflow from templates through graph-scoped instances, answers and proofs.
 - [26 November 2026 through experiment 11](docs/checkpoints/2026-11-26.md) records four archived graphs, pattern discovery, the explorer and 16 structural plans.
 - [Historical Nobel pilot](essai-08-macos-nobel/reconstruction-nobel/COMPTE-RENDU.md) documents the reference reconstruction experiments.
 
 ## Next research stages
 
-Experiment **12-D — Canonical Question Verbalisation** is next. Linguistic validation, textual entailment, independent semantic parsing, full integration of template quotas into the Dataset Composer, and final KGQA dataset export are scheduled for later work. The integrated pipeline currently produces formal instances. Experimental RevOnt generations are recorded separately as baseline observations.
+The question candidates await independent human assessment of naturalness and semantic fidelity. Paraphrasing, textual entailment, semantic parsing and validated KGQA dataset release remain outside this checkpoint.

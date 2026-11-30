@@ -11,6 +11,7 @@ from enabling_kgrag.sampling import (
     validate_plan, validate_selection,
 )
 from .graph_view import thumbnail
+from .capacity import render as render_capacity
 
 
 def reset_composer(state):
@@ -169,3 +170,6 @@ def render(catalogue, state, inspect, toggle, recount):
                           for i in sorted(selected)], hide_index=True, width="stretch")
         st.download_button("Export generation plan JSON", json.dumps(plan, indent=2),
                            "generation-plan.json", mime="application/json")
+
+    st.divider()
+    render_capacity(catalogue, state, prefix)

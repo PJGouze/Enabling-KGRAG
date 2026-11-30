@@ -1,0 +1,2286 @@
+[
+  {
+    "answer_count_stratum": "single",
+    "family": "star",
+    "graph": "org",
+    "instance_id": "inst-6e31e00e46de9bad84995dba",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "<https://abc.def/ghi/researchDep>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "Research Department"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<https://abc.def/ghi/chiefResearchOfficer>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "chief research officer"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://www.w3.org/ns/org#member>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "member"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o5",
+        "rdf_term": "<http://www.w3.org/ns/org#organization>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "organization"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<https://abc.def/ghi/researchDep>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "Research Department"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o6",
+        "rdf_term": "<http://www.w3.org/ns/org#role>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "role"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "<https://abc.def/ghi/chiefResearchOfficer>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "chief research officer"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "relational_control",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-3afd62afaecd8a2dd4e8deee"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "star",
+    "graph": "org",
+    "instance_id": "inst-f296a3e16403ad808139a597",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "<https://abc.def/ghi/researchDep>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "Research Department"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<https://abc.def/ghi/chiefResearchOfficer>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "chief research officer"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://www.w3.org/ns/org#member>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "member"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o5",
+        "rdf_term": "<http://www.w3.org/ns/org#organization>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "organization"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<https://abc.def/ghi/researchDep>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "Research Department"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o6",
+        "rdf_term": "<http://www.w3.org/ns/org#role>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "role"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "<https://abc.def/ghi/chiefResearchOfficer>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "chief research officer"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o7",
+        "rdf_term": "<http://www.w3.org/ns/org#Membership>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Membership"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-f2042a55dcffaf46f94b00dd"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "star",
+    "graph": "org",
+    "instance_id": "inst-6411d205096714e0cc3f8650",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "<https://abc.def/ghi/researchDep>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "Research Department"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<https://abc.def/ghi/charles>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "charles"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://www.w3.org/ns/org#member>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "member"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<https://abc.def/ghi/charles>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "charles"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o5",
+        "rdf_term": "<http://www.w3.org/ns/org#organization>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "organization"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<https://abc.def/ghi/researchDep>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "Research Department"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o6",
+        "rdf_term": "<http://www.w3.org/ns/org#role>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "role"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "relational_control",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-eccd9429a5fd23dae33701b9"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "star",
+    "graph": "org",
+    "instance_id": "inst-6b99952e82fcfeba3e759300",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "<https://abc.def/ghi/researchDep>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "Research Department"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<https://abc.def/ghi/charles>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "charles"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://www.w3.org/ns/org#member>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "member"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<https://abc.def/ghi/charles>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "charles"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o5",
+        "rdf_term": "<http://www.w3.org/ns/org#organization>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "organization"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<https://abc.def/ghi/researchDep>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "Research Department"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o6",
+        "rdf_term": "<http://www.w3.org/ns/org#role>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "role"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o7",
+        "rdf_term": "<http://www.w3.org/ns/org#Membership>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Membership"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-fefbfd0d79f789fa56936496"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "star",
+    "graph": "org",
+    "instance_id": "inst-00ea7801a936f5c5ec2a186d",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "<https://abc.def/ghi/charles>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "charles"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<https://abc.def/ghi/chiefResearchOfficer>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "chief research officer"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://www.w3.org/ns/org#member>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "member"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<https://abc.def/ghi/charles>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "charles"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o5",
+        "rdf_term": "<http://www.w3.org/ns/org#organization>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "organization"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o6",
+        "rdf_term": "<http://www.w3.org/ns/org#role>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "role"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "<https://abc.def/ghi/chiefResearchOfficer>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "chief research officer"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "relational_control",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-dfa836b10637070745016780"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "star",
+    "graph": "org",
+    "instance_id": "inst-922cf0685bb9ff4529b736b5",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "<https://abc.def/ghi/charles>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "charles"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<https://abc.def/ghi/chiefResearchOfficer>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "chief research officer"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://www.w3.org/ns/org#member>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "member"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<https://abc.def/ghi/charles>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "charles"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o5",
+        "rdf_term": "<http://www.w3.org/ns/org#organization>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "organization"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o6",
+        "rdf_term": "<http://www.w3.org/ns/org#role>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "role"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "<https://abc.def/ghi/chiefResearchOfficer>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "chief research officer"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o7",
+        "rdf_term": "<http://www.w3.org/ns/org#Membership>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Membership"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-dd342a28e4f0cba8c21abc00"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "direct",
+    "graph": "nobel-small",
+    "instance_id": "inst-c9af27c5f6a3743712dc90fb",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o2",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-e665a16a6c70e1ef330a753e"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "direct",
+    "graph": "nobel",
+    "instance_id": "inst-83f9b948e6a0588abe72c4b7",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o2",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-e665a16a6c70e1ef330a753e"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "chain",
+    "graph": "nobel-small",
+    "instance_id": "inst-2462080532225de3a8e5542a",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o2",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://purl.org/dc/terms/hasPart>",
+        "role": "predicate",
+        "source": "iri_local_name",
+        "text": "has part"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-7c02659837a74b8f56338cd3"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "chain",
+    "graph": "nobel",
+    "instance_id": "inst-4df91e0527c0e04da5064ef8",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o2",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://purl.org/dc/terms/hasPart>",
+        "role": "predicate",
+        "source": "iri_local_name",
+        "text": "has part"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-7c02659837a74b8f56338cd3"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "star",
+    "graph": "nobel-small",
+    "instance_id": "inst-311ed473bc6e440082f330a7",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o2",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/terms/category>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "category"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/terms/year>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "year"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o5",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<http://purl.org/dc/terms/hasPart>",
+        "role": "predicate",
+        "source": "iri_local_name",
+        "text": "has part"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-9b2b5046c00402bc4620f02c"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "star",
+    "graph": "nobel",
+    "instance_id": "inst-b4037e09c5d4e0b5f540fe53",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o2",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/terms/category>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "category"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/terms/year>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "year"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o5",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<http://purl.org/dc/terms/hasPart>",
+        "role": "predicate",
+        "source": "iri_local_name",
+        "text": "has part"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-9b2b5046c00402bc4620f02c"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "cycle",
+    "graph": "nobel-small",
+    "instance_id": "inst-2ba91634a344148cf4b34e19",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o2",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/terms/category>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "category"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o5",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o6",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "<http://data.nobelprize.org/terms/year>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "year"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o7",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o7",
+        "rdf_term": "<http://purl.org/dc/terms/hasPart>",
+        "role": "predicate",
+        "source": "iri_local_name",
+        "text": "has part"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "relational_control",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-d6324f2d37d329c3c49b6519"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "cycle",
+    "graph": "nobel-small",
+    "instance_id": "inst-76f1856d9b96f075065e911f",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o2",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/terms/category>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "category"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o5",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o6",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "<http://data.nobelprize.org/terms/year>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "year"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o7",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o7",
+        "rdf_term": "<http://purl.org/dc/terms/hasPart>",
+        "role": "predicate",
+        "source": "iri_local_name",
+        "text": "has part"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o8",
+        "rdf_term": "<http://data.nobelprize.org/terms/LaureateAward>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Laureate Award"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o9",
+        "rdf_term": "<http://data.nobelprize.org/terms/Laureate>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o10",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o10",
+        "rdf_term": "<http://data.nobelprize.org/terms/NobelPrize>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Nobel Prize"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-a84020f51c3e64660c293731"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "cycle",
+    "graph": "nobel",
+    "instance_id": "inst-2151b95b0264e18fdd258ded",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o2",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/terms/category>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "category"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o5",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o6",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "<http://data.nobelprize.org/terms/year>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "year"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o7",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o7",
+        "rdf_term": "<http://purl.org/dc/terms/hasPart>",
+        "role": "predicate",
+        "source": "iri_local_name",
+        "text": "has part"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "relational_control",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-d6324f2d37d329c3c49b6519"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "cycle",
+    "graph": "nobel",
+    "instance_id": "inst-d01a168d3c4d78d1e54999dd",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o2",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/terms/category>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "category"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o5",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o6",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "<http://data.nobelprize.org/terms/year>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "year"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o7",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o7",
+        "rdf_term": "<http://purl.org/dc/terms/hasPart>",
+        "role": "predicate",
+        "source": "iri_local_name",
+        "text": "has part"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o8",
+        "rdf_term": "<http://data.nobelprize.org/terms/LaureateAward>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Laureate Award"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o9",
+        "rdf_term": "<http://data.nobelprize.org/terms/Laureate>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o10",
+        "rdf_term": "<http://data.nobelprize.org/resource/nobelprize/Chemistry/2014>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "The Nobel Prize in Chemistry 2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o10",
+        "rdf_term": "<http://data.nobelprize.org/terms/NobelPrize>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Nobel Prize"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-a84020f51c3e64660c293731"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "star",
+    "graph": "nobel-small",
+    "instance_id": "inst-cd6e4d27cb5c42ddef7d62f4",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+        "role": "entity",
+        "source": "rdf_literal",
+        "text": "2014"
+      },
+      {
+        "ambiguous_with": [
+          "http://data.nobelprize.org/terms/Chemistry"
+        ],
+        "annotation": null,
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/resource/category/Chemistry>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "Chemistry"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/terms/category>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "category"
+      },
+      {
+        "ambiguous_with": [
+          "http://data.nobelprize.org/terms/Chemistry"
+        ],
+        "annotation": null,
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/resource/category/Chemistry>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "Chemistry"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "<http://data.nobelprize.org/terms/year>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "year"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+        "role": "entity",
+        "source": "rdf_literal",
+        "text": "2014"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "relational_control",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-3abba4cd97705f20889c22f7"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "star",
+    "graph": "nobel-small",
+    "instance_id": "inst-068e45cae97bf9f555d5249e",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+        "role": "entity",
+        "source": "rdf_literal",
+        "text": "2014"
+      },
+      {
+        "ambiguous_with": [
+          "http://data.nobelprize.org/terms/Chemistry"
+        ],
+        "annotation": null,
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/resource/category/Chemistry>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "Chemistry"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/terms/category>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "category"
+      },
+      {
+        "ambiguous_with": [
+          "http://data.nobelprize.org/terms/Chemistry"
+        ],
+        "annotation": null,
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/resource/category/Chemistry>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "Chemistry"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "<http://data.nobelprize.org/terms/year>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "year"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+        "role": "entity",
+        "source": "rdf_literal",
+        "text": "2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o7",
+        "rdf_term": "<http://data.nobelprize.org/terms/LaureateAward>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Laureate Award"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-13826a265604c06be693b9cb"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "star",
+    "graph": "nobel",
+    "instance_id": "inst-12565f34600bc2159cabec21",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+        "role": "entity",
+        "source": "rdf_literal",
+        "text": "2014"
+      },
+      {
+        "ambiguous_with": [
+          "http://data.nobelprize.org/terms/Chemistry"
+        ],
+        "annotation": null,
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/resource/category/Chemistry>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "Chemistry"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/terms/category>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "category"
+      },
+      {
+        "ambiguous_with": [
+          "http://data.nobelprize.org/terms/Chemistry"
+        ],
+        "annotation": null,
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/resource/category/Chemistry>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "Chemistry"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "<http://data.nobelprize.org/terms/year>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "year"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+        "role": "entity",
+        "source": "rdf_literal",
+        "text": "2014"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "relational_control",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-3abba4cd97705f20889c22f7"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "star",
+    "graph": "nobel",
+    "instance_id": "inst-d2ff7d2984f36de5e7044d5b",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+        "role": "entity",
+        "source": "rdf_literal",
+        "text": "2014"
+      },
+      {
+        "ambiguous_with": [
+          "http://data.nobelprize.org/terms/Chemistry"
+        ],
+        "annotation": null,
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/resource/category/Chemistry>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "Chemistry"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/terms/category>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "category"
+      },
+      {
+        "ambiguous_with": [
+          "http://data.nobelprize.org/terms/Chemistry"
+        ],
+        "annotation": null,
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/resource/category/Chemistry>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "Chemistry"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "<http://data.nobelprize.org/terms/year>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "year"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+        "role": "entity",
+        "source": "rdf_literal",
+        "text": "2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o7",
+        "rdf_term": "<http://data.nobelprize.org/terms/LaureateAward>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Laureate Award"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-13826a265604c06be693b9cb"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "chain",
+    "graph": "org",
+    "instance_id": "inst-e69cb498ed5edda2dd1b5e2c",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "<https://abc.def/ghi/researchDep>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "Research Department"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o3",
+        "rdf_term": "<http://www.w3.org/ns/org#member>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "member"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://www.w3.org/ns/org#organization>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "organization"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<https://abc.def/ghi/researchDep>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "Research Department"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o5",
+        "rdf_term": "<http://www.w3.org/ns/org#Membership>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Membership"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-4a6dee1f6dbd109df62711c6"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "chain",
+    "graph": "nobel-small",
+    "instance_id": "inst-f3d2226e75fc6e1fdcd5ea22",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+        "role": "entity",
+        "source": "rdf_literal",
+        "text": "2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/terms/year>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "year"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "\"2014\"^^<http://www.w3.org/2001/XMLSchema#integer>",
+        "role": "entity",
+        "source": "rdf_literal",
+        "text": "2014"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<http://data.nobelprize.org/terms/LaureateAward>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Laureate Award"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-bb5a3c7bf51434b18b77c12e"
+  },
+  {
+    "answer_count_stratum": "multiple",
+    "family": "chain",
+    "graph": "nobel-small",
+    "instance_id": "inst-c6dae5e57ac368b85bcec30a",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [
+          "http://data.nobelprize.org/terms/Chemistry"
+        ],
+        "annotation": null,
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "<http://data.nobelprize.org/resource/category/Chemistry>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "Chemistry"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/terms/category>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "category"
+      },
+      {
+        "ambiguous_with": [
+          "http://data.nobelprize.org/terms/Chemistry"
+        ],
+        "annotation": null,
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/resource/category/Chemistry>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "Chemistry"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/terms/laureate>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "laureate"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<http://data.nobelprize.org/terms/LaureateAward>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Laureate Award"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-e0949f88e65eb77a70e65da1"
+  },
+  {
+    "answer_count_stratum": "empty",
+    "family": "star",
+    "graph": "org-negatif",
+    "instance_id": "inst-5d7ac559b6949d376ce17230",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "<https://abc.def/ghi/researchDep>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "Research Department"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<https://abc.def/ghi/chiefResearchOfficer>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "chief research officer"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://www.w3.org/ns/org#member>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "member"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o5",
+        "rdf_term": "<http://www.w3.org/ns/org#organization>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "organization"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<https://abc.def/ghi/researchDep>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "Research Department"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o6",
+        "rdf_term": "<http://www.w3.org/ns/org#role>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "role"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o6",
+        "rdf_term": "<https://abc.def/ghi/chiefResearchOfficer>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "chief research officer"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o7",
+        "rdf_term": "<http://www.w3.org/ns/org#Membership>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Membership"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-f2042a55dcffaf46f94b00dd"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "chain",
+    "graph": "org-negatif",
+    "instance_id": "inst-9deb3e1e4ca709412d09e4d1",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "<https://abc.def/ghi/chiefResearchOfficer>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "chief research officer"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<https://abc.def/ghi/researchDep>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "Research Department"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o4",
+        "rdf_term": "<http://www.w3.org/ns/org#member>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "member"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o5",
+        "rdf_term": "<http://www.w3.org/ns/org#organization>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "organization"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o5",
+        "rdf_term": "<https://abc.def/ghi/researchDep>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "Research Department"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o6",
+        "rdf_term": "<http://www.w3.org/ns/org#member>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "member"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o7",
+        "rdf_term": "<http://www.w3.org/ns/org#role>",
+        "role": "predicate",
+        "source": "ontology_annotation",
+        "text": "role"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o7",
+        "rdf_term": "<https://abc.def/ghi/chiefResearchOfficer>",
+        "role": "entity",
+        "source": "iri_local_name",
+        "text": "chief research officer"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o8",
+        "rdf_term": "<http://www.w3.org/ns/org#Membership>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Membership"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": "en",
+        "obligation": "o9",
+        "rdf_term": "<http://www.w3.org/ns/org#Membership>",
+        "role": "class",
+        "source": "ontology_annotation",
+        "text": "Membership"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-ff7fee1ad21ba06a2dfa8e87"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "chain",
+    "graph": "nobel-small",
+    "instance_id": "inst-fc8c7d14536ef700b70573e7",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "<http://data.nobelprize.org/resource/laureate/1037>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "John J. Hopfield"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/resource/laureate/1037>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "John J. Hopfield"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://xmlns.com/foaf/0.1/familyName>",
+        "role": "predicate",
+        "source": "iri_local_name",
+        "text": "family name"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/resource/laureate/1037>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "John J. Hopfield"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://xmlns.com/foaf/0.1/givenName>",
+        "role": "predicate",
+        "source": "iri_local_name",
+        "text": "given name"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-100366de196fde2560316135"
+  },
+  {
+    "answer_count_stratum": "single",
+    "family": "chain",
+    "graph": "nobel-small",
+    "instance_id": "inst-27f6a1b0cf88e68cb5cbb46a",
+    "lexical_trace": [
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o2",
+        "rdf_term": "<http://data.nobelprize.org/resource/laureate/247>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "John Warcup Cornforth"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://data.nobelprize.org/resource/laureate/247>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "John Warcup Cornforth"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o3",
+        "rdf_term": "<http://xmlns.com/foaf/0.1/familyName>",
+        "role": "predicate",
+        "source": "iri_local_name",
+        "text": "family name"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": "http://www.w3.org/2000/01/rdf-schema#label",
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://data.nobelprize.org/resource/laureate/247>",
+        "role": "entity",
+        "source": "explicit_label",
+        "text": "John Warcup Cornforth"
+      },
+      {
+        "ambiguous_with": [],
+        "annotation": null,
+        "language": null,
+        "obligation": "o4",
+        "rdf_term": "<http://xmlns.com/foaf/0.1/givenName>",
+        "role": "predicate",
+        "source": "iri_local_name",
+        "text": "given name"
+      }
+    ],
+    "orientation": "parameterized",
+    "origin": "frozen_reference",
+    "source": "essai-12-competency-questions/12-C-instantiation/controles/references-12a-09d.json",
+    "template_id": "tpl-100366de196fde2560316135"
+  }
+]

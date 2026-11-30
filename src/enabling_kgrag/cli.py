@@ -58,12 +58,61 @@ def main(argv=None):
     templates.add_argument("--config", type=Path, help="JSON RoleConfig")
     templates.add_argument("--policy", choices=("exhaustive_bounded", "anchored", "ranked"))
     templates.add_argument("--raw", action="store_true", help="Include every examined assignment")
+    evaluate = commands.add_parser("evaluate", help="Evaluate annotated formal KGQA instances")
+    evaluate.add_argument("--kg", type=Path, required=True)
+    evaluate.add_argument("--instances", action="append", type=Path, required=True, help="JSONL, repeatable")
+    evaluate.add_argument("--annotations", type=Path, help="JSON evaluation configuration")
+    evaluate.add_argument("--capacities", action="append", type=Path, help="JSON capacity array, repeatable")
+    evaluate.add_argument("--output", type=Path, required=True)
+    compose = commands.add_parser("compose", help="Explore template capacity and evaluate a formal benchmark")
+    for option in ("kg", "catalogue", "templates", "config", "output"):
+        compose.add_argument("--" + option, type=Path, required=True)
+    compose.add_argument("--oracle", type=Path)
+    compose.add_argument("--reference", type=Path)
+    verbalise = commands.add_parser("verbalise", help="Realize canonical English questions from formal instances")
+    verbalise.add_argument("--kg", type=Path, required=True)
+    verbalise.add_argument("--ontology", type=Path, help="Optional local Turtle, N-Triples or RDF/XML annotations")
+    verbalise.add_argument("--instances", type=Path, required=True, help="JSONL archive or answer-blind groundings")
+    verbalise.add_argument("--template", action="append", type=Path, help="Native template JSON, repeatable")
+    verbalise.add_argument("--output", type=Path, required=True)
     explore = commands.add_parser("explore", help="Launch the optional local Semantic Pattern Explorer")
     explore.add_argument("--port", type=int, default=8501)
     explore.add_argument("--kg", type=Path, help="Local RDF file to open at startup")
     explore.add_argument("--catalogue", type=Path, help="Local JSON or JSON.gz catalogue to open at startup")
     args = parser.parse_args(argv)
     try:
+        if args.command == "verbalise":
+            from .verbalisation.cli import run
+
+            run(args.kg, args.ontology, args.instances, args.template or [], args.output)
+            return 0
+        if args.command == "compose":
+            from .sampling.capacity_composer import compose
+            from .templates.catalogue import TemplateCatalogue
+
+            inputs = (args.kg, args.catalogue, args.templates, args.config, args.oracle, args.reference)
+            if args.output.resolve() in {path.resolve() for path in inputs if path}:
+                raise ValueError("Use a distinct destination for the composition report")
+            report = compose(load_kg(args.kg), Catalogue.load(args.catalogue),
+                             TemplateCatalogue.load(args.templates), json.loads(args.config.read_text()),
+                             oracle=json.loads(args.oracle.read_text()) if args.oracle else None,
+                             reference=json.loads(args.reference.read_text()) if args.reference else None)
+            args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            return 0
+        if args.command == "evaluate":
+            from .evaluation import evaluate, load_instances
+
+            inputs = [args.kg, *args.instances, *(args.capacities or [])]
+            if args.annotations:
+                inputs.append(args.annotations)
+            if args.output.resolve() in {source.resolve() for source in inputs}:
+                raise ValueError("Use a distinct destination for the evaluation report")
+            annotations = json.loads(args.annotations.read_text()) if args.annotations else None
+            capacities = [row for path in args.capacities for row in json.loads(path.read_text())] if args.capacities else None
+            report = evaluate(load_kg(args.kg), (row for path in args.instances for row in load_instances(path)),
+                              annotations=annotations, capacities=capacities)
+            args.output.write_text(json.dumps(report, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+            return 0
         if args.command == "explore":
             from .explorer import launch
 

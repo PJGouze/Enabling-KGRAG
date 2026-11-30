@@ -1,5 +1,14 @@
 # Changelog
 
+## 2026-11-30 — Benchmark and verbalisation development checkpoint (v0.1.0)
+
+- Archived the Work specification for 28 metrics and 12 generation parameters.
+- Added an independent formal benchmark evaluator with explicit completeness and archived portfolio reports.
+- Archived 360 paired sensitivity runs and integrated capacity-aware template exploration into the Dataset Composer.
+- Added a deterministic, answer-blind English verbalizer with semantic frames, lexical provenance and automated abstentions.
+- Archived a 60-instance pilot with 41 question candidates and a two-reviewer annotation sheet. Human linguistic validation is pending.
+- Replayed 136 distinct tests and validated the wheel, source distribution and 16 historical plans.
+
 ## 2026-11-27 — Formal KGQA development checkpoint (v0.1.0)
 
 - Audited RevOnt and retained it as an experimental linguistic baseline.
