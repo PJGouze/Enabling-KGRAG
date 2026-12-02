@@ -135,7 +135,9 @@ def _scope(catalogue, templates):
         template = entry["template"]
         source = document["sources"][entry["source"]]
         tasks[template["template_id"]] = (source["family"], template,
-                                           topology[source["identifiers"]["structural_pattern_id"]])
+                                           (source["identifiers"]["directed_topology_id"]
+                                            if "directed_topology_id" in source["identifiers"]
+                                            else topology[source["identifiers"]["structural_pattern_id"]]))
     return tasks
 
 
@@ -143,6 +145,24 @@ def _priority(family, quotas, observations, attempts):
     deficit = max(0, quotas.get(family, 0) - observations[family])
     return (Fraction(deficit, (quotas.get(family, 0) or 1) * (1 + attempts[family])),
             -attempts[family])
+
+
+def legacy_allocate(pool, quotas, target, rng):
+    """Allocate legacy family quotas and fill the remaining slots from the reserve."""
+    # First fulfill quotas, then fill remaining slots from the same seeded permutation.
+    rng.shuffle(pool)
+    kept, reserve, allocated = [], [], Counter()
+    for row in pool:
+        family = row["family"]
+        if allocated[family] < quotas.get(family, 0):
+            kept.append(row)
+            allocated[family] += 1
+        else:
+            reserve.append(row)
+    for row in reserve[:target - len(kept)]:
+        kept.append(row)
+        allocated[row["family"]] += 1
+    return kept, allocated
 
 
 def compose(kg, catalogue, templates, config, *, oracle=None, reference=None):
@@ -202,20 +222,8 @@ def compose(kg, catalogue, templates, config, *, oracle=None, reference=None):
         by_family[run["family"]].append(run)
     capacity = {family: capacity_row(quotas.get(family, 0), observed[family], available[family], by_family[family])
                 for family in families}
-    # First fulfill quotas, then fill remaining slots from the same seeded permutation.
     pool = [admitted[key] for key in sorted(admitted)]
-    rng.shuffle(pool)
-    kept, reserve, allocated = [], [], Counter()
-    for row in pool:
-        family = row["family"]
-        if allocated[family] < quotas.get(family, 0):
-            kept.append(row)
-            allocated[family] += 1
-        else:
-            reserve.append(row)
-    for row in reserve[:config["target"] - len(kept)]:
-        kept.append(row)
-        allocated[row["family"]] += 1
+    kept, allocated = legacy_allocate(pool, quotas, config["target"], rng)
     scope_id = fingerprint(templates.document)
     own = {"type": "eligible_population", "version": fingerprint(sorted(admitted)),
            "field": "template_id", "keys": sorted({row["template_id"] for row in pool})}

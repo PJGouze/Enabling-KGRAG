@@ -1,0 +1,14 @@
+test_cli_profile_and_allocation_parity (__main__.Composition.test_cli_profile_and_allocation_parity) ... ok
+test_feasibility_and_explicit_approval (__main__.Composition.test_feasibility_and_explicit_approval) ... ok
+test_gui_select_profile_and_approve (__main__.Composition.test_gui_select_profile_and_approve) ... 2026-12-02 10:36:39.106 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_joint_negative_quota_overlap_and_duplicates (__main__.Composition.test_joint_negative_quota_overlap_and_duplicates) ... ok
+test_profile_histograms_and_partial_reference_population (__main__.Composition.test_profile_histograms_and_partial_reference_population) ... ok
+test_rational_weights_and_independent_topology_dimensions (__main__.Composition.test_rational_weights_and_independent_topology_dimensions) ... ok
+test_reject_unverified_and_solver_budget (__main__.Composition.test_reject_unverified_and_solver_budget) ... ok
+test_solver_against_brute_force (__main__.Composition.test_solver_against_brute_force) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 2.769s
+
+OK

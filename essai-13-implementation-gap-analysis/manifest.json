@@ -1,0 +1,802 @@
+{
+  "schema_version": "1.0",
+  "date": "2026-12-02",
+  "timezone": "Europe/Paris",
+  "repository": {
+    "branch": "main",
+    "head": "d1c4ccdaec0ff7adb1ff51589b16840faf56a770",
+    "baseline": "9dc970ba00facf8cefe137e46b877dd595330e69",
+    "reference_is_ancestor": true,
+    "tag_targets": {
+      "checkpoint-2026-11-26": "98b9295733007b686ecc95b062e7c84081a7c737",
+      "checkpoint-2026-11-27": "2dac8a6af9d9a2f7fa37adc2cfbd63af998ad39f",
+      "checkpoint-2026-11-30": "9dc970ba00facf8cefe137e46b877dd595330e69"
+    },
+    "initial_worktree": "Clean, recorded before audit directory creation.",
+    "final_tracked_worktree_porcelain": ""
+  },
+  "environment": {
+    "os": "macOS",
+    "version": "15.0",
+    "build": "24A335",
+    "arch": "arm64",
+    "python": "3.12.3",
+    "poetry": "2.5.2",
+    "enabling-kgrag": "0.1.0",
+    "rdflib": "7.6.0",
+    "pyparsing": "3.3.3",
+    "streamlit": "1.67.0",
+    "jsonschema": "4.26.0",
+    "historical_pyyaml": "6.0.3",
+    "historical_pyyaml_wheel_sha256": "34d5fcd24b8445fadc33f9cf348c1047101756fd760b4dacb5c3e99755703310",
+    "replay_environment": {
+      "PYTHONHASHSEED": "0",
+      "PYTHONDONTWRITEBYTECODE": "1",
+      "PYTHONUTF8": "1",
+      "HF_HUB_OFFLINE": "1",
+      "TRANSFORMERS_OFFLINE": "1",
+      "STREAMLIT_BROWSER_GATHER_USAGE_STATS": "false"
+    },
+    "12d_child_hash_seed": "102",
+    "historical_script_env": "lancer.sh fixes PYTHONHASHSEED=0, PYTHONDONTWRITEBYTECODE=1, PYTHONUTF8=1 and LC_ALL=C."
+  },
+  "specification": {
+    "path": "docs/FORMAL-FRAMEWORK.md",
+    "sha256": "ae2f5192d82b84cbd9f3ea4b17f68de2337ef618cf6477ddc1bc79f5aff48e60"
+  },
+  "source_hashes_relative_to_repository": {
+    "docs/FORMAL-FRAMEWORK.md": "ae2f5192d82b84cbd9f3ea4b17f68de2337ef618cf6477ddc1bc79f5aff48e60",
+    "pyproject.toml": "525b7763a5283830292f7cd3ff0f267c2af246b310c4f8938983b52dcfe2f397",
+    "poetry.lock": "649f90b802851acc0d5643d9546762f18a17031f5f3c2be8b6bfcf3deeb36666",
+    "poetry.toml": "aa057105d3dc259387747093381a196276b77247b854681190d6746ca80deabb",
+    "README.md": "50162f4909532d09fd58bf16a4301f9bb5ea7c7a85098f13ca880f62e9338881",
+    "essai-02-queryfy-local/upstream/org.ttl": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+    "essai-08-macos-nobel/rejeu/sorties/org-jointure-negative.ttl": "1eb439b495de31d19be5ca5860aca40ed993c6806b4763183649e0a2c92be6c2",
+    "essai-08-macos-nobel/nobel/sources/nobel.nt": "65318db066dcb0ce62094679f064102b3eff9149fcf98ba93614543a6685b5d5",
+    "essai-08-macos-nobel/nobel/extraits/nobel-small.nt": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+    "essai-08-macos-nobel/nobel/ontologies/nobel.rdf": "dd8c700505145a2a484eca0669866076fe02942fba25d0010bb2610d8f2c3bec",
+    "essai-08-macos-nobel/rejeu/pyyaml-verrou.txt": "21a2e2ed7b5115d3a54678ee2b2f7c00a9afb7f033d8849b133bbb4001473891",
+    "docs/benchmark-evaluation/EXPERIMENTAL-PROTOCOL.md": "74330a7fc4f1cd9a58225198557017ceae73d811125e1796123d11b739bfaa70",
+    "docs/benchmark-evaluation/GENERATION-PARAMETERS.md": "e0d7d84d3eeca1fd698b8c7cde5c3acc87664113385c8bb6be6bf76306df8aeb",
+    "docs/benchmark-evaluation/METRICS.md": "566fab25f9fbab2ba6f7166fb778e03cfe2328c926562a280b70cddd9dc332dc",
+    "docs/benchmark-evaluation/PARAMETER-METRIC-MATRIX.md": "15a3cd2538156c8d5e21c9435c5121de0d8dbf7035e61c654de34c70db0a57a4",
+    "docs/benchmark-evaluation/RELATED-WORK.md": "06d022e2bf43720ffba52091465f8c352b581c163452ed5c4697261a001fbc5a",
+    "docs/benchmark-evaluation.md": "8c836f39c30ccd14a7dcfc9f8980dbff95af2219f7ec1c8824a313ece435815a",
+    "docs/canonical-verbalisation.md": "09e68551380a525ef29c0a294786248bc6a54c4ecccb99417962065a8dcff8c3",
+    "docs/catalogue.md": "1c8d43cf607cf746aa700a5640c5e4e3d219d642b589b01e2c18886a5d4e5671",
+    "docs/checkpoints/2026-11-26-git-report.md": "1a43ee6ff9c14812b08efc1b9a32866b821853993fb5e21471b96b71d1b3cdf2",
+    "docs/checkpoints/2026-11-26.md": "648870c944fe3a3458dd45a5bc2ab7da670d55de8ae1494240afb1d966beb7dc",
+    "docs/checkpoints/2026-11-27-git-report.md": "eaa60d5aa807ad7b1d0169d1abc4ddf1f73b6584e34bb59a70759257a1908a4f",
+    "docs/checkpoints/2026-11-27.md": "f5f89d7286c0409df425d2cc2695bf7289e77fb7e2cad0e26c1d36e492b8f585",
+    "docs/checkpoints/2026-11-30.md": "bc55de8a1c659d7fc70a205a199fd7a01a262a3dec24a8ba5c5d5d68f6e114dd",
+    "docs/explorer.md": "342f828608e2ef66d11e5d37b19e1f3e4b120e5a46970f932aac64aaf688a060",
+    "docs/question-role-assignment.md": "f7de908a1bb1c418b22b4212106c1d2473bfa2b65780118be6ed889dc3846fa7",
+    "docs/question-templates.md": "d8ad4c67ea31dbbf17a183ecf4e5443ccbdbdc8152b036d67a0fc65d6e5f119e",
+    "docs/resources-track.md": "a00d1ca68ee8c07f8ac339d2bce747dc373531f0d588b7b9162c2d095c53edda",
+    "docs/sampling.md": "d8dff688f66fd56e0f4c5c58e0ac893492462da445b733235855b75e8b8ca766",
+    "docs/template-instantiation.md": "c130241e3ee4c57a7d64a08f91d76185278c2c2d232966b15bb21b8737394924",
+    "essai-12-C-bis-benchmark-evaluation/A-metrics/manifest.json": "117fecc88a8077a615d3f8282804eac61fa6853b66b66b78fad5b6a9c5365bcc",
+    "essai-12-C-bis-benchmark-evaluation/B-sensitivity/manifest.json": "7064dad762a58a3e49fe931534186d32d3755a3165ac91c78def04a96702e810",
+    "essai-12-C-bis-benchmark-evaluation/C-capacity-aware-composer/manifest.json": "6bd3c9a96061bf2a4d1ad669d1b66a98ac09aeb56502a4be44062b6ef50bc104",
+    "essai-12-competency-questions/12-A-template-model/manifest.json": "dbcec881c5e66e7ed8edc6c182fba5c8c66816a08bd313b29dbd977745465ef4",
+    "essai-12-competency-questions/12-B-role-assignment/manifest.json": "232206ece57a1441f0bef2f6b2ba4f366ddb0f057e2dd6499fc6a8ac3033bb21",
+    "essai-12-competency-questions/12-C-instantiation/manifest.json": "e1703c0c44beb9a16c8576fe489d58121a6da4e4099cd1c08b33af069ed28916",
+    "essai-12-competency-questions/12-D-canonical-verbalisation/manifest.json": "c8b3732622be8468d4870a7ebc5ea1d4ff90c574948a64661b0636c10b643478"
+  },
+  "artifact_hashes_relative_to_audit": {
+    "ARCHITECTURE.md": "993eb7fc1fa41d7cc79d171b023da717dfa0f19cc2d860f85438f9992c242f5a",
+    "COMPTE-RENDU.md": "a2fabdc2519c706024549660f85a56044bcc020f7c53617aec8f9b57f6a05555",
+    "DEPENDENCIES.md": "48258e1c81165ab9c4d57b5d580eb2d12421041c3789fd034ffc81ba340af0bc",
+    "DEVELOPMENT-PLAN.md": "0cf3cbdb06a76e410b18fe19d63942a3723b18551fdfe0bf4aeb84ab134a2cca",
+    "IMPLEMENTATION-GAP.md": "1541d9fc361ffc9bed96f254a3380f8b03c8a5400a82501964cd2450aaa98062",
+    "IMPLEMENTATION-MATRIX.csv": "2c5b0b3cd281f9822ad1d4664e2ce87946054fa095959037171f56e3360a41b1",
+    "IMPLEMENTATION-MATRIX.json": "af7f3cba773992013b770f9b5998064249124a054af3d2628aab6a2ba7b09869",
+    "NOTE-ESWC.md": "ed0fa81251e43dfa744035ef5da1ef2aaa995a9a9f523c15b35894a3ce4c1e51",
+    "OPEN-DECISIONS.md": "28a57ba93a081e912f9fddfddd71af0fcce4c0672b2fd4a67fdc6d9fb4c5e2fe",
+    "outputs/12a-12b-replay.log": "47f479ab50cd161afdb9d4d3c0ce2764a1889c1de328c5ae340a1cba0a1fd9c3",
+    "outputs/12c-replay.log": "a06f6567af7b51718b392147f761125d0b2194b9a7bbe35752370f01b3f269cf",
+    "outputs/12d-byte-clean.log": "cea25c34c6bd7dcc71c25c8d1e0e1bbd8c571c334af2d8c2f7bb45d195b90e67",
+    "outputs/12d-byte-replay.log": "82db7b08b3918d569357c9d72880f6b6fca54c59b706d672214931d1768cefc5",
+    "outputs/12d-byte-retry.log": "7f579a7f41156e5842e7edf307802e8f3f1e092e82663fa03ed2ad9a76f999b0",
+    "outputs/12d.log": "0082dffe991f874ed118f0ef73c7f3d37eafdd3b82aff5df2ab1827c89875732",
+    "outputs/bis-a-portfolios.log": "e01918322695ed6ae9e3fc00cb19c26ddf61a5685ec8fb29608cbd2432bdaf33",
+    "outputs/bis-a-references.log": "695347a47419f9871d0499f49153c77eb88d812397fb89155c8fdcffdce04bb8",
+    "outputs/bis-a.log": "f23d2a68e0ad752b340a5121bbc3c239d8ad866cb4bf8da669a840360a5f8811",
+    "outputs/bis-b-comparison.log.gz": "4895880ed45f4df3707d6540b47c53ac5a31a85eb9e8ac1627ae69c334f974da",
+    "outputs/bis-b-reproduction.log": "69451a2daf54e42d25f25f6615936131dadbffdb0a8419cae7c1163d7df9ae98",
+    "outputs/bis-b.log": "c37411ed6d1fa00dabf8abe371832029d7a43216627912d8849e2660209bc21e",
+    "outputs/bis-c-rdf.log": "108bed117b220f728e51e4dc5b7621d541a6bac5e077f72ff01b9c60756071c3",
+    "outputs/bis-c-regenerate.log.gz": "c004f6ed1bc102af04b938caec59cdf2170543ac22cf6f6b64494d1919dfcb6d",
+    "outputs/bis-c-resume.log.gz": "6027c57555b4d7acb6180fc806f077be54677d9ed38431509b5f700e124e7c20",
+    "outputs/bis-c-resume.py": "e27a1a7ad5f04f9557870d496604a9c0d84df62ed60cb22690faf86d3e94e0a3",
+    "outputs/bis-c.log": "45ebe58234d1811316116ea267c81a1c6817c3a889f61b6700c3f6ad9f937ddd",
+    "outputs/build.log": "7ae74777c462c3765548041656f977dfaa57e1c8eed8532268022b25adcc6519",
+    "outputs/cli.log": "7bf4819c507f8b6390eb21e84028f9471813dbc62317fa0e9ced30372945a172",
+    "outputs/compare-replays.log": "c2e4329002a0f0205525b5b155c6fd94bf9eb322f5f94199417cfa1801bdbb22",
+    "outputs/compare-replays.py": "4cac0950134b374f0b55f1941a6674c1ae886f5f1e9837d17cc9761f0c1eadf6",
+    "outputs/composer-plans.log": "f0a21503b5d947a20aa304ab93b99f0b46396a4db5712a64bd153b523d827fc4",
+    "outputs/composer.log": "98ae9e3ff5048ebef8184ca4a415f2d64acd52604bef54ec17d21e8ce944264d",
+    "outputs/environment-details.log": "d9e3d829253a179483979bbc96c1fe99d0c355766a3bd6287570553ca467932d",
+    "outputs/environment-details.py": "0dcf55a0098b9a7c774fa58c6fd2f2de4b4e21ba8f8b158d905ebcc2e970059a",
+    "outputs/git-ancestor.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/git-checkpoint-diff.log": "e82a324fc33016308a1adb59b0a87e05f77f9d73daefead821fe98f425cc11ef",
+    "outputs/git-checkpoints.log": "32f19c7ae85c7bf5883086feada89ec9c6906d95ebc03f2cfe7ab86f3e09e539",
+    "outputs/git-head.log": "c5f3b4de04b388156e263b29543872ec0266dc2cbfed168887c65bb03a58d3ba",
+    "outputs/git-log.log": "5acf85dee6e4f3962fd7a9cebb9e49bc73b73d29a5286facbbb47a5b250d6332",
+    "outputs/git-status.log": "47727ac323b425cea65576cf57aaa5c9dfea590afbdd5400e22e9261b38ea6e5",
+    "outputs/git-tags.log": "8e9bd8347b55a4c65609de51341b5f2327226616a4484271a48017c624304093",
+    "outputs/historical-05.log": "f14badb326152ce3ad64175743a852ce97e65e748bd843ebb5d7992fb6221900",
+    "outputs/historical-06.log": "5adc0fd02e1b4d463f817781cebf2c68e58fed8cfaee024096eff500a9c7561f",
+    "outputs/historical-07.log": "55ef4db7d21627c7f14db78eb09cbb0328227ed446aa84da3c4017d535a10116",
+    "outputs/historical-full.log": "c4c9e5ea8233635e0c62ead33ed73bb105e2531f355ff26e25639d6df1d54613",
+    "outputs/instantiate-cli.log": "01c81418444393fbaeb8640520ff3e6359c7729e6a46061a67855f6645e8570c",
+    "outputs/integrity-build.log": "9f61aae2f607c7b1d7f4cc97bda9dc4fd8d4abfcf437373de188a148c732900d",
+    "outputs/integrity-build.py": "a3b44bfde4a827f71718c65faf7b7ccbf1362334615791eb2b13fc37cb14a1bf",
+    "outputs/lock.log": "a2428ed4ae02d9dbfff2895449321f5a297182c3fd189cddfe630c6e0fa76747",
+    "outputs/package.log": "e9dd8507f4bf0c6f42458e41aea833ad0bd3f6127272335eee9bf4d58541ed67",
+    "outputs/platform.log": "5ec842921be5982d78987a624cc8215520ac060c7e2979c6eaf6631225047020",
+    "outputs/poetry.log": "e77510a6fa00bfbf753c43850ff8c8ff77d5d93bdd6c155dfaf4a6dcf5d7e975",
+    "outputs/python.log": "5b3e43dc38ca01e3f5a7854ba50d4330864b0c1e0f646650b2c78cf072acc366",
+    "outputs/rdf.log": "ed168794d9d7df063a415e5653b0e30779b6004fefbae2a84b96cfbad461d62a",
+    "outputs/suite-essai-05-q2forge.log": "b87d4e0998e6c6c2c19b92a56057ea04f4351656d253bb440ec64c1deede3588",
+    "outputs/suite-essai-06-q2forge-ontology.log": "86a995dccd0a183538ca69920728ebb0ab1736d30280b9178c7e7e43eac12df8",
+    "outputs/suite-essai-07-q2forge-diagnostic.log": "62203b69ec22c6de842d9c1fbfed8a5819546a51684a786206e6a029c73a8b95",
+    "outputs/suite-essai-08-macos-nobel-nobel.log": "399da5fbac305df86fdfa0e24a1c49cf4cecca5cdd48a0b05f06e23f4801d25c",
+    "outputs/suite-essai-08-macos-nobel-reconstruction-nobel.log": "0d773030f8f5c1b03f9a3b55d0164f35e279a0cbfcb20fb544b18712e9689dda",
+    "outputs/suite-essai-09-pattern-extraction-characteristic-sets.log": "736e79ac13c11e85be46322295611fd7784e3ad6c84eef0f58de4308e59e6fa2",
+    "outputs/suite-essai-09-pattern-extraction-multicentres.log": "af3471f61b1900df71080da63d2b15b19c3ec26027d2ac5a196e45558a864ccf",
+    "outputs/suite-essai-09-pattern-extraction-shexer.log": "9e67d36544a51ca262ba618ba32eb76868826cde0748517cf919b0784845fb3d",
+    "outputs/suite-tests.log": "7ac1ef6aeb28a4249a0ff9d2c9d9a0430a462963ca0dabdc674a183c5cf98e33",
+    "outputs/targeted-union.log": "cf06923a777de23c11e7e72e753d6dd3ae59e9e0ad29bc78de2fc2b9bfb93b0a",
+    "outputs/targeted-union.py": "b4709e5b93d13564de6bbedbde01e127efe2e5fab603f2297cdd120166e2cf24",
+    "outputs/yaml.log": "520780e9cfcf7e22eca40ca9874271079756a9efb51f992204985790ff117d2c",
+    "resultats.json": "f1c8c6bf125167b9269f3f56c8b560795ac0db1e4318373aaa82981d747663a1"
+  },
+  "derived_builds": {
+    "enabling_kgrag-0.1.0-py3-none-any.whl": "4d8df3c6acd02347abf76691becb0570c24bb19496bae875a2a9812f4f47601d",
+    "enabling_kgrag-0.1.0.tar.gz": "fe74e3a366858741502729aa1e647383375554263ce1c92fc1120df0ce7d3f5f"
+  },
+  "commands": [
+    {
+      "id": "12a-12b-replay",
+      "argv": [
+        "bash",
+        "-c",
+        "\"$1\" \"$2\" && \"$1\" \"$3\"",
+        "audit",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-competency-questions/12-A-template-model/controles/rejouer.py",
+        "essai-12-competency-questions/12-B-role-assignment/controles/rejouer.py"
+      ],
+      "cwd": "/tmp/kgrag-12d-clean.IQtZMy",
+      "returncode": 0,
+      "duration_seconds": 131.273,
+      "log": "outputs/12a-12b-replay.log"
+    },
+    {
+      "id": "12c-replay",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-competency-questions/12-C-instantiation/controles/rejouer.py"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 115.716,
+      "log": "outputs/12c-replay.log"
+    },
+    {
+      "id": "12d-byte-clean",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-competency-questions/12-D-canonical-verbalisation/controles/reproductibilite.py"
+      ],
+      "cwd": "/tmp/kgrag-12d-clean.IQtZMy",
+      "returncode": 0,
+      "duration_seconds": 6.189,
+      "log": "outputs/12d-byte-clean.log"
+    },
+    {
+      "id": "12d-byte-replay",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-competency-questions/12-D-canonical-verbalisation/controles/reproductibilite.py"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 1,
+      "duration_seconds": 1.163,
+      "log": "outputs/12d-byte-replay.log"
+    },
+    {
+      "id": "12d-byte-retry",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-competency-questions/12-D-canonical-verbalisation/controles/reproductibilite.py"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 1,
+      "duration_seconds": 8.121,
+      "log": "outputs/12d-byte-retry.log"
+    },
+    {
+      "id": "12d",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-competency-questions/12-D-canonical-verbalisation/controles/verifier.py",
+        "-v"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 2.11,
+      "log": "outputs/12d.log"
+    },
+    {
+      "id": "bis-a-portfolios",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/A-metrics/controles/rejouer.py"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 8.494,
+      "log": "outputs/bis-a-portfolios.log"
+    },
+    {
+      "id": "bis-a-references",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/A-metrics/controles/references.py"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 4.569,
+      "log": "outputs/bis-a-references.log"
+    },
+    {
+      "id": "bis-a",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/A-metrics/controles/verifier.py",
+        "-v"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 0.719,
+      "log": "outputs/bis-a.log"
+    },
+    {
+      "id": "bis-b-comparison",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/B-sensitivity/controles/comparer.py"
+      ],
+      "cwd": "/tmp/kgrag-12d-clean.IQtZMy",
+      "returncode": 0,
+      "duration_seconds": 144.789,
+      "log": "outputs/bis-b-comparison.log.gz"
+    },
+    {
+      "id": "bis-b-reproduction",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/B-sensitivity/controles/reproduire_population.py"
+      ],
+      "cwd": "/tmp/kgrag-12d-clean.IQtZMy",
+      "returncode": 0,
+      "duration_seconds": 48.743,
+      "log": "outputs/bis-b-reproduction.log"
+    },
+    {
+      "id": "bis-b",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/B-sensitivity/controles/verifier.py",
+        "-v"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 44.549,
+      "log": "outputs/bis-b.log"
+    },
+    {
+      "id": "bis-c-rdf",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/C-capacity-aware-composer/controles/verifier.py",
+        "--rdf"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 6.101,
+      "log": "outputs/bis-c-rdf.log"
+    },
+    {
+      "id": "bis-c-regenerate",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/C-capacity-aware-composer/controles/rejouer.py"
+      ],
+      "cwd": "/tmp/kgrag-12d-clean.IQtZMy",
+      "returncode": null,
+      "duration_seconds": 300.018,
+      "log": "outputs/bis-c-regenerate.log.gz"
+    },
+    {
+      "id": "bis-c-resume",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/tmp/essai13-resume-bis-c.py",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-13-implementation-gap-analysis/outputs/bis-c-regenerate.log"
+      ],
+      "cwd": "/tmp/kgrag-12d-clean.IQtZMy",
+      "returncode": 0,
+      "duration_seconds": 226.553,
+      "log": "outputs/bis-c-resume.log.gz"
+    },
+    {
+      "id": "bis-c",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/C-capacity-aware-composer/controles/verifier.py",
+        "-v"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 5.133,
+      "log": "outputs/bis-c.log"
+    },
+    {
+      "id": "build",
+      "argv": [
+        "poetry",
+        "build",
+        "--output",
+        "/tmp/kgrag-essai13.JkbiVT/dist"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 4.498,
+      "log": "outputs/build.log"
+    },
+    {
+      "id": "cli",
+      "argv": [
+        "poetry",
+        "run",
+        "enabling-kgrag",
+        "--help"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 1.886,
+      "log": "outputs/cli.log"
+    },
+    {
+      "id": "compare-replays",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-13-implementation-gap-analysis/outputs/compare-replays.py",
+        "/tmp/kgrag-essai13.JkbiVT",
+        "/tmp/kgrag-12d-clean.IQtZMy"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 0.888,
+      "log": "outputs/compare-replays.log"
+    },
+    {
+      "id": "composer-plans",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-11-dataset-composer/rejouer.py",
+        "--output",
+        "/tmp/kgrag-essai13.JkbiVT/composer-replay"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 36.263,
+      "log": "outputs/composer-plans.log"
+    },
+    {
+      "id": "composer",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-11-dataset-composer/controles/verifier.py",
+        "-v"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 8.555,
+      "log": "outputs/composer.log"
+    },
+    {
+      "id": "environment-details",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/tmp/essai13-meta.py"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 0.134,
+      "log": "outputs/environment-details.log"
+    },
+    {
+      "id": "git-ancestor",
+      "argv": [
+        "git",
+        "merge-base",
+        "--is-ancestor",
+        "9dc970ba00facf8cefe137e46b877dd595330e69",
+        "HEAD"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 0.111,
+      "log": "outputs/git-ancestor.log"
+    },
+    {
+      "id": "git-checkpoint-diff",
+      "argv": [
+        "git",
+        "diff",
+        "--stat",
+        "9dc970b",
+        "HEAD"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 0.041,
+      "log": "outputs/git-checkpoint-diff.log"
+    },
+    {
+      "id": "git-checkpoints",
+      "argv": [
+        "git",
+        "tag",
+        "--list",
+        "--format=%(refname:short) %(*objectname)"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 0.039,
+      "log": "outputs/git-checkpoints.log"
+    },
+    {
+      "id": "git-head",
+      "argv": [
+        "git",
+        "rev-parse",
+        "HEAD"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 0.027,
+      "log": "outputs/git-head.log"
+    },
+    {
+      "id": "git-log",
+      "argv": [
+        "git",
+        "log",
+        "-5",
+        "--oneline"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 0.141,
+      "log": "outputs/git-log.log"
+    },
+    {
+      "id": "git-status",
+      "argv": [
+        "git",
+        "status",
+        "-sb"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 0.141,
+      "log": "outputs/git-status.log"
+    },
+    {
+      "id": "git-tags",
+      "argv": [
+        "git",
+        "tag",
+        "-l"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 0.027,
+      "log": "outputs/git-tags.log"
+    },
+    {
+      "id": "historical-full",
+      "argv": [
+        "env",
+        "AUDIT_YAML_PATH=/tmp/kgrag-essai13.JkbiVT/locked-yaml",
+        "bash",
+        "essai-11-dataset-composer/controles/historique.sh"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 26.303,
+      "log": "outputs/historical-full.log"
+    },
+    {
+      "id": "instantiate-cli",
+      "argv": [
+        "poetry",
+        "run",
+        "python",
+        "-m",
+        "enabling_kgrag.templates.instantiate_cli",
+        "--help"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 1.687,
+      "log": "outputs/instantiate-cli.log"
+    },
+    {
+      "id": "integrity-build",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/tmp/essai13-integrity.py",
+        "/tmp/kgrag-essai13.JkbiVT"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 0.454,
+      "log": "outputs/integrity-build.log"
+    },
+    {
+      "id": "lock",
+      "argv": [
+        "poetry",
+        "check",
+        "--lock"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 1.787,
+      "log": "outputs/lock.log"
+    },
+    {
+      "id": "package",
+      "argv": [
+        "poetry",
+        "run",
+        "python",
+        "-c",
+        "from importlib.metadata import version; print(version(\"enabling-kgrag\"))"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 1.735,
+      "log": "outputs/package.log"
+    },
+    {
+      "id": "platform",
+      "argv": [
+        "sw_vers"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 0.132,
+      "log": "outputs/platform.log"
+    },
+    {
+      "id": "poetry",
+      "argv": [
+        "poetry",
+        "--version"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 1.094,
+      "log": "outputs/poetry.log"
+    },
+    {
+      "id": "python",
+      "argv": [
+        "poetry",
+        "run",
+        "python",
+        "--version"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 1.645,
+      "log": "outputs/python.log"
+    },
+    {
+      "id": "rdf",
+      "argv": [
+        "poetry",
+        "run",
+        "python",
+        "-c",
+        "import rdflib; print(rdflib.__version__)"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 0,
+      "duration_seconds": 2.164,
+      "log": "outputs/rdf.log"
+    },
+    {
+      "id": "suite-essai-05-q2forge",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "essai-05-q2forge",
+        "-v"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 0.617,
+      "log": "outputs/suite-essai-05-q2forge.log"
+    },
+    {
+      "id": "suite-essai-06-q2forge-ontology",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "essai-06-q2forge-ontology",
+        "-v"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 1,
+      "duration_seconds": 0.239,
+      "log": "outputs/suite-essai-06-q2forge-ontology.log"
+    },
+    {
+      "id": "suite-essai-07-q2forge-diagnostic",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "essai-07-q2forge-diagnostic",
+        "-v"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 1,
+      "duration_seconds": 0.399,
+      "log": "outputs/suite-essai-07-q2forge-diagnostic.log"
+    },
+    {
+      "id": "suite-essai-08-macos-nobel-nobel",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "essai-08-macos-nobel/nobel",
+        "-v"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 0.392,
+      "log": "outputs/suite-essai-08-macos-nobel-nobel.log"
+    },
+    {
+      "id": "suite-essai-08-macos-nobel-reconstruction-nobel",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "essai-08-macos-nobel/reconstruction-nobel",
+        "-v"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 1.146,
+      "log": "outputs/suite-essai-08-macos-nobel-reconstruction-nobel.log"
+    },
+    {
+      "id": "suite-essai-09-pattern-extraction-characteristic-sets",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "essai-09-pattern-extraction/characteristic-sets",
+        "-v"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 5.663,
+      "log": "outputs/suite-essai-09-pattern-extraction-characteristic-sets.log"
+    },
+    {
+      "id": "suite-essai-09-pattern-extraction-multicentres",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "essai-09-pattern-extraction/multicentres",
+        "-v"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 4.014,
+      "log": "outputs/suite-essai-09-pattern-extraction-multicentres.log"
+    },
+    {
+      "id": "suite-essai-09-pattern-extraction-shexer",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "essai-09-pattern-extraction/shexer",
+        "-v"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 0.836,
+      "log": "outputs/suite-essai-09-pattern-extraction-shexer.log"
+    },
+    {
+      "id": "suite-tests",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-v"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 14.897,
+      "log": "outputs/suite-tests.log"
+    },
+    {
+      "id": "targeted-union",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/tmp/essai13-union.py"
+      ],
+      "cwd": "/tmp/kgrag-essai13.JkbiVT",
+      "returncode": 0,
+      "duration_seconds": 6.995,
+      "log": "outputs/targeted-union.log"
+    },
+    {
+      "id": "yaml",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "-c",
+        "import yaml; print(yaml.__version__)"
+      ],
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "returncode": 1,
+      "duration_seconds": 0.132,
+      "log": "outputs/yaml.log"
+    }
+  ],
+  "setup": "Replay directories are temporary git archive HEAD extractions. Local ignored Nobel inputs were supplied as read-only-use symlinks. The existing macOS virtual environment supplied the interpreter and editable package. The historical driver creates its own archive at 5563e16 with a cached, hash-verified wheel on its temporary PYTHONPATH. For replay, substitute local paths for historical absolute paths; archived diagnostics are under outputs/.",
+  "unavailable_work_documents": [
+    "RESEARCH-POSITIONING.md",
+    "RESEARCH-GAPS.md",
+    "BENCHMARK-SELECTION.md",
+    "COMPARATIVE-MATRIX.md"
+  ],
+  "raw_logs": "Large logs are losslessly gzip-compressed. SHA-256 covers stored bytes. The manifest excludes its own digest."
+}

@@ -60,3 +60,15 @@
 /essai-12-C-bis-benchmark-evaluation/B-sensitivity/traces/figures.log -whitespace -text
 /essai-12-C-bis-benchmark-evaluation/C-capacity-aware-composer/traces/capture-app.log -whitespace -text
 /essai-12-competency-questions/12-D-canonical-verbalisation/annotation-humaine.csv whitespace=cr-at-eol -text
+
+# Preserve the manifest hashes of the Essais 13 and 14 archives.
+/essai-13-implementation-gap-analysis/IMPLEMENTATION-MATRIX.csv whitespace=cr-at-eol -text
+/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/IMPLEMENTATION-MATRIX-v2.csv whitespace=cr-at-eol -text
+/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/IMPLEMENTATION-MATRIX-v3.csv whitespace=cr-at-eol -text
+/essai-14-formal-framework-alignment/14-C-capacity-and-composition/IMPLEMENTATION-MATRIX-v4.csv whitespace=cr-at-eol -text
+/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/HUMAN-ANNOTATION.csv whitespace=cr-at-eol -text
+/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/IMPLEMENTATION-MATRIX-v5.csv whitespace=cr-at-eol -text
+/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/controles/with_ollama.sh -whitespace -text
+/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/ollama-local-server.log -whitespace -text
+/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/ollama-prompt-v1-server.log -whitespace -text
+/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/ollama-smoke-server.log -whitespace -text

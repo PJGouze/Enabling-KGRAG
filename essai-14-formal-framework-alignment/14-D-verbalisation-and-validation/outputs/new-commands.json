@@ -1,0 +1,56 @@
+[
+  {
+    "name": "synthetic",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/controles/test_pipeline.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "seconds": 2.643,
+    "scope": "current",
+    "log": "outputs/synthetic.log"
+  },
+  {
+    "name": "study",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/controles/experiment.py",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/study.json.gz"
+    ],
+    "returncode": 0,
+    "seconds": 8.543,
+    "scope": "current",
+    "log": "outputs/study.log"
+  },
+  {
+    "name": "study-seed191",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "env",
+      "PYTHONHASHSEED=191",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/controles/experiment.py",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/study-seed191.json.gz"
+    ],
+    "returncode": 0,
+    "seconds": 8.543,
+    "scope": "current",
+    "log": "outputs/study-seed191.log"
+  },
+  {
+    "name": "reproducibility",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "cmp",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/study.json.gz",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/study-seed191.json.gz"
+    ],
+    "returncode": 0,
+    "seconds": 0.015,
+    "scope": "current",
+    "log": "outputs/reproducibility.log"
+  }
+]

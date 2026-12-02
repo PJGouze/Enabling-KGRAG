@@ -34,3 +34,35 @@ The grammar supports rooted trees with directed noun-role clauses and coordinate
 ## Results and statuses
 
 The [JSON Schema](../src/enabling_kgrag/verbalisation/schema.json) distinguishes `generated`, `ambiguous`, `insufficient_lexicalisation`, `unsupported` and `error`. A formal description uses RDF terms and conjunction syntax and remains in its own field. Generated questions carry `linguistic_validation: "not_evaluated"`. The [pilot report](../essai-12-competency-questions/12-D-canonical-verbalisation/COMPTE-RENDU.md) documents lexical attrition, the independent frame check and the two-reviewer annotation sheet. See the [scientific metrics](benchmark-evaluation/METRICS.md) for linguistic evaluation definitions.
+
+## Verified multivariable workflow (14-D)
+
+The historical canonical command remains available. The separate
+`enabling-kgrag validate-questions` command consumes 0.3.0 references or the
+`selected` entries of a verified Composer report. Pass `--kg`, `--instances`,
+one or more `--template` paths, `--config` and `--output`. A template path may
+contain an individual template or a template catalogue. Optional `--ontology`
+adds local lexical annotations. The corresponding Python API is
+`verbalisation.workflow.generate`.
+
+The config contains a `pipeline` object with `mode`, `formulations`,
+`max_attempts` and `seed`, and a `backend` object. The default backend produces
+controlled English. A cached Ollama model can be selected with
+`{"kind":"ollama","model":"gemma3:1b","endpoint":"http://127.0.0.1:11434"}`.
+Only loopback is accepted. The adapter checks the locally listed model before
+generation and never pulls it. The generator receives the answer-blind frame,
+authorized lexical context and sanitized repair diagnostics.
+
+The independent parser sees the question and a public label context.
+The validator compares the reconstructed contract with the native contract
+and reports canonical identity, demonstrated equivalence, semantic difference
+or an indeterminate outcome. The textual obligation check is defined for the
+controlled surface grammar. Free-text acceptance is deliberately conservative.
+
+In the verified Composer panel, a formal selection exposes **Question generation
+and review**. Choose automatic, semi-automatic or systematic mode. Human review
+records naturalness before displaying the frame, then records fidelity and an
+independent decision. A correction is revalidated and queued as a new variant.
+The CLI equivalent is `review-questions`, using the same KG, instances and
+templates plus a prior report and an action JSON. The action records instance
+and variant IDs, reviewer and role, decision, ratings and active person-time.

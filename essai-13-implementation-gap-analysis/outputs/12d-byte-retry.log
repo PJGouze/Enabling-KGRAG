@@ -1,0 +1,6 @@
+Pilot 60 {'generated': 38, 'unsupported': 12, 'insufficient_lexicalisation': 9, 'ambiguous': 1} references 27 {'generated': 22, 'ambiguous': 5}
+Traceback (most recent call last):
+  File "/private/tmp/kgrag-essai13.JkbiVT/essai-12-competency-questions/12-D-canonical-verbalisation/controles/reproductibilite.py", line 26, in <module>
+    assert before == after, [str(path) for path in before if before[path] != after.get(path)]
+           ^^^^^^^^^^^^^^^
+AssertionError: ['resultats.json', 'annotation-humaine.csv', 'frames/pilot.json', 'questions/pilot.json', 'traces/lexicalisation-pilot.json']

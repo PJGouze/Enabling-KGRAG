@@ -1,0 +1,14 @@
+[
+  {
+    "name": "bis-a-initial",
+    "cwd": "/tmp/kgrag14a.DYMUmu",
+    "command": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "essai-12-C-bis-benchmark-evaluation/A-metrics/controles/verifier.py",
+      "-v"
+    ],
+    "returncode": 1,
+    "seconds": 0.566,
+    "log": "outputs/bis-a-initial.log"
+  }
+]

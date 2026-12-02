@@ -12,6 +12,7 @@ from enabling_kgrag.sampling import (
 )
 from .graph_view import thumbnail
 from .capacity import render as render_capacity
+from .controlled_composer import render as render_verified
 
 
 def reset_composer(state):
@@ -173,3 +174,4 @@ def render(catalogue, state, inspect, toggle, recount):
 
     st.divider()
     render_capacity(catalogue, state, prefix)
+    render_verified(catalogue, state, prefix)

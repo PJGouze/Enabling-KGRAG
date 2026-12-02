@@ -1,0 +1,9 @@
+test_controles_reference (test_diagnostic.Diagnostic.test_controles_reference) ... ok
+test_diffs_et_sources_archives (test_diagnostic.Diagnostic.test_diffs_et_sources_archives) ... ok
+test_ne_touche_que_le_prologue (test_diagnostic.Diagnostic.test_ne_touche_que_le_prologue) ... ok
+test_preuve_native_est_un_surensemble (test_diagnostic.Diagnostic.test_preuve_native_est_un_surensemble) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.005s
+
+OK

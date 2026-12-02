@@ -1,0 +1,1322 @@
+{
+  "studies": {
+    "controlled": {
+      "automatic": {
+        "accepted_formulations": 124,
+        "accepted_instances": 62,
+        "attempts": 218,
+        "automatic_decisions": {
+          "accept": 124
+        },
+        "distributions": {
+          "answer_arity": {
+            "accepted": {
+              "1": 28,
+              "2": 16,
+              "3": 18
+            },
+            "deficit": {
+              "1": 37,
+              "2": 10,
+              "3": 0
+            },
+            "selected": {
+              "1": 65,
+              "2": 26,
+              "3": 18
+            },
+            "verbalized": {
+              "1": 28,
+              "2": 16,
+              "3": 18
+            }
+          },
+          "answerability": {
+            "accepted": {
+              "positive": 58,
+              "verified_negative": 4
+            },
+            "deficit": {
+              "positive": 10,
+              "verified_negative": 37
+            },
+            "selected": {
+              "positive": 68,
+              "verified_negative": 41
+            },
+            "verbalized": {
+              "positive": 58,
+              "verified_negative": 4
+            }
+          },
+          "directed_topology_id": {
+            "accepted": {
+              "dtop-v1-a4461d28b925a9223db1eb67": 16,
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 16,
+              "dtop-v1-c0f134c25dd2290401c08f00": 30
+            },
+            "deficit": {
+              "dtop-v1-a4461d28b925a9223db1eb67": 0,
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 0,
+              "dtop-v1-c0f134c25dd2290401c08f00": 47
+            },
+            "selected": {
+              "dtop-v1-a4461d28b925a9223db1eb67": 16,
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 16,
+              "dtop-v1-c0f134c25dd2290401c08f00": 77
+            },
+            "verbalized": {
+              "dtop-v1-a4461d28b925a9223db1eb67": 16,
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 16,
+              "dtop-v1-c0f134c25dd2290401c08f00": 30
+            }
+          },
+          "family_id": {
+            "accepted": {
+              "family-v1-cycle": 16,
+              "family-v1-direct": 16,
+              "family-v1-star": 30
+            },
+            "deficit": {
+              "family-v1-cycle": 0,
+              "family-v1-direct": 0,
+              "family-v1-star": 47
+            },
+            "selected": {
+              "family-v1-cycle": 16,
+              "family-v1-direct": 16,
+              "family-v1-star": 77
+            },
+            "verbalized": {
+              "family-v1-cycle": 16,
+              "family-v1-direct": 16,
+              "family-v1-star": 30
+            }
+          },
+          "ga_size": {
+            "accepted": {
+              "0": 4,
+              "1": 15,
+              "12": 4,
+              "13": 3,
+              "16": 1,
+              "18": 3,
+              "2": 1,
+              "24": 1,
+              "28": 1,
+              "4": 15,
+              "8": 14
+            },
+            "deficit": {
+              "0": 37,
+              "1": 0,
+              "12": 1,
+              "13": 0,
+              "16": 1,
+              "18": 0,
+              "2": 0,
+              "24": 1,
+              "28": 0,
+              "4": 0,
+              "400": 1,
+              "488": 1,
+              "576": 1,
+              "60": 2,
+              "792": 1,
+              "8": 0,
+              "96": 1
+            },
+            "selected": {
+              "0": 41,
+              "1": 15,
+              "12": 5,
+              "13": 3,
+              "16": 2,
+              "18": 3,
+              "2": 1,
+              "24": 2,
+              "28": 1,
+              "4": 15,
+              "400": 1,
+              "488": 1,
+              "576": 1,
+              "60": 2,
+              "792": 1,
+              "8": 14,
+              "96": 1
+            },
+            "verbalized": {
+              "0": 4,
+              "1": 15,
+              "12": 4,
+              "13": 3,
+              "16": 1,
+              "18": 3,
+              "2": 1,
+              "24": 1,
+              "28": 1,
+              "4": 15,
+              "8": 14
+            }
+          },
+          "undirected_topology_id": {
+            "accepted": {
+              "utop-v1-29f4cbc0908b1715e5c2c86c": 16,
+              "utop-v1-9a3c93ca599049109a5ce144": 30,
+              "utop-v1-9dfbe6254aad8293b3354acb": 16
+            },
+            "deficit": {
+              "utop-v1-29f4cbc0908b1715e5c2c86c": 0,
+              "utop-v1-9a3c93ca599049109a5ce144": 47,
+              "utop-v1-9dfbe6254aad8293b3354acb": 0
+            },
+            "selected": {
+              "utop-v1-29f4cbc0908b1715e5c2c86c": 16,
+              "utop-v1-9a3c93ca599049109a5ce144": 77,
+              "utop-v1-9dfbe6254aad8293b3354acb": 16
+            },
+            "verbalized": {
+              "utop-v1-29f4cbc0908b1715e5c2c86c": 16,
+              "utop-v1-9a3c93ca599049109a5ce144": 30,
+              "utop-v1-9dfbe6254aad8293b3354acb": 16
+            }
+          }
+        },
+        "generated_formulations": 124,
+        "generation_statuses": {
+          "generated": 124,
+          "unsupported": 94
+        },
+        "human": {
+          "adjudication_seconds": 0,
+          "correction_rate": null,
+          "correction_seconds": 0,
+          "decision_agreement": null,
+          "decision_kappa": null,
+          "events": 0,
+          "human_accepted": 0,
+          "independent_pairs": 0,
+          "mean_annotator_ratings": {
+            "naturalness": null,
+            "semantic_fidelity": null
+          },
+          "review_rate": 0.0,
+          "review_seconds": 0,
+          "seconds_per_human_accepted_variant": null,
+          "status": "pending"
+        },
+        "independent_parse": {
+          "canonical_identity": 124
+        },
+        "instances_recovered_after_retry": 0,
+        "selected_instances": 109,
+        "textual_entailment": {
+          "accept": 124
+        },
+        "verbalized_instances": 62,
+        "linguistic_diversity": {
+          "unique_texts": 98,
+          "distinct_bigrams": 152,
+          "total_bigrams": 5864,
+          "distinct_bigram_ratio": 0.02592087312414734
+        }
+      },
+      "semi_automatic": {
+        "accepted_formulations": 124,
+        "accepted_instances": 62,
+        "attempts": 218,
+        "automatic_decisions": {
+          "accept": 124
+        },
+        "distributions": {
+          "answer_arity": {
+            "accepted": {
+              "1": 28,
+              "2": 16,
+              "3": 18
+            },
+            "deficit": {
+              "1": 37,
+              "2": 10,
+              "3": 0
+            },
+            "selected": {
+              "1": 65,
+              "2": 26,
+              "3": 18
+            },
+            "verbalized": {
+              "1": 28,
+              "2": 16,
+              "3": 18
+            }
+          },
+          "answerability": {
+            "accepted": {
+              "positive": 58,
+              "verified_negative": 4
+            },
+            "deficit": {
+              "positive": 10,
+              "verified_negative": 37
+            },
+            "selected": {
+              "positive": 68,
+              "verified_negative": 41
+            },
+            "verbalized": {
+              "positive": 58,
+              "verified_negative": 4
+            }
+          },
+          "directed_topology_id": {
+            "accepted": {
+              "dtop-v1-a4461d28b925a9223db1eb67": 16,
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 16,
+              "dtop-v1-c0f134c25dd2290401c08f00": 30
+            },
+            "deficit": {
+              "dtop-v1-a4461d28b925a9223db1eb67": 0,
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 0,
+              "dtop-v1-c0f134c25dd2290401c08f00": 47
+            },
+            "selected": {
+              "dtop-v1-a4461d28b925a9223db1eb67": 16,
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 16,
+              "dtop-v1-c0f134c25dd2290401c08f00": 77
+            },
+            "verbalized": {
+              "dtop-v1-a4461d28b925a9223db1eb67": 16,
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 16,
+              "dtop-v1-c0f134c25dd2290401c08f00": 30
+            }
+          },
+          "family_id": {
+            "accepted": {
+              "family-v1-cycle": 16,
+              "family-v1-direct": 16,
+              "family-v1-star": 30
+            },
+            "deficit": {
+              "family-v1-cycle": 0,
+              "family-v1-direct": 0,
+              "family-v1-star": 47
+            },
+            "selected": {
+              "family-v1-cycle": 16,
+              "family-v1-direct": 16,
+              "family-v1-star": 77
+            },
+            "verbalized": {
+              "family-v1-cycle": 16,
+              "family-v1-direct": 16,
+              "family-v1-star": 30
+            }
+          },
+          "ga_size": {
+            "accepted": {
+              "0": 4,
+              "1": 15,
+              "12": 4,
+              "13": 3,
+              "16": 1,
+              "18": 3,
+              "2": 1,
+              "24": 1,
+              "28": 1,
+              "4": 15,
+              "8": 14
+            },
+            "deficit": {
+              "0": 37,
+              "1": 0,
+              "12": 1,
+              "13": 0,
+              "16": 1,
+              "18": 0,
+              "2": 0,
+              "24": 1,
+              "28": 0,
+              "4": 0,
+              "400": 1,
+              "488": 1,
+              "576": 1,
+              "60": 2,
+              "792": 1,
+              "8": 0,
+              "96": 1
+            },
+            "selected": {
+              "0": 41,
+              "1": 15,
+              "12": 5,
+              "13": 3,
+              "16": 2,
+              "18": 3,
+              "2": 1,
+              "24": 2,
+              "28": 1,
+              "4": 15,
+              "400": 1,
+              "488": 1,
+              "576": 1,
+              "60": 2,
+              "792": 1,
+              "8": 14,
+              "96": 1
+            },
+            "verbalized": {
+              "0": 4,
+              "1": 15,
+              "12": 4,
+              "13": 3,
+              "16": 1,
+              "18": 3,
+              "2": 1,
+              "24": 1,
+              "28": 1,
+              "4": 15,
+              "8": 14
+            }
+          },
+          "undirected_topology_id": {
+            "accepted": {
+              "utop-v1-29f4cbc0908b1715e5c2c86c": 16,
+              "utop-v1-9a3c93ca599049109a5ce144": 30,
+              "utop-v1-9dfbe6254aad8293b3354acb": 16
+            },
+            "deficit": {
+              "utop-v1-29f4cbc0908b1715e5c2c86c": 0,
+              "utop-v1-9a3c93ca599049109a5ce144": 47,
+              "utop-v1-9dfbe6254aad8293b3354acb": 0
+            },
+            "selected": {
+              "utop-v1-29f4cbc0908b1715e5c2c86c": 16,
+              "utop-v1-9a3c93ca599049109a5ce144": 77,
+              "utop-v1-9dfbe6254aad8293b3354acb": 16
+            },
+            "verbalized": {
+              "utop-v1-29f4cbc0908b1715e5c2c86c": 16,
+              "utop-v1-9a3c93ca599049109a5ce144": 30,
+              "utop-v1-9dfbe6254aad8293b3354acb": 16
+            }
+          }
+        },
+        "generated_formulations": 124,
+        "generation_statuses": {
+          "generated": 124,
+          "unsupported": 94
+        },
+        "human": {
+          "adjudication_seconds": 0,
+          "correction_rate": null,
+          "correction_seconds": 0,
+          "decision_agreement": null,
+          "decision_kappa": null,
+          "events": 0,
+          "human_accepted": 0,
+          "independent_pairs": 0,
+          "mean_annotator_ratings": {
+            "naturalness": null,
+            "semantic_fidelity": null
+          },
+          "review_rate": 0.0,
+          "review_seconds": 0,
+          "seconds_per_human_accepted_variant": null,
+          "status": "pending"
+        },
+        "independent_parse": {
+          "canonical_identity": 124
+        },
+        "instances_recovered_after_retry": 0,
+        "selected_instances": 109,
+        "textual_entailment": {
+          "accept": 124
+        },
+        "verbalized_instances": 62,
+        "linguistic_diversity": {
+          "unique_texts": 98,
+          "distinct_bigrams": 152,
+          "total_bigrams": 5864,
+          "distinct_bigram_ratio": 0.02592087312414734
+        }
+      },
+      "systematic": {
+        "accepted_formulations": 0,
+        "accepted_instances": 0,
+        "attempts": 218,
+        "automatic_decisions": {
+          "accept": 124
+        },
+        "distributions": {
+          "answer_arity": {
+            "accepted": {},
+            "deficit": {
+              "1": 65,
+              "2": 26,
+              "3": 18
+            },
+            "selected": {
+              "1": 65,
+              "2": 26,
+              "3": 18
+            },
+            "verbalized": {
+              "1": 28,
+              "2": 16,
+              "3": 18
+            }
+          },
+          "answerability": {
+            "accepted": {},
+            "deficit": {
+              "positive": 68,
+              "verified_negative": 41
+            },
+            "selected": {
+              "positive": 68,
+              "verified_negative": 41
+            },
+            "verbalized": {
+              "positive": 58,
+              "verified_negative": 4
+            }
+          },
+          "directed_topology_id": {
+            "accepted": {},
+            "deficit": {
+              "dtop-v1-a4461d28b925a9223db1eb67": 16,
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 16,
+              "dtop-v1-c0f134c25dd2290401c08f00": 77
+            },
+            "selected": {
+              "dtop-v1-a4461d28b925a9223db1eb67": 16,
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 16,
+              "dtop-v1-c0f134c25dd2290401c08f00": 77
+            },
+            "verbalized": {
+              "dtop-v1-a4461d28b925a9223db1eb67": 16,
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 16,
+              "dtop-v1-c0f134c25dd2290401c08f00": 30
+            }
+          },
+          "family_id": {
+            "accepted": {},
+            "deficit": {
+              "family-v1-cycle": 16,
+              "family-v1-direct": 16,
+              "family-v1-star": 77
+            },
+            "selected": {
+              "family-v1-cycle": 16,
+              "family-v1-direct": 16,
+              "family-v1-star": 77
+            },
+            "verbalized": {
+              "family-v1-cycle": 16,
+              "family-v1-direct": 16,
+              "family-v1-star": 30
+            }
+          },
+          "ga_size": {
+            "accepted": {},
+            "deficit": {
+              "0": 41,
+              "1": 15,
+              "12": 5,
+              "13": 3,
+              "16": 2,
+              "18": 3,
+              "2": 1,
+              "24": 2,
+              "28": 1,
+              "4": 15,
+              "400": 1,
+              "488": 1,
+              "576": 1,
+              "60": 2,
+              "792": 1,
+              "8": 14,
+              "96": 1
+            },
+            "selected": {
+              "0": 41,
+              "1": 15,
+              "12": 5,
+              "13": 3,
+              "16": 2,
+              "18": 3,
+              "2": 1,
+              "24": 2,
+              "28": 1,
+              "4": 15,
+              "400": 1,
+              "488": 1,
+              "576": 1,
+              "60": 2,
+              "792": 1,
+              "8": 14,
+              "96": 1
+            },
+            "verbalized": {
+              "0": 4,
+              "1": 15,
+              "12": 4,
+              "13": 3,
+              "16": 1,
+              "18": 3,
+              "2": 1,
+              "24": 1,
+              "28": 1,
+              "4": 15,
+              "8": 14
+            }
+          },
+          "undirected_topology_id": {
+            "accepted": {},
+            "deficit": {
+              "utop-v1-29f4cbc0908b1715e5c2c86c": 16,
+              "utop-v1-9a3c93ca599049109a5ce144": 77,
+              "utop-v1-9dfbe6254aad8293b3354acb": 16
+            },
+            "selected": {
+              "utop-v1-29f4cbc0908b1715e5c2c86c": 16,
+              "utop-v1-9a3c93ca599049109a5ce144": 77,
+              "utop-v1-9dfbe6254aad8293b3354acb": 16
+            },
+            "verbalized": {
+              "utop-v1-29f4cbc0908b1715e5c2c86c": 16,
+              "utop-v1-9a3c93ca599049109a5ce144": 30,
+              "utop-v1-9dfbe6254aad8293b3354acb": 16
+            }
+          }
+        },
+        "generated_formulations": 124,
+        "generation_statuses": {
+          "generated": 124,
+          "unsupported": 94
+        },
+        "human": {
+          "adjudication_seconds": 0,
+          "correction_rate": null,
+          "correction_seconds": 0,
+          "decision_agreement": null,
+          "decision_kappa": null,
+          "events": 0,
+          "human_accepted": 0,
+          "independent_pairs": 0,
+          "mean_annotator_ratings": {
+            "naturalness": null,
+            "semantic_fidelity": null
+          },
+          "review_rate": 0.0,
+          "review_seconds": 0,
+          "seconds_per_human_accepted_variant": null,
+          "status": "pending"
+        },
+        "independent_parse": {
+          "canonical_identity": 124
+        },
+        "instances_recovered_after_retry": 0,
+        "selected_instances": 109,
+        "textual_entailment": {
+          "accept": 124
+        },
+        "verbalized_instances": 62,
+        "linguistic_diversity": {
+          "unique_texts": 98,
+          "distinct_bigrams": 152,
+          "total_bigrams": 5864,
+          "distinct_bigram_ratio": 0.02592087312414734
+        }
+      }
+    },
+    "local_model": {
+      "llm_first": {
+        "accepted_formulations": 0,
+        "accepted_instances": 0,
+        "attempts": 11,
+        "automatic_decisions": {
+          "reject": 1,
+          "undetermined": 10
+        },
+        "distributions": {
+          "answer_arity": {
+            "accepted": {},
+            "deficit": {
+              "1": 3,
+              "2": 4,
+              "3": 4
+            },
+            "selected": {
+              "1": 3,
+              "2": 4,
+              "3": 4
+            },
+            "verbalized": {
+              "1": 3,
+              "2": 4,
+              "3": 4
+            }
+          },
+          "answerability": {
+            "accepted": {},
+            "deficit": {
+              "positive": 8,
+              "verified_negative": 3
+            },
+            "selected": {
+              "positive": 8,
+              "verified_negative": 3
+            },
+            "verbalized": {
+              "positive": 8,
+              "verified_negative": 3
+            }
+          },
+          "directed_topology_id": {
+            "accepted": {},
+            "deficit": {
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 2,
+              "dtop-v1-c0f134c25dd2290401c08f00": 9
+            },
+            "selected": {
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 2,
+              "dtop-v1-c0f134c25dd2290401c08f00": 9
+            },
+            "verbalized": {
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 2,
+              "dtop-v1-c0f134c25dd2290401c08f00": 9
+            }
+          },
+          "family_id": {
+            "accepted": {},
+            "deficit": {
+              "family-v1-cycle": 2,
+              "family-v1-star": 9
+            },
+            "selected": {
+              "family-v1-cycle": 2,
+              "family-v1-star": 9
+            },
+            "verbalized": {
+              "family-v1-cycle": 2,
+              "family-v1-star": 9
+            }
+          },
+          "ga_size": {
+            "accepted": {},
+            "deficit": {
+              "0": 3,
+              "24": 1,
+              "28": 1,
+              "4": 2,
+              "576": 1,
+              "60": 1,
+              "8": 2
+            },
+            "selected": {
+              "0": 3,
+              "24": 1,
+              "28": 1,
+              "4": 2,
+              "576": 1,
+              "60": 1,
+              "8": 2
+            },
+            "verbalized": {
+              "0": 3,
+              "24": 1,
+              "28": 1,
+              "4": 2,
+              "576": 1,
+              "60": 1,
+              "8": 2
+            }
+          },
+          "undirected_topology_id": {
+            "accepted": {},
+            "deficit": {
+              "utop-v1-9a3c93ca599049109a5ce144": 9,
+              "utop-v1-9dfbe6254aad8293b3354acb": 2
+            },
+            "selected": {
+              "utop-v1-9a3c93ca599049109a5ce144": 9,
+              "utop-v1-9dfbe6254aad8293b3354acb": 2
+            },
+            "verbalized": {
+              "utop-v1-9a3c93ca599049109a5ce144": 9,
+              "utop-v1-9dfbe6254aad8293b3354acb": 2
+            }
+          }
+        },
+        "generated_formulations": 11,
+        "generation_statuses": {
+          "generated": 11
+        },
+        "human": {
+          "adjudication_seconds": 0,
+          "correction_rate": null,
+          "correction_seconds": 0,
+          "decision_agreement": null,
+          "decision_kappa": null,
+          "events": 0,
+          "human_accepted": 0,
+          "independent_pairs": 0,
+          "review_seconds": 0,
+          "seconds_per_human_accepted_variant": null,
+          "status": "pending"
+        },
+        "independent_parse": {
+          "undetermined": 11
+        },
+        "instances_recovered_after_retry": 0,
+        "selected_instances": 11,
+        "textual_entailment": {
+          "undetermined": 11
+        },
+        "verbalized_instances": 11,
+        "linguistic_diversity": {
+          "unique_texts": 10,
+          "distinct_bigrams": 165,
+          "total_bigrams": 440,
+          "distinct_bigram_ratio": 0.375
+        }
+      },
+      "llm_retry": {
+        "accepted_formulations": 0,
+        "accepted_instances": 0,
+        "attempts": 22,
+        "automatic_decisions": {
+          "reject": 1,
+          "undetermined": 21
+        },
+        "distributions": {
+          "answer_arity": {
+            "accepted": {},
+            "deficit": {
+              "1": 3,
+              "2": 4,
+              "3": 4
+            },
+            "selected": {
+              "1": 3,
+              "2": 4,
+              "3": 4
+            },
+            "verbalized": {
+              "1": 3,
+              "2": 4,
+              "3": 4
+            }
+          },
+          "answerability": {
+            "accepted": {},
+            "deficit": {
+              "positive": 8,
+              "verified_negative": 3
+            },
+            "selected": {
+              "positive": 8,
+              "verified_negative": 3
+            },
+            "verbalized": {
+              "positive": 8,
+              "verified_negative": 3
+            }
+          },
+          "directed_topology_id": {
+            "accepted": {},
+            "deficit": {
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 2,
+              "dtop-v1-c0f134c25dd2290401c08f00": 9
+            },
+            "selected": {
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 2,
+              "dtop-v1-c0f134c25dd2290401c08f00": 9
+            },
+            "verbalized": {
+              "dtop-v1-b724ea8a96b0f5151b4055ec": 2,
+              "dtop-v1-c0f134c25dd2290401c08f00": 9
+            }
+          },
+          "family_id": {
+            "accepted": {},
+            "deficit": {
+              "family-v1-cycle": 2,
+              "family-v1-star": 9
+            },
+            "selected": {
+              "family-v1-cycle": 2,
+              "family-v1-star": 9
+            },
+            "verbalized": {
+              "family-v1-cycle": 2,
+              "family-v1-star": 9
+            }
+          },
+          "ga_size": {
+            "accepted": {},
+            "deficit": {
+              "0": 3,
+              "24": 1,
+              "28": 1,
+              "4": 2,
+              "576": 1,
+              "60": 1,
+              "8": 2
+            },
+            "selected": {
+              "0": 3,
+              "24": 1,
+              "28": 1,
+              "4": 2,
+              "576": 1,
+              "60": 1,
+              "8": 2
+            },
+            "verbalized": {
+              "0": 3,
+              "24": 1,
+              "28": 1,
+              "4": 2,
+              "576": 1,
+              "60": 1,
+              "8": 2
+            }
+          },
+          "undirected_topology_id": {
+            "accepted": {},
+            "deficit": {
+              "utop-v1-9a3c93ca599049109a5ce144": 9,
+              "utop-v1-9dfbe6254aad8293b3354acb": 2
+            },
+            "selected": {
+              "utop-v1-9a3c93ca599049109a5ce144": 9,
+              "utop-v1-9dfbe6254aad8293b3354acb": 2
+            },
+            "verbalized": {
+              "utop-v1-9a3c93ca599049109a5ce144": 9,
+              "utop-v1-9dfbe6254aad8293b3354acb": 2
+            }
+          }
+        },
+        "generated_formulations": 21,
+        "generation_statuses": {
+          "generated": 22
+        },
+        "human": {
+          "adjudication_seconds": 0,
+          "correction_rate": null,
+          "correction_seconds": 0,
+          "decision_agreement": null,
+          "decision_kappa": null,
+          "events": 0,
+          "human_accepted": 0,
+          "independent_pairs": 0,
+          "review_seconds": 0,
+          "seconds_per_human_accepted_variant": null,
+          "status": "pending"
+        },
+        "independent_parse": {
+          "undetermined": 22
+        },
+        "instances_recovered_after_retry": 0,
+        "selected_instances": 11,
+        "textual_entailment": {
+          "undetermined": 22
+        },
+        "verbalized_instances": 11,
+        "linguistic_diversity": {
+          "unique_texts": 20,
+          "distinct_bigrams": 270,
+          "total_bigrams": 793,
+          "distinct_bigram_ratio": 0.34047919293820933
+        }
+      }
+    }
+  },
+  "canonical_baseline": {
+    "full": [
+      25,
+      109
+    ],
+    "common": [
+      1,
+      11
+    ],
+    "common_validation": {
+      "inst-5c55a75a25ef14a64559f578": {
+        "textual_entailment": {
+          "status": "undetermined",
+          "codes": [
+            "unsupported_surface"
+          ]
+        },
+        "semantic_parse": {
+          "status": "undetermined",
+          "codes": [
+            "unsupported_surface"
+          ]
+        },
+        "reference_checks": [],
+        "decision": "undetermined",
+        "feedback": [
+          "unsupported_surface"
+        ]
+      }
+    }
+  },
+  "adversarial": {
+    "textual_entailment": {
+      "counts": {
+        "accept_valid": 2,
+        "reject_invalid": 8,
+        "undetermined_invalid": 1
+      },
+      "valid": 2,
+      "invalid": 9,
+      "false_accept_fraction": 0.0,
+      "false_reject_fraction": 0.0
+    },
+    "semantic_parse": {
+      "counts": {
+        "accept_valid": 2,
+        "undetermined_invalid": 4,
+        "reject_invalid": 5
+      },
+      "valid": 2,
+      "invalid": 9,
+      "false_accept_fraction": 0.0,
+      "false_reject_fraction": 0.0
+    },
+    "fusion": {
+      "counts": {
+        "accept_valid": 2,
+        "reject_invalid": 9
+      },
+      "valid": 2,
+      "invalid": 9,
+      "false_accept_fraction": 0.0,
+      "false_reject_fraction": 0.0
+    }
+  },
+  "reference_label_audit": {
+    "initial_prompt_v1": {
+      "attempts": 33,
+      "answer_alias_in_authorized_label": 6
+    },
+    "final_prompt_v2": {
+      "attempts": 33
+    }
+  },
+  "archive_counts": {
+    "accept": 248,
+    "reject": 2,
+    "undetermined": 30,
+    "pending": 124
+  },
+  "pending_annotation_rows": 248,
+  "model_compatibility": {
+    "gemma3:1b": {
+      "status": "executed",
+      "model": {
+        "name": "gemma3:1b",
+        "model": "gemma3:1b",
+        "modified_at": "2026-01-23T15:04:04.013550564+01:00",
+        "size": 815319791,
+        "digest": "8648f39daa8fbf5b18c7b4e6a8fb4990c692751d49917417b8842ca5758e7ffc",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "gemma3",
+          "families": [
+            "gemma3"
+          ],
+          "parameter_size": "999.89M",
+          "quantization_level": "Q4_K_M",
+          "context_length": 32768,
+          "embedding_length": 1152,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion"
+        ]
+      },
+      "output": "Ready.",
+      "tokens": 3,
+      "seconds": 2.9726415409995752
+    },
+    "gemma3:4b": {
+      "status": "executed",
+      "model": {
+        "name": "gemma3:4b",
+        "model": "gemma3:4b",
+        "modified_at": "2026-03-08T22:48:52.935761225+01:00",
+        "size": 3338801804,
+        "digest": "a2af6cc3eb7fa8be8504abaf9b04e88f17a119ec3f04a3addf55f92841195f5a",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "gemma3",
+          "families": [
+            "gemma3"
+          ],
+          "parameter_size": "4.3B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 131072,
+          "embedding_length": 2560,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "vision"
+        ]
+      },
+      "output": "Ready.",
+      "tokens": 3,
+      "seconds": 8.828054458000224
+    },
+    "llama3.2:latest": {
+      "status": "executed",
+      "model": {
+        "name": "llama3.2:latest",
+        "model": "llama3.2:latest",
+        "modified_at": "2026-01-12T11:14:33.448970335+01:00",
+        "size": 2019393189,
+        "digest": "a80c4f17acd55265feec403c7aef86be0c25983ab279d83f3bcd3abbcb5b8b72",
+        "details": {
+          "parent_model": "",
+          "format": "gguf",
+          "family": "llama",
+          "families": [
+            "llama"
+          ],
+          "parameter_size": "3.2B",
+          "quantization_level": "Q4_K_M",
+          "context_length": 131072,
+          "embedding_length": 3072,
+          "runner": "ggml"
+        },
+        "capabilities": [
+          "completion",
+          "tools"
+        ]
+      },
+      "output": "Affirmative.",
+      "tokens": 5,
+      "seconds": 3.3382906249998996
+    }
+  },
+  "test_groups": {
+    "historical": 119,
+    "bis-a": 7,
+    "bis-c": 3,
+    "12d": 7,
+    "14a": 8,
+    "14b": 9,
+    "14c": 8,
+    "synthetic": 9
+  },
+  "replay": {
+    "passed": 161,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0,
+    "historical_archive": 13,
+    "current_package": 148
+  },
+  "new_tests": {
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0
+  },
+  "commands": [
+    {
+      "name": "lock",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "poetry",
+        "check",
+        "--lock"
+      ],
+      "returncode": 0,
+      "seconds": 2.173,
+      "scope": "current",
+      "log": "outputs/lock.log"
+    },
+    {
+      "name": "build",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "poetry",
+        "build",
+        "--output",
+        "/tmp/kgrag14d.IKz2Id/dist"
+      ],
+      "returncode": 0,
+      "seconds": 6.352,
+      "scope": "current",
+      "log": "outputs/build.log"
+    },
+    {
+      "name": "historical",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "env",
+        "AUDIT_YAML_PATH=/tmp/kgrag-essai13.JkbiVT/locked-yaml",
+        "bash",
+        "essai-11-dataset-composer/controles/historique.sh"
+      ],
+      "returncode": 0,
+      "seconds": 40.075,
+      "scope": "mixed_5563e16_and_current",
+      "log": "outputs/historical.log"
+    },
+    {
+      "name": "bis-a",
+      "cwd": "/tmp/kgrag14d.IKz2Id",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/A-metrics/controles/verifier.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 0.823,
+      "scope": "current",
+      "log": "outputs/bis-a.log"
+    },
+    {
+      "name": "bis-c",
+      "cwd": "/tmp/kgrag14d.IKz2Id",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/C-capacity-aware-composer/controles/verifier.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 8.582,
+      "scope": "current",
+      "log": "outputs/bis-c.log"
+    },
+    {
+      "name": "12d",
+      "cwd": "/tmp/kgrag14d.IKz2Id",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-competency-questions/12-D-canonical-verbalisation/controles/verifier.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 3.509,
+      "scope": "current",
+      "log": "outputs/12d.log"
+    },
+    {
+      "name": "14a",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/test_alignment.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 17.24,
+      "scope": "current",
+      "log": "outputs/14a.log"
+    },
+    {
+      "name": "14b",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/controles/test_reference.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 1.661,
+      "scope": "current",
+      "log": "outputs/14b.log"
+    },
+    {
+      "name": "14c",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-C-capacity-and-composition/controles/test_composition.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 8.092,
+      "scope": "current",
+      "log": "outputs/14c.log"
+    },
+    {
+      "name": "12d-replay",
+      "cwd": "/tmp/kgrag14d.IKz2Id",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-competency-questions/12-D-canonical-verbalisation/controles/reproductibilite.py"
+      ],
+      "returncode": 0,
+      "seconds": 6.305,
+      "scope": "current",
+      "log": "outputs/12d-replay.log"
+    },
+    {
+      "name": "synthetic",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/controles/test_pipeline.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 2.643,
+      "scope": "current",
+      "log": "outputs/synthetic.log"
+    },
+    {
+      "name": "study",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/controles/experiment.py",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/study.json.gz"
+      ],
+      "returncode": 0,
+      "seconds": 8.543,
+      "scope": "current",
+      "log": "outputs/study.log"
+    },
+    {
+      "name": "study-seed191",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "env",
+        "PYTHONHASHSEED=191",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/controles/experiment.py",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/study-seed191.json.gz"
+      ],
+      "returncode": 0,
+      "seconds": 8.543,
+      "scope": "current",
+      "log": "outputs/study-seed191.log"
+    },
+    {
+      "name": "reproducibility",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "cmp",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/study.json.gz",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/study-seed191.json.gz"
+      ],
+      "returncode": 0,
+      "seconds": 0.015,
+      "scope": "current",
+      "log": "outputs/reproducibility.log"
+    }
+  ]
+}

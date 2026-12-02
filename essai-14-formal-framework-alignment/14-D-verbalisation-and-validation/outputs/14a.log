@@ -1,0 +1,14 @@
+test_alpha_and_order_invariance (__main__.Alignment.test_alpha_and_order_invariance) ... ok
+test_cli_parity_typed_variants_and_seed_stability (__main__.Alignment.test_cli_parity_typed_variants_and_seed_stability) ... ok
+test_correlated_tuples_multiple_witnesses_and_distinct (__main__.Alignment.test_correlated_tuples_multiple_witnesses_and_distinct) ... ok
+test_gui_orientation_controls (__main__.Alignment.test_gui_orientation_controls) ... 2026-12-02 10:53:50.268 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_old_and_new_schemas (__main__.Alignment.test_old_and_new_schemas) ... ok
+test_raw_counts_and_symmetry (__main__.Alignment.test_raw_counts_and_symmetry) ... ok
+test_three_columns_keep_snapshot_blank_nodes (__main__.Alignment.test_three_columns_keep_snapshot_blank_nodes) ... ok
+test_topology_direction_loops_multiplicity_and_types (__main__.Alignment.test_topology_direction_loops_multiplicity_and_types) ... ok
+
+----------------------------------------------------------------------
+Ran 8 tests in 16.045s
+
+OK

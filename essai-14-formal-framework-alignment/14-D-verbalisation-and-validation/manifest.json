@@ -1,0 +1,354 @@
+{
+  "date": "2026-12-02",
+  "baseline": {
+    "head": "d1c4ccdaec0ff7adb1ff51589b16840faf56a770",
+    "preexisting": {
+      "src/enabling_kgrag/explorer/controlled_composer.py": "f32e43d63109fea50da801133c1825c5c2cd1566f243c56dba0b6d9cb2d6a9c1",
+      "src/enabling_kgrag/sampling/capacity_profiles.py": "259643da3c38f99a8e07365dda561350c07563eae9b017ca578cbd4779336725",
+      "src/enabling_kgrag/sampling/controlled_cli.py": "f8bb5dd9fb7c9315c31e8b0be81781d444ce1aa23adb91515ee2389cc03c55dd",
+      "src/enabling_kgrag/sampling/controlled_composer.py": "0dfe10f7b1b8142b346693b439ff14161e1be3e434054deb301c6ee4e421369e",
+      "src/enabling_kgrag/templates/negative-generation.schema.json": "560aad14c77a4537653c967cc26c967d3601624b426173c2489fe140d7a7eb6d",
+      "src/enabling_kgrag/templates/negatives.py": "46e57927af46f88ef08869cc44ae542ddb8cebec881af5c8a171972756d90e06",
+      "src/enabling_kgrag/templates/reference.py": "8d79297bb45040932c9e3b9ce436fc8461263045e6ea5cf61e56679bf672cba4",
+      "src/enabling_kgrag/templates/reference.schema.json": "e73cf68e7079b4a8a7e789c9d36320cf1274260fc8bb1c3f6227b19dd75d4037",
+      "src/enabling_kgrag/templates/reference_cli.py": "ce118698ed6d4b69615a12e23568066786b57bc3a6ae07ff3e9582736a23d3b0",
+      "docs/catalogue.md": "fbab1e487b82a943b2c7ab64319279cb1c99b824dcd62c4479c4171f1b328a83",
+      "docs/question-role-assignment.md": "ea4c74988aa2b46d53e4611a50dc2a7a591f9ef4840bd178acc2f8f4bd94ebd0",
+      "docs/question-templates.md": "c52485e2f6eb66836c82508ec8ac9d44d4de8bd2eff6f30515e66d8a072bc33a",
+      "docs/sampling.md": "5c030e91c8b22841200ead33c95b63f7355cc8c7abbee7b3d4e57b5d614edb50",
+      "docs/template-instantiation.md": "81e9db6ce5d14abb0d8328ddfc13def73913ff6e020270470b7b1579504b62b7",
+      "src/enabling_kgrag/cli.py": "8a6b69f161c1842320a4a15a6325d67ee8856ec56dde0c28e19d6d035ad8ed06",
+      "src/enabling_kgrag/evaluation/complexity.py": "f394b110b8daaf7fab5750faabb3d6731396695c5b16c46b4c7187ab003c9ccd",
+      "src/enabling_kgrag/evaluation/evaluator.py": "80fef526c30b5dee939d9d3eedd88f6d1575cc9e6175eb077089b0ae591a9349",
+      "src/enabling_kgrag/evaluation/evidence.py": "7ec45bfad0aad2d13c579d447c9c82781965dfc47154b9837c60c4592653c8a5",
+      "src/enabling_kgrag/evaluation/validity.py": "ea88b9200b2f00c5bf1d6c9635534473c4a44056f82b88991e7fd9b3d9ef88b2",
+      "src/enabling_kgrag/explorer/app.py": "1a762180cacea776d5baa97453adda95e27bf86d94d50413b262edc5f822163a",
+      "src/enabling_kgrag/explorer/composer.py": "ab3449c73729ee0f3fa1329cb95409c2edab6c0f40223d909f3b80964b34505f",
+      "src/enabling_kgrag/patterns/model.py": "397b1c8b60dbb5b872abed0f88ac2b4845a80137be1cb11bb70ec2b92a203a78",
+      "src/enabling_kgrag/sampling/capacity_composer.py": "cd4cd8acba760d6a0b24d7d047eb8fc88317f8c510eb3c1faddb3867b7b3dfb8",
+      "src/enabling_kgrag/templates/canonicalization.py": "b1b0444bf91745c43ee7ce74ae31bb5562b520b1095fd1cc8903a40c31578064",
+      "src/enabling_kgrag/templates/catalogue.py": "5db1d1f883dc2921e80efbd3e90d3f812ff72354d2310633fbf15f6892fd2f5d",
+      "src/enabling_kgrag/templates/catalogue.schema.json": "af79c3ce847d40c8e97fcf1a66a947d6a9614b1634e73cc8d343104c5dcda84e",
+      "src/enabling_kgrag/templates/compilation.py": "a7aeda26ea8199fc60675390aad9c04ea7e4ec675763536b9c221d2f2cad9e5d",
+      "src/enabling_kgrag/templates/instance.schema.json": "3f9027b9d878b4c9f483731a7f02f661a1db35db4af538dfbbfbb6fe0a651706",
+      "src/enabling_kgrag/templates/instance_model.py": "4f0dbf64518c86aa168e12047fef5d4c36e59fb77deb0a7511e28fc37048ae20",
+      "src/enabling_kgrag/templates/instantiation.py": "f4d171eafcaa994ed3accdfed77319746f6a35d1e406bc2e84a8ed580cd13552",
+      "src/enabling_kgrag/templates/model.py": "a0d5af4ecb1c4953be943ba43c8973243d58a57bbd4b1d30fe484cbaaadb112e",
+      "src/enabling_kgrag/templates/role_assignment.py": "479421e1eea49e1cfa7976a0342b02d46cd90574951aeba4484b264b2d6ad213",
+      "src/enabling_kgrag/templates/schema.json": "022ce4dcbb661807ef0e848272acf9eb58400fba6044561c2b2a749d5d27d302",
+      "src/enabling_kgrag/validation.py": "ea8242f288f95eb5718c98f1f6c3432b49ece01afa9d0f7c5a3842ab6a1d6225",
+      "src/enabling_kgrag/verbalisation/__init__.py": "1f28d859486c837078c088389c66c92156f2b329bbfed8272c7a93c1eb9a2224",
+      "src/enabling_kgrag/verbalisation/contract.py": "c87bc601dd186a65f01a92954ddc666350cf07b254748d0d0d8eea47b512cf54"
+    },
+    "references": {
+      "docs/FORMAL-FRAMEWORK.md": "ae2f5192d82b84cbd9f3ea4b17f68de2337ef618cf6477ddc1bc79f5aff48e60",
+      "essai-12-competency-questions/12-D-canonical-verbalisation/COMPTE-RENDU.md": "753b6e853f40acba85057107af2b46a5e69d5473be95a8b2348acc722a7fea68",
+      "essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/COMPTE-RENDU.md": "a84341657d0461ba35d5e5450b22c92e21f331598f3efa156dfa3672b8f5581f",
+      "essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/COMPTE-RENDU.md": "97f116512cf529b6b74a69ce90ce2e3fc224bd59b50fd352724eb7bb654dade2",
+      "essai-14-formal-framework-alignment/14-C-capacity-and-composition/COMPTE-RENDU.md": "c1d93340ebeb1cb1cb49a0e1eeb32988be23fe1182f06bf195dbace3e0e80a33",
+      "essai-14-formal-framework-alignment/14-C-capacity-and-composition/IMPLEMENTATION-MATRIX-v4.json": "3d8d7d7df0ba368d513f39d479aae585bfb1d7c9b0ab88d10ee02d5635965a6f"
+    }
+  },
+  "environment": {
+    "platform": "macOS-15.0-arm64-arm-64bit",
+    "python": "3.12.3",
+    "poetry": "Poetry (version 2.5.2)",
+    "rdflib": "7.6.0",
+    "streamlit": "1.67.0",
+    "enabling-kgrag": "0.1.0"
+  },
+  "graphs": {
+    "org": {
+      "path": "essai-02-queryfy-local/upstream/org.ttl",
+      "sha256": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297"
+    },
+    "org-negative": {
+      "path": "essai-05-q2forge/org-jointure-negative.ttl",
+      "sha256": "1eb439b495de31d19be5ca5860aca40ed993c6806b4763183649e0a2c92be6c2"
+    },
+    "nobel-small": {
+      "path": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0"
+    },
+    "nobel-full": {
+      "path": "essai-08-macos-nobel/nobel/sources/nobel.nt",
+      "sha256": "65318db066dcb0ce62094679f064102b3eff9149fcf98ba93614543a6685b5d5"
+    }
+  },
+  "population": {
+    "essai-14-formal-framework-alignment/14-C-capacity-and-composition/outputs/study.json.gz": "8950149604e89e3163a266868a53358871ec88beac1de261032760890fc1a0f7"
+  },
+  "commands": [
+    {
+      "name": "lock",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "poetry",
+        "check",
+        "--lock"
+      ],
+      "returncode": 0,
+      "seconds": 2.173,
+      "scope": "current",
+      "log": "outputs/lock.log"
+    },
+    {
+      "name": "build",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "poetry",
+        "build",
+        "--output",
+        "/tmp/kgrag14d.IKz2Id/dist"
+      ],
+      "returncode": 0,
+      "seconds": 6.352,
+      "scope": "current",
+      "log": "outputs/build.log"
+    },
+    {
+      "name": "historical",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "env",
+        "AUDIT_YAML_PATH=/tmp/kgrag-essai13.JkbiVT/locked-yaml",
+        "bash",
+        "essai-11-dataset-composer/controles/historique.sh"
+      ],
+      "returncode": 0,
+      "seconds": 40.075,
+      "scope": "mixed_5563e16_and_current",
+      "log": "outputs/historical.log"
+    },
+    {
+      "name": "bis-a",
+      "cwd": "/tmp/kgrag14d.IKz2Id",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/A-metrics/controles/verifier.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 0.823,
+      "scope": "current",
+      "log": "outputs/bis-a.log"
+    },
+    {
+      "name": "bis-c",
+      "cwd": "/tmp/kgrag14d.IKz2Id",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/C-capacity-aware-composer/controles/verifier.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 8.582,
+      "scope": "current",
+      "log": "outputs/bis-c.log"
+    },
+    {
+      "name": "12d",
+      "cwd": "/tmp/kgrag14d.IKz2Id",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-competency-questions/12-D-canonical-verbalisation/controles/verifier.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 3.509,
+      "scope": "current",
+      "log": "outputs/12d.log"
+    },
+    {
+      "name": "14a",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/test_alignment.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 17.24,
+      "scope": "current",
+      "log": "outputs/14a.log"
+    },
+    {
+      "name": "14b",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/controles/test_reference.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 1.661,
+      "scope": "current",
+      "log": "outputs/14b.log"
+    },
+    {
+      "name": "14c",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-C-capacity-and-composition/controles/test_composition.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 8.092,
+      "scope": "current",
+      "log": "outputs/14c.log"
+    },
+    {
+      "name": "12d-replay",
+      "cwd": "/tmp/kgrag14d.IKz2Id",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-competency-questions/12-D-canonical-verbalisation/controles/reproductibilite.py"
+      ],
+      "returncode": 0,
+      "seconds": 6.305,
+      "scope": "current",
+      "log": "outputs/12d-replay.log"
+    },
+    {
+      "name": "synthetic",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/controles/test_pipeline.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 2.643,
+      "scope": "current",
+      "log": "outputs/synthetic.log"
+    },
+    {
+      "name": "study",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/controles/experiment.py",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/study.json.gz"
+      ],
+      "returncode": 0,
+      "seconds": 8.543,
+      "scope": "current",
+      "log": "outputs/study.log"
+    },
+    {
+      "name": "study-seed191",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "env",
+        "PYTHONHASHSEED=191",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/controles/experiment.py",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/study-seed191.json.gz"
+      ],
+      "returncode": 0,
+      "seconds": 8.543,
+      "scope": "current",
+      "log": "outputs/study-seed191.log"
+    },
+    {
+      "name": "reproducibility",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "cmp",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/study.json.gz",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/study-seed191.json.gz"
+      ],
+      "returncode": 0,
+      "seconds": 0.015,
+      "scope": "current",
+      "log": "outputs/reproducibility.log"
+    }
+  ],
+  "local_model_replay": {
+    "launcher": "controles/with_ollama.sh",
+    "program": "controles/experiment.py",
+    "endpoint": "http://127.0.0.1:11439",
+    "model": "gemma3:1b",
+    "temperature": 0,
+    "max_tokens": 192,
+    "seed": 14,
+    "attempt_limits": {
+      "llm_first": 1,
+      "llm_retry": 2
+    }
+  },
+  "updated_source_sha256": {
+    "docs/canonical-verbalisation.md": "be027b51c45b8b184162f3e4352a1b5fb042b01ba979fc81eb78f41f0723dd8f",
+    "src/enabling_kgrag/cli.py": "af9614d567eccb393abcc0ba6524bd8fd776c3157729c32912e04b3a1ddf9eb3",
+    "src/enabling_kgrag/explorer/controlled_composer.py": "ce63557f1ee5cf2ad55c8fcd49e9abe5da22ed7e14d81455b104163a3cacb89c",
+    "src/enabling_kgrag/explorer/question_review.py": "cdaf8686e013c1fb2018d56076e508b23e540963c11d66a669b36a01a5610690",
+    "src/enabling_kgrag/verbalisation/backends.py": "40c3c8ff3883a4aed13a2c161c39fc2e3057be2d461d2a15c41346312bdc8ff0",
+    "src/enabling_kgrag/verbalisation/controlled_language.py": "974c3013b44b6b3164613112e3e839b605a6fcba269ef21fc37fe6858ecf1860",
+    "src/enabling_kgrag/verbalisation/pipeline.py": "ced405658d942b9bff59a65a72c9ec3b63b91fe5e223d3f19b5b3481494fe951",
+    "src/enabling_kgrag/verbalisation/review.py": "f705e0d5ab52e52af59ce0091feef937332fd1ec113833b2b1cde9a32339e01b",
+    "src/enabling_kgrag/verbalisation/semantic.py": "bf4c85f0721c16e34ca1e761d24369708e97324df297b56c2f862ea4cf9078c4",
+    "src/enabling_kgrag/verbalisation/workflow.py": "f17cd6b00d41ae848659c2919d09a7d3512519f05106022072f9641ab74a77e4"
+  },
+  "artifact_sha256": {
+    "DISTRIBUTION-ATTRITION.md": "6aab0f19c7142654ee37c4ea662218af5b1a7b02da969946f897df1f4ce65b92",
+    "HUMAN-ANNOTATION.csv": "7283a82d9faabfc94c1cacada467c3bdb0b49f958fdc9f9bfc567b98d96d60be",
+    "MODEL-COMPARISON.md": "36463edf7cd9e2ed24e8248a7247bc2731fc6d0088d747d272f6e97beedf1ae5",
+    "VALIDATION-PROTOCOL.md": "d9e1ca8bde8cf21584968665f8089a0663639bb33022de4ebcfedcdd10bf0b43",
+    "IMPLEMENTATION-MATRIX-v5.json": "4bf92d3663d2c9a4f1667384edf848dcd84d534e12d0bc86af9e16f9ac445ef6",
+    "COMPTE-RENDU.md": "625d2887fa6011145e8378ef534cdf2ffcc7e9f0733dce6be7e00942898a85af",
+    "TABLEAU.md": "96b20ce2e3ac9afb9a276ad06693dc5cc2083a89ddcf75c2679b26286dfcb8c9",
+    "NOTE-ESWC.md": "625519dbb027e11b5dccf7715c678315f0d86a516d6211670df8ab3467a7ca34",
+    "SEMANTIC-FRAME-SPECIFICATION.md": "61dfa0e27b4da92401195ecc7d901b2a4af18ef1f09a4f5bcbcf65620f969a1d",
+    "resultats.json": "f9a9621a59bdef98b230e53cc33c19e55b9ed82cb2d0fb0ab35ed69b4725f4e8",
+    "IMPLEMENTATION-MATRIX-v5.csv": "21e47e04da6c92e02ba625f2d9e5eff8b2ec3af22abe5795052a2b4a8433d895",
+    "outputs/synthetic-first.log": "d3861392b633a9906ee1f23ec2c7f0130d3a90f69ad0a825e68aa7f482231654",
+    "outputs/bis-c.log": "24be610c173f9f6bde861acf77ff3e39d1d42b7a3a7d2fe6af3195f901156112",
+    "outputs/accept.jsonl": "336175763cafb7834606fbabd3ed1427141899e5cee151198159be87da86f9ac",
+    "outputs/bis-a.log": "e898fe3d62ee431896419aaaf9e4930eac2010856a47c17b76ef20b27530e0cc",
+    "outputs/14c.log": "479399d486fb640acd2730df86f4c6022e68765d2091f6f2e0968052531b7198",
+    "outputs/ollama-local-server.log": "0d7e58a104cd2ad8c1d3bb1e1005bfc433836162a0a945d176a7a3bc7ff94521",
+    "outputs/14b.log": "d10440cdec827b13a481f914c7390f9d0c41a53329c29159954f4a61a94148fa",
+    "outputs/undetermined.jsonl": "f8c47c4ced95dc6a64468f06535f80482d8ee788483bb5c82d1b949c6827741d",
+    "outputs/pending.jsonl": "6d1d1d7922bb940170ba86eb5a7c9803d33db8c26bfe182328aca45354f5a043",
+    "outputs/14a.log": "f754cd7ca1f0cdfa6e0ed323d52f17a80c2a2572864f05d6be828524714646a9",
+    "outputs/new-commands.json": "af961fff68645b781bc989784a40ade30b36bd892f29fbb80510ed2df7d4d168",
+    "outputs/adversarial.json": "182446e670c32f3bd897ec0ad826ab9bc39d7fd5ab409a3f6305e9efc6655633",
+    "outputs/study.json.gz": "ba3dec2f419f70cf04e0ef19886faac183aa8dfc116cd4e089982abf2995762c",
+    "outputs/reject.jsonl": "b401ba5490be41641fba46468ae3bf25389664479d5ecb7db67c39948a238ee3",
+    "outputs/12d.log": "71b18b91cd491d8d5b74d09240afa117588faef4682e1963d7cb556cfa6a79df",
+    "outputs/ollama-server.log": "122e6315cae27e924d77ef0ebc2677259354dea60f27a3fbbfaa7790670cebb9",
+    "outputs/replay-commands.json": "27bf10293d2d227771a72bf75cc5f9232361d141aeafa0429221a086ff62a652",
+    "outputs/ollama-smoke.json": "33fa1930b675c74e547c38b17b0259f65810633b8de4ddadd532cd8ade401b79",
+    "outputs/ollama-tags.json": "cff8dd819a896ed810882309c94847e3c21f4a7663a571011784fa90402da2aa",
+    "outputs/study.log": "fc18f114abea9ff3d651cbfd5e87784e0f7293c4a3c40c017d3b5c4a1f829b30",
+    "outputs/baseline.json": "b3dc6f3d498accc191c58c32aa8418f0605ef9ff8ce2845fe11decf9f5cc3976",
+    "outputs/historical.log": "cd46e1348bf412092ac6295f13988b863bb842ae6f61ca3b21dae49d734e4bfe",
+    "outputs/study-ollama.json.gz": "48baaf2261eb5ae1465750fc0ef48108c850b06bc6f86c58f9dc5575c5bc9e2a",
+    "outputs/12d-replay.log": "cea25c34c6bd7dcc71c25c8d1e0e1bbd8c571c334af2d8c2f7bb45d195b90e67",
+    "outputs/study-seed191.log": "fc18f114abea9ff3d651cbfd5e87784e0f7293c4a3c40c017d3b5c4a1f829b30",
+    "outputs/ollama-prompt-v1-server.log": "7093087c5c2ccee3efb5447da5e86e2ab518bde1ee6445b7923b9aef0a89151e",
+    "outputs/study-ollama-prompt-v1.log": "b21f6565b6d1d22e7e33e4036d3f8da73baaf5ddfcebf808330a9ffad1aa902f",
+    "outputs/study-seed191.json.gz": "ba3dec2f419f70cf04e0ef19886faac183aa8dfc116cd4e089982abf2995762c",
+    "outputs/reproducibility.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/study-initial.log": "fc18f114abea9ff3d651cbfd5e87784e0f7293c4a3c40c017d3b5c4a1f829b30",
+    "outputs/study-ollama.log": "b21f6565b6d1d22e7e33e4036d3f8da73baaf5ddfcebf808330a9ffad1aa902f",
+    "outputs/study-ollama-prompt-v1.json.gz": "9c0ce0fe2cf8975a23803e69a99d73f712be52d4d5789eac501ec87b9caac67d",
+    "outputs/synthetic.log": "eaba556b2ce19616f59e11d942c9ddfdec02a6efd1fde179ed70b41fbf93da42",
+    "outputs/study-controlled-initial.json.gz": "ee93560efc17efb7aac7fc0d2ab664348e4f4fa40eb219f44e576530d3beefac",
+    "outputs/ollama-smoke-server.log": "6a40b6212a5e2d807ca55c0a2c7967f056e0f19edd796867b137a571353f192d",
+    "outputs/build.log": "7ae74777c462c3765548041656f977dfaa57e1c8eed8532268022b25adcc6519",
+    "outputs/lock.log": "a2428ed4ae02d9dbfff2895449321f5a297182c3fd189cddfe630c6e0fa76747",
+    "controles/run_new.py": "26cc49bfcee135d23504d20dbcbe6aacf8cb289cf0e7755700330a9b5096df8e",
+    "controles/experiment.py": "b9fdc286475929a17efe3f993fe39f5749bcc4bdadd7dfbd2e13f0a134382c4a",
+    "controles/ollama_smoke.py": "ec0a8a6ec5b981816891d0fd271c748668d1cc1f76a52c5039846b310592a119",
+    "controles/replay.py": "1e1b2a2d0a6d9232b9e9182df62cb5720273be4367d3c609ca65886ca85e2b85",
+    "controles/archive.py": "3912da65ebb095292d2aacd7560ef4da9d6dac4ca4d0b17466723dcb3d856aeb",
+    "controles/with_ollama.sh": "fae23ed3e522faf3bfd345fab11d0e7318b033e0773a9203895961fedf7ecf52",
+    "controles/test_pipeline.py": "6f02428a6f85b5c8cfcf126061017b287141ce559f3fb86a2004c346ab653518"
+  },
+  "build_sha256": {
+    "enabling_kgrag-0.1.0.tar.gz": "ced46b1afc6596485142583b0b0fab7e1f83548b4f81989dbc419a2e35f9d6f5",
+    "enabling_kgrag-0.1.0-py3-none-any.whl": "d50e6715db77aeb8fbe4410503d3593727f33bb1b70f810987e62e61d0024f4b"
+  }
+}

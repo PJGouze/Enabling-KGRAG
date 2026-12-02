@@ -1,0 +1,107 @@
+[
+  {
+    "name": "lock",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "poetry",
+      "check",
+      "--lock"
+    ],
+    "returncode": 0,
+    "seconds": 1.199,
+    "scope": "current",
+    "log": "outputs/lock.log"
+  },
+  {
+    "name": "build",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "poetry",
+      "build",
+      "--output",
+      "/tmp/kgrag14b.DpFC4q/dist"
+    ],
+    "returncode": 0,
+    "seconds": 3.821,
+    "scope": "current",
+    "log": "outputs/build.log"
+  },
+  {
+    "name": "historical",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "env",
+      "AUDIT_YAML_PATH=/tmp/kgrag-essai13.JkbiVT/locked-yaml",
+      "bash",
+      "essai-11-dataset-composer/controles/historique.sh"
+    ],
+    "returncode": 0,
+    "seconds": 31.645,
+    "scope": "mixed_5563e16_and_current",
+    "log": "outputs/historical.log"
+  },
+  {
+    "name": "bis-a",
+    "cwd": "/tmp/kgrag14b.DpFC4q",
+    "argv": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "essai-12-C-bis-benchmark-evaluation/A-metrics/controles/verifier.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "seconds": 0.451,
+    "scope": "current",
+    "log": "outputs/bis-a.log"
+  },
+  {
+    "name": "bis-c",
+    "cwd": "/tmp/kgrag14b.DpFC4q",
+    "argv": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "essai-12-C-bis-benchmark-evaluation/C-capacity-aware-composer/controles/verifier.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "seconds": 5.397,
+    "scope": "current",
+    "log": "outputs/bis-c.log"
+  },
+  {
+    "name": "12d",
+    "cwd": "/tmp/kgrag14b.DpFC4q",
+    "argv": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "essai-12-competency-questions/12-D-canonical-verbalisation/controles/verifier.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "seconds": 2.273,
+    "scope": "current",
+    "log": "outputs/12d.log"
+  },
+  {
+    "name": "14a",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/test_alignment.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "seconds": 9.115,
+    "scope": "current",
+    "log": "outputs/14a.log"
+  },
+  {
+    "name": "12d-replay",
+    "cwd": "/tmp/kgrag14b.DpFC4q",
+    "argv": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "essai-12-competency-questions/12-D-canonical-verbalisation/controles/reproductibilite.py"
+    ],
+    "returncode": 0,
+    "seconds": 5.268,
+    "scope": "current",
+    "log": "outputs/12d-replay.log"
+  }
+]

@@ -18,13 +18,15 @@ class Grounding:
     answer_variable: str
     parameters: dict
     answer_query: str | None = None
+    answer_variables: tuple[str, ...] = ()
 
     @classmethod
     def from_instance(cls, record):
         """Project archive records at the boundary. Gold answers and proofs are excluded."""
-        return cls(*(record[key] for key in (
-            "instance_id", "template_id", "graph_fingerprint", "answer_variable", "parameters")),
-            record.get("answer_query"))
+        columns = tuple(record.get("answer_variables", ()))
+        return cls(record["instance_id"], record["template_id"], record["graph_fingerprint"],
+                   record.get("answer_variable", columns[0] if len(columns) == 1 else ""),
+                   record["parameters"], record.get("answer_query"), columns)
 
 
 def _ordered(rows):

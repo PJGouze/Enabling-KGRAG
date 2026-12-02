@@ -1,0 +1,52 @@
+[
+  {
+    "name": "synthetic",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "command": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/test_alignment.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "seconds": 9.097,
+    "log": "outputs/synthetic.log"
+  },
+  {
+    "name": "experiment",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "command": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/experiment.py",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/outputs/instances.jsonl"
+    ],
+    "returncode": 0,
+    "seconds": 5.19,
+    "log": "outputs/experiment.log"
+  },
+  {
+    "name": "experiment-alt-seed",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "command": [
+      "env",
+      "PYTHONHASHSEED=191",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/experiment.py",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/outputs/instances-seed191.jsonl"
+    ],
+    "returncode": 0,
+    "seconds": 5.19,
+    "log": "outputs/experiment-alt-seed.log"
+  },
+  {
+    "name": "experiment-reproducibility",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "command": [
+      "cmp",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/outputs/instances.jsonl",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/outputs/instances-seed191.jsonl"
+    ],
+    "returncode": 0,
+    "seconds": 0.006,
+    "log": "outputs/experiment-reproducibility.log"
+  }
+]

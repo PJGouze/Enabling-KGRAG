@@ -1,0 +1,70 @@
+[
+  {
+    "name": "synthetic",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-C-capacity-and-composition/controles/test_composition.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "seconds": 3.536,
+    "scope": "current",
+    "log": "outputs/synthetic.log"
+  },
+  {
+    "name": "experiment",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-C-capacity-and-composition/controles/experiment.py",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-C-capacity-and-composition/outputs/study.json.gz"
+    ],
+    "returncode": 0,
+    "seconds": 29.693,
+    "scope": "current",
+    "log": "outputs/experiment.log"
+  },
+  {
+    "name": "experiment-seed191",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "env",
+      "PYTHONHASHSEED=191",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-C-capacity-and-composition/controles/experiment.py",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-C-capacity-and-composition/outputs/study-seed191.json.gz"
+    ],
+    "returncode": 0,
+    "seconds": 29.692,
+    "scope": "current",
+    "log": "outputs/experiment-seed191.log"
+  },
+  {
+    "name": "reproducibility",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "cmp",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-C-capacity-and-composition/outputs/study.json.gz",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-C-capacity-and-composition/outputs/study-seed191.json.gz"
+    ],
+    "returncode": 0,
+    "seconds": 0.006,
+    "scope": "current",
+    "log": "outputs/reproducibility.log"
+  },
+  {
+    "name": "experiment-costs",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-C-capacity-and-composition/controles/experiment.py",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-C-capacity-and-composition/outputs/study-measured.json.gz",
+      "--measure"
+    ],
+    "returncode": 0,
+    "seconds": 22.712,
+    "scope": "current",
+    "log": "outputs/experiment-costs.log"
+  }
+]

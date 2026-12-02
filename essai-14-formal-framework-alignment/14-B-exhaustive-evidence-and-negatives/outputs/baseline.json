@@ -1,0 +1,41 @@
+{
+  "head": "d1c4ccdaec0ff7adb1ff51589b16840faf56a770",
+  "status": "## main...origin/main\n M docs/catalogue.md\n M docs/question-role-assignment.md\n M docs/question-templates.md\n M docs/template-instantiation.md\n M src/enabling_kgrag/cli.py\n M src/enabling_kgrag/evaluation/complexity.py\n M src/enabling_kgrag/evaluation/evaluator.py\n M src/enabling_kgrag/evaluation/evidence.py\n M src/enabling_kgrag/evaluation/validity.py\n M src/enabling_kgrag/explorer/app.py\n M src/enabling_kgrag/patterns/model.py\n M src/enabling_kgrag/sampling/capacity_composer.py\n M src/enabling_kgrag/templates/canonicalization.py\n M src/enabling_kgrag/templates/catalogue.py\n M src/enabling_kgrag/templates/catalogue.schema.json\n M src/enabling_kgrag/templates/compilation.py\n M src/enabling_kgrag/templates/instance.schema.json\n M src/enabling_kgrag/templates/instance_model.py\n M src/enabling_kgrag/templates/instantiation.py\n M src/enabling_kgrag/templates/model.py\n M src/enabling_kgrag/templates/role_assignment.py\n M src/enabling_kgrag/templates/schema.json\n M src/enabling_kgrag/validation.py\n M src/enabling_kgrag/verbalisation/__init__.py\n M src/enabling_kgrag/verbalisation/contract.py\n?? essai-13-implementation-gap-analysis/\n?? essai-14-formal-framework-alignment/\n",
+  "uncommitted_14a_sha256": {
+    "docs/catalogue.md": "fbab1e487b82a943b2c7ab64319279cb1c99b824dcd62c4479c4171f1b328a83",
+    "docs/question-role-assignment.md": "ea4c74988aa2b46d53e4611a50dc2a7a591f9ef4840bd178acc2f8f4bd94ebd0",
+    "docs/question-templates.md": "c52485e2f6eb66836c82508ec8ac9d44d4de8bd2eff6f30515e66d8a072bc33a",
+    "docs/template-instantiation.md": "096ff3a0963f9a168b0c16dce02c118a3ef253a055f2e61fff5bd950b7ef25c9",
+    "src/enabling_kgrag/cli.py": "49cc07965a124a60e559128749d01b29d4ce731fd8ff1aba990f30209b7059e5",
+    "src/enabling_kgrag/evaluation/complexity.py": "f394b110b8daaf7fab5750faabb3d6731396695c5b16c46b4c7187ab003c9ccd",
+    "src/enabling_kgrag/evaluation/evaluator.py": "80fef526c30b5dee939d9d3eedd88f6d1575cc9e6175eb077089b0ae591a9349",
+    "src/enabling_kgrag/evaluation/evidence.py": "7ec45bfad0aad2d13c579d447c9c82781965dfc47154b9837c60c4592653c8a5",
+    "src/enabling_kgrag/evaluation/validity.py": "ea88b9200b2f00c5bf1d6c9635534473c4a44056f82b88991e7fd9b3d9ef88b2",
+    "src/enabling_kgrag/explorer/app.py": "1a762180cacea776d5baa97453adda95e27bf86d94d50413b262edc5f822163a",
+    "src/enabling_kgrag/patterns/model.py": "397b1c8b60dbb5b872abed0f88ac2b4845a80137be1cb11bb70ec2b92a203a78",
+    "src/enabling_kgrag/sampling/capacity_composer.py": "1f88e8cef4185bdb95845b4cc7dbc357e5d112eac3758421665deaad61c235e3",
+    "src/enabling_kgrag/templates/canonicalization.py": "b1b0444bf91745c43ee7ce74ae31bb5562b520b1095fd1cc8903a40c31578064",
+    "src/enabling_kgrag/templates/catalogue.py": "5db1d1f883dc2921e80efbd3e90d3f812ff72354d2310633fbf15f6892fd2f5d",
+    "src/enabling_kgrag/templates/catalogue.schema.json": "af79c3ce847d40c8e97fcf1a66a947d6a9614b1634e73cc8d343104c5dcda84e",
+    "src/enabling_kgrag/templates/compilation.py": "a7aeda26ea8199fc60675390aad9c04ea7e4ec675763536b9c221d2f2cad9e5d",
+    "src/enabling_kgrag/templates/instance.schema.json": "3f9027b9d878b4c9f483731a7f02f661a1db35db4af538dfbbfbb6fe0a651706",
+    "src/enabling_kgrag/templates/instance_model.py": "4f0dbf64518c86aa168e12047fef5d4c36e59fb77deb0a7511e28fc37048ae20",
+    "src/enabling_kgrag/templates/instantiation.py": "f4d171eafcaa994ed3accdfed77319746f6a35d1e406bc2e84a8ed580cd13552",
+    "src/enabling_kgrag/templates/model.py": "a0d5af4ecb1c4953be943ba43c8973243d58a57bbd4b1d30fe484cbaaadb112e",
+    "src/enabling_kgrag/templates/role_assignment.py": "479421e1eea49e1cfa7976a0342b02d46cd90574951aeba4484b264b2d6ad213",
+    "src/enabling_kgrag/templates/schema.json": "022ce4dcbb661807ef0e848272acf9eb58400fba6044561c2b2a749d5d27d302",
+    "src/enabling_kgrag/validation.py": "ea8242f288f95eb5718c98f1f6c3432b49ece01afa9d0f7c5a3842ab6a1d6225",
+    "src/enabling_kgrag/verbalisation/__init__.py": "1f28d859486c837078c088389c66c92156f2b329bbfed8272c7a93c1eb9a2224",
+    "src/enabling_kgrag/verbalisation/contract.py": "c87bc601dd186a65f01a92954ddc666350cf07b254748d0d0d8eea47b512cf54"
+  },
+  "reference_sha256": {
+    "docs/FORMAL-FRAMEWORK.md": "ae2f5192d82b84cbd9f3ea4b17f68de2337ef618cf6477ddc1bc79f5aff48e60",
+    "essai-13-implementation-gap-analysis/OPEN-DECISIONS.md": "28a57ba93a081e912f9fddfddd71af0fcce4c0672b2fd4a67fdc6d9fb4c5e2fe",
+    "essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/COMPTE-RENDU.md": "a84341657d0461ba35d5e5450b22c92e21f331598f3efa156dfa3672b8f5581f",
+    "essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/resultats.json": "577872539e5c0eeacd06499488432a6cc342bc5514b42df40a05d5999b08f3bc",
+    "essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/manifest.json": "081824e80d55d020cecc5e65b0a87393eb7a4560b62dd43a7c6365dedcc598e0",
+    "essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/MIGRATION.md": "13207b9f5b5ae6763165977851f4aaf683efca44c2bce999aa824582f900e56f",
+    "essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/IMPLEMENTATION-MATRIX-v2.json": "30ce14276e41f429dadd791f2e8e6050c4b0342ab5df05f3514417030ae2e2a5"
+  },
+  "initial_diff_sha256": "c3fb3056b283ea6869e3ac590f32454d70691c3448b9c4c30d68dadd99d129fc"
+}

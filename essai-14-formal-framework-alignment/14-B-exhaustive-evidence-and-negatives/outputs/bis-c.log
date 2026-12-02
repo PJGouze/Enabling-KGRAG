@@ -1,0 +1,9 @@
+test_configuration_errors (__main__.ComposerControls.test_configuration_errors) ... ok
+test_evidence_of_exhaustion (__main__.ComposerControls.test_evidence_of_exhaustion) ... ok
+test_ui_cli_api_and_config (__main__.ComposerControls.test_ui_cli_api_and_config) ... 2026-12-02 10:19:00.745 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 4.313s
+
+OK

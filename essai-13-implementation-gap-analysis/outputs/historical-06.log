@@ -1,0 +1,9 @@
+test_artefacts_experimentaux (test_experience.Experience.test_artefacts_experimentaux) ... ok
+test_couverture_des_uri_et_enrichissement_unique (test_experience.Experience.test_couverture_des_uri_et_enrichissement_unique) ... ok
+test_limitation_de_reconstruction_independante_de_la_cible (test_experience.Experience.test_limitation_de_reconstruction_independante_de_la_cible) ... ok
+test_reference_et_annotation (test_experience.Experience.test_reference_et_annotation) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.636s
+
+OK

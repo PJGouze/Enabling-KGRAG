@@ -7,6 +7,7 @@ from rdflib import Variable
 
 from ..evidence.reconstruction import FragmentNonPrisEnCharge
 from ..patterns.model import decode_term
+from ..templates.instance_model import answer_columns, answer_terms
 from .complexity import contract
 from .models import missing, result
 
@@ -46,12 +47,17 @@ def _solutions(patterns, witness, binding):
             yield from _solutions(patterns[1:], witness, extended)
 
 
-def _check(graph, triples, tables, root, params, answer, witness, binding):
+def _check(graph, triples, tables, roots, params, answer, witness, binding):
     if any(triple not in graph for triple in witness):
         return "triple_outside_snapshot"
-    if root in params and params[root] != answer:
+    if isinstance(roots, Variable):
+        roots, answer = (roots,), (answer,)
+    if len(roots) != len(answer):
         return "answer_or_input_mismatch"
-    fixed = params | {root: answer}
+    projected = dict(zip(roots, answer))
+    if any(v in params and params[v] != term for v, term in projected.items()):
+        return "answer_or_input_mismatch"
+    fixed = params | projected
     seeds = _seeds(tables, fixed)
     if not seeds:
         return "input_table_mismatch"
@@ -89,22 +95,22 @@ def witnesses(kg, rows):
         exported = sum(len(group["proofs"]) for group in row["evidence_by_answer"])
         if not exported:
             continue
-        if not row.get("answer_query") or "parameters" not in row or not row.get("answer_variable"):
+        if not row.get("answer_query") or "parameters" not in row or not (row.get("answer_variable") or row.get("answer_variables")):
             reason = "out_of_fragment" if row.get("compilation_status") == "unsupported" else "missing_query_or_grounding"
             unassessed[reason] += exported
             continue
         try:
-            triples, tables, projection = contract(row["answer_query"])
+            triples, tables, projection = contract(row["answer_query"], distinct="answer_variables" in row)
         except (FragmentNonPrisEnCharge, ParseBaseException):
             unassessed["out_of_fragment"] += exported
             continue
-        root = Variable(row["answer_variable"])
-        if projection != [root]:
+        roots = list(map(Variable, answer_columns(row)))
+        if projection != roots:
             unassessed["projection_mismatch"] += exported
             continue
         params = {Variable(key): decode_term(value) for key, value in row["parameters"].items()}
         for group in row["evidence_by_answer"]:
-            answer = decode_term(group["answer"])
+            answer = answer_terms(group["answer"])
             witness_outcomes = [set() for _ in group["proofs"]]
             for annotated in group["bindings"]:
                 index = annotated["proof_index"]
@@ -112,7 +118,7 @@ def witnesses(kg, rows):
                     raise ValueError("Invalid proof index")
                 graph = {tuple(map(decode_term, triple)) for triple in group["proofs"][index]}
                 binding = {Variable(key): decode_term(value) for key, value in annotated["values"].items()}
-                outcome = _check(kg, triples, tables, root, params, answer, graph, binding)
+                outcome = _check(kg, triples, tables, roots, params, answer, graph, binding)
                 witness_outcomes[index].add(outcome)
             for observed in witness_outcomes:
                 if not observed:

@@ -1,0 +1,992 @@
+{
+  "historical_and_14a_test_totals": {
+    "passed": 144,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0,
+    "current_package_tests": 131,
+    "archive_5563e16_tests": 13
+  },
+  "new_14b_tests": {
+    "passed": 9,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0
+  },
+  "test_groups": {
+    "historical": {
+      "passed": 119,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "bis-a": {
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "bis-c": {
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "12d": {
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "14a": {
+      "passed": 8,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "synthetic": {
+      "passed": 9,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    }
+  },
+  "references": [
+    {
+      "fixture": "org",
+      "case": "ORG-personne",
+      "counts": {
+        "answer_arity": 1,
+        "answer_tuples": 1,
+        "distinct_witnesses": 1,
+        "retained_bindings": 1,
+        "retained_distinct_witnesses": 1,
+        "satisfying_bindings": 1
+      },
+      "graph_triples": 4,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 7.016600011411356e-05,
+        "graph_serialization_seconds": 2.191600015066797e-05,
+        "process_peak_rss_bytes": 44023808,
+        "search_seconds": 0.00027383399992686464,
+        "verification_seconds": 0.00035370800014788983
+      },
+      "instance_json_bytes": 2791
+    },
+    {
+      "fixture": "org",
+      "case": "ORG-personne",
+      "counts": {
+        "answer_arity": 2,
+        "answer_tuples": 3,
+        "distinct_witnesses": 3,
+        "retained_bindings": 3,
+        "retained_distinct_witnesses": 3,
+        "satisfying_bindings": 3
+      },
+      "graph_triples": 12,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 0.00012704199980362318,
+        "graph_serialization_seconds": 6.233300018720911e-05,
+        "process_peak_rss_bytes": 44056576,
+        "search_seconds": 0.00021516600008908426,
+        "verification_seconds": 0.00048100000003614696
+      },
+      "instance_json_bytes": 6300
+    },
+    {
+      "fixture": "org",
+      "case": "ORG-personne",
+      "counts": {
+        "answer_arity": 2,
+        "answer_tuples": 1,
+        "distinct_witnesses": 1,
+        "retained_bindings": 1,
+        "retained_distinct_witnesses": 1,
+        "satisfying_bindings": 1
+      },
+      "graph_triples": 4,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 5.345899990061298e-05,
+        "graph_serialization_seconds": 2.058300015050918e-05,
+        "process_peak_rss_bytes": 44105728,
+        "search_seconds": 0.00010699899985411321,
+        "verification_seconds": 0.00026612500005285256
+      },
+      "instance_json_bytes": 2864
+    },
+    {
+      "fixture": "org",
+      "case": "ORG-personne",
+      "counts": {
+        "answer_arity": 3,
+        "answer_tuples": 6,
+        "distinct_witnesses": 6,
+        "retained_bindings": 6,
+        "retained_distinct_witnesses": 6,
+        "satisfying_bindings": 6
+      },
+      "graph_triples": 24,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 0.0002402909994998481,
+        "graph_serialization_seconds": 0.00021412500018413994,
+        "process_peak_rss_bytes": 44253184,
+        "search_seconds": 0.00036854200061497977,
+        "verification_seconds": 0.0008362500002476736
+      },
+      "instance_json_bytes": 12222
+    },
+    {
+      "fixture": "org-negative",
+      "case": "ORG-personne",
+      "counts": {
+        "answer_arity": 1,
+        "answer_tuples": 0,
+        "distinct_witnesses": 0,
+        "retained_bindings": 0,
+        "retained_distinct_witnesses": 0,
+        "satisfying_bindings": 0
+      },
+      "graph_triples": 0,
+      "answerability": "verified_negative",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 0.0,
+        "graph_serialization_seconds": 7.920002644823398e-07,
+        "process_peak_rss_bytes": 44580864,
+        "search_seconds": 9.691699960967526e-05,
+        "verification_seconds": 0.0001777920001586608
+      },
+      "instance_json_bytes": 1163
+    },
+    {
+      "fixture": "org-negative",
+      "case": "ORG-personne",
+      "counts": {
+        "answer_arity": 2,
+        "answer_tuples": 3,
+        "distinct_witnesses": 3,
+        "retained_bindings": 3,
+        "retained_distinct_witnesses": 3,
+        "satisfying_bindings": 3
+      },
+      "graph_triples": 12,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 0.00012595899988809833,
+        "graph_serialization_seconds": 7.212499986053444e-05,
+        "process_peak_rss_bytes": 44580864,
+        "search_seconds": 0.00026070800004163175,
+        "verification_seconds": 0.0005320840000422322
+      },
+      "instance_json_bytes": 6250
+    },
+    {
+      "fixture": "org-negative",
+      "case": "ORG-personne",
+      "counts": {
+        "answer_arity": 2,
+        "answer_tuples": 2,
+        "distinct_witnesses": 2,
+        "retained_bindings": 2,
+        "retained_distinct_witnesses": 2,
+        "satisfying_bindings": 2
+      },
+      "graph_triples": 8,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 9.579099969414528e-05,
+        "graph_serialization_seconds": 4.3000000005122274e-05,
+        "process_peak_rss_bytes": 44662784,
+        "search_seconds": 0.00017312500040134182,
+        "verification_seconds": 0.0003928749997612613
+      },
+      "instance_json_bytes": 4599
+    },
+    {
+      "fixture": "org-negative",
+      "case": "ORG-personne",
+      "counts": {
+        "answer_arity": 3,
+        "answer_tuples": 7,
+        "distinct_witnesses": 7,
+        "retained_bindings": 7,
+        "retained_distinct_witnesses": 7,
+        "satisfying_bindings": 7
+      },
+      "graph_triples": 28,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 0.0002865820006263675,
+        "graph_serialization_seconds": 0.00014845799978502328,
+        "process_peak_rss_bytes": 44744704,
+        "search_seconds": 0.0005547929995373124,
+        "verification_seconds": 0.0009375419999742007
+      },
+      "instance_json_bytes": 14072
+    },
+    {
+      "fixture": "nobel-small",
+      "case": "N01",
+      "counts": {
+        "answer_arity": 1,
+        "answer_tuples": 3,
+        "distinct_witnesses": 3,
+        "retained_bindings": 3,
+        "retained_distinct_witnesses": 3,
+        "satisfying_bindings": 3
+      },
+      "graph_triples": 3,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 5.1791000259981956e-05,
+        "graph_serialization_seconds": 1.754200002324069e-05,
+        "process_peak_rss_bytes": 55066624,
+        "search_seconds": 7.287600010386086e-05,
+        "verification_seconds": 0.0003468329996394459
+      },
+      "instance_json_bytes": 3626
+    },
+    {
+      "fixture": "nobel-small",
+      "case": "N02",
+      "counts": {
+        "answer_arity": 2,
+        "answer_tuples": 3,
+        "distinct_witnesses": 3,
+        "retained_bindings": 3,
+        "retained_distinct_witnesses": 3,
+        "satisfying_bindings": 3
+      },
+      "graph_triples": 6,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 7.529100048486725e-05,
+        "graph_serialization_seconds": 3.520900008879835e-05,
+        "process_peak_rss_bytes": 55066624,
+        "search_seconds": 0.00011770899982366245,
+        "verification_seconds": 0.0002812920001815655
+      },
+      "instance_json_bytes": 6019
+    },
+    {
+      "fixture": "nobel-small",
+      "case": "N03",
+      "counts": {
+        "answer_arity": 2,
+        "answer_tuples": 1,
+        "distinct_witnesses": 3,
+        "retained_bindings": 3,
+        "retained_distinct_witnesses": 3,
+        "satisfying_bindings": 3
+      },
+      "graph_triples": 5,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 8.112500017887214e-05,
+        "graph_serialization_seconds": 3.2625000130792614e-05,
+        "process_peak_rss_bytes": 55066624,
+        "search_seconds": 0.0001782079998520203,
+        "verification_seconds": 0.0003974999999627471
+      },
+      "instance_json_bytes": 5967
+    },
+    {
+      "fixture": "nobel-small",
+      "case": "N04",
+      "counts": {
+        "answer_arity": 3,
+        "answer_tuples": 3,
+        "distinct_witnesses": 3,
+        "retained_bindings": 3,
+        "retained_distinct_witnesses": 3,
+        "satisfying_bindings": 3
+      },
+      "graph_triples": 18,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 0.00019908300009774393,
+        "graph_serialization_seconds": 0.00010345900000174879,
+        "process_peak_rss_bytes": 55083008,
+        "search_seconds": 0.0004291669997655845,
+        "verification_seconds": 0.0009214169999722799
+      },
+      "instance_json_bytes": 13828
+    },
+    {
+      "fixture": "nobel-small",
+      "case": "year-category",
+      "counts": {
+        "answer_arity": 2,
+        "answer_tuples": 15,
+        "distinct_witnesses": 15,
+        "retained_bindings": 15,
+        "retained_distinct_witnesses": 15,
+        "satisfying_bindings": 15
+      },
+      "graph_triples": 60,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 0.0006369160000758711,
+        "graph_serialization_seconds": 0.0004202909999548865,
+        "process_peak_rss_bytes": 55214080,
+        "search_seconds": 0.0008886259997780144,
+        "verification_seconds": 0.0018831249999493593
+      },
+      "instance_json_bytes": 41555
+    },
+    {
+      "fixture": "nobel-full",
+      "case": "N01",
+      "counts": {
+        "answer_arity": 1,
+        "answer_tuples": 3,
+        "distinct_witnesses": 3,
+        "retained_bindings": 3,
+        "retained_distinct_witnesses": 3,
+        "satisfying_bindings": 3
+      },
+      "graph_triples": 3,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 7.87079993642692e-05,
+        "graph_serialization_seconds": 2.129199992850772e-05,
+        "process_peak_rss_bytes": 189792256,
+        "search_seconds": 0.00010120900060428539,
+        "verification_seconds": 0.0004091249998054991
+      },
+      "instance_json_bytes": 3626
+    },
+    {
+      "fixture": "nobel-full",
+      "case": "N02",
+      "counts": {
+        "answer_arity": 2,
+        "answer_tuples": 3,
+        "distinct_witnesses": 3,
+        "retained_bindings": 3,
+        "retained_distinct_witnesses": 3,
+        "satisfying_bindings": 3
+      },
+      "graph_triples": 6,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 0.0003531669995027187,
+        "graph_serialization_seconds": 0.00011016600001312327,
+        "process_peak_rss_bytes": 189792256,
+        "search_seconds": 0.0002100830006384058,
+        "verification_seconds": 0.0007352499997068662
+      },
+      "instance_json_bytes": 6019
+    },
+    {
+      "fixture": "nobel-full",
+      "case": "N03",
+      "counts": {
+        "answer_arity": 2,
+        "answer_tuples": 1,
+        "distinct_witnesses": 3,
+        "retained_bindings": 3,
+        "retained_distinct_witnesses": 3,
+        "satisfying_bindings": 3
+      },
+      "graph_triples": 5,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 7.812500052750693e-05,
+        "graph_serialization_seconds": 3.337499992994708e-05,
+        "process_peak_rss_bytes": 189792256,
+        "search_seconds": 0.00019816599933619727,
+        "verification_seconds": 0.0004557500001283188
+      },
+      "instance_json_bytes": 5967
+    },
+    {
+      "fixture": "nobel-full",
+      "case": "N04",
+      "counts": {
+        "answer_arity": 3,
+        "answer_tuples": 3,
+        "distinct_witnesses": 3,
+        "retained_bindings": 3,
+        "retained_distinct_witnesses": 3,
+        "satisfying_bindings": 3
+      },
+      "graph_triples": 18,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "exact"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 0.00029637600027854205,
+        "graph_serialization_seconds": 0.00012024999978166306,
+        "process_peak_rss_bytes": 189792256,
+        "search_seconds": 0.0008189149998543144,
+        "verification_seconds": 0.0012028329997519904
+      },
+      "instance_json_bytes": 13828
+    },
+    {
+      "fixture": "nobel-full",
+      "case": "year-category",
+      "counts": {
+        "answer_arity": 2,
+        "answer_tuples": 198,
+        "distinct_witnesses": 198,
+        "retained_bindings": 64,
+        "retained_distinct_witnesses": 64,
+        "satisfying_bindings": 198
+      },
+      "graph_triples": 792,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "lower_bound"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 0.009980870995150326,
+        "graph_serialization_seconds": 0.008102457999939361,
+        "process_peak_rss_bytes": 189792256,
+        "search_seconds": 0.013623546004964737,
+        "verification_seconds": 0.029592290999971738
+      },
+      "instance_json_bytes": 325429
+    },
+    {
+      "fixture": "nobel-full",
+      "case": "year-category-retention-zero",
+      "counts": {
+        "answer_arity": 2,
+        "answer_tuples": 198,
+        "distinct_witnesses": 198,
+        "retained_bindings": 0,
+        "retained_distinct_witnesses": 0,
+        "satisfying_bindings": 198
+      },
+      "graph_triples": 792,
+      "answerability": "positive",
+      "completeness": {
+        "answer_graph": "exact",
+        "answers": "exact",
+        "search": "exact",
+        "witness_index": "unknown"
+      },
+      "verification": {
+        "graph_answers_equal": true,
+        "satisfying_bindings_equal": true,
+        "size_matches": true,
+        "source_answers_equal": true,
+        "source_contains_graph": true,
+        "status": "verified",
+        "witness_union_equal": true
+      },
+      "costs": {
+        "graph_build_seconds": 0.010540298000705661,
+        "graph_serialization_seconds": 0.007051667000268935,
+        "process_peak_rss_bytes": 189792256,
+        "search_seconds": 0.013722451999456098,
+        "verification_seconds": 0.030945584000164672
+      },
+      "instance_json_bytes": 225344
+    }
+  ],
+  "negatives": {
+    "nobel-full": {
+      "candidates": 8,
+      "counts": {
+        "duplicate": 0,
+        "incompatible": 0,
+        "indeterminate": 0,
+        "positive_after_substitution": 8,
+        "verified_negative": 0
+      },
+      "capacity": {
+        "observed": 0,
+        "status": "unknown"
+      },
+      "stop_reasons": [
+        "total_candidates"
+      ],
+      "verified_negative_fraction": 0.0,
+      "indeterminate_fraction": 0.0
+    },
+    "nobel-small": {
+      "candidates": 8,
+      "counts": {
+        "duplicate": 0,
+        "incompatible": 0,
+        "indeterminate": 0,
+        "positive_after_substitution": 8,
+        "verified_negative": 0
+      },
+      "capacity": {
+        "observed": 0,
+        "status": "unknown"
+      },
+      "stop_reasons": [
+        "total_candidates"
+      ],
+      "verified_negative_fraction": 0.0,
+      "indeterminate_fraction": 0.0
+    },
+    "org": {
+      "candidates": 4,
+      "counts": {
+        "duplicate": 0,
+        "incompatible": 0,
+        "indeterminate": 0,
+        "positive_after_substitution": 1,
+        "verified_negative": 3
+      },
+      "capacity": {
+        "observed": 3,
+        "status": "exact"
+      },
+      "stop_reasons": [],
+      "verified_negative_fraction": 0.75,
+      "indeterminate_fraction": 0.0
+    }
+  },
+  "commands": [
+    {
+      "name": "lock",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "poetry",
+        "check",
+        "--lock"
+      ],
+      "returncode": 0,
+      "seconds": 1.199,
+      "scope": "current",
+      "log": "outputs/lock.log"
+    },
+    {
+      "name": "build",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "poetry",
+        "build",
+        "--output",
+        "/tmp/kgrag14b.DpFC4q/dist"
+      ],
+      "returncode": 0,
+      "seconds": 3.821,
+      "scope": "current",
+      "log": "outputs/build.log"
+    },
+    {
+      "name": "historical",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "env",
+        "AUDIT_YAML_PATH=/tmp/kgrag-essai13.JkbiVT/locked-yaml",
+        "bash",
+        "essai-11-dataset-composer/controles/historique.sh"
+      ],
+      "returncode": 0,
+      "seconds": 31.645,
+      "scope": "mixed_5563e16_and_current",
+      "log": "outputs/historical.log"
+    },
+    {
+      "name": "bis-a",
+      "cwd": "/tmp/kgrag14b.DpFC4q",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/A-metrics/controles/verifier.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 0.451,
+      "scope": "current",
+      "log": "outputs/bis-a.log"
+    },
+    {
+      "name": "bis-c",
+      "cwd": "/tmp/kgrag14b.DpFC4q",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/C-capacity-aware-composer/controles/verifier.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 5.397,
+      "scope": "current",
+      "log": "outputs/bis-c.log"
+    },
+    {
+      "name": "12d",
+      "cwd": "/tmp/kgrag14b.DpFC4q",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-competency-questions/12-D-canonical-verbalisation/controles/verifier.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 2.273,
+      "scope": "current",
+      "log": "outputs/12d.log"
+    },
+    {
+      "name": "14a",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/test_alignment.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 9.115,
+      "scope": "current",
+      "log": "outputs/14a.log"
+    },
+    {
+      "name": "12d-replay",
+      "cwd": "/tmp/kgrag14b.DpFC4q",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-competency-questions/12-D-canonical-verbalisation/controles/reproductibilite.py"
+      ],
+      "returncode": 0,
+      "seconds": 5.268,
+      "scope": "current",
+      "log": "outputs/12d-replay.log"
+    },
+    {
+      "name": "synthetic",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/controles/test_reference.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 0.989,
+      "scope": "current",
+      "log": "outputs/synthetic.log"
+    },
+    {
+      "name": "experiment",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/controles/experiment.py",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/outputs/references.json"
+      ],
+      "returncode": 0,
+      "seconds": 3.469,
+      "scope": "current",
+      "log": "outputs/experiment.log"
+    },
+    {
+      "name": "experiment-seed191",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "env",
+        "PYTHONHASHSEED=191",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/controles/experiment.py",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/outputs/references-seed191.json"
+      ],
+      "returncode": 0,
+      "seconds": 3.418,
+      "scope": "current",
+      "log": "outputs/experiment-seed191.log"
+    },
+    {
+      "name": "reproducibility",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "cmp",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/outputs/references.json",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/outputs/references-seed191.json"
+      ],
+      "returncode": 0,
+      "seconds": 0.013,
+      "scope": "current",
+      "log": "outputs/reproducibility.log"
+    },
+    {
+      "name": "experiment-costs",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "argv": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/controles/experiment.py",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/outputs/references-measured.json",
+        "--measure"
+      ],
+      "returncode": 0,
+      "seconds": 3.435,
+      "scope": "current",
+      "log": "outputs/experiment-costs.log"
+    }
+  ],
+  "initial_12d_replay": "Missing Nobel-full fixture in scratch archive. Resolved by linking the same frozen input and repeating the replay."
+}

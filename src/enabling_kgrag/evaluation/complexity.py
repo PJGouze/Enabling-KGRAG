@@ -13,22 +13,23 @@ from ..patterns.canonicalization import canonical
 
 
 @lru_cache(maxsize=256)
-def contract(source):
+def contract(source, *, distinct=False):
     root = prepareQuery(source).algebra
-    if root.name != "SelectQuery" or root.datasetClause or root.p.name != "Project":
+    projection = root.p.p if distinct and root.p.name == "Distinct" else root.p
+    if root.name != "SelectQuery" or root.datasetClause or projection.name != "Project":
         raise FragmentNonPrisEnCharge("Expected simple local SELECT")
     tables = []
-    triples = motifs(root.p.p, tables)
+    triples = motifs(projection.p, tables)
     if not triples:
         raise FragmentNonPrisEnCharge("Expected a nonempty BGP")
-    return triples, tables, root.p.PV
+    return triples, tables, projection.PV
 
 
 def inspect(row):
     if not row.get("answer_query"):
         return None
     try:
-        triples, tables, projection = contract(row["answer_query"])
+        triples, tables, projection = contract(row["answer_query"], distinct="answer_variables" in row)
     except (FragmentNonPrisEnCharge, ParseBaseException):
         return None
     relations = [p for _, p, _ in triples if p != RDF.type]

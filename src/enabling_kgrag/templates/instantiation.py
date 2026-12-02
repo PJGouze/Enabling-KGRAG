@@ -14,7 +14,7 @@ from ..patterns.model import rdf_term
 from ..validation import Matcher, guard_accepts, instantiate, triple_order
 from .capacity import count_status, select_tuples
 from .compilation import UnsupportedCompilation, _sparql_term, compile_template, parameter_status
-from .instance_model import VERSION, instance_id, json_bytes, term_key
+from .instance_model import instance_id, json_bytes, term_key
 from .model import Template
 from .validation import validate_template
 
@@ -70,7 +70,6 @@ def discover_parameters(kg, template, config=None, *, matcher=None):
     config = config or InstantiationConfig()
     matcher = _graph_matcher(kg, matcher)
     variables = tuple(sorted(template.parameter_variables))
-    answer = template.answer_variables[0]
     tuples = {}
     bindings = 0
     start = perf_counter()
@@ -82,7 +81,7 @@ def discover_parameters(kg, template, config=None, *, matcher=None):
             if len(tuples) == config.max_tuples:
                 raise _TupleLimit
             tuples[key] = set()
-        tuples[key].add(binding[answer])
+        tuples[key].add(_answer_key(template, binding))
         bindings += 1
 
     try:
@@ -125,9 +124,22 @@ def _compile(template, parameters, template_status):
     return "supported", compiled, term_status, None
 
 
+def _answer_key(template, binding):
+    values = tuple(binding[v] for v in template.answer_variables)
+    return values if template.multivariable else values[0]
+
+
+def _answer_order(answer):
+    return tuple(map(term_key, answer)) if isinstance(answer, tuple) else (term_key(answer),)
+
+
+def _encode_answer(answer):
+    return list(map(rdf_term, answer)) if isinstance(answer, tuple) else rdf_term(answer)
+
+
 def _portability(term_status, compilation, answers, exhaustive):
-    flags = {_term_portability(t) for t in answers}
-    presence = "portable" in flags
+    flags = {status for answer in answers for status in _answer_statuses(answer)}
+    presence = any(all(status == "portable" for status in _answer_statuses(answer)) for answer in answers)
     nonportable = bool(flags - {"portable"})
     if compilation not in {"supported", "error"}:
         profile, reason = "ineligible", compilation
@@ -144,8 +156,19 @@ def _portability(term_status, compilation, answers, exhaustive):
     return {"parameters": term_status, "parameters_portable": all(v == "portable" for v in term_status.values()),
             "has_portable_answer": presence if presence or exhaustive else None,
             "has_nonportable_answer": nonportable if nonportable or exhaustive else None,
-            "answers": [{"term": rdf_term(t), "status": _term_portability(t)} for t in sorted(answers, key=term_key)],
+            "answers": [_portability_row(answer) for answer in sorted(answers, key=_answer_order)],
             "profile": profile, "reason": reason}
+
+
+def _answer_statuses(answer):
+    return tuple(map(_term_portability, answer)) if isinstance(answer, tuple) else (_term_portability(answer),)
+
+
+def _portability_row(answer):
+    statuses = _answer_statuses(answer)
+    if isinstance(answer, tuple):
+        return {"tuple": _encode_answer(answer), "column_statuses": list(statuses)}
+    return {"term": rdf_term(answer), "status": statuses[0]}
 
 
 def _proof_rows(proof):
@@ -162,11 +185,10 @@ def instantiate_parameter(kg, template, parameters, config=None, *, matcher=None
     matcher = _graph_matcher(kg, matcher)
     graph_id = kg.metadata["graph_sha256"]
     variables = sorted(template.answer_variables + template.parameter_variables + template.existential_variables)
-    answer = template.answer_variables[0]
     groups = defaultdict(list)
 
     def collect(binding, proof):
-        groups[binding[answer]].append((binding, proof))
+        groups[_answer_key(template, binding)].append((binding, proof))
 
     searched = _search(matcher, template, config.evidence, collect, parameters)
     exact = searched["statut"] == "exhaustif"
@@ -184,13 +206,16 @@ def instantiate_parameter(kg, template, parameters, config=None, *, matcher=None
             expected = Counter(tuple(binding[v] for v in variables)
                                for rows in groups.values() for binding, _ in rows)
             returned = Counter(tuple(binding[v] for v in variables) for binding, _ in evidence)
-            projected = Counter(tuple(row)[0] for row in kg.graph.query(compiled.answer_query))
+            projected = Counter(tuple(row) if template.multivariable else row[0]
+                                for row in kg.graph.query(compiled.answer_query))
+            expected_projection = Counter({term: 1 if template.multivariable else len(rows)
+                                           for term, rows in groups.items()})
             expected_proofs = {(tuple(binding[v] for v in variables), proof)
                                for rows in groups.values() for binding, proof in rows}
             returned_proofs = {(tuple(binding[v] for v in variables), frozenset(proof))
                                for binding, proof in evidence}
             if (expected != returned or expected_proofs != returned_proofs or
-                    projected != Counter({term: len(rows) for term, rows in groups.items()})):
+                    projected != expected_projection):
                 raise ValueError("Local SPARQL projections disagree with internal bindings")
             validation = "verified" if groups else validation
         except (ValueError, TypeError, KeyError, ParseBaseException) as exc:
@@ -199,7 +224,7 @@ def instantiate_parameter(kg, template, parameters, config=None, *, matcher=None
     seen_proofs = set()
     union = set()
     evidence_groups = []
-    answers = sorted(groups, key=term_key)
+    answers = sorted(groups, key=_answer_order)
     for term in answers:
         rows = sorted(groups[term], key=lambda item: tuple(term_key(item[0][v]) for v in variables))
         proofs = {proof for _, proof in rows}
@@ -216,7 +241,7 @@ def instantiate_parameter(kg, template, parameters, config=None, *, matcher=None
             bindings.append({"values": {str(v): rdf_term(binding[v]) for v in variables},
                              "proof_index": proof_ids[proof]})
         evidence_groups.append({
-            "answer": rdf_term(term), "bindings": bindings, "proofs": [_proof_rows(p) for p in proof_ids],
+            "answer": _encode_answer(term), "bindings": bindings, "proofs": [_proof_rows(p) for p in proof_ids],
             "binding_count": len(rows), "distinct_proof_count": len(proofs),
         })
     binding_count = sum(map(len, groups.values()))
@@ -225,12 +250,15 @@ def instantiate_parameter(kg, template, parameters, config=None, *, matcher=None
     portability = _portability(term_status, "error" if validation == "error" else compilation, answers, exact)
     status = "exact" if exact else "lower_bound" if groups else "unknown"
     return {
-        "schema_version": VERSION, "instance_id": instance_id(template, parameters, graph_id),
+        "schema_version": template.schema_version, "instance_id": instance_id(template, parameters, graph_id),
         "template_id": template.template_id, "graph_fingerprint": graph_id,
         **{key: val for key, val in template.pattern.ids(lexical_tiebreak=True).items()
            if key in {"structural_pattern_id", "semantic_pattern_id"}},
+        **(template.pattern.topology_ids() if template.multivariable else {}),
         "parameters": {str(v): rdf_term(t) for v, t in sorted(parameters.items())},
-        "answer_variable": str(answer), "answers": [rdf_term(t) for t in answers],
+        **({"answer_variables": list(map(str, template.answer_variables))}
+           if template.multivariable else {"answer_variable": str(template.answer_variables[0])}),
+        "answers": [_encode_answer(term) for term in answers],
         "answer_cardinality": len(answers), "answer_rows_before_deduplication": binding_count,
         "evidence_by_answer": evidence_groups, "evidence_binding_count": binding_count,
         "distinct_evidence_count": len(seen_proofs), "proof_size_histogram": {str(k): v for k, v in sorted(counts.items())},

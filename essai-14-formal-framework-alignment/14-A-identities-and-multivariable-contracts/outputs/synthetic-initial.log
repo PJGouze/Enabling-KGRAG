@@ -1,0 +1,30 @@
+test_alpha_and_order_invariance (__main__.Alignment.test_alpha_and_order_invariance) ... ok
+test_cli_parity_typed_variants_and_seed_stability (__main__.Alignment.test_cli_parity_typed_variants_and_seed_stability) ... ok
+test_correlated_tuples_multiple_witnesses_and_distinct (__main__.Alignment.test_correlated_tuples_multiple_witnesses_and_distinct) ... ok
+test_gui_orientation_controls (__main__.Alignment.test_gui_orientation_controls) ... 2026-12-02 10:01:50.021 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_old_and_new_schemas (__main__.Alignment.test_old_and_new_schemas) ... ERROR
+test_raw_counts_and_symmetry (__main__.Alignment.test_raw_counts_and_symmetry) ... ok
+test_three_columns_keep_snapshot_blank_nodes (__main__.Alignment.test_three_columns_keep_snapshot_blank_nodes) ... ok
+test_topology_direction_loops_multiplicity_and_types (__main__.Alignment.test_topology_direction_loops_multiplicity_and_types) ... ok
+
+======================================================================
+ERROR: test_old_and_new_schemas (__main__.Alignment.test_old_and_new_schemas)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/test_alignment.py", line 129, in test_old_and_new_schemas
+    schema("schema.json").validate(template.to_document())
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/jsonschema/validators.py", line 450, in validate
+    raise error
+jsonschema.exceptions.ValidationError: 'tpl-v2-2c45ece637150025b074ac93' does not match '^tpl-[0-9a-f]{24}$'
+
+Failed validating 'pattern' in schema['properties']['template_id']:
+    {'type': 'string', 'pattern': '^tpl-[0-9a-f]{24}$'}
+
+On instance['template_id']:
+    'tpl-v2-2c45ece637150025b074ac93'
+
+----------------------------------------------------------------------
+Ran 8 tests in 6.836s
+
+FAILED (errors=1)

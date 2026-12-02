@@ -1,0 +1,671 @@
+{
+  "historical_tests": {
+    "historical": {
+      "passed": 119,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "bis-a": {
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "bis-c": {
+      "passed": 3,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    },
+    "12d": {
+      "passed": 7,
+      "failed": 0,
+      "skipped": 0,
+      "blocked": 0
+    }
+  },
+  "new_tests": {
+    "passed": 8,
+    "failed": 0,
+    "skipped": 0,
+    "blocked": 0
+  },
+  "fixture_cases": [
+    {
+      "fixture": "org",
+      "case": "ORG-personne",
+      "family": "family-v1-star",
+      "columns": [
+        "personne"
+      ],
+      "input": {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researchDep"
+        },
+        "role": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/chiefResearchOfficer"
+        }
+      },
+      "tuples": 1,
+      "oracle_tuples": 1,
+      "bindings": 1,
+      "witnesses": 1,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    },
+    {
+      "fixture": "org",
+      "case": "ORG-personne",
+      "family": "family-v1-star",
+      "columns": [
+        "personne",
+        "role"
+      ],
+      "input": {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researchDep"
+        }
+      },
+      "tuples": 3,
+      "oracle_tuples": 3,
+      "bindings": 3,
+      "witnesses": 3,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    },
+    {
+      "fixture": "org",
+      "case": "ORG-personne",
+      "family": "family-v1-star",
+      "columns": [
+        "departement",
+        "role"
+      ],
+      "input": {
+        "personne": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/charles"
+        }
+      },
+      "tuples": 1,
+      "oracle_tuples": 1,
+      "bindings": 1,
+      "witnesses": 1,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    },
+    {
+      "fixture": "org",
+      "case": "ORG-personne",
+      "family": "family-v1-star",
+      "columns": [
+        "personne",
+        "departement",
+        "role"
+      ],
+      "input": {},
+      "tuples": 6,
+      "oracle_tuples": 6,
+      "bindings": 6,
+      "witnesses": 6,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    },
+    {
+      "fixture": "org-negative",
+      "case": "ORG-personne",
+      "family": "family-v1-star",
+      "columns": [
+        "personne"
+      ],
+      "input": {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researchDep"
+        },
+        "role": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/chiefResearchOfficer"
+        }
+      },
+      "tuples": 0,
+      "oracle_tuples": 0,
+      "bindings": 0,
+      "witnesses": 0,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "no_solution"
+    },
+    {
+      "fixture": "org-negative",
+      "case": "ORG-personne",
+      "family": "family-v1-star",
+      "columns": [
+        "personne",
+        "role"
+      ],
+      "input": {
+        "departement": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/researchDep"
+        }
+      },
+      "tuples": 3,
+      "oracle_tuples": 3,
+      "bindings": 3,
+      "witnesses": 3,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    },
+    {
+      "fixture": "org-negative",
+      "case": "ORG-personne",
+      "family": "family-v1-star",
+      "columns": [
+        "departement",
+        "role"
+      ],
+      "input": {
+        "personne": {
+          "kind": "iri",
+          "value": "https://abc.def/ghi/charles"
+        }
+      },
+      "tuples": 2,
+      "oracle_tuples": 2,
+      "bindings": 2,
+      "witnesses": 2,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    },
+    {
+      "fixture": "org-negative",
+      "case": "ORG-personne",
+      "family": "family-v1-star",
+      "columns": [
+        "personne",
+        "departement",
+        "role"
+      ],
+      "input": {},
+      "tuples": 7,
+      "oracle_tuples": 7,
+      "bindings": 7,
+      "witnesses": 7,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    },
+    {
+      "fixture": "nobel-small",
+      "case": "N01",
+      "family": "family-v1-direct",
+      "columns": [
+        "laureat"
+      ],
+      "input": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "tuples": 3,
+      "oracle_tuples": 3,
+      "bindings": 3,
+      "witnesses": 3,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    },
+    {
+      "fixture": "nobel-small",
+      "case": "N02",
+      "family": "family-v1-chain",
+      "columns": [
+        "attribution",
+        "laureat"
+      ],
+      "input": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "tuples": 3,
+      "oracle_tuples": 3,
+      "bindings": 3,
+      "witnesses": 3,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    },
+    {
+      "fixture": "nobel-small",
+      "case": "N03",
+      "family": "family-v1-star",
+      "columns": [
+        "categorie",
+        "annee"
+      ],
+      "input": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "tuples": 1,
+      "oracle_tuples": 1,
+      "bindings": 3,
+      "witnesses": 3,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    },
+    {
+      "fixture": "nobel-small",
+      "case": "N04",
+      "family": "family-v1-cycle",
+      "columns": [
+        "laureat",
+        "categorie",
+        "annee"
+      ],
+      "input": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "tuples": 3,
+      "oracle_tuples": 3,
+      "bindings": 3,
+      "witnesses": 3,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    },
+    {
+      "fixture": "nobel-small",
+      "case": "year-category",
+      "family": "family-v1-star",
+      "columns": [
+        "laureat",
+        "annee"
+      ],
+      "input": {
+        "categorie": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/category/Chemistry"
+        }
+      },
+      "tuples": 15,
+      "oracle_tuples": 15,
+      "bindings": 15,
+      "witnesses": 15,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    },
+    {
+      "fixture": "nobel-full",
+      "case": "N01",
+      "family": "family-v1-direct",
+      "columns": [
+        "laureat"
+      ],
+      "input": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "tuples": 3,
+      "oracle_tuples": 3,
+      "bindings": 3,
+      "witnesses": 3,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    },
+    {
+      "fixture": "nobel-full",
+      "case": "N02",
+      "family": "family-v1-chain",
+      "columns": [
+        "attribution",
+        "laureat"
+      ],
+      "input": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "tuples": 3,
+      "oracle_tuples": 3,
+      "bindings": 3,
+      "witnesses": 3,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    },
+    {
+      "fixture": "nobel-full",
+      "case": "N03",
+      "family": "family-v1-star",
+      "columns": [
+        "categorie",
+        "annee"
+      ],
+      "input": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "tuples": 1,
+      "oracle_tuples": 1,
+      "bindings": 3,
+      "witnesses": 3,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    },
+    {
+      "fixture": "nobel-full",
+      "case": "N04",
+      "family": "family-v1-cycle",
+      "columns": [
+        "laureat",
+        "categorie",
+        "annee"
+      ],
+      "input": {
+        "prix": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/nobelprize/Chemistry/2014"
+        }
+      },
+      "tuples": 3,
+      "oracle_tuples": 3,
+      "bindings": 3,
+      "witnesses": 3,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "exact",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    },
+    {
+      "fixture": "nobel-full",
+      "case": "year-category",
+      "family": "family-v1-star",
+      "columns": [
+        "laureat",
+        "annee"
+      ],
+      "input": {
+        "categorie": {
+          "kind": "iri",
+          "value": "http://data.nobelprize.org/resource/category/Chemistry"
+        }
+      },
+      "tuples": 198,
+      "oracle_tuples": 198,
+      "bindings": 198,
+      "witnesses": 198,
+      "completeness": {
+        "answers": "exact",
+        "evidence_export": "lower_bound",
+        "evidence_search": "exact",
+        "sparql_replay": "exact",
+        "stop_reason": null
+      },
+      "validation": "verified"
+    }
+  ],
+  "commands": [
+    {
+      "name": "lock",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "command": [
+        "poetry",
+        "check",
+        "--lock"
+      ],
+      "returncode": 0,
+      "seconds": 1.088,
+      "log": "outputs/lock.log"
+    },
+    {
+      "name": "build",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "command": [
+        "poetry",
+        "build",
+        "--output",
+        "/tmp/kgrag14a.DYMUmu/dist"
+      ],
+      "returncode": 0,
+      "seconds": 3.252,
+      "log": "outputs/build.log"
+    },
+    {
+      "name": "historical",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "command": [
+        "env",
+        "AUDIT_YAML_PATH=/tmp/kgrag-essai13.JkbiVT/locked-yaml",
+        "bash",
+        "essai-11-dataset-composer/controles/historique.sh"
+      ],
+      "returncode": 0,
+      "seconds": 27.163,
+      "log": "outputs/historical.log"
+    },
+    {
+      "name": "bis-a",
+      "cwd": "/tmp/kgrag14a.DYMUmu",
+      "command": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/A-metrics/controles/verifier.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 0.446,
+      "log": "outputs/bis-a.log"
+    },
+    {
+      "name": "bis-c",
+      "cwd": "/tmp/kgrag14a.DYMUmu",
+      "command": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/C-capacity-aware-composer/controles/verifier.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 4.387,
+      "log": "outputs/bis-c.log"
+    },
+    {
+      "name": "12d",
+      "cwd": "/tmp/kgrag14a.DYMUmu",
+      "command": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-competency-questions/12-D-canonical-verbalisation/controles/verifier.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 1.957,
+      "log": "outputs/12d.log"
+    },
+    {
+      "name": "12d-replay",
+      "cwd": "/tmp/kgrag14a.DYMUmu",
+      "command": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-competency-questions/12-D-canonical-verbalisation/controles/reproductibilite.py"
+      ],
+      "returncode": 0,
+      "seconds": 5.254,
+      "log": "outputs/12d-replay.log"
+    },
+    {
+      "name": "synthetic",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "command": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/test_alignment.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 9.097,
+      "log": "outputs/synthetic.log"
+    },
+    {
+      "name": "experiment",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "command": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/experiment.py",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/outputs/instances.jsonl"
+      ],
+      "returncode": 0,
+      "seconds": 5.19,
+      "log": "outputs/experiment.log"
+    },
+    {
+      "name": "experiment-alt-seed",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "command": [
+        "env",
+        "PYTHONHASHSEED=191",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/experiment.py",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/outputs/instances-seed191.jsonl"
+      ],
+      "returncode": 0,
+      "seconds": 5.19,
+      "log": "outputs/experiment-alt-seed.log"
+    },
+    {
+      "name": "experiment-reproducibility",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "command": [
+        "cmp",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/outputs/instances.jsonl",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/outputs/instances-seed191.jsonl"
+      ],
+      "returncode": 0,
+      "seconds": 0.006,
+      "log": "outputs/experiment-reproducibility.log"
+    }
+  ],
+  "raw_orientation_counts": {
+    "2": 5,
+    "3": 19,
+    "4": 65,
+    "5": 211,
+    "6": 665
+  },
+  "early_attempts": {
+    "bis-a-initial": "Legacy witness checker had changed scalar calling convention. Compatibility restored.",
+    "synthetic-initial": "The schema initially rejected the new versioned template prefix. Fixed.",
+    "synthetic-catalogue-schema-initial": "The additional offline catalogue schema check initially addressed the subschema by a nonexistent $id. The test now resolves the catalogue relative reference locally.",
+    "experiment-initial": "The initial fixture loader tried to read an ORDER BY archive query with the strict intrinsic parser. Final replay binds the fixture IRIs directly."
+  },
+  "scope": "Formal BGP/VALUES contracts. 18 completed comparisons against RDFLib, including one exact zero."
+}

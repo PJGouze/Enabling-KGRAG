@@ -1,0 +1,12 @@
+Traceback (most recent call last):
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/experiment.py", line 111, in <module>
+    for record in rows():
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/experiment.py", line 79, in rows
+    _, tables, _ = contract(ref)
+                   ^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/src/enabling_kgrag/evaluation/complexity.py", line 22, in contract
+    triples = motifs(projection.p, tables)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/src/enabling_kgrag/evidence/reconstruction.py", line 23, in motifs
+    raise FragmentNonPrisEnCharge(node.name)
+enabling_kgrag.evidence.reconstruction.FragmentNonPrisEnCharge: OrderBy

@@ -1,0 +1,70 @@
+[
+  {
+    "name": "synthetic",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/controles/test_reference.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "seconds": 0.989,
+    "scope": "current",
+    "log": "outputs/synthetic.log"
+  },
+  {
+    "name": "experiment",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/controles/experiment.py",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/outputs/references.json"
+    ],
+    "returncode": 0,
+    "seconds": 3.469,
+    "scope": "current",
+    "log": "outputs/experiment.log"
+  },
+  {
+    "name": "experiment-seed191",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "env",
+      "PYTHONHASHSEED=191",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/controles/experiment.py",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/outputs/references-seed191.json"
+    ],
+    "returncode": 0,
+    "seconds": 3.418,
+    "scope": "current",
+    "log": "outputs/experiment-seed191.log"
+  },
+  {
+    "name": "reproducibility",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "cmp",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/outputs/references.json",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/outputs/references-seed191.json"
+    ],
+    "returncode": 0,
+    "seconds": 0.013,
+    "scope": "current",
+    "log": "outputs/reproducibility.log"
+  },
+  {
+    "name": "experiment-costs",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "argv": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/controles/experiment.py",
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-B-exhaustive-evidence-and-negatives/outputs/references-measured.json",
+      "--measure"
+    ],
+    "returncode": 0,
+    "seconds": 3.435,
+    "scope": "current",
+    "log": "outputs/experiment-costs.log"
+  }
+]

@@ -8,6 +8,7 @@ from rdflib import Literal, RDF, URIRef, Variable
 from ..patterns.model import Guard, Pattern, decode_term, rdf_term
 
 VERSION = "0.1.0"
+MULTIVARIABLE_VERSION = "0.2.0"
 VAR = re.compile(r"[A-Za-z_][A-Za-z_0-9]*\Z")
 IRI = re.compile(r"[A-Za-z][A-Za-z0-9+.-]*:[^<>\x00-\x20\"{}|^\x60\\]*\Z")
 
@@ -84,8 +85,8 @@ class Template:
         if any(p == RDF.type and isinstance(o, URIRef) for _, p, o in pattern.triples):
             raise ValueError("Place explicit class restrictions in pattern.types with provenance")
         variables = {term for row in self.triples for term in row if isinstance(term, Variable)}
-        if len(self.answer_variables) != 1 or any(not isinstance(v, Variable) for v in declared):
-            raise ValueError("Exactly one answer variable and RDF variables for all roles are required")
+        if not self.answer_variables or any(not isinstance(v, Variable) for v in declared):
+            raise ValueError("At least one answer variable and RDF variables for all roles are required")
         if len(set(declared)) != len(declared) or set(declared) != variables:
             raise ValueError("Answer, parameter and existential variables must partition the motif")
         if len(set(self.triples)) != len(self.triples):
@@ -103,6 +104,20 @@ class Template:
             raise ValueError("Constraint targets an undeclared variable")
         if len(set(map(guard_key, self.guards))) != len(self.guards):
             raise ValueError("Duplicate effective guard")
+
+        if self.multivariable:
+            from .canonicalization import _canonical
+
+            _, names = _canonical(self)
+            object.__setattr__(self, "answer_variables", tuple(sorted(self.answer_variables, key=names.__getitem__)))
+
+    @property
+    def multivariable(self):
+        return len(self.answer_variables) > 1
+
+    @property
+    def schema_version(self):
+        return MULTIVARIABLE_VERSION if self.multivariable else VERSION
 
     @property
     def triples(self):
@@ -131,7 +146,8 @@ class Template:
         validation = validate_template(self)
         identifiers = self.pattern.ids(lexical_tiebreak=True)
         return {
-            "schema_version": VERSION,
+            "schema_version": self.schema_version,
+            **(self.pattern.topology_ids() if self.multivariable else {}),
             "template_id": self.template_id,
             "structural_pattern_id": identifiers["structural_pattern_id"],
             "semantic_pattern_id": identifiers["semantic_pattern_id"],
@@ -169,7 +185,7 @@ class Template:
             return tuple(tuple(map(decode_term, row)) for row in rows)
 
         try:
-            if document["schema_version"] != VERSION:
+            if document["schema_version"] not in (VERSION, MULTIVARIABLE_VERSION):
                 raise ValueError("Unsupported template schema version")
             motif = document["pattern"]
             template = cls(

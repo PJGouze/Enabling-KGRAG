@@ -56,7 +56,8 @@ def _sparql_term(term):
 def _render(template, parameters):
     triples = tuple(sorted(template.triples, key=lambda row: tuple(t.n3() for t in row)))
     evidence_query = query(triples, parameters, serialize=_sparql_term)
-    answer_query = query(triples, parameters, projection=template.answer_variables, serialize=_sparql_term)
+    answer_query = query(triples, parameters, projection=template.answer_variables,
+                         serialize=_sparql_term, distinct=template.multivariable)
     # Check what RDFLib will actually pass to the historical evaluator. Its
     # parser can normalize lexical forms of typed literals.
     try:

@@ -1,0 +1,9 @@
+test_capture_et_extrait_reproductible (test_nobel.Nobel.test_capture_et_extrait_reproductible) ... skipped 'Capture locale nécessaire au contrôle d’intégration'
+test_conversion_et_relecture (test_nobel.Nobel.test_conversion_et_relecture) ... ok
+test_inventaire_exact (test_nobel.Nobel.test_inventaire_exact) ... ok
+test_rejeu_sous_graphe_et_renommage (test_nobel.Nobel.test_rejeu_sous_graphe_et_renommage) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.016s
+
+OK (skipped=1)

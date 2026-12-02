@@ -1,0 +1,296 @@
+{
+  "date": "2026-12-02",
+  "start_commit": "d1c4ccdaec0ff7adb1ff51589b16840faf56a770",
+  "previous_report_head": "dfc10f5d157f5d2eeecf4d5125bf706d80c396a4",
+  "head_difference": "d1c4ccd adds docs/FORMAL-FRAMEWORK.md only; no package changes.",
+  "environment": {
+    "platform": "macOS-15.0-arm64-arm-64bit",
+    "python": "3.12.3",
+    "poetry": "Poetry (version 2.5.2)",
+    "rdflib": "7.6.0",
+    "pyparsing": "3.3.3",
+    "jsonschema": "4.26.0",
+    "streamlit": "1.67.0",
+    "enabling-kgrag": "0.1.0"
+  },
+  "reference_hashes_at_start_or_preserved": {
+    "docs/FORMAL-FRAMEWORK.md": "ae2f5192d82b84cbd9f3ea4b17f68de2337ef618cf6477ddc1bc79f5aff48e60",
+    "essai-02-queryfy-local/upstream/org.ttl": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+    "essai-05-q2forge/org-jointure-negative.ttl": "1eb439b495de31d19be5ca5860aca40ed993c6806b4763183649e0a2c92be6c2",
+    "essai-08-macos-nobel/nobel/extraits/nobel-small.nt": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+    "essai-08-macos-nobel/nobel/sources/nobel.nt": "65318db066dcb0ce62094679f064102b3eff9149fcf98ba93614543a6685b5d5",
+    "essai-08-macos-nobel/nobel/ontologies/nobel.rdf": "dd8c700505145a2a484eca0669866076fe02942fba25d0010bb2610d8f2c3bec",
+    "essai-13-implementation-gap-analysis/COMPTE-RENDU.md": "a2fabdc2519c706024549660f85a56044bcc020f7c53617aec8f9b57f6a05555",
+    "essai-13-implementation-gap-analysis/manifest.json": "2dead207513e42069a9f4265b66ca1f81e9acc7f9078d099cebc00a74e513fc3",
+    "essai-13-implementation-gap-analysis/IMPLEMENTATION-GAP.md": "1541d9fc361ffc9bed96f254a3380f8b03c8a5400a82501964cd2450aaa98062",
+    "essai-13-implementation-gap-analysis/IMPLEMENTATION-MATRIX.json": "af7f3cba773992013b770f9b5998064249124a054af3d2628aab6a2ba7b09869",
+    "essai-13-implementation-gap-analysis/ARCHITECTURE.md": "993eb7fc1fa41d7cc79d171b023da717dfa0f19cc2d860f85438f9992c242f5a",
+    "essai-13-implementation-gap-analysis/DEVELOPMENT-PLAN.md": "0cf3cbdb06a76e410b18fe19d63942a3723b18551fdfe0bf4aeb84ab134a2cca",
+    "docs/catalogue.md": "1c8d43cf607cf746aa700a5640c5e4e3d219d642b589b01e2c18886a5d4e5671",
+    "docs/question-templates.md": "d8ad4c67ea31dbbf17a183ecf4e5443ccbdbdc8152b036d67a0fc65d6e5f119e",
+    "docs/question-role-assignment.md": "f7de908a1bb1c418b22b4212106c1d2473bfa2b65780118be6ed889dc3846fa7",
+    "docs/template-instantiation.md": "c130241e3ee4c57a7d64a08f91d76185278c2c2d232966b15bb21b8737394924",
+    "pyproject.toml": "525b7763a5283830292f7cd3ff0f267c2af246b310c4f8938983b52dcfe2f397",
+    "poetry.lock": "649f90b802851acc0d5643d9546762f18a17031f5f3c2be8b6bfcf3deeb36666"
+  },
+  "graph_snapshots": {
+    "org": {
+      "path": "essai-02-queryfy-local/upstream/org.ttl",
+      "file_sha256": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+      "graph_sha256": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd"
+    },
+    "org-negative": {
+      "path": "essai-05-q2forge/org-jointure-negative.ttl",
+      "file_sha256": "1eb439b495de31d19be5ca5860aca40ed993c6806b4763183649e0a2c92be6c2",
+      "graph_sha256": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca"
+    },
+    "nobel-small": {
+      "path": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "file_sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "graph_sha256": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d"
+    },
+    "nobel-full": {
+      "path": "essai-08-macos-nobel/nobel/sources/nobel.nt",
+      "file_sha256": "65318db066dcb0ce62094679f064102b3eff9149fcf98ba93614543a6685b5d5",
+      "graph_sha256": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d"
+    }
+  },
+  "configurations": {
+    "fixture_instantiation": {
+      "discovery": {
+        "bindings": 2500,
+        "states": 16000,
+        "seconds": null
+      },
+      "evidence": {
+        "bindings": 512,
+        "states": 12000,
+        "seconds": null
+      },
+      "max_templates": 16,
+      "max_tuples": 1024,
+      "max_instances_per_template": 8,
+      "max_instances": 64,
+      "max_evidence_bindings": 64,
+      "max_artifact_bytes": 4000000,
+      "strategy": "deterministic",
+      "seed": 0
+    },
+    "hash_seeds": [
+      0,
+      191
+    ],
+    "12d_replay_seed": 102,
+    "role_counts_test": {
+      "max_parameters": 7,
+      "max_assignments": 1000,
+      "max_per_pattern": 1000
+    }
+  },
+  "commands": [
+    {
+      "name": "lock",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "command": [
+        "poetry",
+        "check",
+        "--lock"
+      ],
+      "returncode": 0,
+      "seconds": 1.088,
+      "log": "outputs/lock.log"
+    },
+    {
+      "name": "build",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "command": [
+        "poetry",
+        "build",
+        "--output",
+        "/tmp/kgrag14a.DYMUmu/dist"
+      ],
+      "returncode": 0,
+      "seconds": 3.252,
+      "log": "outputs/build.log"
+    },
+    {
+      "name": "historical",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "command": [
+        "env",
+        "AUDIT_YAML_PATH=/tmp/kgrag-essai13.JkbiVT/locked-yaml",
+        "bash",
+        "essai-11-dataset-composer/controles/historique.sh"
+      ],
+      "returncode": 0,
+      "seconds": 27.163,
+      "log": "outputs/historical.log"
+    },
+    {
+      "name": "bis-a",
+      "cwd": "/tmp/kgrag14a.DYMUmu",
+      "command": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/A-metrics/controles/verifier.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 0.446,
+      "log": "outputs/bis-a.log"
+    },
+    {
+      "name": "bis-c",
+      "cwd": "/tmp/kgrag14a.DYMUmu",
+      "command": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-C-bis-benchmark-evaluation/C-capacity-aware-composer/controles/verifier.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 4.387,
+      "log": "outputs/bis-c.log"
+    },
+    {
+      "name": "12d",
+      "cwd": "/tmp/kgrag14a.DYMUmu",
+      "command": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-competency-questions/12-D-canonical-verbalisation/controles/verifier.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 1.957,
+      "log": "outputs/12d.log"
+    },
+    {
+      "name": "12d-replay",
+      "cwd": "/tmp/kgrag14a.DYMUmu",
+      "command": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "essai-12-competency-questions/12-D-canonical-verbalisation/controles/reproductibilite.py"
+      ],
+      "returncode": 0,
+      "seconds": 5.254,
+      "log": "outputs/12d-replay.log"
+    },
+    {
+      "name": "synthetic",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "command": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/test_alignment.py",
+        "-v"
+      ],
+      "returncode": 0,
+      "seconds": 9.097,
+      "log": "outputs/synthetic.log"
+    },
+    {
+      "name": "experiment",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "command": [
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/experiment.py",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/outputs/instances.jsonl"
+      ],
+      "returncode": 0,
+      "seconds": 5.19,
+      "log": "outputs/experiment.log"
+    },
+    {
+      "name": "experiment-alt-seed",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "command": [
+        "env",
+        "PYTHONHASHSEED=191",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/experiment.py",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/outputs/instances-seed191.jsonl"
+      ],
+      "returncode": 0,
+      "seconds": 5.19,
+      "log": "outputs/experiment-alt-seed.log"
+    },
+    {
+      "name": "experiment-reproducibility",
+      "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+      "command": [
+        "cmp",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/outputs/instances.jsonl",
+        "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/outputs/instances-seed191.jsonl"
+      ],
+      "returncode": 0,
+      "seconds": 0.006,
+      "log": "outputs/experiment-reproducibility.log"
+    }
+  ],
+  "historical_dependency": {
+    "PyYAML": "6.0.3",
+    "wheel_sha256": "34d5fcd24b8445fadc33f9cf348c1047101756fd760b4dacb5c3e99755703310"
+  },
+  "updated_sources_sha256": {
+    "docs/catalogue.md": "fbab1e487b82a943b2c7ab64319279cb1c99b824dcd62c4479c4171f1b328a83",
+    "docs/question-role-assignment.md": "ea4c74988aa2b46d53e4611a50dc2a7a591f9ef4840bd178acc2f8f4bd94ebd0",
+    "docs/question-templates.md": "c52485e2f6eb66836c82508ec8ac9d44d4de8bd2eff6f30515e66d8a072bc33a",
+    "docs/template-instantiation.md": "096ff3a0963f9a168b0c16dce02c118a3ef253a055f2e61fff5bd950b7ef25c9",
+    "src/enabling_kgrag/cli.py": "49cc07965a124a60e559128749d01b29d4ce731fd8ff1aba990f30209b7059e5",
+    "src/enabling_kgrag/evaluation/complexity.py": "f394b110b8daaf7fab5750faabb3d6731396695c5b16c46b4c7187ab003c9ccd",
+    "src/enabling_kgrag/evaluation/evaluator.py": "80fef526c30b5dee939d9d3eedd88f6d1575cc9e6175eb077089b0ae591a9349",
+    "src/enabling_kgrag/evaluation/evidence.py": "7ec45bfad0aad2d13c579d447c9c82781965dfc47154b9837c60c4592653c8a5",
+    "src/enabling_kgrag/evaluation/validity.py": "ea88b9200b2f00c5bf1d6c9635534473c4a44056f82b88991e7fd9b3d9ef88b2",
+    "src/enabling_kgrag/explorer/app.py": "1a762180cacea776d5baa97453adda95e27bf86d94d50413b262edc5f822163a",
+    "src/enabling_kgrag/patterns/model.py": "397b1c8b60dbb5b872abed0f88ac2b4845a80137be1cb11bb70ec2b92a203a78",
+    "src/enabling_kgrag/sampling/capacity_composer.py": "1f88e8cef4185bdb95845b4cc7dbc357e5d112eac3758421665deaad61c235e3",
+    "src/enabling_kgrag/templates/canonicalization.py": "b1b0444bf91745c43ee7ce74ae31bb5562b520b1095fd1cc8903a40c31578064",
+    "src/enabling_kgrag/templates/catalogue.py": "5db1d1f883dc2921e80efbd3e90d3f812ff72354d2310633fbf15f6892fd2f5d",
+    "src/enabling_kgrag/templates/catalogue.schema.json": "af79c3ce847d40c8e97fcf1a66a947d6a9614b1634e73cc8d343104c5dcda84e",
+    "src/enabling_kgrag/templates/compilation.py": "a7aeda26ea8199fc60675390aad9c04ea7e4ec675763536b9c221d2f2cad9e5d",
+    "src/enabling_kgrag/templates/instance.schema.json": "3f9027b9d878b4c9f483731a7f02f661a1db35db4af538dfbbfbb6fe0a651706",
+    "src/enabling_kgrag/templates/instance_model.py": "4f0dbf64518c86aa168e12047fef5d4c36e59fb77deb0a7511e28fc37048ae20",
+    "src/enabling_kgrag/templates/instantiation.py": "f4d171eafcaa994ed3accdfed77319746f6a35d1e406bc2e84a8ed580cd13552",
+    "src/enabling_kgrag/templates/model.py": "a0d5af4ecb1c4953be943ba43c8973243d58a57bbd4b1d30fe484cbaaadb112e",
+    "src/enabling_kgrag/templates/role_assignment.py": "479421e1eea49e1cfa7976a0342b02d46cd90574951aeba4484b264b2d6ad213",
+    "src/enabling_kgrag/templates/schema.json": "022ce4dcbb661807ef0e848272acf9eb58400fba6044561c2b2a749d5d27d302",
+    "src/enabling_kgrag/validation.py": "ea8242f288f95eb5718c98f1f6c3432b49ece01afa9d0f7c5a3842ab6a1d6225",
+    "src/enabling_kgrag/verbalisation/__init__.py": "1f28d859486c837078c088389c66c92156f2b329bbfed8272c7a93c1eb9a2224",
+    "src/enabling_kgrag/verbalisation/contract.py": "c87bc601dd186a65f01a92954ddc666350cf07b254748d0d0d8eea47b512cf54"
+  },
+  "build_artifact_sha256": {
+    "enabling_kgrag-0.1.0-py3-none-any.whl": "675acdf89e14ac888b6ce8aff0ce4fc104d30511d9bc3e45d3c84a8684a018b1",
+    "enabling_kgrag-0.1.0.tar.gz": "ff2b29fb85762e2cfa1fc038c571ee88e3e42d234553f981cda35509baf75c71"
+  },
+  "artifact_sha256": {
+    "COMPTE-RENDU.md": "a84341657d0461ba35d5e5450b22c92e21f331598f3efa156dfa3672b8f5581f",
+    "IMPLEMENTATION-MATRIX-v2.csv": "481a1925702791e067eb7ee7cd4596b8096aa781d7a7485ff46eff9dd69e0136",
+    "IMPLEMENTATION-MATRIX-v2.json": "30ce14276e41f429dadd791f2e8e6050c4b0342ab5df05f3514417030ae2e2a5",
+    "MIGRATION.md": "13207b9f5b5ae6763165977851f4aaf683efca44c2bce999aa824582f900e56f",
+    "NOTE-ESWC.md": "84eb04db796fb278b24e1f03b7fa1dd8e126dc2cd5514d7c9666d089180b08ad",
+    "TABLEAU.md": "1238ae5becd8adf3c820e28164d97c8c2d6ccc6318cf441c71e2f2c4a0ecfe32",
+    "controles/archive.py": "1a275e45cdff18dc324f085c9eb4583ae5ad2e2f1212a7f3bc9ff357bbee0e22",
+    "controles/experiment.py": "4b1f67d3b157f51edf576cd994edbf0f51172aeadcd3f6fffed341e3d834c5f8",
+    "controles/run.py": "2b7ef3fdd56d242844762fc39c3b91a250ea761bec99965524db5ccad3b5696f",
+    "controles/run_new.py": "d269935bda99d1a3908217d4d946f8517308cb92a030d93e6453cebfe374a0ec",
+    "controles/test_alignment.py": "bd913d0b199ba304b2b8f4861e69a1bf3847acd531a521bffdf2ba6ff1181962",
+    "outputs/12d-replay.log": "cea25c34c6bd7dcc71c25c8d1e0e1bbd8c571c334af2d8c2f7bb45d195b90e67",
+    "outputs/12d.log": "f1c3ba15caa63a826963e39e87edb6fe78d587ad413d074bf0aafbb6a503297e",
+    "outputs/bis-a-initial.log": "52eea0e5385ab06ffd956ae91ea4ed82c059c7118f4b3817d7d197e3ffd487ee",
+    "outputs/bis-a.log": "f85b9cbb554047ee35086eaa8091f591167171df9289770fe2ddbd83ca1efc2d",
+    "outputs/bis-c.log": "bc86740112819d27b6f3f7f6da63c2d040535385ecfbfdc3bd443ace5bcf04c7",
+    "outputs/build.log": "7ae74777c462c3765548041656f977dfaa57e1c8eed8532268022b25adcc6519",
+    "outputs/experiment-alt-seed.log": "a5de9ec6c9c07f5470bc4509b430c7cd368e6da0f5c4b5e6e7a97e433900960b",
+    "outputs/experiment-initial.log": "72dcb86ab7ddafc127dd6c1e216c58f04c2de2ad967872d3753c0bac4931e976",
+    "outputs/experiment-reproducibility.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "outputs/experiment.log": "a5de9ec6c9c07f5470bc4509b430c7cd368e6da0f5c4b5e6e7a97e433900960b",
+    "outputs/historical.log": "23bcac7ca10b40052c91fe5ca9440979b441bd4b4f36ef8068002bf91fea9362",
+    "outputs/instances-seed191.jsonl": "b6dfea5dcc16d8a0dd2ea39f18930a3b1ed49fc56f52f15a1f73faee8c75bfe6",
+    "outputs/instances.jsonl": "b6dfea5dcc16d8a0dd2ea39f18930a3b1ed49fc56f52f15a1f73faee8c75bfe6",
+    "outputs/lock.log": "a2428ed4ae02d9dbfff2895449321f5a297182c3fd189cddfe630c6e0fa76747",
+    "outputs/new-commands.json": "b3ff41fd6b383be8146af24d3536ec9220f9e110abf971b9860c03caf3a7c326",
+    "outputs/replay-commands.json": "01f04396b75db6a25e2fde81435aac5cfd1791c1f0cbba273aacec7da037cea7",
+    "outputs/replay-initial-commands.json": "f4e12ee7de437bbe6cfde154472d7e6367730a98a810a43411ccf1a5351af4f2",
+    "outputs/synthetic-catalogue-schema-initial.log": "f7d3811e79c2906ed3db8eb4f2c9bd853f15b2c2177c40ed85e74978be4b8cde",
+    "outputs/synthetic-initial.log": "496b6f9f1c4cf1306ee8bb49815fa829eac7d6642c7a579b0ede7286c4a434fd",
+    "outputs/synthetic.log": "358675909a2e18e04d45f0d70f03afcbc15fe52a65d8bc7d5b2b13d3132c1cc9",
+    "resultats.json": "577872539e5c0eeacd06499488432a6cc342bc5514b42df40a05d5999b08f3bc"
+  }
+}

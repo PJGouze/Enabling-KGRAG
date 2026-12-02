@@ -1,0 +1,27 @@
+Traceback (most recent call last):
+  File "/private/tmp/kgrag14b.DpFC4q/essai-12-competency-questions/12-D-canonical-verbalisation/controles/rejouer.py", line 219, in <module>
+    main()
+  File "/private/tmp/kgrag14b.DpFC4q/essai-12-competency-questions/12-D-canonical-verbalisation/controles/rejouer.py", line 159, in main
+    graph_hashes[name], lexicons[name] = lexical_inputs(ROOT / graph, ROOT / ontology)
+                                         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/src/enabling_kgrag/verbalisation/cli.py", line 13, in lexical_inputs
+    kg = load_kg(graph_path)
+         ^^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/src/enabling_kgrag/ingestion.py", line 114, in load_kg
+    kg = _load(source, format, "instances")
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/src/enabling_kgrag/ingestion.py", line 65, in _load
+    path = Path(source).resolve(strict=True)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/.local/share/enabling-kgrag/python/cpython-3.12.3-macos-aarch64-none/lib/python3.12/pathlib.py", line 1240, in resolve
+    s = self._flavour.realpath(self, strict=strict)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<frozen posixpath>", line 435, in realpath
+  File "<frozen posixpath>", line 470, in _joinrealpath
+FileNotFoundError: [Errno 2] No such file or directory: '/private/tmp/kgrag14b.DpFC4q/essai-08-macos-nobel/nobel/sources/nobel.nt'
+Traceback (most recent call last):
+  File "/private/tmp/kgrag14b.DpFC4q/essai-12-competency-questions/12-D-canonical-verbalisation/controles/reproductibilite.py", line 23, in <module>
+    subprocess.run([sys.executable, str(Path(__file__).with_name("rejouer.py"))],
+  File "/Users/pierrejeangouze/.local/share/enabling-kgrag/python/cpython-3.12.3-macos-aarch64-none/lib/python3.12/subprocess.py", line 571, in run
+    raise CalledProcessError(retcode, process.args,
+subprocess.CalledProcessError: Command '['/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python', '/private/tmp/kgrag14b.DpFC4q/essai-12-competency-questions/12-D-canonical-verbalisation/controles/rejouer.py']' returned non-zero exit status 1.

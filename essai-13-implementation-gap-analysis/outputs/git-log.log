@@ -1,0 +1,5 @@
+d1c4ccd docs: add consolidated scientific framework F1-F13
+dfc10f5 docs: archive November 27 Git checkpoint report
+9dc970b feat: add benchmark evaluation, capacity-aware composition and canonical verbalisation
+2dac8a6 feat: implement formal KGQA question templates and evidence-grounded instantiation
+98b9295 feat: integrate RDF pattern discovery, visual exploration and controlled sampling

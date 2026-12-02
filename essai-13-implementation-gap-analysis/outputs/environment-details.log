@@ -1,0 +1,9 @@
+3.12.3 (main, Apr 15 2024, 17:43:11) [Clang 17.0.6 ]
+macOS-15.0-arm64-arm-64bit arm64
+enabling-kgrag 0.1.0
+rdflib 7.6.0
+pyparsing 3.3.3
+streamlit 1.67.0
+jsonschema 4.26.0
+Formal framework SHA-256:
+ae2f5192d82b84cbd9f3ea4b17f68de2337ef618cf6477ddc1bc79f5aff48e60

@@ -57,6 +57,8 @@ def main(argv=None):
     templates.add_argument("--pattern", action="append", help="Structural or semantic ID, repeatable")
     templates.add_argument("--config", type=Path, help="JSON RoleConfig")
     templates.add_argument("--policy", choices=("exhaustive_bounded", "anchored", "ranked"))
+    templates.add_argument("--multivariable", action="store_true", help="Enumerate all answer arities within the budgets")
+    templates.add_argument("--witness-types-kg", type=Path, help="Matching RDF snapshot for verified typed variants")
     templates.add_argument("--raw", action="store_true", help="Include every examined assignment")
     evaluate = commands.add_parser("evaluate", help="Evaluate annotated formal KGQA instances")
     evaluate.add_argument("--kg", type=Path, required=True)
@@ -75,12 +77,70 @@ def main(argv=None):
     verbalise.add_argument("--instances", type=Path, required=True, help="JSONL archive or answer-blind groundings")
     verbalise.add_argument("--template", action="append", type=Path, help="Native template JSON, repeatable")
     verbalise.add_argument("--output", type=Path, required=True)
+    for name in ("reference", "negatives"):
+        action = commands.add_parser(name, help="Build reference answer graphs or verify finite perturbations")
+        for option in ("kg", "template", "job", "output"):
+            action.add_argument("--" + option, type=Path, required=True)
+        action.add_argument("--measure", action="store_true", help="Record non-reproducible timing and RSS")
+    profiles = commands.add_parser("profile-capacity", help="Profile verified references per selected template")
+    for option in ("kg", "templates", "config", "output"):
+        profiles.add_argument("--" + option, type=Path, required=True)
+    profiles.add_argument("--template", required=True, action="append", help="Template ID, repeatable")
+    profiles.add_argument("--measure", action="store_true")
+    controlled = commands.add_parser("compose-verified", help="Allocate a frozen verified population")
+    controlled.add_argument("--population", type=Path, required=True, action="append")
+    controlled.add_argument("--config", type=Path, required=True)
+    controlled.add_argument("--approval", type=Path)
+    controlled.add_argument("--output", type=Path, required=True)
+    controlled.add_argument("--measure", action="store_true")
+    for name in ("validate-questions", "review-questions"):
+        action = commands.add_parser(name, help="Generate validated questions or record a review decision")
+        for option in ("kg", "instances", "output"):
+            action.add_argument("--" + option, type=Path, required=True)
+        action.add_argument("--template", type=Path, action="append", required=True)
+        action.add_argument("--ontology", type=Path)
+        if name == "validate-questions":
+            action.add_argument("--config", type=Path, required=True)
+            action.add_argument("--measure", action="store_true")
+        else:
+            action.add_argument("--report", type=Path, required=True)
+            action.add_argument("--action", type=Path, required=True)
     explore = commands.add_parser("explore", help="Launch the optional local Semantic Pattern Explorer")
     explore.add_argument("--port", type=int, default=8501)
     explore.add_argument("--kg", type=Path, help="Local RDF file to open at startup")
     explore.add_argument("--catalogue", type=Path, help="Local JSON or JSON.gz catalogue to open at startup")
     args = parser.parse_args(argv)
     try:
+        if args.command in ("validate-questions", "review-questions"):
+            from .verbalisation.workflow import cli_run
+
+            cli_run(args)
+            return 0
+        if args.command in ("profile-capacity", "compose-verified"):
+            from .sampling.controlled_cli import export, profile_job, read
+
+            config = read(args.config)
+            if args.command == "profile-capacity":
+                from .templates.catalogue import TemplateCatalogue
+
+                result = profile_job(load_kg(args.kg), TemplateCatalogue.load(args.templates),
+                                     args.template, config, measure=args.measure)
+                inputs = (args.kg, args.templates, args.config)
+            else:
+                from .sampling.controlled_composer import compose_verified
+
+                result = compose_verified([read(path) for path in args.population], config,
+                                          approval=read(args.approval) if args.approval else None,
+                                          measure=args.measure)
+                inputs = [*args.population, args.config] + ([args.approval] if args.approval else [])
+            export(args.output, result, inputs)
+            return 0
+        if args.command in ("reference", "negatives"):
+            from .templates.reference_cli import run
+
+            run(args.kg, args.template, args.job, args.output, negative=args.command == "negatives",
+                measure=args.measure)
+            return 0
         if args.command == "verbalise":
             from .verbalisation.cli import run
 
@@ -138,7 +198,12 @@ def main(argv=None):
                 config["policy"] = args.policy
             if Path(args.catalogue).resolve() == Path(args.output).resolve():
                 raise ValueError("Use a distinct destination for the template catalogue")
-            result = generate_template_catalogue(catalogue, args.pattern, RoleConfig(**config), raw=args.raw)
+            if args.multivariable or args.witness_types_kg:
+                config["multivariable"] = True
+            result = generate_template_catalogue(
+                catalogue, args.pattern, RoleConfig(**config), raw=args.raw,
+                typing_kg=load_kg(args.witness_types_kg) if args.witness_types_kg else None,
+            )
             result.export(args.output)
             print(json.dumps(result.document["statistics"], ensure_ascii=False))
             return 0
@@ -180,7 +245,7 @@ def main(argv=None):
             data = recompute_support(kg, catalogue.pattern(args.pattern), budget)
         print(json.dumps(data, ensure_ascii=False, indent=2))
         return 0
-    except (OSError, ValueError, TypeError, KeyError) as error:
+    except (OSError, ValueError, TypeError, KeyError, ZeroDivisionError) as error:
         parser.exit(2, f"enabling-kgrag: {error}\n")
 
 

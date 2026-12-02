@@ -1,0 +1,12 @@
+test_bounds_truncation_and_conflicts (__main__.EvaluationControls.test_bounds_truncation_and_conflicts) ... ok
+test_coverage_diversity_and_order (__main__.EvaluationControls.test_coverage_diversity_and_order) ... ok
+test_join_alternate_and_renaming (__main__.EvaluationControls.test_join_alternate_and_renaming) ... ok
+test_no_requested_slots_and_missing_annotation (__main__.EvaluationControls.test_no_requested_slots_and_missing_annotation) ... ok
+test_process_units (__main__.EvaluationControls.test_process_units) ... ok
+test_quota_examples_and_empty_output (__main__.EvaluationControls.test_quota_examples_and_empty_output) ... ok
+test_rooted_adaptation (__main__.EvaluationControls.test_rooted_adaptation) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.112s
+
+OK

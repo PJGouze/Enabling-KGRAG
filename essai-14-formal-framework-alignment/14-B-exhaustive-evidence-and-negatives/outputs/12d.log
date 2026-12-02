@@ -1,0 +1,12 @@
+test_answer_blind_and_no_mutation (__main__.VerbalisationControls.test_answer_blind_and_no_mutation) ... ok
+test_cli_equals_api (__main__.VerbalisationControls.test_cli_equals_api) ... ok
+test_frozen_reference_discrimination (__main__.VerbalisationControls.test_frozen_reference_discrimination) ... ok
+test_independent_frame_audit (__main__.VerbalisationControls.test_independent_frame_audit) ... ok
+test_insufficient_lexicalisation_and_unanchored_cycle (__main__.VerbalisationControls.test_insufficient_lexicalisation_and_unanchored_cycle) ... ok
+test_label_provenance_and_ambiguity (__main__.VerbalisationControls.test_label_provenance_and_ambiguity) ... ok
+test_unsupported_guards_and_invalid_contract (__main__.VerbalisationControls.test_unsupported_guards_and_invalid_contract) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 1.526s
+
+OK

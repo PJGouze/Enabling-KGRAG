@@ -1,0 +1,13 @@
+usage: enabling-kgrag instantiate [-h] --kg KG --templates TEMPLATES
+                                  [--template TEMPLATE] [--config CONFIG]
+                                  --output OUTPUT [--capacities CAPACITIES]
+
+options:
+  -h, --help            show this help message and exit
+  --kg KG
+  --templates TEMPLATES
+  --template TEMPLATE   Template ID, repeatable
+  --config CONFIG
+  --output OUTPUT       Instance NDJSON
+  --capacities CAPACITIES
+                        Separate capacity NDJSON

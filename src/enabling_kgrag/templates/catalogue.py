@@ -1,13 +1,18 @@
 """Versioned, provenance-preserving catalogues of generated orientations."""
 from collections import Counter, defaultdict
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, replace
+
+from rdflib import RDF, URIRef, Variable
 import gzip
 import json
 from pathlib import Path
 
-from ..catalogue import pattern_from_view
+from ..catalogue import graph_view, pattern_from_view
+from ..patterns.model import decode_term, rdf_term
+from ..validation import validate_witness
+from ..semantic_profiles import profile_binding
 from ..sampling import catalogue_identity
-from .model import Template
+from .model import MULTIVARIABLE_VERSION, Template
 from .role_assignment import RoleConfig, candidate_key, enumerate_orientations, orientation_counts
 
 VERSION = "0.1.0"
@@ -34,13 +39,19 @@ class TemplateCatalogue:
         path = Path(source)
         raw = path.read_bytes()
         document = json.loads(gzip.decompress(raw) if path.suffix == ".gz" else raw)
-        if not isinstance(document, dict) or document.get("schema_version") != VERSION:
+        if not isinstance(document, dict) or document.get("schema_version") not in (VERSION, MULTIVARIABLE_VERSION):
             raise ValueError("Unsupported template catalogue version")
         for key in ("graph_sha256", "pattern_catalogue_sha256", "configuration", "statistics",
                     "truncation", "sources", "templates"):
             if key not in document:
                 raise ValueError(f"Missing template catalogue field: {key}")
-        RoleConfig(**document["configuration"])
+        options = dict(document["configuration"])
+        typed = options.pop("witness_types", False)
+        config = RoleConfig(**options)
+        if type(typed) is not bool or (typed and not config.multivariable) or config.multivariable != (
+            document["schema_version"] == MULTIVARIABLE_VERSION
+        ):
+            raise ValueError("Inconsistent template catalogue mode")
         identifiers = set()
         for entry in document["templates"]:
             Template.from_document(entry["template"])
@@ -52,7 +63,30 @@ class TemplateCatalogue:
         return cls(document)
 
 
-def generate_template_catalogue(catalogue, identifiers=None, config=None, *, raw=False):
+def _typed_record(record, kg):
+    """Offer one explicit class variant from the first verified source witness."""
+    pattern = pattern_from_view(record["graph"])
+    if pattern.types or not record["evidence"]:
+        return None
+    binding = {Variable(v): decode_term(t) for v, t in record["evidence"][0]["binding"].items()}
+    triples = tuple(sorted({(v, RDF.type, cls) for v, term in binding.items()
+                            for cls in kg.graph.objects(term, RDF.type) if isinstance(cls, URIRef)}))
+    if not triples:
+        return None
+    typed = replace(pattern, types=triples)
+    witness = validate_witness(kg, typed, binding)
+    if witness["status"] != "verified":
+        return None
+    return {**record, "graph": graph_view(typed), "identifiers": typed.ids(),
+            "evidence": [{"binding": record["evidence"][0]["binding"],
+                          "triples": [list(map(rdf_term, row)) for row in witness["triples"]]}],
+            "observed_profiles": profile_binding(kg.graph, binding),
+            "validation": {"witness_status": "verified", "support_status": "unknown",
+                           "bindings_lower_bound": 1},
+            "provenance": [*record["provenance"], {"method": "explicit_types", "origin": "first_verified_witness"}]}
+
+
+def generate_template_catalogue(catalogue, identifiers=None, config=None, *, raw=False, typing_kg=None):
     """Enumerate structural/semantic IDs in deterministic order, with cumulative budgets."""
     config = config or RoleConfig()
     selected_ids = set(identifiers) if identifiers is not None else None
@@ -64,6 +98,14 @@ def generate_template_catalogue(catalogue, identifiers=None, config=None, *, raw
         raise ValueError("Unknown pattern identifier in selection")
     records = [record for record in records if selected_ids is None or selected_ids & {
         record["identifiers"]["structural_pattern_id"], record["identifiers"]["semantic_pattern_id"]}]
+    if typing_kg is not None:
+        if not config.multivariable or typing_kg.metadata["graph_sha256"] != catalogue.document["kg"]["graph_sha256"]:
+            raise ValueError("Witness typing requires multivariable mode and the matching RDF snapshot")
+        # Only inspect source records within the declared motif budget.
+        variants = [_typed_record(record, typing_kg) for record in records[:config.max_patterns]]
+        records = [item for index, row in enumerate(records)
+                   for item in (row, variants[index] if index < len(variants) else None)
+                   if item is not None]
     totals = Counter()
     decisions = Counter()
     canonical, compatible, policy_eligible = set(), set(), set()
@@ -84,6 +126,8 @@ def generate_template_catalogue(catalogue, identifiers=None, config=None, *, raw
             continue
         try:
             pattern = pattern_from_view(record["graph"])
+            if config.multivariable:
+                ids = {**ids, **pattern.topology_ids()}
             result = enumerate_orientations(
                 pattern, config, evidence=record["evidence"], observed=record["observed_profiles"],
                 support_status=record["validation"]["support_status"],
@@ -109,6 +153,7 @@ def generate_template_catalogue(catalogue, identifiers=None, config=None, *, raw
         }
         if raw:
             sources[source]["raw"] = result["raw"]
+        if raw or config.multivariable:
             sources[source]["candidates"] = [c.diagnostic() for c in result["candidates"]]
         for candidate in result["candidates"]:
             identifier = candidate.identifier
@@ -130,6 +175,13 @@ def generate_template_catalogue(catalogue, identifiers=None, config=None, *, raw
         document["provenance"] = {"assignment": "automatic", "representative_source": source}
         entries.append({"template": document, "source": source, "portability": item.portability,
                         "ranking": item.ranking, "routes": routes[item.identifier]})
+    if config.multivariable:
+        exported = {entry["template"]["template_id"] for entry in entries}
+        for source in sources.values():
+            for candidate in source["candidates"]:
+                candidate["catalogue_status"] = ("exported" if candidate["template_id"] in exported else
+                                                 "catalogue_limit" if candidate["decision"] == "selected" else
+                                                 candidate["decision"])
     totals.update(patterns_requested=len(records), patterns_processed=len(sources),
                   patterns_unprocessed=len(records) - len(sources), canonical=len(canonical),
                   canonical_duplicates=totals["examined"] - totals["invalid"] - len(canonical),
@@ -142,10 +194,15 @@ def generate_template_catalogue(catalogue, identifiers=None, config=None, *, raw
         "per_pattern_limit": decisions["per_pattern_limit"],
         "catalogue_limit": len(finalists) - len(entries),
     }
+    configuration = asdict(config)
+    if not config.multivariable:
+        configuration.pop("multivariable")
+    elif typing_kg is not None:
+        configuration["witness_types"] = True
     return TemplateCatalogue({
-        "schema_version": VERSION,
+        "schema_version": MULTIVARIABLE_VERSION if config.multivariable else VERSION,
         "graph_sha256": catalogue.document["kg"]["graph_sha256"],
         "pattern_catalogue_sha256": catalogue_identity(catalogue),
-        "configuration": asdict(config), "statistics": dict(totals) | {"decisions_by_source": dict(decisions)},
+        "configuration": configuration, "statistics": dict(totals) | {"decisions_by_source": dict(decisions)},
         "truncation": truncation, "sources": sources, "templates": entries,
     })

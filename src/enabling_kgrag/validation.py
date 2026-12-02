@@ -19,13 +19,13 @@ def instantiate(pattern, binding):
     return tuple(tuple(binding.get(v, v) for v in t) for t in pattern)
 
 
-def query(pattern, binding=None, *, projection=None, serialize=None):
+def query(pattern, binding=None, *, projection=None, serialize=None, distinct=False):
     if serialize is None:
         def serialize(term):
             return term.n3()
     variables = (sorted({v for t in pattern for v in t if isinstance(v, Variable)})
                  if projection is None else projection)
-    lines = ["SELECT " + (" ".join(serialize(v) for v in variables) or "*") + " WHERE {"]
+    lines = [("SELECT DISTINCT " if distinct else "SELECT ") + (" ".join(serialize(v) for v in variables) or "*") + " WHERE {"]
     if binding:
         keys = sorted(binding)
         lines.append("  VALUES (" + " ".join(serialize(k) for k in keys) + ") { (" +

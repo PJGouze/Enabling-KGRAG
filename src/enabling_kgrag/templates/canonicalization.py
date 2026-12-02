@@ -19,7 +19,7 @@ def _canonical(template):
 
 def template_identity(template):
     key, _ = _canonical(template)
-    return _hash("tpl", key)
+    return _hash("tpl-v2" if template.multivariable else "tpl", key)
 
 
 def semantic_obligations(template):
@@ -27,7 +27,7 @@ def semantic_obligations(template):
     key, names = _canonical(template)
     triples = key[0]
     types = {tuple(names.get(term, term) for term in row) for row in template.pattern.types}
-    prefix = _hash("tpl", key)
+    prefix = template.template_id
     obligations = []
 
     def add(kind, payload):

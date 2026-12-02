@@ -1,0 +1,17 @@
+test_adversarial_controls_and_accidental_snapshot_equality (__main__.Tests.test_adversarial_controls_and_accidental_snapshot_equality) ... ok
+test_cli_and_api_parity_local_backend_only (__main__.Tests.test_cli_and_api_parity_local_backend_only) ... /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/plugins/serializers/nt.py:39: UserWarning: NTSerializer always uses UTF-8 encoding. Given encoding was: None
+  warnings.warn(
+ok
+test_composite_public_label_is_withheld_from_generator (__main__.Tests.test_composite_public_label_is_withheld_from_generator) ... ok
+test_equivalence_by_inlining_a_parameter (__main__.Tests.test_equivalence_by_inlining_a_parameter) ... ok
+test_frame_independent_reconstruction_and_join_tampering (__main__.Tests.test_frame_independent_reconstruction_and_join_tampering) ... ok
+test_gui_generation_and_review (__main__.Tests.test_gui_generation_and_review) ... 2026-12-02 10:53:08.504 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_retry_immutability_and_no_reference_release (__main__.Tests.test_retry_immutability_and_no_reference_release) ... ok
+test_reviews_correction_requires_revalidation_and_independence (__main__.Tests.test_reviews_correction_requires_revalidation_and_independence) ... ok
+test_verified_negative_global_and_three_modes (__main__.Tests.test_verified_negative_global_and_three_modes) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 1.402s
+
+OK

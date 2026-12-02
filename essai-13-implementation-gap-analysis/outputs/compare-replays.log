@@ -1,0 +1,13 @@
+12-C: 24/24 instance JSONL files byte-identical after complete isolated replay.
+12-A-template-model 74 / 74 manifest artifacts byte-identical.
+12-A-template-model changed artifacts: []
+12-B-role-assignment 50 / 51 manifest artifacts byte-identical.
+12-B-role-assignment changed artifacts: ['resultats.json']
+12-B-role-assignment variable runtime fields: {'elapsed_seconds': 36, 'peak_rss_bytes': 36}
+12-B-role-assignment other fields: [('runs.19.feasibility.checks.2.example_answer.value', 'http://data.nobelprize.org/resource/country/Denmark', 'http://data.nobelprize.org/resource/city/Copenhagen'), ('runs.19.feasibility.checks.2.example_proof.1.2.value', 'http://data.nobelprize.org/resource/country/Denmark', 'http://data.nobelprize.org/resource/city/Copenhagen'), ('runs.22.feasibility.checks.2.example_answer.value', 'http://data.nobelprize.org/resource/country/Denmark', 'http://data.nobelprize.org/resource/city/Copenhagen'), ('runs.22.feasibility.checks.2.example_proof.1.2.value', 'http://data.nobelprize.org/resource/country/Denmark', 'http://data.nobelprize.org/resource/city/Copenhagen'), ('runs.25.feasibility.checks.0.example_answer.value', 'http://data.nobelprize.org/resource/country/Denmark', 'http://data.nobelprize.org/resource/city/Copenhagen'), ('runs.25.feasibility.checks.0.example_proof.1.2.value', 'http://data.nobelprize.org/resource/country/Denmark', 'http://data.nobelprize.org/resource/city/Copenhagen'), ('runs.25.feasibility.checks.1.example_proof.0.0.value', 'http://data.nobelprize.org/resource/laureate/809', 'http://data.nobelprize.org/resource/laureate/810'), ('runs.25.feasibility.checks.1.example_proof.1.2.value', 'http://data.nobelprize.org/resource/laureateaward/Peace/2006/809', 'http://data.nobelprize.org/resource/laureateaward/Peace/2006/810'), ('runs.25.feasibility.checks.1.example_proof.2.0.value', 'http://data.nobelprize.org/resource/laureateaward/Peace/2006/809', 'http://data.nobelprize.org/resource/laureateaward/Peace/2006/810'), ('runs.25.feasibility.checks.1.example_proof.2.2.value', 'http://data.nobelprize.org/resource/laureate/809', 'http://data.nobelprize.org/resource/laureate/810')]
+12-C-instantiation 89 / 90 manifest artifacts byte-identical.
+12-C-instantiation changed artifacts: ['resultats.json']
+12-C-instantiation variable runtime fields: {'elapsed_seconds': 24, 'peak_rss_bytes': 24}
+12-C-instantiation other fields: []
+bis-B: 360 comparable run records and paired summaries identical; supplemental synthesis keys excluded.
+bis-C: all 15 target/seed cells, 30 generated populations, 45 evaluation reports and the frozen template scope match.

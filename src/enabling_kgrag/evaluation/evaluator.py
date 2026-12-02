@@ -12,7 +12,7 @@ from .evidence import witnesses
 from .models import missing, result
 from .registry import DEFERRED
 from .process import stage_profile
-from .validity import answer_profile
+from .validity import answer_profile, tuple_answer_profile
 
 
 def load_instances(path):
@@ -124,6 +124,7 @@ def evaluate(kg, instances, *, annotations=None, capacities=None):
             "counts": counts, "proportions": {key: value / len(rows) for key, value in counts.items()},
         }, denominator=len(rows))
     metrics["M04"], answer_types = answer_profile(rows)
+    tuples = tuple_answer_profile(rows)
     metrics["M08"] = result("exact", {
         "template": diversity([row.get("template_id") for row in rows]),
         "topology": diversity([row.get("topology_id") for row in rows]),
@@ -148,5 +149,8 @@ def evaluate(kg, instances, *, annotations=None, capacities=None):
             "recorded_validation_statuses": histogram(row.get("validation_status", "unknown") for row in rows),
         },
         "parameters": config, "distributions": stages, "metrics": dict(sorted(metrics.items())),
-        "adaptations": {"EKA-M03": diversity([query["local_rooted_shape"] if query else None for query in parsed])},
+        "adaptations": {
+            "EKA-M03": diversity([query["local_rooted_shape"] if query else None for query in parsed]),
+            **({"answer_tuple_profile_v1": tuples} if tuples else {}),
+        },
     }

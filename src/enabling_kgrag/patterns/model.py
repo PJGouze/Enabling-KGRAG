@@ -2,7 +2,8 @@
 from dataclasses import dataclass
 from hashlib import sha256
 
-from rdflib import BNode, Literal, RDF, URIRef, Variable
+from rdflib import BNode, Graph, Literal, RDF, URIRef, Variable
+from rdflib.compare import to_canonical_graph
 from rdflib.term import _is_valid_uri
 
 from .canonicalization import canonical
@@ -73,6 +74,15 @@ class Pattern:
         if self.root is not None and self.root not in variables or any(g.variable not in variables for g in self.guards):
             raise ValueError("Unknown variable in root or guard")
 
+    def topology_ids(self):
+        """Versioned relational multigraph identities, independent of class constraints."""
+        return {
+            "topology_identity_version": "1",
+            "family_id": "family-v1-" + classify(self.triples)["family"],
+            "directed_topology_id": _multigraph_id(self.triples, directed=True),
+            "undirected_topology_id": _multigraph_id(self.triples, directed=False),
+        }
+
     def ids(self, *, lexical_tiebreak=False):
         ordering = {"lexical_tiebreak": lexical_tiebreak}
         structural = canonical(self.triples, **ordering)[0]
@@ -86,6 +96,23 @@ class Pattern:
             "rooted_pattern_id": _hash("root", canonical(effective, self.root, guards, **ordering)) if self.root is not None else None,
             "template_id": None,
         }
+
+
+def _multigraph_id(triples, *, directed):
+    from collections import Counter
+
+    pairs = Counter((s, o) if directed else frozenset((s, o)) for s, _, o in set(triples))
+    nodes = {term: BNode() for s, _, o in triples for term in (s, o)}
+    graph = Graph()
+    for pair, count in pairs.items():
+        s, *tail = pair
+        o = tail[0] if tail else s
+        predicate = URIRef(f"urn:enabling-kgrag:arc-count:{count}")
+        graph.add((nodes[s], predicate, nodes[o]))
+        if not directed:
+            graph.add((nodes[o], predicate, nodes[s]))
+    labels = tuple(sorted(tuple(term.n3() for term in row) for row in to_canonical_graph(graph)))
+    return _hash("dtop-v1" if directed else "utop-v1", labels)
 
 
 def _topology(triples):

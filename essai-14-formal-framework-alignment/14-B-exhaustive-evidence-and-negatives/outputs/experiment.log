@@ -1,0 +1,21 @@
+org ORG-personne positive {'answer_arity': 1, 'answer_tuples': 1, 'satisfying_bindings': 1, 'distinct_witnesses': 1, 'retained_bindings': 1, 'retained_distinct_witnesses': 1} Ga 4
+org ORG-personne positive {'answer_arity': 2, 'answer_tuples': 3, 'satisfying_bindings': 3, 'distinct_witnesses': 3, 'retained_bindings': 3, 'retained_distinct_witnesses': 3} Ga 12
+org ORG-personne positive {'answer_arity': 2, 'answer_tuples': 1, 'satisfying_bindings': 1, 'distinct_witnesses': 1, 'retained_bindings': 1, 'retained_distinct_witnesses': 1} Ga 4
+org ORG-personne positive {'answer_arity': 3, 'answer_tuples': 6, 'satisfying_bindings': 6, 'distinct_witnesses': 6, 'retained_bindings': 6, 'retained_distinct_witnesses': 6} Ga 24
+org perturbations {'verified_negative': 3, 'positive_after_substitution': 1, 'duplicate': 0, 'incompatible': 0, 'indeterminate': 0} {'observed': 3, 'status': 'exact'}
+org-negative ORG-personne verified_negative {'answer_arity': 1, 'answer_tuples': 0, 'satisfying_bindings': 0, 'distinct_witnesses': 0, 'retained_bindings': 0, 'retained_distinct_witnesses': 0} Ga 0
+org-negative ORG-personne positive {'answer_arity': 2, 'answer_tuples': 3, 'satisfying_bindings': 3, 'distinct_witnesses': 3, 'retained_bindings': 3, 'retained_distinct_witnesses': 3} Ga 12
+org-negative ORG-personne positive {'answer_arity': 2, 'answer_tuples': 2, 'satisfying_bindings': 2, 'distinct_witnesses': 2, 'retained_bindings': 2, 'retained_distinct_witnesses': 2} Ga 8
+org-negative ORG-personne positive {'answer_arity': 3, 'answer_tuples': 7, 'satisfying_bindings': 7, 'distinct_witnesses': 7, 'retained_bindings': 7, 'retained_distinct_witnesses': 7} Ga 28
+nobel-small N01 positive {'answer_arity': 1, 'answer_tuples': 3, 'satisfying_bindings': 3, 'distinct_witnesses': 3, 'retained_bindings': 3, 'retained_distinct_witnesses': 3} Ga 3
+nobel-small N02 positive {'answer_arity': 2, 'answer_tuples': 3, 'satisfying_bindings': 3, 'distinct_witnesses': 3, 'retained_bindings': 3, 'retained_distinct_witnesses': 3} Ga 6
+nobel-small N03 positive {'answer_arity': 2, 'answer_tuples': 1, 'satisfying_bindings': 3, 'distinct_witnesses': 3, 'retained_bindings': 3, 'retained_distinct_witnesses': 3} Ga 5
+nobel-small N04 positive {'answer_arity': 3, 'answer_tuples': 3, 'satisfying_bindings': 3, 'distinct_witnesses': 3, 'retained_bindings': 3, 'retained_distinct_witnesses': 3} Ga 18
+nobel-small year-category positive {'answer_arity': 2, 'answer_tuples': 15, 'satisfying_bindings': 15, 'distinct_witnesses': 15, 'retained_bindings': 15, 'retained_distinct_witnesses': 15} Ga 60
+nobel-small perturbations {'verified_negative': 0, 'positive_after_substitution': 8, 'duplicate': 0, 'incompatible': 0, 'indeterminate': 0} {'observed': 0, 'status': 'unknown'}
+nobel-full N01 positive {'answer_arity': 1, 'answer_tuples': 3, 'satisfying_bindings': 3, 'distinct_witnesses': 3, 'retained_bindings': 3, 'retained_distinct_witnesses': 3} Ga 3
+nobel-full N02 positive {'answer_arity': 2, 'answer_tuples': 3, 'satisfying_bindings': 3, 'distinct_witnesses': 3, 'retained_bindings': 3, 'retained_distinct_witnesses': 3} Ga 6
+nobel-full N03 positive {'answer_arity': 2, 'answer_tuples': 1, 'satisfying_bindings': 3, 'distinct_witnesses': 3, 'retained_bindings': 3, 'retained_distinct_witnesses': 3} Ga 5
+nobel-full N04 positive {'answer_arity': 3, 'answer_tuples': 3, 'satisfying_bindings': 3, 'distinct_witnesses': 3, 'retained_bindings': 3, 'retained_distinct_witnesses': 3} Ga 18
+nobel-full year-category positive {'answer_arity': 2, 'answer_tuples': 198, 'satisfying_bindings': 198, 'distinct_witnesses': 198, 'retained_bindings': 64, 'retained_distinct_witnesses': 64} Ga 792
+nobel-full perturbations {'verified_negative': 0, 'positive_after_substitution': 8, 'duplicate': 0, 'incompatible': 0, 'indeterminate': 0} {'observed': 0, 'status': 'unknown'}

@@ -1,7 +1,7 @@
 """Deterministic, bounded enumeration of explicit formal roles."""
 from collections import Counter
 from dataclasses import dataclass, field
-from itertools import combinations
+from itertools import combinations, islice
 from math import comb
 
 from rdflib import Variable
@@ -27,7 +27,11 @@ class RoleConfig:
     max_templates: int = 512
     weights: dict = field(default_factory=lambda: DEFAULT_WEIGHTS.copy())
 
+    multivariable: bool = False
+
     def __post_init__(self):
+        if type(self.multivariable) is not bool or self.multivariable and self.policy != "exhaustive_bounded":
+            raise ValueError("Multivariable enumeration requires exhaustive_bounded policy")
         if self.policy not in POLICIES or type(self.include_global) is not bool:
             raise ValueError("Invalid policy or include_global flag")
         for key in ("max_patterns", "max_assignments", "max_per_pattern", "max_parameters", "max_templates"):
@@ -45,6 +49,11 @@ class RoleConfig:
 def orientation_counts(n, config):
     if n == 0:
         return 0, 0
+    if config.multivariable:
+        return 3 ** n - 2 ** n, sum(
+            comb(n, k) * (2 ** (n - k) - 1)
+            for k in range(0 if config.include_global else 1, min(n - 1, config.max_parameters) + 1)
+        )
     raw = n * 2 ** (n - 1)
     eligible = n * sum(comb(n - 1, k) for k in range(0 if config.include_global else 1,
                                                   min(n - 1, config.max_parameters) + 1))
@@ -113,16 +122,28 @@ class Orientation:
     ranking: dict | None
     compilation: str
     multiplicity: int = 1
+    multivariable_mode: bool = False
 
     def diagnostic(self):
         return {
             "template_id": self.identifier,
-            "answer": str(self.template.answer_variables[0]),
+            **({"answer_variables": list(map(str, self.template.answer_variables)),
+                "formal": "valid", "witness": "not_evaluated"}
+               if self.multivariable_mode else {"answer": str(self.template.answer_variables[0])}),
             "parameters": list(map(str, self.template.parameter_variables)),
             "existentials": list(map(str, self.template.existential_variables)),
             "decision": self.decision, "compilation": self.compilation, "portability": self.portability,
             "ranking": self.ranking, "multiplicity": self.multiplicity,
         }
+
+
+def _assignments(variables, config):
+    for n_parameters in range(0 if config.include_global else 1, min(len(variables) - 1, config.max_parameters) + 1):
+        for size in range(1, len(variables) - n_parameters + 1 if config.multivariable else 2):
+            for answers in combinations(variables, size):
+                other = tuple(v for v in variables if v not in answers)
+                for parameters in combinations(other, n_parameters):
+                    yield answers, parameters, tuple(v for v in other if v not in parameters)
 
 
 def enumerate_orientations(pattern, config=None, *, evidence=(), observed=None, support_status="unknown",
@@ -143,51 +164,44 @@ def enumerate_orientations(pattern, config=None, *, evidence=(), observed=None, 
     raw_rows = []
     stats = Counter(theoretical=theoretical, eligible=eligible, examined=0, invalid=0)
     compilation = None
-    for n_parameters in range(0 if config.include_global else 1, min(len(variables) - 1, config.max_parameters) + 1):
-        if stats["examined"] >= limit:
-            break
-        for answer in variables:
-            if stats["examined"] >= limit:
-                break
-            other = tuple(v for v in variables if v != answer)
-            for parameters in combinations(other, n_parameters):
-                if stats["examined"] >= limit:
-                    break
-                stats["examined"] += 1
-                try:
-                    template = Template(pattern, (answer,), parameters, tuple(v for v in other if v not in parameters),
-                                        constraints, type_provenance, guard_provenance)
-                except ValueError as exc:
-                    stats["invalid"] += 1
-                    if raw:
-                        raw_rows.append({"answer": str(answer), "parameters": list(map(str, parameters)),
-                                         "decision": "invalid", "reason": str(exc)})
-                    continue
-                if compilation is None:
-                    compilation = validate_template(template)["compilation"]
-                answer_name, param_names = str(answer), tuple(map(str, parameters))
-                anchor = any(profiles[v]["portable_observed"] and profiles[v]["lexical_observed"]
-                             for v in param_names)
-                same_witness = any(all(v in row["binding"] and row["binding"][v]["kind"] in {"iri", "literal"}
-                                       for v in param_names) for row in evidence) if param_names and evidence else None
-                decision = ("incompatible" if compilation != "supported" else
-                            "no_sampled_anchor" if config.policy == "anchored" and not anchor else "compatible")
-                ranking = preference(profiles, answer_name, param_names, config.weights) if config.policy == "ranked" else None
-                candidate = Orientation(template, template.template_id, decision, {
-                    "answer": profiles[answer_name]["portability"],
-                    "parameters": {v: profiles[v]["portability"] for v in param_names},
-                    "sampled_anchor": anchor, "joint_portable_kinds_observed": same_witness,
-                    "linguistic_feasibility": "not_evaluated",
-                }, ranking, compilation)
-                if raw:
-                    raw_rows.append(candidate.diagnostic())
-                previous = unique.get(candidate.identifier)
-                if previous is not None:
-                    candidate.multiplicity = previous.multiplicity + 1
-                    if candidate_key(candidate) >= candidate_key(previous):
-                        previous.multiplicity += 1
-                        continue
-                unique[candidate.identifier] = candidate
+    for answers, parameters, existentials in islice(_assignments(variables, config), limit):
+        stats["examined"] += 1
+        try:
+            template = Template(pattern, answers, parameters, existentials,
+                                constraints, type_provenance, guard_provenance)
+        except ValueError as exc:
+            stats["invalid"] += 1
+            if raw:
+                raw_rows.append({**({"answer_variables": list(map(str, answers))} if config.multivariable
+                              else {"answer": str(answers[0])}), "parameters": list(map(str, parameters)),
+                                 "decision": "invalid", "reason": str(exc)})
+            continue
+        if compilation is None:
+            compilation = validate_template(template)["compilation"]
+        answer_name, param_names = str(answers[0]), tuple(map(str, parameters))
+        anchor = any(profiles[v]["portable_observed"] and profiles[v]["lexical_observed"]
+                     for v in param_names)
+        same_witness = any(all(v in row["binding"] and row["binding"][v]["kind"] in {"iri", "literal"}
+                               for v in param_names) for row in evidence) if param_names and evidence else None
+        decision = ("incompatible" if compilation != "supported" else
+                    "no_sampled_anchor" if config.policy == "anchored" and not anchor else "compatible")
+        ranking = preference(profiles, answer_name, param_names, config.weights) if config.policy == "ranked" else None
+        candidate = Orientation(template, template.template_id, decision, {
+            **({"answer_columns": {str(v): profiles[str(v)]["portability"] for v in template.answer_variables}}
+               if config.multivariable else {"answer": profiles[answer_name]["portability"]}),
+            "parameters": {v: profiles[v]["portability"] for v in param_names},
+            "sampled_anchor": anchor, "joint_portable_kinds_observed": same_witness,
+            "linguistic_feasibility": "not_evaluated",
+        }, ranking, compilation, multivariable_mode=config.multivariable)
+        if raw:
+            raw_rows.append(candidate.diagnostic())
+        previous = unique.get(candidate.identifier)
+        if previous is not None:
+            candidate.multiplicity = previous.multiplicity + 1
+            if candidate_key(candidate) >= candidate_key(previous):
+                previous.multiplicity += 1
+                continue
+        unique[candidate.identifier] = candidate
     candidates = list(unique.values())
     compatible = sorted((c for c in candidates if c.decision == "compatible"), key=candidate_key)
     selected = compatible[:config.max_per_pattern]

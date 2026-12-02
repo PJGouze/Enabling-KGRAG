@@ -1,0 +1,87 @@
+[
+  {
+    "name": "lock",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "command": [
+      "poetry",
+      "check",
+      "--lock"
+    ],
+    "returncode": 0,
+    "seconds": 1.088,
+    "log": "outputs/lock.log"
+  },
+  {
+    "name": "build",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "command": [
+      "poetry",
+      "build",
+      "--output",
+      "/tmp/kgrag14a.DYMUmu/dist"
+    ],
+    "returncode": 0,
+    "seconds": 3.252,
+    "log": "outputs/build.log"
+  },
+  {
+    "name": "historical",
+    "cwd": "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG",
+    "command": [
+      "env",
+      "AUDIT_YAML_PATH=/tmp/kgrag-essai13.JkbiVT/locked-yaml",
+      "bash",
+      "essai-11-dataset-composer/controles/historique.sh"
+    ],
+    "returncode": 0,
+    "seconds": 27.163,
+    "log": "outputs/historical.log"
+  },
+  {
+    "name": "bis-a",
+    "cwd": "/tmp/kgrag14a.DYMUmu",
+    "command": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "essai-12-C-bis-benchmark-evaluation/A-metrics/controles/verifier.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "seconds": 0.446,
+    "log": "outputs/bis-a.log"
+  },
+  {
+    "name": "bis-c",
+    "cwd": "/tmp/kgrag14a.DYMUmu",
+    "command": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "essai-12-C-bis-benchmark-evaluation/C-capacity-aware-composer/controles/verifier.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "seconds": 4.387,
+    "log": "outputs/bis-c.log"
+  },
+  {
+    "name": "12d",
+    "cwd": "/tmp/kgrag14a.DYMUmu",
+    "command": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "essai-12-competency-questions/12-D-canonical-verbalisation/controles/verifier.py",
+      "-v"
+    ],
+    "returncode": 0,
+    "seconds": 1.957,
+    "log": "outputs/12d.log"
+  },
+  {
+    "name": "12d-replay",
+    "cwd": "/tmp/kgrag14a.DYMUmu",
+    "command": [
+      "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/bin/python",
+      "essai-12-competency-questions/12-D-canonical-verbalisation/controles/reproductibilite.py"
+    ],
+    "returncode": 0,
+    "seconds": 5.254,
+    "log": "outputs/12d-replay.log"
+  }
+]

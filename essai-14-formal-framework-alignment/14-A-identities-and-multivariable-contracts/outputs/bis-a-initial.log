@@ -1,0 +1,24 @@
+test_bounds_truncation_and_conflicts (__main__.EvaluationControls.test_bounds_truncation_and_conflicts) ... ok
+test_coverage_diversity_and_order (__main__.EvaluationControls.test_coverage_diversity_and_order) ... ok
+test_join_alternate_and_renaming (__main__.EvaluationControls.test_join_alternate_and_renaming) ... ERROR
+test_no_requested_slots_and_missing_annotation (__main__.EvaluationControls.test_no_requested_slots_and_missing_annotation) ... ok
+test_process_units (__main__.EvaluationControls.test_process_units) ... ok
+test_quota_examples_and_empty_output (__main__.EvaluationControls.test_quota_examples_and_empty_output) ... ok
+test_rooted_adaptation (__main__.EvaluationControls.test_rooted_adaptation) ... ok
+
+======================================================================
+ERROR: test_join_alternate_and_renaming (__main__.EvaluationControls.test_join_alternate_and_renaming)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/private/tmp/kgrag14a.DYMUmu/essai-12-C-bis-benchmark-evaluation/A-metrics/controles/verifier.py", line 103, in test_join_alternate_and_renaming
+    self.assertEqual(_check(graph, triples, tables, root, {}, a, {first, second}, bind), "pass")
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/src/enabling_kgrag/evaluation/evidence.py", line 53, in _check
+    projected = dict(zip(roots, answer, strict=True))
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+ValueError: zip() argument 2 is longer than argument 1
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.046s
+
+FAILED (errors=1)

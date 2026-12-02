@@ -1,0 +1,20 @@
+usage: enabling-kgrag [-h]
+                      {extract,inspect,validate,sample,templates,evaluate,compose,verbalise,explore}
+                      ...
+
+positional arguments:
+  {extract,inspect,validate,sample,templates,evaluate,compose,verbalise,explore}
+    extract             Discover patterns in a local RDF graph
+    inspect             Display one catalogue entry
+    validate            Recompute support for one catalogue entry
+    sample              Build or replay a structural generation plan
+    templates           Generate a bounded formal question template catalogue
+    evaluate            Evaluate annotated formal KGQA instances
+    compose             Explore template capacity and evaluate a formal
+                        benchmark
+    verbalise           Realize canonical English questions from formal
+                        instances
+    explore             Launch the optional local Semantic Pattern Explorer
+
+options:
+  -h, --help            show this help message and exit

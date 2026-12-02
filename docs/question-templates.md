@@ -61,4 +61,19 @@ queries = compile_template(reloaded, parameters)
 
 The Composer's plan schema 0.1.0 reserves `templates` as an empty array, and the allocation validator rebuilds that empty array. This experiment keeps all sixteen archived plans at their current version. A future version can reference external contracts by template and pattern IDs, explicitly map structural quotas to per-template quotas, and define whether a quota counts parameter bindings, answer groups or linguistic variants. It needs a versioned plan validator and an explicit migration.
 
-Future template model extensions may include multiple projected variables, richer constraints with a corresponding executable semantics, graph-portable replacements for local blank node parameters, and a distinct identity for parameterized question instances. Automatic role assignment, language generation and linguistic validation are separate experiments.
+Future template model extensions may include richer constraints with a corresponding executable semantics, graph-portable replacements for local blank node parameters, and a distinct identity for parameterized question instances. Automatic role assignment, language generation and linguistic validation are separate experiments.
+
+## Multivariable contracts (14-A)
+
+The role sets partition the variables in the motif. The answer role is nonempty
+and may contain several variables. The input role may be empty. For two or more
+answer variables, the model orders the columns by role-aware canonical variable
+names. Automorphic columns may exchange names under an automorphism. Consumers
+use the declared column list when reading each tuple.
+
+The 0.2.0 template format uses the `tpl-v2-` identity prefix and stores the
+versioned topology identifiers alongside the existing pattern identifiers. The
+portable answer query has SELECT DISTINCT over all answer columns. The
+independent evidence query preserves full assignments and their multiplicities.
+The historical 0.1.0 template and its one-column query keep their original
+serialization. See [instantiation](template-instantiation.md#multivariable-instance-exchange-14-a).

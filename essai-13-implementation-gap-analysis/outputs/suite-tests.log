@@ -1,0 +1,76 @@
+test_canonical_identifiers_and_symmetry (test_enabling_kgrag.Package.test_canonical_identifiers_and_symmetry) ... ok
+test_classification_parallel_loop_tree_and_chain (test_enabling_kgrag.Package.test_classification_parallel_loop_tree_and_chain) ... ok
+test_cli_and_optional_shexer_adapter (test_enabling_kgrag.Package.test_cli_and_optional_shexer_adapter) ... ok
+test_concrete_evidence_graph_has_separate_nodes (test_enabling_kgrag.Package.test_concrete_evidence_graph_has_separate_nodes) ... ok
+test_configuration_rejects_invalid_and_loads_profiles (test_enabling_kgrag.Package.test_configuration_rejects_invalid_and_loads_profiles) ... ok
+test_explicit_constraints_and_observations (test_enabling_kgrag.Package.test_explicit_constraints_and_observations) ... ok
+test_fingerprints_blank_renaming (test_enabling_kgrag.Package.test_fingerprints_blank_renaming) ... ok
+test_graph_fingerprint_and_ontology_remain_separate (test_enabling_kgrag.Package.test_graph_fingerprint_and_ontology_remain_separate) ... ok
+test_ground_pattern_uses_empty_binding (test_enabling_kgrag.Package.test_ground_pattern_uses_empty_binding) ... ok
+test_guards_and_independent_sparql (test_enabling_kgrag.Package.test_guards_and_independent_sparql) ... ok
+test_json_schema_validate_and_reject (test_enabling_kgrag.Package.test_json_schema_validate_and_reject) ... ok
+test_local_turtle_nt_and_lexical_form (test_enabling_kgrag.Package.test_local_turtle_nt_and_lexical_form) ... ok
+test_lower_bound_not_a_truncated_total (test_enabling_kgrag.Package.test_lower_bound_not_a_truncated_total) ... ok
+test_operation_budget_and_determinism (test_enabling_kgrag.Package.test_operation_budget_and_determinism) ... ok
+test_serialization_dot_and_schema (test_enabling_kgrag.Package.test_serialization_dot_and_schema) ... ok
+test_stability_across_processes (test_enabling_kgrag.Package.test_stability_across_processes) ... ok
+test_union_keeps_provenance_and_possible_roots (test_enabling_kgrag.Package.test_union_keeps_provenance_and_possible_roots) ... ok
+test_witness_support_and_progressive_status (test_enabling_kgrag.Package.test_witness_support_and_progressive_status) ... ok
+test_activated_methods (test_explorer.Explorer.test_activated_methods) ... ok
+test_filters_support_none_versus_zero_and_pagination (test_explorer.Explorer.test_filters_support_none_versus_zero_and_pagination) ... ok
+test_framework_smoke (test_explorer.Explorer.test_framework_smoke) ... 2026-12-02 09:26:36.370 WARNING streamlit.runtime.scriptrunner_utils.script_run_context: Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-02 09:26:36.985 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+2026-12-02 09:26:36.985 Thread 'MainThread': missing ScriptRunContext! This warning can be ignored when running in bare mode.
+ok
+test_graph_assets_local_and_payload_escaped (test_explorer.Explorer.test_graph_assets_local_and_payload_escaped) ... ok
+test_match_and_portable_metadata (test_explorer.Explorer.test_match_and_portable_metadata) ... ok
+test_orientation_parallel_loop_and_shared_node (test_explorer.Explorer.test_orientation_parallel_loop_and_shared_node) ... ok
+test_schema_load_and_dangling_reference (test_explorer.Explorer.test_schema_load_and_dangling_reference) ... ok
+test_selection_transitions_every_visible_filter (test_explorer.Explorer.test_selection_transitions_every_visible_filter) ... ok
+test_worker_deadline_applies_without_polling (test_explorer.Explorer.test_worker_deadline_applies_without_polling) ... ok
+test_worker_support_and_cancel (test_explorer.Explorer.test_worker_support_and_cancel) ... ok
+test_automorphism_and_asymmetry (test_role_assignment.RoleAssignmentTests.test_automorphism_and_asymmetry) ... ok
+test_budgets_and_catalogue_roundtrip (test_role_assignment.RoleAssignmentTests.test_budgets_and_catalogue_roundtrip) ... ok
+test_cli_on_demand (test_role_assignment.RoleAssignmentTests.test_cli_on_demand) ... /Users/pierrejeangouze/.local/share/enabling-kgrag/python/cpython-3.12.3-macos-aarch64-none/lib/python3.12/tempfile.py:936: ResourceWarning: Implicitly cleaning up <TemporaryDirectory '/var/folders/0l/r3n8q2ss50j_0szvj1_l70_r0000gn/T/kgrag-input-cu1byj9e'>
+  _warnings.warn(warn_message, ResourceWarning)
+ok
+test_duplicate_paths_keep_provenance (test_role_assignment.RoleAssignmentTests.test_duplicate_paths_keep_provenance) ... ok
+test_explicit_types_and_incompatible_guards (test_role_assignment.RoleAssignmentTests.test_explicit_types_and_incompatible_guards) ... ok
+test_formula_and_global (test_role_assignment.RoleAssignmentTests.test_formula_and_global) ... ok
+test_loop_parallel_and_central_answer (test_role_assignment.RoleAssignmentTests.test_loop_parallel_and_central_answer) ... ok
+test_profiles_and_anchoring (test_role_assignment.RoleAssignmentTests.test_profiles_and_anchoring) ... ok
+test_rank_decomposition_and_unknown (test_role_assignment.RoleAssignmentTests.test_rank_decomposition_and_unknown) ... ok
+test_custom_relative_weights_and_absent_families (test_sampling.Sampling.test_custom_relative_weights_and_absent_families) ... ok
+test_distinct_bindings_can_share_a_proof (test_sampling.Sampling.test_distinct_bindings_can_share_a_proof) ... ok
+test_empty_and_fingerprints (test_sampling.Sampling.test_empty_and_fingerprints) ... ok
+test_family_and_proportional (test_sampling.Sampling.test_family_and_proportional) ... ok
+test_hamilton_and_zero (test_sampling.Sampling.test_hamilton_and_zero) ... ok
+test_relations_loops_and_shared_variables (test_sampling.Sampling.test_relations_loops_and_shared_variables) ... ok
+test_roundtrip_and_tampering (test_sampling.Sampling.test_roundtrip_and_tampering) ... ok
+test_schema (test_sampling.Sampling.test_schema) ... ok
+test_unknown_partial_and_exact_support (test_sampling.Sampling.test_unknown_partial_and_exact_support) ... ok
+test_blank_nodes_in_all_roles (test_template_instantiation.InstantiationTests.test_blank_nodes_in_all_roles) ... ok
+test_distinct_calculation_and_retention_budgets (test_template_instantiation.InstantiationTests.test_distinct_calculation_and_retention_budgets) ... ok
+test_global_and_zero (test_template_instantiation.InstantiationTests.test_global_and_zero) ... ok
+test_guard_internal_and_unsupported_serialization (test_template_instantiation.InstantiationTests.test_guard_internal_and_unsupported_serialization) ... ok
+test_lexical_form_and_language (test_template_instantiation.InstantiationTests.test_lexical_form_and_language) ... ok
+test_multiple_bindings_same_evidence (test_template_instantiation.InstantiationTests.test_multiple_bindings_same_evidence) ... ok
+test_parameter_projection_excludes_cross_products (test_template_instantiation.InstantiationTests.test_parameter_projection_excludes_cross_products) ... ok
+test_schema_and_seeded_cli (test_template_instantiation.InstantiationTests.test_schema_and_seeded_cli) ... ok
+test_symmetry_and_renaming (test_template_instantiation.InstantiationTests.test_symmetry_and_renaming) ... ok
+test_alpha_renaming_and_incident_obligations (test_templates.TemplateTests.test_alpha_renaming_and_incident_obligations) ... ok
+test_automorphisms_and_role_colors (test_templates.TemplateTests.test_automorphisms_and_role_colors) ... ok
+test_bnodes_and_projected_answer_uniqueness (test_templates.TemplateTests.test_bnodes_and_projected_answer_uniqueness) ... ok
+test_catalogue_and_schema_roundtrip (test_templates.TemplateTests.test_catalogue_and_schema_roundtrip) ... ok
+test_exact_rdf_constants (test_templates.TemplateTests.test_exact_rdf_constants) ... ok
+test_guards_and_no_solution (test_templates.TemplateTests.test_guards_and_no_solution) ... ok
+test_hash_seed_processes (test_templates.TemplateTests.test_hash_seed_processes) ... ok
+test_json_schema_and_tampering (test_templates.TemplateTests.test_json_schema_and_tampering) ... ok
+test_loops_parallel_and_shared_variables (test_templates.TemplateTests.test_loops_parallel_and_shared_variables) ... ok
+test_partition_and_explicit_type_provenance (test_templates.TemplateTests.test_partition_and_explicit_type_provenance) ... ok
+
+----------------------------------------------------------------------
+Ran 65 tests in 14.170s
+
+OK
+{"theoretical": 32, "eligible": 32, "examined": 32, "invalid": 0, "duplicates": 0, "patterns_requested": 1, "patterns_processed": 1, "patterns_unprocessed": 0, "canonical": 32, "canonical_duplicates": 0, "compatible": 32, "policy_eligible": 32, "selected": 16, "after_per_pattern_limits": 16, "decisions_by_source": {"per_pattern_limit": 16, "selected": 16}}

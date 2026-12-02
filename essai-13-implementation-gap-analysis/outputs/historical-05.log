@@ -1,0 +1,10 @@
+test_evaluation_syntaxe_execution_et_semantique (test_reconstruction.Reconstruction.test_evaluation_syntaxe_execution_et_semantique) ... ok
+test_operateurs_rejetes (test_reconstruction.Reconstruction.test_operateurs_rejetes) ... ok
+test_pilote_et_controle_negatif (test_reconstruction.Reconstruction.test_pilote_et_controle_negatif) ... ok
+test_plusieurs_tables_values (test_reconstruction.Reconstruction.test_plusieurs_tables_values) ... ok
+test_projection_et_alternatives (test_reconstruction.Reconstruction.test_projection_et_alternatives) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 0.192s
+
+OK

@@ -1,0 +1,16 @@
+test_blank_node_renaming_and_types (__main__.Evidence.test_blank_node_renaming_and_types) ... ok
+test_cli_and_schemas (__main__.Evidence.test_cli_and_schemas) ... /Users/pierrejeangouze/Documents/LISN/Enabling-KGRAG/.venv/lib/python3.12/site-packages/rdflib/plugins/serializers/nt.py:39: UserWarning: NTSerializer always uses UTF-8 encoding. Given encoding was: None
+  warnings.warn(
+ok
+test_complete_ga_with_alternates_and_retention (__main__.Evidence.test_complete_ga_with_alternates_and_retention) ... ok
+test_distinct_shared_triples_and_snapshot_terms (__main__.Evidence.test_distinct_shared_triples_and_snapshot_terms) ... ok
+test_finite_perturbations_and_capacity (__main__.Evidence.test_finite_perturbations_and_capacity) ... ok
+test_independent_budgets_leave_diagnostics (__main__.Evidence.test_independent_budgets_leave_diagnostics) ... ok
+test_interrupted_candidate_cannot_be_negative (__main__.Evidence.test_interrupted_candidate_cannot_be_negative) ... ok
+test_sufficiency_does_not_imply_exhaustiveness (__main__.Evidence.test_sufficiency_does_not_imply_exhaustiveness) ... ok
+test_verified_empty_and_linguistic_boundary (__main__.Evidence.test_verified_empty_and_linguistic_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 0.627s
+
+OK

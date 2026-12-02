@@ -3,9 +3,23 @@
 from collections import Counter
 
 from ..patterns.model import decode_term
-from ..templates.instance_model import term_key
+from ..templates.instance_model import answer_columns, answer_terms, term_key
 from .distributions import histogram
 from .models import missing, result
+
+
+def tuple_answer_profile(rows):
+    """Report versioned tuple counts separately from the historical scalar metric."""
+    records = {}
+    for row in rows:
+        if "answer_variables" not in row:
+            continue
+        status = row.get("completeness_status", {}).get("answers")
+        if row.get("validation_status") == "error":
+            status = "error"
+        cardinality = len(set(map(answer_terms, row["answers"]))) if status in ("exact", "lower_bound") else None
+        records[row["instance_id"]] = {"arity": len(answer_columns(row)), "status": status, "tuples": cardinality}
+    return records
 
 
 def answer_profile(rows):
@@ -14,6 +28,10 @@ def answer_profile(rows):
     bounds = {}
     exceptional = {}
     for row in rows:
+        if "answer_variables" in row:
+            exceptional[row["instance_id"]] = "unsupported"
+            types.append("unknown")
+            continue
         answer_terms = row.get("answers")
         status = row.get("completeness_status", {}).get("answers")
         if row.get("validation_status") == "error" or status in ("error", "incompatible", "unsupported"):

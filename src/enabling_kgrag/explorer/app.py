@@ -467,7 +467,26 @@ def inspector(catalogue):
                "Dashed arrow · type edge. Thick border · shared variable.")
     with st.expander("Identifiers and provenance"):
         st.json({"identifiers": record["identifiers"], "provenance": record["provenance"],
-                 "possible_roots": record["possible_roots"]})
+                 "possible_roots": record["possible_roots"],
+                 "relational_topology": pattern_from_view(record["graph"]).topology_ids()})
+    with st.expander("Question orientations"):
+        budget = st.number_input("Assignment budget", min_value=1, max_value=4096, value=256,
+                                 key="inspector-orientation-budget")
+        kg = STATE.get("kg")
+        can_type = kg is not None and matches_kg(catalogue, kg)
+        typed = st.checkbox("Include witnessed class variant", disabled=not can_type)
+        if st.button("Enumerate orientations", key="inspector-enumerate"):
+            from enabling_kgrag.templates.catalogue import generate_template_catalogue
+            from enabling_kgrag.templates.role_assignment import RoleConfig
+
+            config = RoleConfig(multivariable=True, max_patterns=2 if typed else 1, max_assignments=budget)
+            report = generate_template_catalogue(catalogue, [record["identifiers"]["semantic_pattern_id"]],
+                                                 config, typing_kg=kg if typed and can_type else None).document
+            st.json(report["truncation"])
+            for source, details in report["sources"].items():
+                st.write(source)
+                st.json(details["statistics"])
+                st.dataframe(details["candidates"], hide_index=True)
     if st.toggle("Show semantic annotations", value=True):
         left, right = st.columns(2)
         with left:

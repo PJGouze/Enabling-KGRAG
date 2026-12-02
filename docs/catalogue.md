@@ -33,3 +33,20 @@ The classifier uses the connected, undirected simple projection for the primary 
 `witness_status` is independent of `support_status`. A verified witness establishes existence. An exact count may be zero. A partial result has a lower bound and leaves unfinished totals as `null`. An unknown result leaves the totals `null` even if a witness is known. The validation API reports budget exhaustion and validation errors separately. MNI counts the minimum number of distinct images of a variable across injective matches. BGP binding counts can include aliases between variables.
 
 The knowledge graph overview can use `kg` and global statistics. An explorer can filter by topology, provenance and known support. An inspector can render the abstract directed graph with `graph_view()` and a concrete witness independently with `proof_view()`. The composer and dataset views can use reserved question roles and evidence references when later stages populate them. This format contains the information needed for those views without defining their layout or their interaction model.
+
+## Versioned relational topology identities
+
+`Pattern.topology_ids()` exposes `family_id`, `directed_topology_id`,
+`undirected_topology_id` and `topology_identity_version`. Version 1 abstracts
+predicate labels and vertex names/kinds while preserving vertex equality and arc
+multiplicity. Directed identities count arcs per ordered endpoint pair. Undirected
+identities count arcs per unordered pair, so two antiparallel arcs have the same
+multiplicity as two parallel arcs. Loops stay on their original vertex and count
+once per distinct RDF arc. RDFLib canonicalization labels the encoded multigraph
+before hashing it. Explicit class constraints and guards are excluded from this
+relational projection.
+
+The archived motif `topology_id`, `structural_pattern_id` and
+`semantic_pattern_id` retain their existing conventions. The new IDs are
+exposed in the Explorer inspector and in multivariable-mode template catalogue
+sources. Multivariable template and instance documents carry them directly.

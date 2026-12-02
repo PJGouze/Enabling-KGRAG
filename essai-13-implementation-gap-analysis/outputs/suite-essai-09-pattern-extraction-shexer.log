@@ -1,0 +1,12 @@
+test_direction_inverse_native (test_shexer.Adapter.test_direction_inverse_native) ... ok
+test_jointure_et_datatype (test_shexer.Adapter.test_jointure_et_datatype) ... ok
+test_org_support_reel (test_shexer.Adapter.test_org_support_reel) ... ok
+test_partage_types_et_valeur (test_shexer.Adapter.test_partage_types_et_valeur) ... ok
+test_rejet_chemin_complexe_et_negation (test_shexer.Adapter.test_rejet_chemin_complexe_et_negation) ... ok
+test_renommage_preserve_direction_constantes_et_jointure (test_shexer.Adapter.test_renommage_preserve_direction_constantes_et_jointure) ... ok
+test_sorties_natives (test_shexer.Adapter.test_sorties_natives) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.188s
+
+OK

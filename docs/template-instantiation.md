@@ -55,3 +55,51 @@ The API also exposes discover_parameters, instantiate_parameter and instantiate_
 ## Dataset Composer
 
 Future quota allocation needs capacity observations indexed by template, motif, graph and portable profile, together with count completeness and the orientation distribution. Exhaustive deficits can support redistribution. Incomplete observations require an explicit unknown or lower-bound status. Shared instance IDs should be deduplicated before redistributing quota across provenances. This experiment leaves the sixteen plans and their schema intact. Formal capacity does not guarantee surface questions.
+
+## Multivariable instance exchange (14-A)
+
+A 0.2.0 instance stores ordered `answer_variables` and an `answers` array of
+RDF-term tuples. Each entry in `evidence_by_answer` uses that same tuple shape
+and retains binding and witness counts. `answer_cardinality` counts distinct
+tuples, while `answer_rows_before_deduplication` counts complete bindings in
+the observed search. `distinct_evidence_count` counts distinct witness graphs.
+Search and retention limits remain independently visible.
+
+The existing instantiation CLI accepts 0.1.0 and 0.2.0 template catalogues.
+`answer_columns(record)` and `answer_terms(answer)` give Python consumers a
+uniform column/tuple view, including one-column records. Canonical verbalisation
+reports multivariable inputs as `unsupported`. The intrinsic evaluator adds
+`adaptations.answer_tuple_profile_v1` for tuple counts and checks exported
+witnesses against all answer positions. The historical scalar M04 definition is
+unchanged.
+
+Multicolumn instance identities preserve the declared answer positions when
+canonicalizing bound inputs. An automorphism that transposes the projected
+columns cannot merge two bindings for a fixed serialized template.
+
+## Exhaustive reference records (14-B)
+
+Use `enabling-kgrag reference --kg GRAPH --template TEMPLATE --job JOB --output FILE`
+to materialize one reference, or `enabling-kgrag negatives` with the same options
+to run finite substitutions. A reference job supplies a `parameters` map and
+optional `budget` object. A negative job supplies a `parents` array of parameter
+maps and optional `policy`, `universe`, and `budget` objects. Terms use the
+existing JSON RDF term representation. For example, a global reference job can
+be `{"parameters": {}, "budget": {"max_retained_bindings": 0}}`. Set `--measure`
+to include timing and process peak RSS.
+
+The Python entry points are `templates.reference.instantiate_reference` and
+`templates.negatives.generate_negatives`. Legacy instance generation and schemas
+remain available. The separate 0.3.0 schema represents every answer as an ordered
+tuple, including one-column answers. It carries snapshot-scoped Ga, a bounded
+diagnostic witness index, separate completeness fields and stop reasons, and an
+independent RDFLib verification result. `answer_graph.triple_count` and
+`answer_graph.exhaustive` are available to Explorer consumers without changing
+Composer quotas. A record is eligible as an exhaustive reference only when
+`reference_complete` is true.
+
+The initial negative policy substitutes observed RDF terms compatible with their
+individual roles. Search then verifies the joint contract. The report distinguishes
+all dispositions and qualifies capacity against the finite configured universe.
+A historical record containing retained witnesses cannot be upgraded to an
+exhaustive reference without replay against its source.

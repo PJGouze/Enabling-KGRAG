@@ -79,3 +79,52 @@ The objectives JSON has `schema_version: "0.1.0"`, an integer `target`, rational
 In Dataset Composer, select motifs first. **Generation objectives** displays requested quotas based on family weights. Ranked orientations are prepared under separate per-family limits over the selected motifs. **Capacity assessment** displays observations after exploration, including zero-solution traversals and rejected candidates. Exact capacities apply to the recorded finite template scope. A family missing from that scope has unknown capacity. **Benchmark evaluation** shows the target, selected and admitted distributions and opens each metric with its denominator and limits. Download the objectives and template scope to reproduce the UI run through the CLI.
 
 The deficit scheduler ranks remaining work by relative unmet quota divided by one plus the number of prior family traversals. It applies the same admission checks as unguided exploration. Prioritize quotas when selecting from the admitted pool, then fill any spare slots from the same seeded random order. The selected distribution and exact or bounded capacity are reported separately. See the [Nobel experiment](../essai-12-C-bis-benchmark-evaluation/C-capacity-aware-composer/COMPTE-RENDU.md) for the paired comparison and the catalogue-prefix diagnostic.
+
+## Verified multidimensional composition (14-C)
+
+In Dataset Composer, open **Verified multidimensional composition**, discover
+orientations for the selected motifs, choose template IDs and profile them.
+The panel shows each template's formal, portable and independently verified
+counts and the exact or bounded Ga and answer-cardinality histograms. A
+positive-only profile uses an empty configuration. To include a finite
+negative policy, add a `negative_policy` object and optionally set
+`profile.negative_strategy` to `"joint_guided"`.
+
+Use `enabling-kgrag profile-capacity --kg GRAPH --templates TEMPLATES --template ID
+--config JOB --output POPULATION` for the same profiling API. Repeat
+`--template` to select more orientations. The job accepts `profile`,
+`discovery`, `reference` and `negative_policy` objects. Profile and selection
+budgets are explicit. A closed report covers the selected templates and the
+declared negative parent cohorts, where requested.
+
+For allocation, use `enabling-kgrag compose-verified --population POPULATION
+--config OBJECTIVES --output REPORT` or the objectives editor in the panel.
+For example, the following requests two negative instances out of eight
+formal instances, with three future formulations per selected instance.
+
+```json
+{
+  "target": 8,
+  "formulations_per_instance": 3,
+  "ga_upper_bounds": [8, 24],
+  "distributions": [
+    {
+      "name": "answerability",
+      "buckets": [
+        {"id": "negative", "where": {"answerability": "verified_negative"}, "count": 2}
+      ]
+    }
+  ]
+}
+```
+
+Selectors can combine `family_id`, `directed_topology_id`,
+`undirected_topology_id`, `semantic_pattern_id`, `template_id`, `ga_bin`,
+`answerability` and integer `answer_arity`. Ga labels for the example are
+`0`, `1-8`, `9-24` and `25+`. Several distributions can be imposed
+together. Disjoint groups may use rational weights for Hamilton rounding.
+The report carries available and realized shares, deficits, coverage, TV
+where defined, and separate linguistic counters. Set `--measure` for timing
+and peak RSS. If an adjustment is proposed, pass `--approval` with a
+JSON object containing its `proposal_id` and a nonempty `reason`.
+The original request and approved adjustment are both retained.

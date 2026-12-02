@@ -16,6 +16,8 @@ def verbalise(grounding, lexicon, *, template=None):
               "template_id": grounding.template_id, "graph_fingerprint": grounding.graph_fingerprint,
               "question": None, "formal_description": None, "frame": None, "lexical_trace": [],
               "realisation": {}, "linguistic_validation": "not_evaluated"}
+    if len(grounding.answer_variables) > 1 or template is not None and template.multivariable:
+        return {**output, "status": "unsupported", "reason": "Canonical verbalisation requires one answer column"}
     try:
         document = frame(grounding, template)
         if document is None:

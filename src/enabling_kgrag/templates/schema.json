@@ -10,8 +10,12 @@
     "compilation_status", "compatibility"
   ],
   "properties": {
-    "schema_version": {"const": "0.1.0"},
-    "template_id": {"type": "string", "pattern": "^tpl-[0-9a-f]{24}$"},
+    "topology_identity_version": {"const": "1"},
+    "family_id": {"pattern": "^family-v1-", "type": "string"},
+    "directed_topology_id": {"pattern": "^dtop-v1-[0-9a-f]{24}$", "type": "string"},
+    "undirected_topology_id": {"pattern": "^utop-v1-[0-9a-f]{24}$", "type": "string"},
+    "schema_version": {"enum": ["0.1.0", "0.2.0"]},
+    "template_id": {"type": "string", "pattern": "^tpl-(v2-)?[0-9a-f]{24}$"},
     "structural_pattern_id": {"type": "string", "pattern": "^str-[0-9a-f]{24}$"},
     "semantic_pattern_id": {"type": "string", "pattern": "^sem-[0-9a-f]{24}$"},
     "pattern": {
@@ -33,7 +37,7 @@
         "root": {"anyOf": [{"$ref": "#/$defs/variable"}, {"type": "null"}]}
       }
     },
-    "answer_variables": {"$ref": "#/$defs/role", "minItems": 1, "maxItems": 1},
+    "answer_variables": {"$ref": "#/$defs/role", "minItems": 1},
     "parameter_variables": {"$ref": "#/$defs/role"},
     "existential_variables": {"$ref": "#/$defs/role"},
     "effective_constraints": {"type": "array", "items": {"$ref": "#/$defs/guard"}},
@@ -65,6 +69,9 @@
       }
     }
   },
+  "if": {"properties": {"schema_version": {"const": "0.1.0"}}},
+  "then": {"properties": {"answer_variables": {"maxItems": 1}}},
+  "else": {"required": ["topology_identity_version", "family_id", "directed_topology_id", "undirected_topology_id"], "properties": {"answer_variables": {"minItems": 2}}},
   "$defs": {
     "variable": {"type": "string", "pattern": "^[A-Za-z_][A-Za-z_0-9]*$"},
     "role": {"type": "array", "uniqueItems": true, "items": {"$ref": "#/$defs/variable"}},
@@ -99,7 +106,7 @@
       },
       "if": {"properties": {"kind": {"enum": ["datatype", "language"]}}},
       "then": {"properties": {"value": {"minLength": 1}}},
-      "else": {"properties": {"value": {"const": ""}}}
+      "else": {"required": ["topology_identity_version", "family_id", "directed_topology_id", "undirected_topology_id"], "properties": {"value": {"const": ""}}}
     }
   }
 }

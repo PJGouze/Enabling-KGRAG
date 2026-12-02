@@ -49,3 +49,22 @@ The experiment covered ORG, negative ORG, Nobel-small and Nobel, with 185, 234, 
 A local feasibility check compiled three retained, parameterized templates per graph and policy from archived witness parameters. Direct RDFLib answers and full binding multiplicities agreed with the historical reconstruction for all 36 checks. The experiment did not enumerate the space of possible parameter tuples. Proof bindings are kept separate from distinct answers and future question counts.
 
 [Run configuration and results](../essai-12-competency-questions/12-B-role-assignment/COMPTE-RENDU.md)
+
+## Enumerate multivariable orientations
+
+Use `enabling-kgrag templates --multivariable` or
+`RoleConfig(multivariable=True)` with the `exhaustive_bounded` policy. With
+(n) variables there are (3^n-2^n) raw role assignments before filtering and
+deduplication. The default CLI retains the historical one-answer mode. Pass
+`--witness-types-kg PATH` to also propose one typed variant per eligible
+relational motif from explicit class statements verified in its first archived
+binding on the matching snapshot. Both forms share relational topology IDs.
+Typed variants use the same motif and assignment budgets.
+
+The 0.2.0 catalogue presents examined canonical orientations, including ones
+excluded from export by limits or compilation status. `--raw` also reports
+individual assignment routes. The catalogue reports theoretical, budget-eligible,
+examined and exported counts. Parameter, assignment, motif and export limits
+remain explicit. The Explorer offers the same enumeration from **Question
+orientations** in the Pattern Inspector. Portability observations are about
+sampled bindings, and linguistic status starts at `not_evaluated`.
