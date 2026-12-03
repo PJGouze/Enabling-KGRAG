@@ -1,0 +1,18 @@
+{
+  "http://127.0.0.1:11434": {
+    "/api/tags": {
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    "/api/version": {
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    }
+  },
+  "http://[::1]:11434": {
+    "/api/tags": {
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    },
+    "/api/version": {
+      "error": "<urlopen error [Errno 111] Connection refused>"
+    }
+  }
+}

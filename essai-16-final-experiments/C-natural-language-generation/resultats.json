@@ -1,0 +1,443 @@
+{
+  "M0": {
+    "accepted_formulations": 112,
+    "accepted_instances": 56,
+    "blocked_instances": 11,
+    "generated_instances": 56,
+    "new_attempts": 0,
+    "status": "archived_reuse"
+  },
+  "controls": {
+    "authored": {
+      "cases": 16,
+      "combined": {
+        "ambiguous": {
+          "undetermined": 1
+        },
+        "invalid": {
+          "reject": 8,
+          "undetermined": 1
+        },
+        "valid": {
+          "accept": 5,
+          "undetermined": 1
+        }
+      },
+      "controlled_entailment": {
+        "ambiguous": {
+          "undetermined": 1
+        },
+        "invalid": {
+          "reject": 8,
+          "undetermined": 1
+        },
+        "valid": {
+          "accept": 5,
+          "undetermined": 1
+        }
+      },
+      "controlled_parser": {
+        "ambiguous": {
+          "undetermined": 1
+        },
+        "invalid": {
+          "reject": 1,
+          "undetermined": 8
+        },
+        "valid": {
+          "accept": 5,
+          "undetermined": 1
+        }
+      }
+    },
+    "historical": {
+      "cases": 16,
+      "combined": {
+        "invalid": {
+          "reject": 12
+        },
+        "valid": {
+          "accept": 3,
+          "undetermined": 1
+        }
+      },
+      "controlled_entailment": {
+        "invalid": {
+          "reject": 11,
+          "undetermined": 1
+        },
+        "valid": {
+          "accept": 3,
+          "undetermined": 1
+        }
+      },
+      "controlled_parser": {
+        "invalid": {
+          "reject": 6,
+          "undetermined": 6
+        },
+        "valid": {
+          "accept": 3,
+          "undetermined": 1
+        }
+      }
+    }
+  },
+  "free_form": {
+    "M1": {
+      "acceptance_rate": null,
+      "attempts": 0,
+      "eligible": 56,
+      "full_population": 67,
+      "generation_rate": null,
+      "lexically_blocked": 11,
+      "reason": "local_model_unavailable",
+      "status": "not_run"
+    },
+    "M2": {
+      "acceptance_rate": null,
+      "attempts": 0,
+      "eligible": 56,
+      "full_population": 67,
+      "generation_rate": null,
+      "lexically_blocked": 11,
+      "reason": "local_model_unavailable",
+      "status": "not_run"
+    },
+    "M3": {
+      "acceptance_rate": null,
+      "attempts": 0,
+      "eligible": 56,
+      "full_population": 67,
+      "generation_rate": null,
+      "lexically_blocked": 11,
+      "reason": "local_model_unavailable",
+      "status": "not_run"
+    }
+  },
+  "free_form_semantic_parser": null,
+  "human": {
+    "agreement": null,
+    "annotation_seconds": null,
+    "composition": {
+      "archived_controlled": 12,
+      "archived_free": 9,
+      "authored_control": 3
+    },
+    "items": 24,
+    "labels_collected": 0,
+    "planned_annotators": 2
+  },
+  "model_entailment": null,
+  "ollama": {
+    "binary_on_path": false,
+    "default_model_store": false,
+    "models": [],
+    "reason": "<urlopen error [Errno 111] Connection refused>",
+    "status": "blocked"
+  },
+  "peak_rss_bytes": 100995072,
+  "population": {
+    "blocked_reasons": {
+      "lexical_context_withheld": 1,
+      "unresolved_term": 10
+    },
+    "distinct_bigrams_ratio": 0.08147025388404698,
+    "exact_unique_questions": 112,
+    "formulations": 112,
+    "instances": 67,
+    "strata": [
+      {
+        "blocked": 11,
+        "dimension": "answer_arity",
+        "formulations": 100,
+        "instances": 61,
+        "value": "1",
+        "verbalisable": 50
+      },
+      {
+        "blocked": 0,
+        "dimension": "answer_arity",
+        "formulations": 6,
+        "instances": 3,
+        "value": "2",
+        "verbalisable": 3
+      },
+      {
+        "blocked": 0,
+        "dimension": "answer_arity",
+        "formulations": 6,
+        "instances": 3,
+        "value": "3",
+        "verbalisable": 3
+      },
+      {
+        "blocked": 8,
+        "dimension": "answerability",
+        "formulations": 86,
+        "instances": 51,
+        "value": "positive",
+        "verbalisable": 43
+      },
+      {
+        "blocked": 3,
+        "dimension": "answerability",
+        "formulations": 26,
+        "instances": 16,
+        "value": "verified_negative",
+        "verbalisable": 13
+      },
+      {
+        "blocked": 11,
+        "dimension": "cohort",
+        "formulations": 100,
+        "instances": 61,
+        "value": "16A-bis",
+        "verbalisable": 50
+      },
+      {
+        "blocked": 0,
+        "dimension": "cohort",
+        "formulations": 12,
+        "instances": 6,
+        "value": "pilot",
+        "verbalisable": 6
+      },
+      {
+        "blocked": 6,
+        "dimension": "family_id",
+        "formulations": 36,
+        "instances": 24,
+        "value": "family-v1-chain",
+        "verbalisable": 18
+      },
+      {
+        "blocked": 0,
+        "dimension": "family_id",
+        "formulations": 4,
+        "instances": 2,
+        "value": "family-v1-cycle",
+        "verbalisable": 2
+      },
+      {
+        "blocked": 0,
+        "dimension": "family_id",
+        "formulations": 28,
+        "instances": 14,
+        "value": "family-v1-direct",
+        "verbalisable": 14
+      },
+      {
+        "blocked": 5,
+        "dimension": "family_id",
+        "formulations": 44,
+        "instances": 27,
+        "value": "family-v1-star",
+        "verbalisable": 22
+      },
+      {
+        "blocked": 3,
+        "dimension": "ga_size",
+        "formulations": 26,
+        "instances": 16,
+        "value": "0",
+        "verbalisable": 13
+      },
+      {
+        "blocked": 0,
+        "dimension": "ga_size",
+        "formulations": 10,
+        "instances": 5,
+        "value": "1",
+        "verbalisable": 5
+      },
+      {
+        "blocked": 0,
+        "dimension": "ga_size",
+        "formulations": 2,
+        "instances": 1,
+        "value": "12",
+        "verbalisable": 1
+      },
+      {
+        "blocked": 0,
+        "dimension": "ga_size",
+        "formulations": 2,
+        "instances": 1,
+        "value": "124",
+        "verbalisable": 1
+      },
+      {
+        "blocked": 0,
+        "dimension": "ga_size",
+        "formulations": 2,
+        "instances": 1,
+        "value": "16",
+        "verbalisable": 1
+      },
+      {
+        "blocked": 0,
+        "dimension": "ga_size",
+        "formulations": 2,
+        "instances": 1,
+        "value": "19",
+        "verbalisable": 1
+      },
+      {
+        "blocked": 1,
+        "dimension": "ga_size",
+        "formulations": 4,
+        "instances": 3,
+        "value": "2",
+        "verbalisable": 2
+      },
+      {
+        "blocked": 0,
+        "dimension": "ga_size",
+        "formulations": 2,
+        "instances": 1,
+        "value": "28",
+        "verbalisable": 1
+      },
+      {
+        "blocked": 0,
+        "dimension": "ga_size",
+        "formulations": 20,
+        "instances": 10,
+        "value": "3",
+        "verbalisable": 10
+      },
+      {
+        "blocked": 0,
+        "dimension": "ga_size",
+        "formulations": 2,
+        "instances": 1,
+        "value": "346",
+        "verbalisable": 1
+      },
+      {
+        "blocked": 1,
+        "dimension": "ga_size",
+        "formulations": 12,
+        "instances": 7,
+        "value": "4",
+        "verbalisable": 6
+      },
+      {
+        "blocked": 0,
+        "dimension": "ga_size",
+        "formulations": 2,
+        "instances": 1,
+        "value": "40",
+        "verbalisable": 1
+      },
+      {
+        "blocked": 3,
+        "dimension": "ga_size",
+        "formulations": 6,
+        "instances": 6,
+        "value": "5",
+        "verbalisable": 3
+      },
+      {
+        "blocked": 0,
+        "dimension": "ga_size",
+        "formulations": 2,
+        "instances": 1,
+        "value": "576",
+        "verbalisable": 1
+      },
+      {
+        "blocked": 1,
+        "dimension": "ga_size",
+        "formulations": 2,
+        "instances": 2,
+        "value": "6",
+        "verbalisable": 1
+      },
+      {
+        "blocked": 1,
+        "dimension": "ga_size",
+        "formulations": 6,
+        "instances": 4,
+        "value": "7",
+        "verbalisable": 3
+      },
+      {
+        "blocked": 1,
+        "dimension": "ga_size",
+        "formulations": 6,
+        "instances": 4,
+        "value": "8",
+        "verbalisable": 3
+      },
+      {
+        "blocked": 0,
+        "dimension": "ga_size",
+        "formulations": 4,
+        "instances": 2,
+        "value": "9",
+        "verbalisable": 2
+      },
+      {
+        "blocked": 1,
+        "dimension": "snapshot_fixture",
+        "formulations": 36,
+        "instances": 19,
+        "value": "nobel",
+        "verbalisable": 18
+      },
+      {
+        "blocked": 0,
+        "dimension": "snapshot_fixture",
+        "formulations": 4,
+        "instances": 2,
+        "value": "nobel-full",
+        "verbalisable": 2
+      },
+      {
+        "blocked": 0,
+        "dimension": "snapshot_fixture",
+        "formulations": 2,
+        "instances": 1,
+        "value": "nobel-small",
+        "verbalisable": 1
+      },
+      {
+        "blocked": 10,
+        "dimension": "snapshot_fixture",
+        "formulations": 20,
+        "instances": 20,
+        "value": "opencitations",
+        "verbalisable": 10
+      },
+      {
+        "blocked": 0,
+        "dimension": "snapshot_fixture",
+        "formulations": 2,
+        "instances": 1,
+        "value": "org",
+        "verbalisable": 1
+      },
+      {
+        "blocked": 0,
+        "dimension": "snapshot_fixture",
+        "formulations": 4,
+        "instances": 2,
+        "value": "org-negative",
+        "verbalisable": 2
+      },
+      {
+        "blocked": 0,
+        "dimension": "snapshot_fixture",
+        "formulations": 44,
+        "instances": 22,
+        "value": "wikidata",
+        "verbalisable": 22
+      }
+    ]
+  },
+  "retry_effect": null,
+  "seconds_local": 0.2539122700000007,
+  "validated_json_pointers": 389
+}

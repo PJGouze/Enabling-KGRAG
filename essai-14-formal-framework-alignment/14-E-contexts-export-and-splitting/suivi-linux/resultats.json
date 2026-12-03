@@ -1,0 +1,54 @@
+{
+  "archived_linux_tree": "5fadfd26827700465f7e6cda3ea81741a154b208",
+  "artifacts": {
+    "outputs/prepartition-audit.json": "1cf92e845371b427e7213e5b0ad7c68617972ff057d58c81ee5dc0845f0ccf3b",
+    "outputs/restored-snapshot.json": "8cd66954c8fc259ee9916f21822edc4d089a85c74582e399b586a14c321e20c0",
+    "rejeu-14e/dataset/manifest.json": "c3dc12723e44a0bd2c5f89dfbc2225049c34f15cf33b881b4250c58d59b269db",
+    "rejeu-14e/outputs/partition-audits.json": "839f8be4b80499989556b7c2d3995ac0b1102e09c141ea477533d2eebb525e6a",
+    "rejeu-14e/resultats.json": "9a0c6a6b83f7f7b9be3c6a910f6c7c29cd7119a9add823e430396c2fb879ca77"
+  },
+  "dataset_sha256_after": {
+    "evaluation.jsonl": "444ae3c36a29afde7696f2fad3cbd31d3a35cabe3c7a230a41c113018cf34fc9",
+    "supervision.jsonl": "cf3b1135add63185a53ddc2440383dc0a285ac6ef807da1838fe8b9e4777d6e9"
+  },
+  "dataset_sha256_before": {
+    "evaluation.jsonl": "d7239d3adee7745067954553d8722707c4e2ff820f14b822e57f7f6f6da576ce",
+    "supervision.jsonl": "83d379abd928a3041e7aadad3d7018623094927a6fd7a11cb6c3bd1bb2a8bc10"
+  },
+  "extended_records": 432,
+  "historical_controls": {
+    "archive_passed": 13,
+    "current_passed": 156,
+    "missing_streamlit": 5,
+    "total": 174
+  },
+  "linguistic_code": {
+    "src/enabling_kgrag/verbalisation/controlled_language.py": {
+      "matches_linux_tree": true,
+      "sha256": "d88c71d2a53e1fd17affa32d1a5323bca6f4d400121caba0ab481274a43540c4"
+    },
+    "src/enabling_kgrag/verbalisation/free_form.py": {
+      "matches_linux_tree": true,
+      "sha256": "a6a83423e6b831109963b8810e12a450329db7e90d9ab30398b73dfd0dfc5572"
+    },
+    "src/enabling_kgrag/verbalisation/lexicon.py": {
+      "matches_linux_tree": true,
+      "sha256": "dec5f2b093bc5714dd7543a472086e3db7039f1e9c29a5506f7f1326180b378a"
+    },
+    "src/enabling_kgrag/verbalisation/pipeline.py": {
+      "matches_linux_tree": true,
+      "sha256": "ced405658d942b9bff59a65a72c9ec3b63b91fe5e223d3f19b5b3481494fe951"
+    },
+    "src/enabling_kgrag/verbalisation/semantic.py": {
+      "matches_linux_tree": true,
+      "sha256": "070220629afade47da45e87562de98f3037922a1f9257008c18d31231a3d2119"
+    }
+  },
+  "new_dataset_controls_passed": 5,
+  "original_linux_records_preserved": 312,
+  "restored_input_sha256": {
+    "ontologies/nobel.rdf": "dd8c700505145a2a484eca0669866076fe02942fba25d0010bb2610d8f2c3bec",
+    "sources/instances-select.json": "2cb5b40341da4afac54e04cc9af0b34ff60622b5ebdf86f8e62fbfc70ab5ef89",
+    "sources/nobel.nt": "65318db066dcb0ce62094679f064102b3eff9149fcf98ba93614543a6685b5d5"
+  }
+}

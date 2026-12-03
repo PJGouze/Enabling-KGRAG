@@ -39,8 +39,11 @@ def _public_label(lexicon, term, role):
         "http://data.nobelprize.org/resource/laureateaward/",
     )):
         suffix = sha256(str(term).encode()).hexdigest()[:10]
+        provenance = ({"kind": "disambiguated_alias", "resource": "historical_award_alias_v1",
+                       "subject": str(term), "base": label.provenance}
+                      if label.provenance is not None else None)
         return replace(label, text=f"award reference {suffix}", source="opaque_award_alias",
-                       annotation=None, language=None, ambiguous_with=())
+                       annotation=None, language=None, ambiguous_with=(), provenance=provenance)
     return label
 
 
@@ -66,6 +69,8 @@ def construct_frame(template, parameters, lexicon):
         allowed[(term.n3(), role)] = {"term": encoded, "role": role, "label": (term.n3() if isinstance(term, Literal) and term.datatype is not None else label.text),
                                       "source": label.source, "language": label.language,
                                       "ambiguous": bool(label.ambiguous_with)}
+        if label.provenance is not None:
+            allowed[(term.n3(), role)]["provenance"] = label.provenance
         return encoded
 
     for position, v in enumerate(columns):
@@ -226,6 +231,11 @@ class ParserContext:
                 label = _public_label(self.lexicon, term, role)
                 index[key(label.text)].add(term)
                 index[key(label.text)].update(map(URIRef, label.ambiguous_with))
+                unqualified = self.lexicon.unqualified_label(term, role)
+                if unqualified:
+                    index[key(unqualified)].add(term)
+                    alternatives = self.lexicon.local_labels[key(unqualified)] | set(self.lexicon.collisions(unqualified))
+                    index[key(unqualified)].update(map(URIRef, alternatives))
             self.labels[role] = index
         values = self.labels[role].get(key(text), set())
         if len(values) > 1:

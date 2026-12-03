@@ -1,0 +1,11 @@
+# Essai 14-F — Évaluation KGQA avec justifications
+
+La baseline déterministe a été évaluée sur **108 instances formelles**, 216 formulations et les 432 quintuplets du dataset étendu de 14-E. Les deux contextes progressifs et le KG complet ont été testés en Oracle EL et en bout en bout, soit 1 296 exécutions. Les empreintes des fichiers 14-E ont été vérifiées avant et après l’essai. [Résultats](resultats.json) · [Manifest](manifest.json)
+
+Dans le premier contexte, la baseline obtient **190 réponses exactes sur 216 formulations** pour chaque configuration EL. Les 26 autres cas sont des abstentions lexicales, réparties sur 13 instances. Le second contexte et le KG complet donnent 216/216 réponses exactes. Sur les cas positifs exécutés, les graphes prédits sont à la fois suffisants et exhaustifs. Le gain apparié du premier au second contexte est de 12,0 points sur 108 instances. [Comparaison](BASELINE-COMPARISON.md) · [Performances par snapshot](outputs/performance-by-snapshot.png)
+
+Le linker public retrouve les termes exacts de tous les paramètres et le mappage complet des rôles pour 76/108 instances. Dans les 32 autres, l’appariement par terme exact permet au système aval de résoudre le paramètre malgré un nom de rôle différent. Ces résultats portent sur des formulations contrôlées qui exposent les relations dans le texte. [Spécification des métriques](METRICS-SPECIFICATION.md)
+
+Les interventions contrôlées distinguent omission de preuve, rupture de jointure, mauvaise entité et classes omises. Elles démontrent également qu’un témoin alternatif peut suffire avec un Ga incomplet. Les six nouveaux tests passent. Parmi les 179 contrôles antérieurs, **174 passent** et cinq restent bloqués par l’absence de Streamlit. Le serveur local Ollama refuse la connexion. L’adaptateur SPARQL passe le contrôle de fixture et sa performance sur le corpus reste non mesurée. [Analyse des erreurs](ERROR-ANALYSIS.md) · [Contrôles](outputs/regression/regression-summary.json) · [Sonde Ollama](outputs/ollama-probe.log)
+
+Les audits de biais et de partitions sont fournis séparément. Aucune partition n’a été sélectionnée pour un protocole d’entraînement ou de généralisation. Les sorties qui contiennent des faits Nobel demeurent locales. [Audit des biais](BIAS-AUDIT.md) · [Cadre et commandes](EVALUATION-FRAMEWORK.md)

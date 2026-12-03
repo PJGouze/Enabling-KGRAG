@@ -1,0 +1,3314 @@
+{
+  "date": "2026-12-03",
+  "experiment": "16-C.0",
+  "historical_controls": [
+    {
+      "expected_valid": true,
+      "historical_decision": "accept",
+      "id": "intact",
+      "source": {
+        "path": "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json",
+        "pointer": "/14-D/0"
+      },
+      "suite": "14-D"
+    },
+    {
+      "expected_valid": true,
+      "historical_decision": "accept",
+      "id": "reordered",
+      "source": {
+        "path": "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json",
+        "pointer": "/14-D/1"
+      },
+      "suite": "14-D"
+    },
+    {
+      "expected_valid": false,
+      "historical_decision": "reject",
+      "id": "branch_omission",
+      "source": {
+        "path": "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json",
+        "pointer": "/14-D/2"
+      },
+      "suite": "14-D"
+    },
+    {
+      "expected_valid": false,
+      "historical_decision": "reject",
+      "id": "broken_join",
+      "source": {
+        "path": "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json",
+        "pointer": "/14-D/3"
+      },
+      "suite": "14-D"
+    },
+    {
+      "expected_valid": false,
+      "historical_decision": "reject",
+      "id": "reversed_relation",
+      "source": {
+        "path": "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json",
+        "pointer": "/14-D/4"
+      },
+      "suite": "14-D"
+    },
+    {
+      "expected_valid": false,
+      "historical_decision": "reject",
+      "id": "extra_constraint_same_answers",
+      "source": {
+        "path": "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json",
+        "pointer": "/14-D/5"
+      },
+      "suite": "14-D"
+    },
+    {
+      "expected_valid": false,
+      "historical_decision": "reject",
+      "id": "wrong_type",
+      "source": {
+        "path": "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json",
+        "pointer": "/14-D/6"
+      },
+      "suite": "14-D"
+    },
+    {
+      "expected_valid": false,
+      "historical_decision": "reject",
+      "id": "incomplete_projection",
+      "source": {
+        "path": "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json",
+        "pointer": "/14-D/7"
+      },
+      "suite": "14-D"
+    },
+    {
+      "expected_valid": false,
+      "historical_decision": "reject",
+      "id": "ambiguous_entity",
+      "source": {
+        "path": "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json",
+        "pointer": "/14-D/8"
+      },
+      "suite": "14-D"
+    },
+    {
+      "expected_valid": false,
+      "historical_decision": "reject",
+      "id": "answer_leak",
+      "source": {
+        "path": "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json",
+        "pointer": "/14-D/9"
+      },
+      "suite": "14-D"
+    },
+    {
+      "expected_valid": false,
+      "historical_decision": "reject",
+      "id": "negative_cue",
+      "source": {
+        "path": "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json",
+        "pointer": "/14-D/10"
+      },
+      "suite": "14-D"
+    },
+    {
+      "expected_valid": true,
+      "historical_decision": "accept",
+      "id": "alternate_projection",
+      "source": {
+        "path": "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json",
+        "pointer": "/held_out_14-D-bis/0"
+      },
+      "suite": "held_out_14-D-bis"
+    },
+    {
+      "expected_valid": false,
+      "historical_decision": "reject",
+      "id": "wrong_parameter",
+      "source": {
+        "path": "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json",
+        "pointer": "/held_out_14-D-bis/1"
+      },
+      "suite": "held_out_14-D-bis"
+    },
+    {
+      "expected_valid": false,
+      "historical_decision": "reject",
+      "id": "swapped_columns",
+      "source": {
+        "path": "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json",
+        "pointer": "/held_out_14-D-bis/2"
+      },
+      "suite": "held_out_14-D-bis"
+    },
+    {
+      "expected_valid": false,
+      "historical_decision": "reject",
+      "id": "existential_claim",
+      "source": {
+        "path": "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json",
+        "pointer": "/held_out_14-D-bis/3"
+      },
+      "suite": "held_out_14-D-bis"
+    },
+    {
+      "expected_valid": true,
+      "historical_decision": "undetermined",
+      "id": "unsupported_valid_paraphrase",
+      "source": {
+        "path": "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json",
+        "pointer": "/held_out_14-D-bis/4"
+      },
+      "suite": "held_out_14-D-bis"
+    }
+  ],
+  "inventory_not_a_generator_payload": true,
+  "l2_by_snapshot": {
+    "nobel": {
+      "capture_ledger": null,
+      "counts": {
+        "accepted_formulations": 36,
+        "blocked": 1,
+        "verbalisable": 18
+      },
+      "instances": [
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-b9af91b7ac086b00b8e8ce1d",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-02257859adf105510f03f9a2/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-9e33d72fb9991e2e379f4c3d",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-02257859adf105510f03f9a2/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size"
+          ],
+          "ea_ga_sha256": "14e2228ca26e8fcdbabbba448cd0ab29861521f4e5d2684dfceb1ba4e0959cb0",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-02257859adf105510f03f9a2",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-02257859adf105510f03f9a2/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-02257859adf105510f03f9a2/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/17/records/7/instance"
+          },
+          "reference_sha256": "703c3e3ce30771ffee7d5983006bbcc305c2c3d975dbf7857905c12dc6ba5a50",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-02257859adf105510f03f9a2/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-0552572eb72a239dcb013a64"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-e59cae43bcfa340e389daf19",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-0a80193f5a7b5190381947ac/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-30e9e5dba0afb1e5c813018e",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-0a80193f5a7b5190381947ac/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "fc3ebf85b62f6a6efd6aca5ad64f8ea44d288625e224fa222d3a257b67c735ad",
+          "family_id": "family-v1-direct",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-0a80193f5a7b5190381947ac",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-0a80193f5a7b5190381947ac/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-0a80193f5a7b5190381947ac/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/22/records/0/instance"
+          },
+          "reference_sha256": "2764e4df618d8063e369c97742c17623f98e67557544b8871e427ec3111554d4",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-0a80193f5a7b5190381947ac/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-2f500a89ac818786d93dc209"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-dccf0ec67d9d5cf1e48a232c",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-22bdccac8e3d6048ecfe7352/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-708e06ac7478a697a014178c",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-22bdccac8e3d6048ecfe7352/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "structure"
+          ],
+          "ea_ga_sha256": "e7cfb20b703b42b8802a8bc11eb7360489fb103a013627f9e23c69110c096ed8",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-22bdccac8e3d6048ecfe7352",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-22bdccac8e3d6048ecfe7352/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-22bdccac8e3d6048ecfe7352/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/9/records/21/instance"
+          },
+          "reference_sha256": "72ed50ce7009efdd871147b89e3ad88673408fc7dd7453076b56c26499a9b02f",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-22bdccac8e3d6048ecfe7352/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-01bd2625c2e0a60f940df785"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-a3ce58f3721ac952d46e79fc",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-276bb03c982c298458b0d855/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-f4eb3a2f8094ca6210794dcc",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-276bb03c982c298458b0d855/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "structure"
+          ],
+          "ea_ga_sha256": "f3af178221afecea1750e13201103a1d0d11cad2245fbe95155195e3c1dd97a7",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-276bb03c982c298458b0d855",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-276bb03c982c298458b0d855/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-276bb03c982c298458b0d855/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/3/records/5/instance"
+          },
+          "reference_sha256": "59d8c05b9d1ebf92497fd5ff0c5a90394be2f44f25c956abf768fe17a7864b0b",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-276bb03c982c298458b0d855/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-0090f1794aca823934652620"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-63158a9495076bb9234684ef",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-522990136ba7b47539b4814c/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-f5fbad1fb1fdf79a9dac9d31",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-522990136ba7b47539b4814c/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "f81fe05a813b06be556c4bb725b9581d3e751e7f7eea77414b2530d136a31fc1",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-522990136ba7b47539b4814c",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-522990136ba7b47539b4814c/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-522990136ba7b47539b4814c/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/1/records/4/instance"
+          },
+          "reference_sha256": "72cb6e56b74f7858a7b43642b36d3b298b34c3cecea1b8f4bb63481cc8fb4238",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-522990136ba7b47539b4814c/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-005d4ba85e2ade5a010c3de4"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-2459f944e9f4ab8f98546326",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-658eb54872c5349cb5e8845c/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-f74f96f0db82dae09e96b4c0",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-658eb54872c5349cb5e8845c/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "d28df73d40cd05b8e1cf0f453f4ba9ea875df60898f6b52ffdc9385736be5313",
+          "family_id": "family-v1-direct",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-658eb54872c5349cb5e8845c",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-658eb54872c5349cb5e8845c/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-658eb54872c5349cb5e8845c/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/23/records/0/instance"
+          },
+          "reference_sha256": "87e5063c1d528fecbea6536c3100f7fc8f532a71c7636a85e823c022976b42bc",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-658eb54872c5349cb5e8845c/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-334c06c0085c737ab8bc60e3"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-1c47d49402e94e6467c3be11",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-76371c2320b5f22116a057a9/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-35d3d731259d786daf9a665b",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-76371c2320b5f22116a057a9/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "e7cfb20b703b42b8802a8bc11eb7360489fb103a013627f9e23c69110c096ed8",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-76371c2320b5f22116a057a9",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-76371c2320b5f22116a057a9/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-76371c2320b5f22116a057a9/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/20/records/17/instance"
+          },
+          "reference_sha256": "142c4fedbff7d1f088a9e67ceafbfd1af5d036f5cb096e0024eadd2e4480a020",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-76371c2320b5f22116a057a9/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-1592388d71fb932f38c60c77"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-badd482862ffe83f4db089b8",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-7771aeb3fc3014a14a2d465b/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-8d3d031fe76ed694c368e641",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-7771aeb3fc3014a14a2d465b/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "888524ea312034249e53c30125435ffd54ff353fc2f0ceb42aca458a7032cd9f",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-7771aeb3fc3014a14a2d465b",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-7771aeb3fc3014a14a2d465b/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-7771aeb3fc3014a14a2d465b/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/1/records/3/instance"
+          },
+          "reference_sha256": "6f65943119b0efd4bd0c5edfaa413c8bc49f92976f6c8f0deb42bb1d84ece9ad",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-7771aeb3fc3014a14a2d465b/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-005d4ba85e2ade5a010c3de4"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-2766e03bc59ecd32ad20a852",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-7aea545ae51f1a36764b5e34/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-4b7e33edd2f04a3355593c69",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-7aea545ae51f1a36764b5e34/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "structure"
+          ],
+          "ea_ga_sha256": "e7cfb20b703b42b8802a8bc11eb7360489fb103a013627f9e23c69110c096ed8",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-7aea545ae51f1a36764b5e34",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-7aea545ae51f1a36764b5e34/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-7aea545ae51f1a36764b5e34/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/1/records/22/instance"
+          },
+          "reference_sha256": "baac04b2336de5573b38ea7448ed34242baf713f905631ca61b82a9c128e9306",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-7aea545ae51f1a36764b5e34/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-005d4ba85e2ade5a010c3de4"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-8a8cc2298886947f4cc08867",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-7c0ee81081dfc7150393b4ef/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-93a268f8f9745b1caa061c97",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-7c0ee81081dfc7150393b4ef/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "fb199cb7d343fa347623e7a0d892de2c10fdea5eded96538e48152038014a891",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-7c0ee81081dfc7150393b4ef",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-7c0ee81081dfc7150393b4ef/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-7c0ee81081dfc7150393b4ef/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/15/records/5/instance"
+          },
+          "reference_sha256": "3d64209a142e26fbce4ea76329c031a8207d25c56ce6fa7cfdc181d6cf890cb8",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-7c0ee81081dfc7150393b4ef/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-04f3af010bb542e16c8f246c"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-d97cc16b5b6fd3164504df4d",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-905df2a2f916aed0e287a326/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-1cad1db6e3b7ee78d4aff01b",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-905df2a2f916aed0e287a326/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size"
+          ],
+          "ea_ga_sha256": "c7acc60c78df11bd920299228e8a3dc280b9ec35d98f78bdd97d983305b45e06",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-905df2a2f916aed0e287a326",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-905df2a2f916aed0e287a326/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-905df2a2f916aed0e287a326/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/15/records/3/instance"
+          },
+          "reference_sha256": "a9b5c347b705c40f307ebeb212161cc3226aaae1edb1a3bae3125673da12f992",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-905df2a2f916aed0e287a326/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-04f3af010bb542e16c8f246c"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-45c9d995f2186957caef0621",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-979c7b4c94940ff6670610ab/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-0300bc46f2d504b49e1b1a19",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-979c7b4c94940ff6670610ab/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "structure"
+          ],
+          "ea_ga_sha256": "ec3663d58323875186e3215d4bcfa2ac485341f038a45857ba6d413d6baa7102",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-979c7b4c94940ff6670610ab",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-979c7b4c94940ff6670610ab/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-979c7b4c94940ff6670610ab/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/4/records/4/instance"
+          },
+          "reference_sha256": "659ac6db4024cdad7592ab81bca14ce23f3ab4e8c56bdecf149dbec19fa36a3a",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-979c7b4c94940ff6670610ab/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-00ac319c9cd3d18cf93143a8"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-e13258fb47869b3db7eaec72",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-98b84510c79fffcf5dd2e830/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-8eea524a979841d420b01861",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-98b84510c79fffcf5dd2e830/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "ea67327a4284add9e54bac38e5dd84647074fec4d963d34ded96d37a4d44858e",
+          "family_id": "family-v1-direct",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-98b84510c79fffcf5dd2e830",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-98b84510c79fffcf5dd2e830/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-98b84510c79fffcf5dd2e830/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/23/records/1/instance"
+          },
+          "reference_sha256": "df9427f6849e1a473fb0021f4abed6d736fd6a2c592ca387fa13e9f99cc09889",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-98b84510c79fffcf5dd2e830/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-334c06c0085c737ab8bc60e3"
+        },
+        {
+          "accepted_controlled_formulations": [],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size"
+          ],
+          "ea_ga_sha256": "fab84937fb702cae39aca3859000e5c78626b8f2e84b7043ea379b450f80bd94",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "lexical_context_withheld"
+          ],
+          "instance_id": "inst-a59366f5ed8135791c0ef5c0",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-a59366f5ed8135791c0ef5c0/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-a59366f5ed8135791c0ef5c0/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/18/records/9/instance"
+          },
+          "reference_sha256": "4d7ab5981f6c9722cc4838ff82e82072b3fb2891c88b35662424fe3d115393b7",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-a59366f5ed8135791c0ef5c0/frame"
+          },
+          "status": "blocked",
+          "template_id": "tpl-06f72c7594a83f0cf121fdf3"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-83f7f8148923a199fc7396d9",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-d1e676c3e217cd396eb01833/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-2330e568879aa300ec8e9e72",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-d1e676c3e217cd396eb01833/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "0f806b68e10f7fb308f724961b92f6d6240a70b1532fc5fdcbda57599c5c9a35",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-d1e676c3e217cd396eb01833",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-d1e676c3e217cd396eb01833/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-d1e676c3e217cd396eb01833/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/1/records/9/instance"
+          },
+          "reference_sha256": "54d9554bef6945382f25b2e875e5eb9570c4f2e9279b5eb911356220e7018306",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-d1e676c3e217cd396eb01833/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-005d4ba85e2ade5a010c3de4"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-2ee7a1b4130a10fe398f350e",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-e96a3c4b2dcafc2014f7bc88/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-0152104997a5a99e2004b286",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-e96a3c4b2dcafc2014f7bc88/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "e4d1e60036d9274ceb38d0acdf72924249c16b1d50cc1d2fb9dd603dfc81a5b5",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-e96a3c4b2dcafc2014f7bc88",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-e96a3c4b2dcafc2014f7bc88/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-e96a3c4b2dcafc2014f7bc88/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/15/records/8/instance"
+          },
+          "reference_sha256": "bf8a510946a7baf45259f653637c5ecef1dc2723683a702eb22e0eb77199fd83",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-e96a3c4b2dcafc2014f7bc88/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-04f3af010bb542e16c8f246c"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-823c8e988dc99be029c95e37",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-ee0750c2471d318fec0180ed/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-4570d26829a8777be7f05441",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-ee0750c2471d318fec0180ed/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "ff8a886500c3a0448537b70aab1764e86ac1da55cd284678631c2b1ec8833529",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-ee0750c2471d318fec0180ed",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-ee0750c2471d318fec0180ed/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-ee0750c2471d318fec0180ed/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/1/records/2/instance"
+          },
+          "reference_sha256": "c4d64b8c249d5876f748552e9f00a75554463539b57bbbf9e2fa3e954a5696ea",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-ee0750c2471d318fec0180ed/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-005d4ba85e2ade5a010c3de4"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-786290afb39546d4f04fddc5",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-ef1a4b8835ae7832996b8094/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-b8488a8cc709fcceade2584e",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-ef1a4b8835ae7832996b8094/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "e7cfb20b703b42b8802a8bc11eb7360489fb103a013627f9e23c69110c096ed8",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-ef1a4b8835ae7832996b8094",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-ef1a4b8835ae7832996b8094/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-ef1a4b8835ae7832996b8094/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/20/records/25/instance"
+          },
+          "reference_sha256": "2c5795d845d1d8571e38279c237c99bf076d14e489aded3d7e6ece51582c856c",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-ef1a4b8835ae7832996b8094/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-1592388d71fb932f38c60c77"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-7e7d119c51df95159d0e258b",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-fbb2cc46e57745ed89da5f12/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-e184c7c866e03968770b2852",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+                "pointer": "/inst-fbb2cc46e57745ed89da5f12/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "5c06f1e559994940253efb6d0e20d393051d008587747dfd4768fbccb7b41885",
+          "family_id": "family-v1-direct",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-fbb2cc46e57745ed89da5f12",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-fbb2cc46e57745ed89da5f12/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-fbb2cc46e57745ed89da5f12/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json",
+            "pointer": "/profiles/16/records/0/instance"
+          },
+          "reference_sha256": "d1fd88dd8b82109c2ab582d43ef1c459a52c7ff01b5aec34fe943a6a9124f266",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json",
+            "pointer": "/inst-fbb2cc46e57745ed89da5f12/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-054fb004d9ec6a4a17c486c5"
+        }
+      ],
+      "lexical_resource_provenance": {
+        "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/resultats.json",
+        "pointer": "/snapshots/nobel"
+      },
+      "snapshot_sha256": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d"
+    },
+    "opencitations": {
+      "capture_ledger": {
+        "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/captures/opencitations/capture.json",
+        "pointer": ""
+      },
+      "counts": {
+        "accepted_formulations": 20,
+        "blocked": 10,
+        "verbalisable": 10
+      },
+      "instances": [
+        {
+          "accepted_controlled_formulations": [],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "structure"
+          ],
+          "ea_ga_sha256": "30071fd19329504c4d366abea91208f4bd9120ae0eeb2029857af5fdfbf9f590",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "unresolved_term"
+          ],
+          "instance_id": "inst-0db3b4470cdbbeaf823522ec",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-0db3b4470cdbbeaf823522ec/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-0db3b4470cdbbeaf823522ec/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/0/records/5/instance"
+          },
+          "reference_sha256": "0bddc46f1ee43e3503ecbd435462c62bfe9db79cb1bcdd27edb9d2c6dc7c4557",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-0db3b4470cdbbeaf823522ec/frame"
+          },
+          "status": "blocked",
+          "template_id": "tpl-0008a7de668d365e73a60e92"
+        },
+        {
+          "accepted_controlled_formulations": [],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "structure"
+          ],
+          "ea_ga_sha256": "3cdacd2f57e35c8a03f8777fda256155c3915663d8927972a1d2315a242ca849",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "unresolved_term"
+          ],
+          "instance_id": "inst-5ea4c8a12ef462c7f39284c2",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-5ea4c8a12ef462c7f39284c2/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-5ea4c8a12ef462c7f39284c2/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/4/records/5/instance"
+          },
+          "reference_sha256": "2885902bc8a9e69a75c60d35e1a889892257f9c82870e31902b9d5c90d77a2ae",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-5ea4c8a12ef462c7f39284c2/frame"
+          },
+          "status": "blocked",
+          "template_id": "tpl-011e00759c7e1fc06f6ed38c"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-e7ef11afe4722f3c08b0b187",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-6216ba6bc8e75f915bb1bcc4/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-cc0bfb38a8059c90d51a23b5",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-6216ba6bc8e75f915bb1bcc4/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "afa5e141aec988e59081ab6149471a3c46aaeb007d93be088ff6f65260ec6829",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-6216ba6bc8e75f915bb1bcc4",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-6216ba6bc8e75f915bb1bcc4/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-6216ba6bc8e75f915bb1bcc4/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/8/records/5/instance"
+          },
+          "reference_sha256": "5e00c854fffce96926c76333ffe4e6f0a96991214b77adb43746fc32c4637fa4",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-6216ba6bc8e75f915bb1bcc4/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-030a636168f282a63ab397b0"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-4ee28222bcff8e61d6e6a68f",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-648de3072f6914229d825e79/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-f4d561e0cd61a76b3b67cc4e",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-648de3072f6914229d825e79/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "0537eafa193d636f825fdf57f2e3c3ae699ac29eca85f1f509aadd2e9880e5dc",
+          "family_id": "family-v1-direct",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-648de3072f6914229d825e79",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-648de3072f6914229d825e79/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-648de3072f6914229d825e79/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/19/records/1/instance"
+          },
+          "reference_sha256": "0c7ea8927269b3e150b5ed9d1d83d29b40a195156ede7b97e9770df8127f955d",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-648de3072f6914229d825e79/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-0b038f94014ed0d841af2973"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-74639e3b2c8787ad3c895067",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-718e6f2b636b01341c209723/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-170557c8c064ac8e8f08520b",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-718e6f2b636b01341c209723/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "605c109eb562d94089fc99b1e2a5a9c41e0452942ed4e6fc71f3cb5e955c07ec",
+          "family_id": "family-v1-direct",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-718e6f2b636b01341c209723",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-718e6f2b636b01341c209723/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-718e6f2b636b01341c209723/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/19/records/9/instance"
+          },
+          "reference_sha256": "72254d32c03a0d1356b89a4a2c7af999e0f99138d75582911300a2ecdbd32f83",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-718e6f2b636b01341c209723/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-0b038f94014ed0d841af2973"
+        },
+        {
+          "accepted_controlled_formulations": [],
+          "answer_arity": 1,
+          "arms": [
+            "structure"
+          ],
+          "ea_ga_sha256": "605c109eb562d94089fc99b1e2a5a9c41e0452942ed4e6fc71f3cb5e955c07ec",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "unresolved_term"
+          ],
+          "instance_id": "inst-854d3c169e29721c4b6f5aec",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-854d3c169e29721c4b6f5aec/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-854d3c169e29721c4b6f5aec/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/15/records/28/instance"
+          },
+          "reference_sha256": "3ea891ace785c4cb8794a082dfaeb3d603a4ab2a03edf8086de62602eb570f60",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-854d3c169e29721c4b6f5aec/frame"
+          },
+          "status": "blocked",
+          "template_id": "tpl-04eb6cd4a7519970f1a7ac8e"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-e10893696d10d80911a8a093",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-884e47e871f94ca69d2f6e78/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-7836f33d1b766a3ccad73974",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-884e47e871f94ca69d2f6e78/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "structure"
+          ],
+          "ea_ga_sha256": "605c109eb562d94089fc99b1e2a5a9c41e0452942ed4e6fc71f3cb5e955c07ec",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-884e47e871f94ca69d2f6e78",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-884e47e871f94ca69d2f6e78/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-884e47e871f94ca69d2f6e78/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/3/records/13/instance"
+          },
+          "reference_sha256": "7c3c19f13dea56607d475559e65ec5eaf36b3357f3eeab15bae13fc57587e482",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-884e47e871f94ca69d2f6e78/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-0071f5bbda7f49641b1f98be"
+        },
+        {
+          "accepted_controlled_formulations": [],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "04e1f179458a9c15b102ec3da42389f19d27f07e8afd4595f8f48ea77752046f",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "unresolved_term"
+          ],
+          "instance_id": "inst-ab98461485d61455ff68af6c",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-ab98461485d61455ff68af6c/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-ab98461485d61455ff68af6c/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/12/records/8/instance"
+          },
+          "reference_sha256": "2b35ca6359c2156f92e34f1c376c672ba3e3bd7a2c40cd4af16c81bd9b86cde6",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-ab98461485d61455ff68af6c/frame"
+          },
+          "status": "blocked",
+          "template_id": "tpl-0377c1cb2d7f2f8b59771473"
+        },
+        {
+          "accepted_controlled_formulations": [],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "a97dfce5c8fbb8532db8bec2655421e078bfd55cb2b1e8bc86222d4699b1f8f5",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "unresolved_term"
+          ],
+          "instance_id": "inst-ac75c9933482e55c714065b1",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-ac75c9933482e55c714065b1/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-ac75c9933482e55c714065b1/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/6/records/6/instance"
+          },
+          "reference_sha256": "b76c72a31c7f37c431d2188307293fb916648449f9429bddef5b79f800a76557",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-ac75c9933482e55c714065b1/frame"
+          },
+          "status": "blocked",
+          "template_id": "tpl-01d31f2cf4ddfb9afd34c45c"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-92413124bffe042b75112c4c",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-adb4e58c535dec2de5ba0dd9/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-a71567ab8cb2e44e8027d42e",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-adb4e58c535dec2de5ba0dd9/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "structure"
+          ],
+          "ea_ga_sha256": "c259e4fbfc7581f567ed984b2a70568b9f310f2de13ba62a86860879257ee811",
+          "family_id": "family-v1-direct",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-adb4e58c535dec2de5ba0dd9",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-adb4e58c535dec2de5ba0dd9/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-adb4e58c535dec2de5ba0dd9/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/23/records/8/instance"
+          },
+          "reference_sha256": "6ed4e297aa168b9e2218d4b691f5b746f00616acff75f87a646e36f95f791527",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-adb4e58c535dec2de5ba0dd9/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-43e3f39e9ea1dba853949abe"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-2f746af2c69b24d5ecb080c5",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-aed12951317e1e1ec1cabbbe/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-3db0b32308fb0d8f6e272be9",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-aed12951317e1e1ec1cabbbe/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "80a3206b91d7f909b183f39af22090304beeb18db1ff654a01830108d0e7ae68",
+          "family_id": "family-v1-direct",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-aed12951317e1e1ec1cabbbe",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-aed12951317e1e1ec1cabbbe/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-aed12951317e1e1ec1cabbbe/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/23/records/9/instance"
+          },
+          "reference_sha256": "bcc9d10917aadaefc0a4bcef87dd59f51268a8e26d2a399c328ab0ab15c65d12",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-aed12951317e1e1ec1cabbbe/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-43e3f39e9ea1dba853949abe"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-477983d43d9586c433ec5110",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-b1d2a48dbccd583d54a96aa0/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-277d06e0d8cce6535e20e36d",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-b1d2a48dbccd583d54a96aa0/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "18fe701fef6a35fa846e3880cbcd58ce832d0339bd59e10c3902a32555ac2e7c",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-b1d2a48dbccd583d54a96aa0",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-b1d2a48dbccd583d54a96aa0/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-b1d2a48dbccd583d54a96aa0/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/7/records/6/instance"
+          },
+          "reference_sha256": "9673d68dfa13e2f4827ae83c0702631e51f92b358f3049175e8a599ebfe19764",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-b1d2a48dbccd583d54a96aa0/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-0252588acb796991b75152fd"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-d271c82b6900b8b5580a8a39",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-c0d690ffa04a19939aab782a/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-14d2ee9469e40b71d805541c",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-c0d690ffa04a19939aab782a/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "structure"
+          ],
+          "ea_ga_sha256": "3e0db80ec7c7bd6fef3ea9e8d51dbc5192745f2a09f8f614080cc7fef0c033da",
+          "family_id": "family-v1-direct",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-c0d690ffa04a19939aab782a",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-c0d690ffa04a19939aab782a/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-c0d690ffa04a19939aab782a/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/23/records/1/instance"
+          },
+          "reference_sha256": "dd05bb41d8d6f2fdf391d2c744f3136a8b11e6ee300ff3a2754f6d739975eaea",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-c0d690ffa04a19939aab782a/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-43e3f39e9ea1dba853949abe"
+        },
+        {
+          "accepted_controlled_formulations": [],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "e6534e6109d709853e75e655579255f05e87f6a07f4f4795cbafa8c44bb7901d",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "unresolved_term"
+          ],
+          "instance_id": "inst-cb33c6c7fdf32ce3496cc2ba",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-cb33c6c7fdf32ce3496cc2ba/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-cb33c6c7fdf32ce3496cc2ba/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/10/records/4/instance"
+          },
+          "reference_sha256": "565ce84db6efe5700c5622896570eecf1d903b360e90e92d93f822e10fd41963",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-cb33c6c7fdf32ce3496cc2ba/frame"
+          },
+          "status": "blocked",
+          "template_id": "tpl-03432bfd8b1a69593296221c"
+        },
+        {
+          "accepted_controlled_formulations": [],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "bbcc27ebebdfda9dfcf8b1e875b3eeaf723f02f94f19e67f5b4612c3351b35d6",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "unresolved_term"
+          ],
+          "instance_id": "inst-ceb02e7188da4312da7250d8",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-ceb02e7188da4312da7250d8/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-ceb02e7188da4312da7250d8/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/10/records/9/instance"
+          },
+          "reference_sha256": "51fb471e1afd602914691530413846673a9e44cbc7f0340a59009d0dbbcd8fa4",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-ceb02e7188da4312da7250d8/frame"
+          },
+          "status": "blocked",
+          "template_id": "tpl-03432bfd8b1a69593296221c"
+        },
+        {
+          "accepted_controlled_formulations": [],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "structure"
+          ],
+          "ea_ga_sha256": "605c109eb562d94089fc99b1e2a5a9c41e0452942ed4e6fc71f3cb5e955c07ec",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "unresolved_term"
+          ],
+          "instance_id": "inst-d23a1dbbd579031f39287707",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-d23a1dbbd579031f39287707/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-d23a1dbbd579031f39287707/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/10/records/15/instance"
+          },
+          "reference_sha256": "79a539e872fcc5e37cd07dbbff7086b40a3e5712e54a09b5edb971a5a3e0ac50",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-d23a1dbbd579031f39287707/frame"
+          },
+          "status": "blocked",
+          "template_id": "tpl-03432bfd8b1a69593296221c"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-82bf20ac389c1fca706f4134",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-d6b3f20308d6e9384a9539e3/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-587d40c819848ea7f778d908",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-d6b3f20308d6e9384a9539e3/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "605c109eb562d94089fc99b1e2a5a9c41e0452942ed4e6fc71f3cb5e955c07ec",
+          "family_id": "family-v1-direct",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-d6b3f20308d6e9384a9539e3",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-d6b3f20308d6e9384a9539e3/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-d6b3f20308d6e9384a9539e3/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/19/records/8/instance"
+          },
+          "reference_sha256": "662908b752a4ecc571e5f3c30c9244e135d146a58d1b869e887f4ebc4d22974a",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-d6b3f20308d6e9384a9539e3/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-0b038f94014ed0d841af2973"
+        },
+        {
+          "accepted_controlled_formulations": [],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "55bbdfab746d92cb397978351791d2c59acad6a2e836ab29a771aa22964ad8c7",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "unresolved_term"
+          ],
+          "instance_id": "inst-dd764bd859273160f711d867",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-dd764bd859273160f711d867/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-dd764bd859273160f711d867/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/13/records/2/instance"
+          },
+          "reference_sha256": "3aa51bc92aca5db32bd8a323ad57bc596afa6c322261b455c638e00e9460aaf5",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-dd764bd859273160f711d867/frame"
+          },
+          "status": "blocked",
+          "template_id": "tpl-038d6a5833fed122b476c904"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-68c71e9a7a20f857f4127875",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-df9273bbbab1b7db5ad323b9/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-d5522687e8db814b4e127291",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+                "pointer": "/inst-df9273bbbab1b7db5ad323b9/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "f9b46635906188a8a1ac56008c889cc7d0807639dbe15daddbd04aa05d64de79",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-df9273bbbab1b7db5ad323b9",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-df9273bbbab1b7db5ad323b9/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-df9273bbbab1b7db5ad323b9/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/8/records/1/instance"
+          },
+          "reference_sha256": "a0aa08d00e98eefa5cdbdd7d0d8e43ef69e86108a5f8cd61140563223dc874b2",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-df9273bbbab1b7db5ad323b9/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-030a636168f282a63ab397b0"
+        },
+        {
+          "accepted_controlled_formulations": [],
+          "answer_arity": 1,
+          "arms": [
+            "structure"
+          ],
+          "ea_ga_sha256": "605c109eb562d94089fc99b1e2a5a9c41e0452942ed4e6fc71f3cb5e955c07ec",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "unresolved_term"
+          ],
+          "instance_id": "inst-e5ca3e2d1d879591b9b0e48a",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-e5ca3e2d1d879591b9b0e48a/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-e5ca3e2d1d879591b9b0e48a/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json",
+            "pointer": "/profiles/13/records/19/instance"
+          },
+          "reference_sha256": "5009eb8a45584d4563762ad328057690ea10696d82a0ee7d455e2d824f7f2b02",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json",
+            "pointer": "/inst-e5ca3e2d1d879591b9b0e48a/frame"
+          },
+          "status": "blocked",
+          "template_id": "tpl-038d6a5833fed122b476c904"
+        }
+      ],
+      "lexical_resource_provenance": {
+        "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/resultats.json",
+        "pointer": "/snapshots/opencitations"
+      },
+      "snapshot_sha256": "4d02cdaeb4f26b299c5ca579a941bad34dc5b8b883fd4b7402037632d0787b5f"
+    },
+    "wikidata": {
+      "capture_ledger": {
+        "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/captures/wikidata/capture.json",
+        "pointer": ""
+      },
+      "counts": {
+        "accepted_formulations": 44,
+        "verbalisable": 22
+      },
+      "instances": [
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-8274a837a41c892cd8b0c56f",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-0e46739a128cf8dc172e59bd/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-d72a49091fdc98f60367ed74",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-0e46739a128cf8dc172e59bd/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size"
+          ],
+          "ea_ga_sha256": "2144fd571c5d0f34659c1b46a020e89711079d8aac3529d1c3e485d97caf6190",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-0e46739a128cf8dc172e59bd",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-0e46739a128cf8dc172e59bd/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-0e46739a128cf8dc172e59bd/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/20/records/0/instance"
+          },
+          "reference_sha256": "c4b97725186386bce408eaf436c56a117711d3cfc0ff13b18891ffddc65204e9",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-0e46739a128cf8dc172e59bd/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-124417dc989eba79030f4b4e"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-f2939ac6bdd1436482713331",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-14759f2f8cd1fc3beba82835/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-b5f55554d8d8419a3733656e",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-14759f2f8cd1fc3beba82835/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size"
+          ],
+          "ea_ga_sha256": "f0b8656829e8fd338f41857f678e9daea5e490b85394b0065c66274872ac5787",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-14759f2f8cd1fc3beba82835",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-14759f2f8cd1fc3beba82835/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-14759f2f8cd1fc3beba82835/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/18/records/0/instance"
+          },
+          "reference_sha256": "382a5e1863bcbc1ba96c82096493710d2c99dfee3da1707f2632cf44cda421f6",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-14759f2f8cd1fc3beba82835/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-090373125be99c62ec6099f7"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-3dc9f1dc91f90933eae96066",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-14b807e49948893f02c89135/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-13637c111e5441e75863acda",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-14b807e49948893f02c89135/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "structure"
+          ],
+          "ea_ga_sha256": "7776d17b6691ba682467ffaa0059b1f6ba7d091230bbc46c8af5ae49bd907be2",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-14b807e49948893f02c89135",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-14b807e49948893f02c89135/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-14b807e49948893f02c89135/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/8/records/5/instance"
+          },
+          "reference_sha256": "a21f0c97d951064cbf29138bec4fe69c7f1c1e4e1ba398745a2d5dc44b5af9a8",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-14b807e49948893f02c89135/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-024cea8150b306e2ea0d4a16"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-41b412def5a6aac8e17c32d4",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-16fa566e2ddef834cf0a78c6/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-2d7f2d95b2bdca0c12662133",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-16fa566e2ddef834cf0a78c6/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "9c8490d2a2b26abfd20a3fb606cdca8ae514e4e67eb44003aa833e16fdae784f",
+          "family_id": "family-v1-direct",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-16fa566e2ddef834cf0a78c6",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-16fa566e2ddef834cf0a78c6/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-16fa566e2ddef834cf0a78c6/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/22/records/5/instance"
+          },
+          "reference_sha256": "c190d9623b9bd389a4eed62740f720a7d758c345aa51edf15d5e27869156b59c",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-16fa566e2ddef834cf0a78c6/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-24a8936b10a0f133b1c8716d"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-39f1ccbdb43516e2d56284ff",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-2691156c2f149ebe1d62d50c/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-2b96a41b73671772156700e8",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-2691156c2f149ebe1d62d50c/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "c16a4c2943712b7e4e445fbea6ade384cd84997ab08d69185f73c258e4b92305",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-2691156c2f149ebe1d62d50c",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-2691156c2f149ebe1d62d50c/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-2691156c2f149ebe1d62d50c/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/12/records/3/instance"
+          },
+          "reference_sha256": "2a8d7c2b3c50790e8ae4936795b367836cdfbdbce518a11450f1bf6445162ee3",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-2691156c2f149ebe1d62d50c/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-04a874e0ba580f133deeaf8f"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-e31c15e92fccad709c401d12",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-2c9c4f60ea4daf48fdd3f0f7/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-fa4aeef3284bd694f2da1625",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-2c9c4f60ea4daf48fdd3f0f7/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size"
+          ],
+          "ea_ga_sha256": "c664bf97e37feddde36b354ef7e4e15ca0615832ff1dd73caab637dbc79a0740",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-2c9c4f60ea4daf48fdd3f0f7",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-2c9c4f60ea4daf48fdd3f0f7/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-2c9c4f60ea4daf48fdd3f0f7/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/8/records/3/instance"
+          },
+          "reference_sha256": "3b6f56c1a78a95b5c1a42b4f61e2d7be6f2d242b6c8c689b5bfab88a55689698",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-2c9c4f60ea4daf48fdd3f0f7/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-024cea8150b306e2ea0d4a16"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-a47cb75bab7c42fd081e6b48",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-327af12a33b7b2b5242fcfa9/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-36d9ce20758d8bca3900626c",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-327af12a33b7b2b5242fcfa9/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "3fa710beb50e2d5b2572cd6aa9aa8e7f8a7594394e9084bac9c638a07574eb57",
+          "family_id": "family-v1-direct",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-327af12a33b7b2b5242fcfa9",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-327af12a33b7b2b5242fcfa9/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-327af12a33b7b2b5242fcfa9/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/22/records/3/instance"
+          },
+          "reference_sha256": "7be04e610f0b78dba982e0a8acb325fbbbf6f0553b17194963c90e75491170f0",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-327af12a33b7b2b5242fcfa9/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-24a8936b10a0f133b1c8716d"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-8622034659b56c5762baacec",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-4159a80f288fcc8e0c49eaeb/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-f11c88f45ecb63d251925609",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-4159a80f288fcc8e0c49eaeb/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "7cc99d6d8bc39a921822d36269392af40d9f4dd99e02bbb72c38258299b29ef0",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-4159a80f288fcc8e0c49eaeb",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-4159a80f288fcc8e0c49eaeb/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-4159a80f288fcc8e0c49eaeb/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/3/records/1/instance"
+          },
+          "reference_sha256": "0ec0953bcbb531e99d444b36448939f116b54a8eedc492753f15bc199cb440b2",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-4159a80f288fcc8e0c49eaeb/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-0079dc88290aa954a5fd92eb"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-8ddb6e869ca4d1a51a5f824b",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-4316b589908a28adb3c8b84b/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-7804f985ceecb5eb5f7bdbd3",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-4316b589908a28adb3c8b84b/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "2ea5f6742e521c1cfd96050b221939efb34ef5893ad4a51c2a7836b4dafe9013",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-4316b589908a28adb3c8b84b",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-4316b589908a28adb3c8b84b/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-4316b589908a28adb3c8b84b/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/9/records/3/instance"
+          },
+          "reference_sha256": "a569137cb4a68d3858107f65e4046a98253fc69725e0616a9d0f9c105f654801",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-4316b589908a28adb3c8b84b/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-0312b9cbb715bc8adc9bcdee"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-b0b698ca04206df0d799bc35",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-4aabe9761ad1bedee8a2a04b/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-53e141e3d213ce7cfed932bf",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-4aabe9761ad1bedee8a2a04b/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "6f70407607284c8265e4e275a6457ddb7ce9dde8f3a4267992000c70ba1644a8",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-4aabe9761ad1bedee8a2a04b",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-4aabe9761ad1bedee8a2a04b/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-4aabe9761ad1bedee8a2a04b/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/9/records/0/instance"
+          },
+          "reference_sha256": "67f1de67fc1dfff666b6e1ae2d497567f8ed44812310a50b85b1bbc5b04440b8",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-4aabe9761ad1bedee8a2a04b/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-0312b9cbb715bc8adc9bcdee"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-ec2ad65eda8fe4dcd0c4f1b7",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-657d8821b0916711d75bffa4/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-8c5490208bd0b1795d730af1",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-657d8821b0916711d75bffa4/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "a980c74776cac28f6f2e1441dd65da2160731ea3b0cd1c4ae5f6e73f9894af93",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-657d8821b0916711d75bffa4",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-657d8821b0916711d75bffa4/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-657d8821b0916711d75bffa4/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/3/records/0/instance"
+          },
+          "reference_sha256": "e57504bde286eef635e9f9f195bb53064c5f77be205bcdc48e37895da584a820",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-657d8821b0916711d75bffa4/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-0079dc88290aa954a5fd92eb"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-54d63277873970686c9a326c",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-657fbe83ba0f591a52b08b2c/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-e24a73439f80ec8ab1b0a533",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-657fbe83ba0f591a52b08b2c/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "structure"
+          ],
+          "ea_ga_sha256": "883404dcd689952e2a216c1e07f0731619bfd5d4e884e87f919014b5cb7d583b",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-657fbe83ba0f591a52b08b2c",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-657fbe83ba0f591a52b08b2c/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-657fbe83ba0f591a52b08b2c/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/2/records/6/instance"
+          },
+          "reference_sha256": "cff192d273c3580e3589320cd63ac3253921946ab6531f30df910eee361a8834",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-657fbe83ba0f591a52b08b2c/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-0070f7201b59a0a94078cf83"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-eb8b573bac34d0dfff5642ff",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-6c81622cc2edc1a40447026a/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-8b4222fe11de1cfbba929471",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-6c81622cc2edc1a40447026a/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "structure"
+          ],
+          "ea_ga_sha256": "883404dcd689952e2a216c1e07f0731619bfd5d4e884e87f919014b5cb7d583b",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-6c81622cc2edc1a40447026a",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-6c81622cc2edc1a40447026a/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-6c81622cc2edc1a40447026a/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/3/records/9/instance"
+          },
+          "reference_sha256": "d19898d8ecb0213310eeda8ea6893e2d96bb47fd3ae2a2db7ab19296d39f9fc0",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-6c81622cc2edc1a40447026a/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-0079dc88290aa954a5fd92eb"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-1e6a695f950d7d48ef62defe",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-80de4fbedbd420ff65c59211/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-88b66b9ba643f6e90be8b3c4",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-80de4fbedbd420ff65c59211/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "0e069593311974f392451e85126d973a0ce7b7138dae97f73708c49426df9551",
+          "family_id": "family-v1-direct",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-80de4fbedbd420ff65c59211",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-80de4fbedbd420ff65c59211/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-80de4fbedbd420ff65c59211/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/21/records/4/instance"
+          },
+          "reference_sha256": "578731c3323944aaefd3099ec0ced38e62fe981f8461c91d50836fb9e37a39d5",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-80de4fbedbd420ff65c59211/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-21cdae9a0c64f32606c48641"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-a92c9acd7f1067f3a183b15d",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-82eebac76ecda9fe015e1363/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-124072a508cdd9c349c7be48",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-82eebac76ecda9fe015e1363/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "structure"
+          ],
+          "ea_ga_sha256": "883404dcd689952e2a216c1e07f0731619bfd5d4e884e87f919014b5cb7d583b",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-82eebac76ecda9fe015e1363",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-82eebac76ecda9fe015e1363/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-82eebac76ecda9fe015e1363/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/9/records/11/instance"
+          },
+          "reference_sha256": "9717e85a9a5d521be3fd50dabe5f0bbe10abdc8e9c9f05597a7cf3c2fbbee56c",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-82eebac76ecda9fe015e1363/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-0312b9cbb715bc8adc9bcdee"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-d149d6a061a170babe3d2fbb",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-96340396b89f44acac686b4b/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-0e45b86bdb6bbec38cbf4a34",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-96340396b89f44acac686b4b/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "c8aed7be3e1870e90c09018d9f7daa7238237ef7b1db041d3d8f5fddd4d19c5e",
+          "family_id": "family-v1-direct",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-96340396b89f44acac686b4b",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-96340396b89f44acac686b4b/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-96340396b89f44acac686b4b/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/17/records/1/instance"
+          },
+          "reference_sha256": "29c290e66bd3469680861528679a9f998113275869565f11e0f74549ea7edcdf",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-96340396b89f44acac686b4b/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-07d3f0b3cf0323ae10d7e916"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-34b9ce1d69df0f814f759e97",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-a812fc80eff3b4a705e42a42/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-a1871dc8aca4a65e76c87a3e",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-a812fc80eff3b4a705e42a42/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size"
+          ],
+          "ea_ga_sha256": "a21228fcb96fa275111321370ac4a8b08dd2ad7b1cc20b9574909fef741915a7",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-a812fc80eff3b4a705e42a42",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-a812fc80eff3b4a705e42a42/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-a812fc80eff3b4a705e42a42/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/2/records/2/instance"
+          },
+          "reference_sha256": "c17df308d53cc85d7320bd9cab137bab5a30dac8f13e1123e7e1f3b946541c3b",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-a812fc80eff3b4a705e42a42/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-0070f7201b59a0a94078cf83"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-e6121d225f589efb504d7392",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-aa069b8d934a601780bb7084/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-6e49721729ac8d1b013b2ac0",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-aa069b8d934a601780bb7084/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "883404dcd689952e2a216c1e07f0731619bfd5d4e884e87f919014b5cb7d583b",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-aa069b8d934a601780bb7084",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-aa069b8d934a601780bb7084/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-aa069b8d934a601780bb7084/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/12/records/14/instance"
+          },
+          "reference_sha256": "4dca1c45eaae1928de475334c1c1edff77d047efc11d2c39e4db0a447811f2b1",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-aa069b8d934a601780bb7084/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-04a874e0ba580f133deeaf8f"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-ef1532cab2398d5d4e6086c1",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-ad9650cea5df658f320ccc7a/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-e5ffaa291eb71ea3b747fa4d",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-ad9650cea5df658f320ccc7a/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "ga_size",
+            "structure"
+          ],
+          "ea_ga_sha256": "e83eeda6dee9d3a606e3cd7ccb163f532fcea0baeb33391e0ca7b93ff289fd00",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-ad9650cea5df658f320ccc7a",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-ad9650cea5df658f320ccc7a/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-ad9650cea5df658f320ccc7a/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/4/records/0/instance"
+          },
+          "reference_sha256": "5c311a5c8d5a2ed3deba77177179a4815bb6f937082c76e7696dbae95b3e6cbd",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-ad9650cea5df658f320ccc7a/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-008c5327ba5f5a418ec63882"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-a92b15ac61e32e4ef9126158",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-bde70b8842292f72eed2b4f0/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-5eb4c932def0467eb64c3d2e",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-bde70b8842292f72eed2b4f0/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional",
+            "structure"
+          ],
+          "ea_ga_sha256": "883404dcd689952e2a216c1e07f0731619bfd5d4e884e87f919014b5cb7d583b",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-bde70b8842292f72eed2b4f0",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-bde70b8842292f72eed2b4f0/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-bde70b8842292f72eed2b4f0/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/12/records/19/instance"
+          },
+          "reference_sha256": "4f7c47ee28595d51ad9785b636ccedef413d2e3ecf205f09e5b1cfa70d4a53b8",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-bde70b8842292f72eed2b4f0/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-04a874e0ba580f133deeaf8f"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-5a902f830a5ca4d2a989b41c",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-c2b21b78e36f4264a66d7745/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-62efaea82d27798c9275c717",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-c2b21b78e36f4264a66d7745/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "structure"
+          ],
+          "ea_ga_sha256": "883404dcd689952e2a216c1e07f0731619bfd5d4e884e87f919014b5cb7d583b",
+          "family_id": "family-v1-star",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-c2b21b78e36f4264a66d7745",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-c2b21b78e36f4264a66d7745/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-c2b21b78e36f4264a66d7745/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/3/records/7/instance"
+          },
+          "reference_sha256": "dfcf6c49de0c459e5490796a813ff10db6edcfc7b8517206901d16b34b22c9d3",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-c2b21b78e36f4264a66d7745/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-0079dc88290aa954a5fd92eb"
+        },
+        {
+          "accepted_controlled_formulations": [
+            {
+              "id": "q-c5f4999c3d99ed27e54e9c8f",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-d82b562aef8176546096934b/candidates/0/text"
+              }
+            },
+            {
+              "id": "q-edda45f2b8c49b023a5026e7",
+              "text_pointer": {
+                "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+                "pointer": "/inst-d82b562aef8176546096934b/candidates/1/text"
+              }
+            }
+          ],
+          "answer_arity": 1,
+          "arms": [
+            "multidimensional"
+          ],
+          "ea_ga_sha256": "c01ea6b40fe7dc668281e5cb820c434245d957f68cbd038716401aff60271ccb",
+          "family_id": "family-v1-chain",
+          "frame_verification": "canonical_identity",
+          "generation_attempt_reasons": [
+            "generated"
+          ],
+          "instance_id": "inst-d82b562aef8176546096934b",
+          "lexical_audit": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-d82b562aef8176546096934b/lexical"
+          },
+          "lexical_context": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-d82b562aef8176546096934b/lexical_context"
+          },
+          "reference": {
+            "path": "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json",
+            "pointer": "/profiles/12/records/4/instance"
+          },
+          "reference_sha256": "ae08f6fa71d6ce7e4b7e01884ac656ddfeebf33f634519270a964d870f0ce088",
+          "semantic_frame": {
+            "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json",
+            "pointer": "/inst-d82b562aef8176546096934b/frame"
+          },
+          "status": "verbalisable",
+          "template_id": "tpl-04a874e0ba580f133deeaf8f"
+        }
+      ],
+      "lexical_resource_provenance": {
+        "path": "essai-16-final-experiments/A-bis-generic-lexicalisation/resultats.json",
+        "pointer": "/snapshots/wikidata"
+      },
+      "snapshot_sha256": "087bcdef6b77266232dd245fd8d324f33d51b8c29f7f905e48e81508b51cd69d"
+    }
+  },
+  "l2_totals": {
+    "accepted_formulations": 100,
+    "blocked": 11,
+    "references": 61,
+    "verbalisable": 50
+  },
+  "local_only": true,
+  "multivariable_pilot": [
+    {
+      "accepted_controlled_formulations": [
+        {
+          "id": "q-0383300daaf15ad06679e4e5",
+          "text_pointer": {
+            "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+            "pointer": "/0/candidates/0/text"
+          }
+        },
+        {
+          "id": "q-11b5824abda323ef8154fd3d",
+          "text_pointer": {
+            "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+            "pointer": "/0/candidates/1/text"
+          }
+        }
+      ],
+      "frame_verification": "canonical_identity",
+      "lexical_context": {
+        "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+        "pointer": "/0/lexical_context"
+      },
+      "lineage": {
+        "answer_arity": 2,
+        "answerability": "positive",
+        "directed_topology_id": "dtop-v1-c0f134c25dd2290401c08f00",
+        "family_id": "family-v1-star",
+        "ga_size": 4,
+        "instance_id": "inst-0358226d218ebf628d180dad",
+        "reference_sha256": "ce304448318a1e02d8637bef4ef33f6373216ad2cb99131c591561cef9c2d0ae",
+        "semantic_pattern_id": "sem-dcdef1957a6a7a6c67ee8369",
+        "snapshot": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+        "template_id": "tpl-v2-ab7ed1ca23cdf031a5515b8a",
+        "topology_identity_version": "1",
+        "undirected_topology_id": "utop-v1-9a3c93ca599049109a5ce144"
+      },
+      "semantic_frame": {
+        "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+        "pointer": "/0/frame"
+      },
+      "snapshot_fixture": "org"
+    },
+    {
+      "accepted_controlled_formulations": [
+        {
+          "id": "q-9b7ee28c9bc8db035c1329da",
+          "text_pointer": {
+            "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+            "pointer": "/24/candidates/0/text"
+          }
+        },
+        {
+          "id": "q-ce8baeb8f202dc037d600310",
+          "text_pointer": {
+            "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+            "pointer": "/24/candidates/1/text"
+          }
+        }
+      ],
+      "frame_verification": "canonical_identity",
+      "lexical_context": {
+        "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+        "pointer": "/24/lexical_context"
+      },
+      "lineage": {
+        "answer_arity": 2,
+        "answerability": "positive",
+        "directed_topology_id": "dtop-v1-c0f134c25dd2290401c08f00",
+        "family_id": "family-v1-star",
+        "ga_size": 16,
+        "instance_id": "inst-83a07a4d7cee9864de5be0ba",
+        "reference_sha256": "183feed6db89fd816408c76db95eb176974ee72ea0538301b9bc1d170c743fe1",
+        "semantic_pattern_id": "sem-dcdef1957a6a7a6c67ee8369",
+        "snapshot": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+        "template_id": "tpl-v2-f4651652b978b401629928ac",
+        "topology_identity_version": "1",
+        "undirected_topology_id": "utop-v1-9a3c93ca599049109a5ce144"
+      },
+      "semantic_frame": {
+        "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+        "pointer": "/24/frame"
+      },
+      "snapshot_fixture": "org-negative"
+    },
+    {
+      "accepted_controlled_formulations": [
+        {
+          "id": "q-fe90df79a58e37d353bb3ffb",
+          "text_pointer": {
+            "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+            "pointer": "/25/candidates/0/text"
+          }
+        },
+        {
+          "id": "q-f3cc77596539dd59238b8e55",
+          "text_pointer": {
+            "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+            "pointer": "/25/candidates/1/text"
+          }
+        }
+      ],
+      "frame_verification": "canonical_identity",
+      "lexical_context": {
+        "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+        "pointer": "/25/lexical_context"
+      },
+      "lineage": {
+        "answer_arity": 3,
+        "answerability": "positive",
+        "directed_topology_id": "dtop-v1-c0f134c25dd2290401c08f00",
+        "family_id": "family-v1-star",
+        "ga_size": 28,
+        "instance_id": "inst-89abb3435705226feadef29f",
+        "reference_sha256": "9e33443aac986249109ba367238c85b18b01426f5929654a3a4a4f7cce89c291",
+        "semantic_pattern_id": "sem-dcdef1957a6a7a6c67ee8369",
+        "snapshot": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+        "template_id": "tpl-v2-33e30880a2eebdb44e0e9fca",
+        "topology_identity_version": "1",
+        "undirected_topology_id": "utop-v1-9a3c93ca599049109a5ce144"
+      },
+      "semantic_frame": {
+        "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+        "pointer": "/25/frame"
+      },
+      "snapshot_fixture": "org-negative"
+    },
+    {
+      "accepted_controlled_formulations": [
+        {
+          "id": "q-ab05982e88168c6874bf4b1e",
+          "text_pointer": {
+            "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+            "pointer": "/31/candidates/0/text"
+          }
+        },
+        {
+          "id": "q-f83d1734c1d14a0cf4403a99",
+          "text_pointer": {
+            "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+            "pointer": "/31/candidates/1/text"
+          }
+        }
+      ],
+      "frame_verification": "canonical_identity",
+      "lexical_context": {
+        "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+        "pointer": "/31/lexical_context"
+      },
+      "lineage": {
+        "answer_arity": 3,
+        "answerability": "positive",
+        "directed_topology_id": "dtop-v1-b724ea8a96b0f5151b4055ec",
+        "family_id": "family-v1-cycle",
+        "ga_size": 8,
+        "instance_id": "inst-0f743c6b518973e8eba0eb83",
+        "reference_sha256": "3cc579a25e6fa996d5413642156ce71339ab495d0ff0856da88664a85c9f041d",
+        "semantic_pattern_id": "sem-bd1f735a2cff2fbd4220f452",
+        "snapshot": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+        "template_id": "tpl-v2-8c964b725f4036797d2bd255",
+        "topology_identity_version": "1",
+        "undirected_topology_id": "utop-v1-9dfbe6254aad8293b3354acb"
+      },
+      "semantic_frame": {
+        "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+        "pointer": "/31/frame"
+      },
+      "snapshot_fixture": "nobel-small"
+    },
+    {
+      "accepted_controlled_formulations": [
+        {
+          "id": "q-b6edbd4aa1a3f40e8549206b",
+          "text_pointer": {
+            "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+            "pointer": "/78/candidates/0/text"
+          }
+        },
+        {
+          "id": "q-53b18adc97eb328433203586",
+          "text_pointer": {
+            "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+            "pointer": "/78/candidates/1/text"
+          }
+        }
+      ],
+      "frame_verification": "canonical_identity",
+      "lexical_context": {
+        "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+        "pointer": "/78/lexical_context"
+      },
+      "lineage": {
+        "answer_arity": 2,
+        "answerability": "positive",
+        "directed_topology_id": "dtop-v1-c0f134c25dd2290401c08f00",
+        "family_id": "family-v1-star",
+        "ga_size": 576,
+        "instance_id": "inst-00d6b2f8c29d14e49291ab92",
+        "reference_sha256": "473024e1aa861f41df1283c0fb16ff1a2b38788d86f55e5605729c43976a37fb",
+        "semantic_pattern_id": "sem-79e2f7362f9b732c88e72b79",
+        "snapshot": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+        "template_id": "tpl-v2-f333531664adcd07e41ed692",
+        "topology_identity_version": "1",
+        "undirected_topology_id": "utop-v1-9a3c93ca599049109a5ce144"
+      },
+      "semantic_frame": {
+        "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+        "pointer": "/78/frame"
+      },
+      "snapshot_fixture": "nobel-full"
+    },
+    {
+      "accepted_controlled_formulations": [
+        {
+          "id": "q-bb8a54841c49caf2ff36417b",
+          "text_pointer": {
+            "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+            "pointer": "/82/candidates/0/text"
+          }
+        },
+        {
+          "id": "q-1cd848c9281365b6fae407f3",
+          "text_pointer": {
+            "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+            "pointer": "/82/candidates/1/text"
+          }
+        }
+      ],
+      "frame_verification": "canonical_identity",
+      "lexical_context": {
+        "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+        "pointer": "/82/lexical_context"
+      },
+      "lineage": {
+        "answer_arity": 3,
+        "answerability": "positive",
+        "directed_topology_id": "dtop-v1-b724ea8a96b0f5151b4055ec",
+        "family_id": "family-v1-cycle",
+        "ga_size": 8,
+        "instance_id": "inst-251f2e54391875491a925617",
+        "reference_sha256": "ce6e0afc790c5fb4e9c2eebdb1efa6d5c845ef57c8104be2ab02c8106a8c95c2",
+        "semantic_pattern_id": "sem-bd1f735a2cff2fbd4220f452",
+        "snapshot": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+        "template_id": "tpl-v2-8c964b725f4036797d2bd255",
+        "topology_identity_version": "1",
+        "undirected_topology_id": "utop-v1-9dfbe6254aad8293b3354acb"
+      },
+      "semantic_frame": {
+        "path": "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json",
+        "pointer": "/82/frame"
+      },
+      "snapshot_fixture": "nobel-full"
+    }
+  ],
+  "notes": {
+    "pilot_selection": "Three cases of each multivariable arity, four snapshots, five templates. The ternary Nobel cycle appears on both snapshot sizes.",
+    "readiness": "Automatically accepted under the archived L2 controlled grammar, without human validation.",
+    "reference_hash": "Canonical 16-A reference, excluding profiling costs stored in the source row.",
+    "source_scope": "Original 16-A quota arms deduplicated by formal instance; the separate integration control is excluded."
+  },
+  "path_base": "repository root; RFC 6901 JSON pointers; empty pointer means entire file",
+  "schema_version": "1.0",
+  "source_file_sha256": {
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json": "445dedc9cfca71666c3ee496ccc16d2a0761509898d72ed6292f7d3274dd0938",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json": "b3d9ff5567ccbc83a786e5494696e3940e6465090e14cb67b22dc7b911052306",
+    "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json": "63798f43200b748c0906158a145a475bf17399aff2456932175837895d1eb005",
+    "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json": "751a8b1604e260b9e5d2cc68575f6f3d3de2f5d164de3998a975831f951668da",
+    "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json": "2142bd1b301729f68a33b1a74291091eb7c455e7456d6d78ae490941327204d7",
+    "essai-16-final-experiments/A-bis-generic-lexicalisation/manifest.json": "721522010b320e9ef75273d905590fc5e304f6af96d0aea0430da86825dbd519",
+    "essai-16-final-experiments/A-bis-generic-lexicalisation/resultats.json": "13346d93cb6566f8df49267e3fe06f6731690cc45848f13de1f23f49751b3e09",
+    "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json": "a50204d2c8e18ab2e5fe69107897c6fb8137f6136c886cd1a9ac2742d2ada902",
+    "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/result.json": "4f87c5edef9d42feb87334e02c4c871711ecbd48795740cf8427bd8bddb09738",
+    "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json": "8a35ddbf6a653f72e0f4b0693ed6077779ca76defbf28dba102dbbe94f51b831",
+    "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/result.json": "29fbd0fd3b31174168d0c2dc42daff5f579c800e02f71b7ceedc072e80856f0b",
+    "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json": "3bd40fc73967c6d0d9e23ee54ce804c58c938e663aa74657e0240c7dac7abfd4",
+    "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/result.json": "f9433ed257e2add032ba4cfc51424e4993360320071ea6dd4a082f7364eb62c7",
+    "essai-16-final-experiments/A-cross-domain-generation/manifest.json": "6e168057a12006ed062fd05be18be069be6430a9fc21057c538e24759c53689a"
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "instances": [
+    {
+      "answer_arity": 1,
+      "answerability": "positive",
+      "family_id": "family-v1-direct",
+      "ga_size": 346,
+      "instance_id": "inst-fbb2cc46e57745ed89da5f12",
+      "snapshot": "nobel"
+    },
+    {
+      "answer_arity": 1,
+      "answerability": "verified_negative",
+      "family_id": "family-v1-chain",
+      "ga_size": 0,
+      "instance_id": "inst-aa069b8d934a601780bb7084",
+      "snapshot": "wikidata"
+    },
+    {
+      "answer_arity": 1,
+      "answerability": "verified_negative",
+      "family_id": "family-v1-direct",
+      "ga_size": 0,
+      "instance_id": "inst-718e6f2b636b01341c209723",
+      "snapshot": "opencitations"
+    },
+    {
+      "answer_arity": 2,
+      "answerability": "positive",
+      "directed_topology_id": "dtop-v1-c0f134c25dd2290401c08f00",
+      "family_id": "family-v1-star",
+      "ga_size": 4,
+      "instance_id": "inst-0358226d218ebf628d180dad",
+      "reference_sha256": "ce304448318a1e02d8637bef4ef33f6373216ad2cb99131c591561cef9c2d0ae",
+      "semantic_pattern_id": "sem-dcdef1957a6a7a6c67ee8369",
+      "snapshot": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "template_id": "tpl-v2-ab7ed1ca23cdf031a5515b8a",
+      "topology_identity_version": "1",
+      "undirected_topology_id": "utop-v1-9a3c93ca599049109a5ce144"
+    },
+    {
+      "answer_arity": 3,
+      "answerability": "positive",
+      "directed_topology_id": "dtop-v1-b724ea8a96b0f5151b4055ec",
+      "family_id": "family-v1-cycle",
+      "ga_size": 8,
+      "instance_id": "inst-0f743c6b518973e8eba0eb83",
+      "reference_sha256": "3cc579a25e6fa996d5413642156ce71339ab495d0ff0856da88664a85c9f041d",
+      "semantic_pattern_id": "sem-bd1f735a2cff2fbd4220f452",
+      "snapshot": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "template_id": "tpl-v2-8c964b725f4036797d2bd255",
+      "topology_identity_version": "1",
+      "undirected_topology_id": "utop-v1-9dfbe6254aad8293b3354acb"
+    },
+    {
+      "answer_arity": 2,
+      "answerability": "positive",
+      "directed_topology_id": "dtop-v1-c0f134c25dd2290401c08f00",
+      "family_id": "family-v1-star",
+      "ga_size": 576,
+      "instance_id": "inst-00d6b2f8c29d14e49291ab92",
+      "reference_sha256": "473024e1aa861f41df1283c0fb16ff1a2b38788d86f55e5605729c43976a37fb",
+      "semantic_pattern_id": "sem-79e2f7362f9b732c88e72b79",
+      "snapshot": "e71af612908af612b6adee0cef9f224ee4eaeb81598ddaed3b720403ddc12e7d",
+      "template_id": "tpl-v2-f333531664adcd07e41ed692",
+      "topology_identity_version": "1",
+      "undirected_topology_id": "utop-v1-9a3c93ca599049109a5ce144"
+    }
+  ],
+  "selection": "Three L2 snapshots and three historical multivariable instances, selected before inference for structural, arity, Ga and answerability coverage."
+}

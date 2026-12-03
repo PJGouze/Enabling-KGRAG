@@ -1,0 +1,202 @@
+{
+  "human_annotations": 0,
+  "installation": {
+    "build": "Building enabling-kgrag (0.1.0)\nBuilding wheel\n  - Building wheel\n  - Built enabling_kgrag-0.1.0-py3-none-any.whl",
+    "dependencies": {
+      "pyparsing": {
+        "kind": "repacked_installed_files",
+        "version": "3.3.3"
+      },
+      "rdflib": {
+        "kind": "repacked_installed_files",
+        "version": "7.6.0"
+      }
+    },
+    "isolated_import": true,
+    "offline_original_wheelhouse_error": [
+      "WARNING: The directory '/home/pjgouze/.cache/pip' or its parent directory is not owned or is not writable by the current user. The cache has been disabled. Check the permissions and owner of that directory. If executing pip with sudo, you should use sudo's -H flag.",
+      "ERROR: Could not find a version that satisfies the requirement pyparsing==3.3.3 (from enabling-kgrag) (from versions: none)",
+      "ERROR: No matching distribution found for pyparsing==3.3.3"
+    ],
+    "offline_original_wheelhouse_exit": 1,
+    "pip_check": "pass",
+    "pipeline": {
+      "catalogue_patterns": 7,
+      "exact_evaluations": 8,
+      "exported_records": 8,
+      "formats": [
+        "json",
+        "jsonl",
+        "nt"
+      ],
+      "positive_instances": 1,
+      "templates_discovered": 73,
+      "verified_negative_instances": 1
+    },
+    "status": "passed_core_wheel_smoke",
+    "wheel_sha256": "406ffef93eed3ca76b0933133ebda39e98a9c7d48dca012c116ef00f4b1e26ee"
+  },
+  "matrix": {
+    "audited_previous_open_items": 27,
+    "open_items": 26,
+    "release_dispositions": {
+      "bounded_scope": 14,
+      "contract_to_document": 2,
+      "release_blocker": 1,
+      "research_followup": 9,
+      "verified": 1
+    },
+    "rows": 124,
+    "v9_statuses": {
+      "BLOCKED": 2,
+      "IMPLEMENTED_VERIFIED": 98,
+      "PARTIALLY_IMPLEMENTED": 20,
+      "UNDECIDED": 4
+    }
+  },
+  "new_external_benchmarks": 0,
+  "release_blockers": [
+    "project_software_license",
+    "asset_specific_redistribution_rights",
+    "public_archive_and_persistent_identifier"
+  ],
+  "release_ready": false,
+  "scientific_audit": {
+    "alias_counts": [
+      {
+        "answerability": "positive",
+        "instances": 9,
+        "source": "nobel-category-v1"
+      },
+      {
+        "answerability": "verified_negative",
+        "instances": 37,
+        "source": "nobel-category-v1"
+      },
+      {
+        "answerability": "positive",
+        "instances": 32,
+        "source": "opaque_award_alias"
+      }
+    ],
+    "cluster_bootstrap_progressive_difference": {
+      "lineage": {
+        "changed_components": 6,
+        "components": 69,
+        "delta": 0.12037037037037036,
+        "max_component": 26,
+        "percentile_95": [
+          0.02857142857142857,
+          0.1794871794871795
+        ],
+        "replicates": 5000,
+        "seed": 15
+      },
+      "lineage_and_question": {
+        "changed_components": 5,
+        "components": 53,
+        "delta": 0.12037037037037036,
+        "max_component": 26,
+        "percentile_95": [
+          0.02666666666666667,
+          0.18518518518518517
+        ],
+        "replicates": 5000,
+        "seed": 15
+      }
+    },
+    "evaluation_denominators": {
+      "context-0": {
+        "all": 216,
+        "answered": 190,
+        "answered_positive": 126,
+        "exact": 190,
+        "positive": 134,
+        "verified_sufficient": 126
+      },
+      "context-1": {
+        "all": 216,
+        "answered": 216,
+        "answered_positive": 134,
+        "exact": 216,
+        "positive": 134,
+        "verified_sufficient": 134
+      },
+      "full": {
+        "all": 216,
+        "answered": 216,
+        "answered_positive": 134,
+        "exact": 216,
+        "positive": 134,
+        "verified_sufficient": 134
+      }
+    },
+    "grammar": {
+      "exact_unique_questions": 184,
+      "head_counts": {
+        "Which results for ": 108,
+        "Which values for ": 108
+      },
+      "wrapper_probe": {
+        "wrapper_unsupported": 216
+      }
+    },
+    "instances": 108,
+    "public_projection_equal": true,
+    "records": 432,
+    "references_unchanged": true,
+    "role_alignment": {
+      "formulations": {
+        "unique_correct": 216
+      },
+      "instances": {
+        "unique_correct": 108
+      },
+      "technical_role_metric_14f": {
+        "instances_defined": 108,
+        "records_defined": 432,
+        "value": 0.7037037037037037
+      }
+    }
+  },
+  "streamlit": {
+    "controls": [
+      {
+        "case": "Alignment.test_gui_orientation_controls",
+        "output": "Traceback (most recent call last):\n  File \"/home/pjgouze/Documents/Enabling-KGRAG/essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/controles/test_alignment.py\", line 15, in <module>\n    from streamlit.testing.v1 import AppTest\nModuleNotFoundError: No module named 'streamlit'\n",
+        "returncode": 1,
+        "status": "blocked_missing_streamlit",
+        "suite": "14a"
+      },
+      {
+        "case": "Composition.test_gui_select_profile_and_approve",
+        "output": "Traceback (most recent call last):\n  File \"/home/pjgouze/Documents/Enabling-KGRAG/essai-14-formal-framework-alignment/14-C-capacity-and-composition/controles/test_composition.py\", line 11, in <module>\n    from streamlit.testing.v1 import AppTest\nModuleNotFoundError: No module named 'streamlit'\n",
+        "returncode": 1,
+        "status": "blocked_missing_streamlit",
+        "suite": "14c"
+      },
+      {
+        "case": "Tests.test_gui_generation_and_review",
+        "output": "Traceback (most recent call last):\n  File \"/home/pjgouze/Documents/Enabling-KGRAG/essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/controles/test_pipeline.py\", line 12, in <module>\n    from streamlit.testing.v1 import AppTest\nModuleNotFoundError: No module named 'streamlit'\n",
+        "returncode": 1,
+        "status": "blocked_missing_streamlit",
+        "suite": "14d"
+      },
+      {
+        "case": "ComposerControls.test_ui_cli_api_and_config",
+        "output": "Traceback (most recent call last):\n  File \"/home/pjgouze/Documents/Enabling-KGRAG/essai-12-C-bis-benchmark-evaluation/C-capacity-aware-composer/controles/verifier.py\", line 15, in <module>\n    from streamlit.testing.v1 import AppTest\nModuleNotFoundError: No module named 'streamlit'\n",
+        "returncode": 1,
+        "status": "blocked_missing_streamlit",
+        "suite": "12c-bis"
+      },
+      {
+        "case": "Explorer.test_framework_smoke",
+        "output": "test_framework_smoke (__main__.Explorer.test_framework_smoke) ... skipped 'Explorer group is optional'\n\n----------------------------------------------------------------------\nRan 1 test in 0.000s\n\nOK (skipped=1)\n",
+        "returncode": 0,
+        "status": "blocked_missing_streamlit",
+        "suite": "explorer"
+      }
+    ],
+    "present": false
+  }
+}

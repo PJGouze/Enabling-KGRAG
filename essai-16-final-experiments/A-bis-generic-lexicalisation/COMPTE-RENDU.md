@@ -1,0 +1,9 @@
+# Essai 16-A bis — Lexicalisation indépendante du domaine
+
+**L’enrichissement externe L2 porte l’acceptation automatique de 25 à 50 instances sur les 61 instances distinctes sélectionnées en 16-A.** Wikidata passe de 0 à 22 sur 22. OpenCitations passe de 7 à 10 sur 20. Nobel reste à 18 sur 19. Les sélections, quotas, snapshots, templates, références, Ea et Ga ont gardé leurs empreintes. L0 reproduit les identifiants de formulations acceptées de 16-A dans chacun des neuf bras. [Résultats](resultats.json) · [Tableau](TABLEAU.md)
+
+Le moteur utilise maintenant des annotations RDF séparées et un dictionnaire optionnel. Une route déclarative propre à la configuration de l’expérience associe les prédicats directs Wikidata aux entités de propriétés officielles. L’enrichissement OpenCitations exploite des titres et identifiants bibliographiques. Dix entités de citation de l’Index demeurent sans lexicalisation utilisable dans la cohorte L2. [Spécification](LEXICALISATION-SPECIFICATION.md) · [Couverture](LEXICAL-COVERAGE.md)
+
+L1 améliore la couverture de certaines entités Wikidata, mais le manque de libellés de prédicat demeure. En L2, les trois répartitions demandées sont conservées sur Wikidata. OpenCitations conserve une attrition après l’enrichissement, avec des pertes concentrées dans les chaînes, les étoiles et les Ga de cinq triplets ou plus dans le bras multidimensionnel. Les critères de reconstitution indépendante et de validation référentielle restent les mêmes. [Distributions](DISTRIBUTION-ATTRITION.md)
+
+Les acquisitions L2 ciblées ont été approuvées. Wikidata fournit 23 réponses pour 2 900 842 octets. OpenCitations fournit une réponse pour 9 874 octets après un premier délai d’attente, dans le plafond de deux appels. Les captures restent locales. Les quatre nouveaux contrôles et les 17 contrôles ciblés des expériences précédentes passent. [Manifest](manifest.json) · [Tests](outputs/tests.log) · [Régression](outputs/regression.log)

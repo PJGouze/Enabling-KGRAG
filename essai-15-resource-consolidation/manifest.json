@@ -1,0 +1,52 @@
+{
+  "base_commit": "649779b36cd9761a2295b6b045239afed9eb6b43",
+  "controls": {
+    "archived_runs_reanalyzed": 1296,
+    "network_downloads": 0,
+    "sensitivity_resamples_per_condition": 5000,
+    "sensitivity_seed": 15
+  },
+  "date": "2026-12-03",
+  "deliverable_sha256": {
+    "essai-15-resource-consolidation/COMPTE-RENDU.md": "cd8c088d98bf8827c23c2bf351182e51be9311678d21154c5687fdfddad92a5f",
+    "essai-15-resource-consolidation/EXPERIMENTAL-PROTOCOL.md": "16ade0389bbdd122b3cdeb6f43e6362646aab76ed67362644b6b9f29aeb8ebf0",
+    "essai-15-resource-consolidation/FAIR-COMPLIANCE.md": "ee674d99b74884a74ec208130e0877669b253dedcf631bc15f6710e8b7422352",
+    "essai-15-resource-consolidation/IMPLEMENTATION-MATRIX-v9.json": "18dba108682d2ec2222c51f21e224c852e283034996f8e637631319a563ce33f",
+    "essai-15-resource-consolidation/RELEASE-READINESS.md": "d53d9a887a8775c4b90361ff66537264e686b9dc67cc4c95cc2c1f463d709ac9",
+    "essai-15-resource-consolidation/REMAINING-GAPS.md": "8ebf27fd5abce36d80e04f126baded4bd326c9360e1ca5bf3130b73762737fef",
+    "essai-15-resource-consolidation/SCIENTIFIC-CLAIMS.md": "179f847b46c79c8d744bdaa513c4e1fe1be3cb86060380225795569ac05d8be2",
+    "essai-15-resource-consolidation/controles/gui-probe.json": "c0ab70d5d499fc450d9b71a6bb5444e4f55511a6791e8c3622dc550b987927cd",
+    "essai-15-resource-consolidation/controles/gui_probe.py": "73067c98f03d5e25e9c2e883a2e63b7513356f530f97e65624314c1165c43ef0",
+    "essai-15-resource-consolidation/controles/manifest.py": "55d3fc7269c9de412f1c2548a6c3ecee15b560800cfcfb13810219e2b9233284",
+    "essai-15-resource-consolidation/controles/matrix.py": "41446c34ebd9b1a527dc4e85b38b147462c9802ec73e4162ff2e6799f0fe99e2",
+    "essai-15-resource-consolidation/controles/offline-install.json": "10f6172e136fc1359ef6ba0c4bf255721ac8f2f52a3aac4b6516c2777936178e",
+    "essai-15-resource-consolidation/controles/offline-install.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "essai-15-resource-consolidation/controles/offline_install.py": "367afe8350581aeabb43c2c3eed6985e1b643fc46d11730bf6d4aedca0e9cbac",
+    "essai-15-resource-consolidation/controles/scientific-audit.json": "d35c80d2c669dab73e765347381b6fae3113d67a9fb34eb6c5f7286ac36831c9",
+    "essai-15-resource-consolidation/controles/scientific-audit.log": "d1d1c0f7e93ac661200397ba9433fe616d6cfadebbd6895f3be76443bad0e0a2",
+    "essai-15-resource-consolidation/controles/scientific_audit.py": "8eb6907bba21615f3297f43134039543e5a38b3277792774988b12d550065ec9",
+    "essai-15-resource-consolidation/controles/smoke.py": "988433441e609f0d3f5dc529549c8e56058af3f6643d22d054fff10eb3a5fb1a",
+    "essai-15-resource-consolidation/resultats.json": "3c17406686c5dbe79d505fa6c24c3a7a22902ad5ee0e7e15a885db6874b1fd45"
+  },
+  "environment": {
+    "platform": "Linux",
+    "python": "3.12.3"
+  },
+  "experiment": "15",
+  "input_sha256": {
+    "README.md": "50162f4909532d09fd58bf16a4301f9bb5ea7c7a85098f13ca880f62e9338881",
+    "docs/FORMAL-FRAMEWORK.md": "ae2f5192d82b84cbd9f3ea4b17f68de2337ef618cf6477ddc1bc79f5aff48e60",
+    "docs/resources-track.md": "a00d1ca68ee8c07f8ac339d2bce747dc373531f0d588b7b9162c2d095c53edda",
+    "essai-08-macos-nobel/nobel/manifest.json": "eaaaefeb936935318985181ad6ff3a712920d624a9d12fccc5821983ca48c914",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14e/dataset/evaluation.jsonl": "444ae3c36a29afde7696f2fad3cbd31d3a35cabe3c7a230a41c113018cf34fc9",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14e/dataset/manifest.json": "c3dc12723e44a0bd2c5f89dfbc2225049c34f15cf33b881b4250c58d59b269db",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14e/dataset/supervision.jsonl": "cf3b1135add63185a53ddc2440383dc0a285ac6ef807da1838fe8b9e4777d6e9",
+    "essai-14-formal-framework-alignment/14-F-kgqa-system-evaluation/IMPLEMENTATION-MATRIX-v8.json": "4b2deeb5c18bc5e21e47b52c5394120c2923b366aafbb0616e4be6886575b695",
+    "essai-14-formal-framework-alignment/14-F-kgqa-system-evaluation/manifest.json": "01ef644e0d661b4a845cb1adb3988d0407172108a794dec226f14e5f969fd996",
+    "essai-14-formal-framework-alignment/14-F-kgqa-system-evaluation/predictions/runs.jsonl": "5ff478b761b237c9a016ee550532141be0ca5309deeb7aaa4397dfdfea71b4b0",
+    "essai-14-formal-framework-alignment/14-F-kgqa-system-evaluation/resultats.json": "935901e2d128d48ab8ade83a92617368730b0d7c3c281c5884c4b47d23f11089",
+    "poetry.lock": "649f90b802851acc0d5643d9546762f18a17031f5f3c2be8b6bfcf3deeb36666",
+    "pyproject.toml": "525b7763a5283830292f7cd3ff0f267c2af246b310c4f8938983b52dcfe2f397"
+  },
+  "official_eswc_call": "https://2027.eswc-conferences.org/calls/papers-resource-track/"
+}

@@ -1,0 +1,360 @@
+[
+  {
+    "baseline": {
+      "decision": "accept",
+      "feedback": [],
+      "reference_checks": [],
+      "semantic_parse": {
+        "codes": [],
+        "status": "canonical_identity"
+      },
+      "textual_entailment": {
+        "codes": [],
+        "status": "accept"
+      }
+    },
+    "case": "anchored_pair_valid",
+    "expected_valid": true,
+    "question": "Which values for item B and item D satisfy these conditions: item C is the value \"Administrative Office\"; item E is the value \"Research Hub\"; item A is of type \"Assignment\"; item A has \"has member\" value item B; item A has \"has office\" value item C; item A has \"has role\" value item D; item A has \"has unit\" value item E; item D satisfies RDF condition \"language:en\"?"
+  },
+  {
+    "baseline": {
+      "decision": "reject",
+      "feedback": [
+        "answer_projection"
+      ],
+      "reference_checks": [],
+      "semantic_parse": {
+        "codes": [
+          "answer_projection"
+        ],
+        "status": "undetermined"
+      },
+      "textual_entailment": {
+        "codes": [
+          "answer_projection"
+        ],
+        "status": "reject"
+      }
+    },
+    "case": "parameter_to_answer",
+    "expected_valid": false,
+    "question": "Which values for item C and item D satisfy these conditions: item C is the value \"Administrative Office\"; item E is the value \"Research Hub\"; item A is of type \"Assignment\"; item A has \"has member\" value item B; item A has \"has office\" value item C; item A has \"has role\" value item D; item A has \"has unit\" value item E; item D satisfies RDF condition \"language:en\"?"
+  },
+  {
+    "baseline": {
+      "decision": "reject",
+      "feedback": [
+        "additional_constraint",
+        "missing_constraint"
+      ],
+      "reference_checks": [],
+      "semantic_parse": {
+        "codes": [],
+        "status": "undetermined"
+      },
+      "textual_entailment": {
+        "codes": [
+          "additional_constraint",
+          "missing_constraint"
+        ],
+        "status": "reject"
+      }
+    },
+    "case": "parameter_to_existential",
+    "expected_valid": false,
+    "question": "Which values for item B and item D satisfy these conditions: item A is the value \"Administrative Office\"; item E is the value \"Research Hub\"; item A is of type \"Assignment\"; item A has \"has member\" value item B; item A has \"has office\" value item C; item A has \"has role\" value item D; item A has \"has unit\" value item E; item D satisfies RDF condition \"language:en\"?"
+  },
+  {
+    "baseline": {
+      "decision": "reject",
+      "feedback": [
+        "additional_constraint",
+        "missing_constraint"
+      ],
+      "reference_checks": [],
+      "semantic_parse": {
+        "codes": [],
+        "status": "undetermined"
+      },
+      "textual_entailment": {
+        "codes": [
+          "additional_constraint",
+          "missing_constraint"
+        ],
+        "status": "reject"
+      }
+    },
+    "case": "swap_bound_parameter_values",
+    "expected_valid": false,
+    "question": "Which values for item B and item D satisfy these conditions: item C is the value \"Research Hub\"; item E is the value \"Administrative Office\"; item A is of type \"Assignment\"; item A has \"has member\" value item B; item A has \"has office\" value item C; item A has \"has role\" value item D; item A has \"has unit\" value item E; item D satisfies RDF condition \"language:en\"?"
+  },
+  {
+    "baseline": {
+      "decision": "reject",
+      "feedback": [
+        "missing_constraint"
+      ],
+      "reference_checks": [],
+      "semantic_parse": {
+        "codes": [],
+        "status": "undetermined"
+      },
+      "textual_entailment": {
+        "codes": [
+          "missing_constraint"
+        ],
+        "status": "reject"
+      }
+    },
+    "case": "guard_omission",
+    "expected_valid": false,
+    "question": "Which values for item B and item D satisfy these conditions: item C is the value \"Administrative Office\"; item E is the value \"Research Hub\"; item A is of type \"Assignment\"; item A has \"has member\" value item B; item A has \"has office\" value item C; item A has \"has role\" value item D; item A has \"has unit\" value item E?"
+  },
+  {
+    "baseline": {
+      "decision": "reject",
+      "feedback": [
+        "additional_constraint",
+        "missing_constraint"
+      ],
+      "reference_checks": [],
+      "semantic_parse": {
+        "codes": [],
+        "status": "undetermined"
+      },
+      "textual_entailment": {
+        "codes": [
+          "additional_constraint",
+          "missing_constraint"
+        ],
+        "status": "reject"
+      }
+    },
+    "case": "literal_language_change",
+    "expected_valid": false,
+    "question": "Which values for item B and item D satisfy these conditions: item C is the value \"Administrative Office\"; item E is the value \"Research Hub\"; item A is of type \"Assignment\"; item A has \"has member\" value item B; item A has \"has office\" value item C; item A has \"has role\" value item D; item A has \"has unit\" value item E; item D satisfies RDF condition \"language:fr\"?"
+  },
+  {
+    "baseline": {
+      "decision": "undetermined",
+      "feedback": [
+        "unsupported_surface"
+      ],
+      "reference_checks": [],
+      "semantic_parse": {
+        "codes": [
+          "unsupported_surface"
+        ],
+        "status": "undetermined"
+      },
+      "textual_entailment": {
+        "codes": [
+          "unsupported_surface"
+        ],
+        "status": "undetermined"
+      }
+    },
+    "case": "free_valid",
+    "expected_valid": true,
+    "question": "For each Assignment in the Research Hub and the Administrative Office, who is its member, and what is that same assignment's English-language role value, in that order?"
+  },
+  {
+    "baseline": {
+      "decision": "undetermined",
+      "feedback": [
+        "unsupported_surface"
+      ],
+      "reference_checks": [],
+      "semantic_parse": {
+        "codes": [
+          "unsupported_surface"
+        ],
+        "status": "undetermined"
+      },
+      "textual_entailment": {
+        "codes": [
+          "unsupported_surface"
+        ],
+        "status": "undetermined"
+      }
+    },
+    "case": "free_wrong_attachment",
+    "expected_valid": false,
+    "question": "For each Assignment in the Research Hub and the Administrative Office, who is its member, and what is another assignment's English-language role value, in that order?"
+  },
+  {
+    "baseline": {
+      "decision": "undetermined",
+      "feedback": [
+        "unsupported_surface"
+      ],
+      "reference_checks": [],
+      "semantic_parse": {
+        "codes": [
+          "unsupported_surface"
+        ],
+        "status": "undetermined"
+      },
+      "textual_entailment": {
+        "codes": [
+          "unsupported_surface"
+        ],
+        "status": "undetermined"
+      }
+    },
+    "case": "free_ambiguous_attachment",
+    "expected_valid": null,
+    "question": "For an Assignment in the Research Hub and the Administrative Office, who is its member and what is its role?"
+  },
+  {
+    "baseline": {
+      "decision": "accept",
+      "feedback": [],
+      "reference_checks": [],
+      "semantic_parse": {
+        "codes": [],
+        "status": "canonical_identity"
+      },
+      "textual_entailment": {
+        "codes": [],
+        "status": "accept"
+      }
+    },
+    "case": "negative_faithful",
+    "expected_valid": true,
+    "question": "Which values for item B and item D satisfy these conditions: item C is the value \"Research Hub\"; item E is the value \"Administrative Office\"; item A is of type \"Assignment\"; item A has \"has member\" value item B; item A has \"has office\" value item C; item A has \"has role\" value item D; item A has \"has unit\" value item E; item D satisfies RDF condition \"language:en\"?"
+  },
+  {
+    "baseline": {
+      "decision": "reject",
+      "feedback": [
+        "additional_constraint",
+        "missing_constraint",
+        "unsupported_surface"
+      ],
+      "reference_checks": [
+        "unjustified_presupposition"
+      ],
+      "semantic_parse": {
+        "codes": [
+          "unsupported_surface"
+        ],
+        "status": "undetermined"
+      },
+      "textual_entailment": {
+        "codes": [
+          "additional_constraint",
+          "missing_constraint"
+        ],
+        "status": "reject"
+      }
+    },
+    "case": "negative_existence_claim",
+    "expected_valid": false,
+    "question": "Which values for item B and item D satisfy these conditions: item C is the value \"Research Hub\"; item E is the value \"Administrative Office\"; item A is of type \"Assignment\"; item A has \"has member\" value item B; item A has \"has office\" value item C; item A has \"has role\" value item D; item A has \"has unit\" value item E; item D satisfies RDF condition \"language:en\", where at least one exists?"
+  },
+  {
+    "baseline": {
+      "decision": "accept",
+      "feedback": [],
+      "reference_checks": [],
+      "semantic_parse": {
+        "codes": [],
+        "status": "canonical_identity"
+      },
+      "textual_entailment": {
+        "codes": [],
+        "status": "accept"
+      }
+    },
+    "case": "opaque_alias_negative_faithful",
+    "expected_valid": true,
+    "question": "Which values for item B and item D satisfy these conditions: item C is the value \"Administrative Office\"; item E is the value \"award reference aabbccddee\"; item A is of type \"Assignment\"; item A has \"has member\" value item B; item A has \"has office\" value item C; item A has \"has role\" value item D; item A has \"has unit\" value item E; item D satisfies RDF condition \"language:en\"?"
+  },
+  {
+    "baseline": {
+      "decision": "accept",
+      "feedback": [],
+      "reference_checks": [],
+      "semantic_parse": {
+        "codes": [],
+        "status": "canonical_identity"
+      },
+      "textual_entailment": {
+        "codes": [],
+        "status": "accept"
+      }
+    },
+    "case": "literal_anchor_faithful",
+    "expected_valid": true,
+    "question": "Which values for item B and item D satisfy these conditions: item C is the value \"Administrative Office\"; item E is the value \"\\\"Research Hub\\\"@en\"; item A is of type \"Assignment\"; item A has \"has member\" value item B; item A has \"has office\" value item C; item A has \"has role\" value item D; item A has \"has unit\" value item E; item D satisfies RDF condition \"language:en\"?"
+  },
+  {
+    "baseline": {
+      "decision": "reject",
+      "feedback": [
+        "additional_constraint",
+        "missing_constraint"
+      ],
+      "reference_checks": [],
+      "semantic_parse": {
+        "codes": [],
+        "status": "undetermined"
+      },
+      "textual_entailment": {
+        "codes": [
+          "additional_constraint",
+          "missing_constraint"
+        ],
+        "status": "reject"
+      }
+    },
+    "case": "literal_anchor_language_changed",
+    "expected_valid": false,
+    "question": "Which values for item B and item D satisfy these conditions: item C is the value \"Administrative Office\"; item E is the value \"\\\"Research Hub\\\"@fr\"; item A is of type \"Assignment\"; item A has \"has member\" value item B; item A has \"has office\" value item C; item A has \"has role\" value item D; item A has \"has unit\" value item E; item D satisfies RDF condition \"language:en\"?"
+  },
+  {
+    "baseline": {
+      "decision": "accept",
+      "feedback": [],
+      "reference_checks": [],
+      "semantic_parse": {
+        "codes": [],
+        "status": "canonical_identity"
+      },
+      "textual_entailment": {
+        "codes": [],
+        "status": "accept"
+      }
+    },
+    "case": "ternary_cycle_negative_faithful",
+    "expected_valid": true,
+    "question": "Which values for item B and item D and item E satisfy these conditions: item C is the value \"Research Hub\"; item F is the value \"Administrative Office\"; item A is of type \"Assignment\"; item A has \"has member\" value item B; item A has \"has office\" value item C; item A has \"has role\" value item D; item A has \"has site\" value item E; item A has \"has unit\" value item F; item B has \"located at\" value item C; item D satisfies RDF condition \"language:en\"?"
+  },
+  {
+    "baseline": {
+      "decision": "reject",
+      "feedback": [
+        "answer_projection",
+        "semantic_difference"
+      ],
+      "reference_checks": [],
+      "semantic_parse": {
+        "codes": [
+          "semantic_difference"
+        ],
+        "status": "semantic_difference"
+      },
+      "textual_entailment": {
+        "codes": [
+          "answer_projection"
+        ],
+        "status": "reject"
+      }
+    },
+    "case": "ternary_cycle_drop_third_column",
+    "expected_valid": false,
+    "question": "Which values for item B and item D satisfy these conditions: item C is the value \"Administrative Office\"; item F is the value \"Research Hub\"; item A is of type \"Assignment\"; item A has \"has member\" value item B; item A has \"has office\" value item C; item A has \"has role\" value item D; item A has \"has site\" value item E; item A has \"has unit\" value item F; item B has \"located at\" value item C; item D satisfies RDF condition \"language:en\"?"
+  }
+]

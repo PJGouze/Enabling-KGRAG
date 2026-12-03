@@ -1,0 +1,232 @@
+{
+  "schema_version": "1.0.0",
+  "experiment": "14-D-bis",
+  "base_commit": "649779b36cd9761a2295b6b045239afed9eb6b43",
+  "environment": {
+    "python": "3.12.3",
+    "rdflib": "7.6.0",
+    "platform": "Linux"
+  },
+  "configuration": {
+    "alias_policy": "nobel-category-v1",
+    "model_max_tokens": 192,
+    "model_temperature": 0,
+    "model_timeout_seconds": 100,
+    "model_validator": "gemma3:4b",
+    "seed": 14
+  },
+  "models": {
+    "gemma3:1b": {
+      "reason": "Ollama not reachable on loopback during this run",
+      "status": "blocked"
+    },
+    "gemma3:4b": {
+      "reason": "Ollama not reachable on loopback during this run",
+      "status": "blocked"
+    },
+    "llama3.2:latest": {
+      "reason": "Ollama not reachable on loopback during this run",
+      "status": "blocked"
+    }
+  },
+  "fixtures": {
+    "nobel-full": {
+      "instances": 31,
+      "path": "essai-08-macos-nobel/nobel/sources/nobel.nt",
+      "reason": "missing_snapshot",
+      "status": "blocked"
+    },
+    "nobel-small": {
+      "instances": 48,
+      "path": "essai-08-macos-nobel/nobel/extraits/nobel-small.nt",
+      "sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "snapshot": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "status": "replayed"
+    },
+    "org": {
+      "instances": 17,
+      "path": "essai-02-queryfy-local/upstream/org.ttl",
+      "sha256": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+      "snapshot": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "status": "replayed"
+    },
+    "org-negative": {
+      "instances": 13,
+      "path": "essai-05-q2forge/org-jointure-negative.ttl",
+      "sha256": "1eb439b495de31d19be5ca5860aca40ed993c6806b4763183649e0a2c92be6c2",
+      "snapshot": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+      "status": "replayed"
+    }
+  },
+  "controls": {
+    "current": {
+      "14a": {
+        "expected": 8,
+        "passed": 7,
+        "skipped": 1,
+        "not_run": 0,
+        "log": "14a-without-gui.log"
+      },
+      "14b": {
+        "expected": 9,
+        "passed": 9,
+        "not_run": 0,
+        "log": "14b.log"
+      },
+      "14c": {
+        "expected": 8,
+        "passed": 7,
+        "skipped": 1,
+        "not_run": 0,
+        "log": "14c-without-gui.log"
+      },
+      "14d": {
+        "expected": 9,
+        "passed": 8,
+        "skipped": 1,
+        "not_run": 0,
+        "log": "14d-without-gui.log"
+      },
+      "bis-a": {
+        "expected": 7,
+        "passed": 7,
+        "not_run": 0,
+        "log": "bis-a.log"
+      },
+      "bis-c": {
+        "expected": 3,
+        "passed": 2,
+        "skipped": 1,
+        "not_run": 0,
+        "log": "bis-c-without-gui.log"
+      },
+      "12d": {
+        "expected": 7,
+        "passed": 7,
+        "not_run": 0,
+        "log": "12d.log"
+      },
+      "nobel": {
+        "expected": 4,
+        "passed": 3,
+        "skipped": 1,
+        "not_run": 0,
+        "log": "nobel.log"
+      },
+      "reconstruction-nobel": {
+        "expected": 10,
+        "passed": 10,
+        "not_run": 0,
+        "log": "reconstruction-nobel.log"
+      },
+      "shexer": {
+        "expected": 7,
+        "passed": 7,
+        "not_run": 0,
+        "log": "shexer.log"
+      },
+      "characteristic-sets": {
+        "expected": 9,
+        "passed": 8,
+        "errors": 1,
+        "not_run": 0,
+        "log": "characteristic-sets.log"
+      },
+      "multicentres": {
+        "expected": 11,
+        "passed": 10,
+        "errors": 1,
+        "not_run": 0,
+        "log": "multicentres.log"
+      },
+      "tests": {
+        "expected": 65,
+        "passed": 62,
+        "skipped": 3,
+        "not_run": 0,
+        "log": "tests.log"
+      }
+    },
+    "current_passed": 147,
+    "archive_5563e16_passed": 13,
+    "archive_expected": 13,
+    "expected_total": 170
+  },
+  "input_sha256": {
+    "docs/FORMAL-FRAMEWORK.md": "ae2f5192d82b84cbd9f3ea4b17f68de2337ef618cf6477ddc1bc79f5aff48e60",
+    "essai-02-queryfy-local/upstream/org.ttl": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+    "essai-05-q2forge/org-jointure-negative.ttl": "1eb439b495de31d19be5ca5860aca40ed993c6806b4763183649e0a2c92be6c2",
+    "essai-08-macos-nobel/nobel/extraits/nobel-small.nt": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+    "essai-12-competency-questions/12-A-template-model/templates/year-category.json": "f906759c0cb72711452d84bc39942603e01e949c0a7d6219a8d37720f7cbe039",
+    "essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/outputs/instances.jsonl": "b6dfea5dcc16d8a0dd2ea39f18930a3b1ed49fc56f52f15a1f73faee8c75bfe6",
+    "essai-14-formal-framework-alignment/14-C-capacity-and-composition/outputs/study.json.gz": "8950149604e89e3163a266868a53358871ec88beac1de261032760890fc1a0f7",
+    "essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/IMPLEMENTATION-MATRIX-v5.json": "4bf92d3663d2c9a4f1667384edf848dcd84d534e12d0bc86af9e16f9ac445ef6",
+    "essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/controles/experiment.py": "b9fdc286475929a17efe3f993fe39f5749bcc4bdadd7dfbd2e13f0a134382c4a",
+    "essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/adversarial.json": "182446e670c32f3bd897ec0ad826ab9bc39d7fd5ab409a3f6305e9efc6655633",
+    "essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/study-ollama.json.gz": "48baaf2261eb5ae1465750fc0ef48108c850b06bc6f86c58f9dc5575c5bc9e2a",
+    "essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/study.json.gz": "ba3dec2f419f70cf04e0ef19886faac183aa8dfc116cd4e089982abf2995762c"
+  },
+  "code_sha256": {
+    "src/enabling_kgrag/verbalisation/__init__.py": "1f28d859486c837078c088389c66c92156f2b329bbfed8272c7a93c1eb9a2224",
+    "src/enabling_kgrag/verbalisation/backends.py": "40c3c8ff3883a4aed13a2c161c39fc2e3057be2d461d2a15c41346312bdc8ff0",
+    "src/enabling_kgrag/verbalisation/cli.py": "4c75fe51d60c7b8364e8d9e6cdb629b6a8b8e624a289efcd944da8fe2cfc48fb",
+    "src/enabling_kgrag/verbalisation/contract.py": "c87bc601dd186a65f01a92954ddc666350cf07b254748d0d0d8eea47b512cf54",
+    "src/enabling_kgrag/verbalisation/controlled_language.py": "d88c71d2a53e1fd17affa32d1a5323bca6f4d400121caba0ab481274a43540c4",
+    "src/enabling_kgrag/verbalisation/free_form.py": "a6a83423e6b831109963b8810e12a450329db7e90d9ab30398b73dfd0dfc5572",
+    "src/enabling_kgrag/verbalisation/lexicon.py": "dec5f2b093bc5714dd7543a472086e3db7039f1e9c29a5506f7f1326180b378a",
+    "src/enabling_kgrag/verbalisation/pipeline.py": "ced405658d942b9bff59a65a72c9ec3b63b91fe5e223d3f19b5b3481494fe951",
+    "src/enabling_kgrag/verbalisation/realisation.py": "41c52a119bb5b7f4c7345c0009ebb20937de38711dfe8de3978f5166f100bc9d",
+    "src/enabling_kgrag/verbalisation/review.py": "f705e0d5ab52e52af59ce0091feef937332fd1ec113833b2b1cde9a32339e01b",
+    "src/enabling_kgrag/verbalisation/semantic.py": "070220629afade47da45e87562de98f3037922a1f9257008c18d31231a3d2119",
+    "src/enabling_kgrag/verbalisation/workflow.py": "f17cd6b00d41ae848659c2919d09a7d3512519f05106022072f9641ab74a77e4"
+  },
+  "deliverable_sha256": {
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/COMPTE-RENDU.md": "b0d6e04e0cee1a71e12703fbe1b8a8b1f235ffe605fe8fe19ddd773646601ad0",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/DISTRIBUTION-ATTRITION.md": "d96cb828570f6ac3115a2e844d9caee568905ecf49c270bcf259c47dc8a17c30",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/FAILURE-ANALYSIS.md": "caf847e0c7e9c1418160b3163fb8bdb72ae4aa94c986873711af9304a04902f9",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/HUMAN-ANNOTATION.csv": "cc2eeaaf68c8713f338f17d6b97cf6bbb1ac4f198550d796c94f16719bc4456e",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/IMPLEMENTATION-MATRIX-v6.json": "99ae7d3b0bd045a36626504bf8ce5f6913025868c47bf964c8259714f28cb0b0",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/MODEL-COMPARISON.md": "9be28d432b2c25e8cfbe6f71f1ef24d26aaa1c449232d775b8dbf3a4e49a8afd",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/NOTE-ESWC.md": "46e314c6c3c62c6f74abb8cf561801bc3c7821f0ece6396d1c7021d0339f891e",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/VALIDATION-PROTOCOL.md": "19022ce4fe326af71ec5d75bfac5095ff9468b26bfa3aa8dd36e887f39490fe4",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/controles/experiment.py": "7364ccc386cabe303ec5da3d8d79adfe1cfb86d0a68891b83a0f2a89667bd5d5",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/controles/manifest.py": "dac8f8c3e6972379f34ffd43ef303ee9b2629f3b3b9373504559ce948670211a",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/controles/replay.py": "cf950c8dc44b8b4b38e2c3f2c2cd47d5b468fb7538964e67fb87f1adaa9b1b0a",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/controles/run_without_gui.py": "f394ae34ef93e44ff4f0f1896bf7779288ff6855e0a5539c3ae4426598de7712",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/controles/test_free_form.py": "6e90434c5a9af3b6719a4105e9c8b2f59d3e096f5de7a7a9cb152b7c947aecab",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/controles/validation_cases.py": "8d567c6a682170483e66ee8a957b80d87a5cdd0e3be9d86a3aa7ff6a572b28aa",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/12d-replay.log": "9f3ba1cb221767bd05376ee0fc76657127f19eb4a4477e57ef45c36cf7bd1764",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/12d.log": "2d3ba33a6e6d216289143b870786af868a562327d34f37c0da0fb9c63f96f5c4",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/14a-without-gui.log": "b454d654b0b4dbacfe02c7250f0dc2daf19fe0bf2f1eea169408d7a12a15de90",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/14a.log": "1f2ce8c8f31dccf0c4b841ab7c84690fda62c1526ef8a750413b708c5a3f8b81",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/14b.log": "c1987b7078dbb8da31789a83a8cd8df6379de4cc100430f08072cfdd07cca6eb",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/14c-without-gui.log": "c8fbdf039574d79e53fe1301b6e98fbc253d1c767a27482f40a4b9d5098826eb",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/14c.log": "661ac165a6bc313d4b0f10ebfc44b9b988df007769cff64c7e8f97456dd3656f",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/14d-command.json": "54b1ecbdd7a0cca564b4201a13b99f4bbe72754bc40a93ed5cb96019cf93a884",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/14d-without-gui.log": "21b99323ad6702554aaa5c64eda4b5807aac8941aff4325620fd291417fa4de8",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/14d.log": "c823f163f94988668212233a6af67fb5cd9e25f82ba9d45e9f01041616d7eb08",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/additional-replay-commands.json": "2f1eb6c1f5d3fec0668711cf418dd9883c809caa96842ccacb5b981eedef7bfe",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/annotation-key.json": "686fc2df2d25d3c570f7e78d534c5ce1caeb2539a11147e67d0cd8fde0f7d7b3",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/bis-a.log": "c21a4c77c3005975887651431e35ebeed1ae1fb58a8e19ce470c8f2a985ced0d",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/bis-c-without-gui.log": "2ab4b0bd26e38f9a57d478edf5af387965c90a4147375f81d1ee7fe696f69e5c",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/bis-c.log": "763d06e8a4781e04c1c2f75de55be21dfbf0177b91c73c00152395b8b2ca5c99",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/build.log": "7ae74777c462c3765548041656f977dfaa57e1c8eed8532268022b25adcc6519",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/characteristic-sets.log": "473af57c634620d714caf8abe0ee6acc2fdf98fb0155593b8fb90288f32e3876",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/controlled-replay.json": "c0dc9136a38084c158b9d380490f106c790e82afe37ea70647e3f020f30b6c6f",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/failure-audit.json": "529b8bd75ed435ab6c127e9c2f333192d8a49c894f8c95f52ac52d1beec7ea8c",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/historical.log": "7c62c8e8270a4eaeb6ba516c3f6118e758546f9832922e5cdab9a45413998185",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/lock.log": "a2428ed4ae02d9dbfff2895449321f5a297182c3fd189cddfe630c6e0fa76747",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/model-attempts.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/multicentres.log": "f5b04797f4d3f24dcf99439a42c8a12cf5666748b5a2e92d81266bc3889166ff",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/nobel.log": "412c22954bc0ab19bcda443bf1d9bf461a9ff8511fef91c732d5558bfba424a4",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/reconstruction-nobel.log": "1cdc007aa48f6f96009d9c40b7a30397fddf0e444acc8cfbce66d5ff8b89be57",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/regression-summary.json": "1a9eedf1bf428a9ebafb3b81754a0ed98aba3daa19d52e5cf41c3d558e1374c2",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/replay-commands.json": "772a0015bcdc44db44b61c0b7bb46acf2dfadbf3d3c5bf1e03792aff4e226d0e",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/reproducibility.log": "1018e480f9752f1f176df85613cfcc78c8cc91ab7ef67995a5e606a5051b0d5b",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/shexer.log": "d7d62b84b6e7cd55c344cf660610681c0f280b3610df5c65356be0a0ebd02ccf",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/tests.log": "c49bdbcfc46a7e621da6b7d7f6b6117bc78b865141bca0e5bcbcded1a035cfce",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validation-tests.log": "c615cef378c7708752e043243f697e31369015c00ccfdb576262932eafcc632d",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json": "445dedc9cfca71666c3ee496ccc16d2a0761509898d72ed6292f7d3274dd0938",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/resultats.json": "383163e10721d429d5963aa71acf77028fe29db92ea354e034e9bb4de117d65e"
+  }
+}

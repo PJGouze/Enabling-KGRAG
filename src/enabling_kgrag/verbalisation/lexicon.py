@@ -11,6 +11,19 @@ from rdflib.namespace import DCTERMS, FOAF, RDFS, SKOS
 
 PRIMARY = (SKOS.prefLabel, RDFS.label, FOAF.name, DCTERMS.title)
 ALIASES = (SKOS.altLabel, FOAF.givenName, FOAF.familyName)
+NOBEL_CATEGORY_POLICY = "nobel-category-v1"
+_NOBEL_ROOT = "http://data.nobelprize.org/"
+_NOBEL_CATEGORIES = {
+    name.replace(" ", "_"): name for name in (
+        "Chemistry", "Economic Sciences", "Literature", "Peace", "Physics", "Physiology or Medicine",
+    )
+}
+_CATEGORY_LABELS = {
+    URIRef(_NOBEL_ROOT + path + slug): (name, f"{name} ({qualifier})")
+    for slug, name in _NOBEL_CATEGORIES.items()
+    for path, qualifier in (("resource/category/", "Nobel category resource"),
+                            ("terms/", "Nobel vocabulary term"))
+}
 
 
 def key(text):
@@ -34,13 +47,20 @@ class Label:
     annotation: str | None = None
     language: str | None = None
     ambiguous_with: tuple[str, ...] = ()
+    provenance: dict | None = None
 
     def document(self):
-        return asdict(self)
+        document = asdict(self)
+        if self.provenance is None:
+            document.pop("provenance")
+        return document
 
 
 class Lexicon:
-    def __init__(self, graph, ontology=None):
+    def __init__(self, graph, ontology=None, *, alias_policy=None):
+        if alias_policy not in (None, NOBEL_CATEGORY_POLICY):
+            raise ValueError("Unknown lexical alias policy")
+        self.alias_policy = alias_policy
         self.labels = defaultdict(list)
         self.aliases = defaultdict(set)
         self.entity_iris = set()
@@ -87,6 +107,10 @@ class Lexicon:
             return Label(json.dumps(str(term), ensure_ascii=False), "rdf_literal")
         if not isinstance(term, URIRef):
             return Label(term.n3(), "formal_fallback")
+        if self.alias_policy == NOBEL_CATEGORY_POLICY and role == "entity" and term in _CATEGORY_LABELS:
+            _, text = _CATEGORY_LABELS[term]
+            alternatives = (self.aliases[key(text)] | self.local_labels[key(text)]) - {str(term)}
+            return Label(text, NOBEL_CATEGORY_POLICY, ambiguous_with=tuple(sorted(alternatives)))
         candidates = sorted(self.labels[term], key=lambda item: (
             item[1] in ALIASES, item[0] != "explicit_label", item[3] == str(term),
             item[2].language is None, (*PRIMARY, *ALIASES).index(item[1]), key(item[3]), item[3]))
@@ -108,3 +132,8 @@ class Lexicon:
 
     def collisions(self, text):
         return sorted(self.aliases[key(text)])
+
+    def unqualified_label(self, term, role):
+        if self.alias_policy == NOBEL_CATEGORY_POLICY and role == "entity" and term in _CATEGORY_LABELS:
+            return _CATEGORY_LABELS[term][0]
+        return None

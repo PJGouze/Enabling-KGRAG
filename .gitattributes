@@ -72,3 +72,9 @@
 /essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/ollama-local-server.log -whitespace -text
 /essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/ollama-prompt-v1-server.log -whitespace -text
 /essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/ollama-smoke-server.log -whitespace -text
+
+# Preserve the original CRLF bytes of the experimental CSV artifacts.
+/essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/IMPLEMENTATION-MATRIX-v7.csv -text whitespace=cr-at-eol
+/essai-14-formal-framework-alignment/14-F-kgqa-system-evaluation/IMPLEMENTATION-MATRIX-v8.csv -text whitespace=cr-at-eol
+/essai-14-formal-framework-alignment/14-F-kgqa-system-evaluation/outputs/metrics.csv -text whitespace=cr-at-eol
+/essai-16-final-experiments/C-natural-language-generation/rejeu-C1/HUMAN-ANNOTATION-COMPLEMENT.csv -text whitespace=cr-at-eol

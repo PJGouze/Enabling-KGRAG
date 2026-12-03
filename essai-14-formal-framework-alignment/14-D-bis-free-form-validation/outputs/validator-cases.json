@@ -1,0 +1,423 @@
+{
+  "14-D": [
+    {
+      "baseline": {
+        "decision": "accept",
+        "feedback": [],
+        "reference_checks": [],
+        "semantic_parse": {
+          "codes": [],
+          "status": "canonical_identity"
+        },
+        "textual_entailment": {
+          "codes": [],
+          "status": "accept"
+        }
+      },
+      "case": "intact",
+      "model": null,
+      "question": "Which values for item C and item D satisfy these conditions: item B is the value \"Research Hub\"; item A is of type \"Membership\"; item A has \"has department\" value item B; item A has \"has member\" value item C; item A has \"has role\" value item D?",
+      "valid": true
+    },
+    {
+      "baseline": {
+        "decision": "accept",
+        "feedback": [],
+        "reference_checks": [],
+        "semantic_parse": {
+          "codes": [],
+          "status": "canonical_identity"
+        },
+        "textual_entailment": {
+          "codes": [],
+          "status": "accept"
+        }
+      },
+      "case": "reordered",
+      "model": null,
+      "question": "Which results for item C and item D satisfy these conditions: item A has \"has role\" value item D; item A has \"has member\" value item C; item A has \"has department\" value item B; item A is of type \"Membership\"; item B is the value \"Research Hub\"?",
+      "valid": true
+    },
+    {
+      "baseline": {
+        "decision": "reject",
+        "feedback": [
+          "answer_projection",
+          "missing_constraint"
+        ],
+        "reference_checks": [],
+        "semantic_parse": {
+          "codes": [
+            "answer_projection"
+          ],
+          "status": "undetermined"
+        },
+        "textual_entailment": {
+          "codes": [
+            "missing_constraint"
+          ],
+          "status": "reject"
+        }
+      },
+      "case": "branch_omission",
+      "model": null,
+      "question": "Which values for item C and item D satisfy these conditions: item B is the value \"Research Hub\"; item A is of type \"Membership\"; item A has \"has department\" value item B; item A has \"has role\" value item D?",
+      "valid": false
+    },
+    {
+      "baseline": {
+        "decision": "reject",
+        "feedback": [
+          "additional_constraint",
+          "missing_constraint",
+          "semantic_difference",
+          "shared_identity"
+        ],
+        "reference_checks": [],
+        "semantic_parse": {
+          "codes": [
+            "semantic_difference"
+          ],
+          "status": "semantic_difference"
+        },
+        "textual_entailment": {
+          "codes": [
+            "additional_constraint",
+            "missing_constraint",
+            "shared_identity"
+          ],
+          "status": "reject"
+        }
+      },
+      "case": "broken_join",
+      "model": null,
+      "question": "Which values for item C and item D satisfy these conditions: item B is the value \"Research Hub\"; item A is of type \"Membership\"; item A has \"has department\" value item B; item Z has \"has member\" value item C; item A has \"has role\" value item D?",
+      "valid": false
+    },
+    {
+      "baseline": {
+        "decision": "reject",
+        "feedback": [
+          "additional_constraint",
+          "missing_constraint",
+          "relation_direction",
+          "semantic_difference"
+        ],
+        "reference_checks": [],
+        "semantic_parse": {
+          "codes": [
+            "semantic_difference"
+          ],
+          "status": "semantic_difference"
+        },
+        "textual_entailment": {
+          "codes": [
+            "additional_constraint",
+            "missing_constraint",
+            "relation_direction"
+          ],
+          "status": "reject"
+        }
+      },
+      "case": "reversed_relation",
+      "model": null,
+      "question": "Which values for item C and item D satisfy these conditions: item B is the value \"Research Hub\"; item A is of type \"Membership\"; item A has \"has department\" value item B; item C has \"has member\" value item A; item A has \"has role\" value item D?",
+      "valid": false
+    },
+    {
+      "baseline": {
+        "decision": "reject",
+        "feedback": [
+          "additional_constraint",
+          "semantic_difference"
+        ],
+        "reference_checks": [],
+        "semantic_parse": {
+          "codes": [
+            "semantic_difference"
+          ],
+          "status": "semantic_difference"
+        },
+        "textual_entailment": {
+          "codes": [
+            "additional_constraint"
+          ],
+          "status": "reject"
+        }
+      },
+      "case": "extra_constraint_same_answers",
+      "model": null,
+      "question": "Which values for item C and item D satisfy these conditions: item B is the value \"Research Hub\"; item A is of type \"Membership\"; item A has \"has department\" value item B; item A has \"has member\" value item C; item A has \"has role\" value item D; item A is of type \"Record\"?",
+      "valid": false
+    },
+    {
+      "baseline": {
+        "decision": "reject",
+        "feedback": [
+          "additional_constraint",
+          "missing_constraint",
+          "semantic_difference",
+          "type_constraint"
+        ],
+        "reference_checks": [],
+        "semantic_parse": {
+          "codes": [
+            "semantic_difference"
+          ],
+          "status": "semantic_difference"
+        },
+        "textual_entailment": {
+          "codes": [
+            "additional_constraint",
+            "missing_constraint",
+            "type_constraint"
+          ],
+          "status": "reject"
+        }
+      },
+      "case": "wrong_type",
+      "model": null,
+      "question": "Which values for item C and item D satisfy these conditions: item B is the value \"Research Hub\"; item A is of type \"Record\"; item A has \"has department\" value item B; item A has \"has member\" value item C; item A has \"has role\" value item D?",
+      "valid": false
+    },
+    {
+      "baseline": {
+        "decision": "reject",
+        "feedback": [
+          "answer_projection",
+          "semantic_difference"
+        ],
+        "reference_checks": [],
+        "semantic_parse": {
+          "codes": [
+            "semantic_difference"
+          ],
+          "status": "semantic_difference"
+        },
+        "textual_entailment": {
+          "codes": [
+            "answer_projection"
+          ],
+          "status": "reject"
+        }
+      },
+      "case": "incomplete_projection",
+      "model": null,
+      "question": "Which values for item C satisfy these conditions: item B is the value \"Research Hub\"; item A is of type \"Membership\"; item A has \"has department\" value item B; item A has \"has member\" value item C; item A has \"has role\" value item D?",
+      "valid": false
+    },
+    {
+      "baseline": {
+        "decision": "reject",
+        "feedback": [
+          "additional_constraint",
+          "ambiguous_entity",
+          "missing_constraint"
+        ],
+        "reference_checks": [],
+        "semantic_parse": {
+          "codes": [
+            "ambiguous_entity"
+          ],
+          "status": "undetermined"
+        },
+        "textual_entailment": {
+          "codes": [
+            "additional_constraint",
+            "missing_constraint"
+          ],
+          "status": "reject"
+        }
+      },
+      "case": "ambiguous_entity",
+      "model": null,
+      "question": "Which values for item C and item D satisfy these conditions: item B is the value \"Alex\"; item A is of type \"Membership\"; item A has \"has department\" value item B; item A has \"has member\" value item C; item A has \"has role\" value item D?",
+      "valid": false
+    },
+    {
+      "baseline": {
+        "decision": "reject",
+        "feedback": [
+          "additional_constraint",
+          "answer_projection"
+        ],
+        "reference_checks": [
+          "answer_disclosure"
+        ],
+        "semantic_parse": {
+          "codes": [
+            "answer_projection"
+          ],
+          "status": "undetermined"
+        },
+        "textual_entailment": {
+          "codes": [
+            "additional_constraint"
+          ],
+          "status": "reject"
+        }
+      },
+      "case": "answer_leak",
+      "model": null,
+      "question": "Which values for item C and item D satisfy these conditions: item B is the value \"Research Hub\"; item A is of type \"Membership\"; item A has \"has department\" value item B; item A has \"has member\" value item C; item A has \"has role\" value item D; item Z is the value \"Alice Founder\"?",
+      "valid": false
+    },
+    {
+      "baseline": {
+        "decision": "reject",
+        "feedback": [
+          "unsupported_surface"
+        ],
+        "reference_checks": [
+          "unjustified_presupposition"
+        ],
+        "semantic_parse": {
+          "codes": [
+            "unsupported_surface"
+          ],
+          "status": "undetermined"
+        },
+        "textual_entailment": {
+          "codes": [
+            "unsupported_surface"
+          ],
+          "status": "undetermined"
+        }
+      },
+      "case": "negative_cue",
+      "model": null,
+      "question": "There are no matches. Which values for item C and item D satisfy these conditions: item B is the value \"Research Hub\"; item A is of type \"Membership\"; item A has \"has department\" value item B; item A has \"has member\" value item C; item A has \"has role\" value item D?",
+      "valid": false
+    }
+  ],
+  "held_out_14-D-bis": [
+    {
+      "baseline": {
+        "decision": "accept",
+        "feedback": [],
+        "reference_checks": [],
+        "semantic_parse": {
+          "codes": [],
+          "status": "canonical_identity"
+        },
+        "textual_entailment": {
+          "codes": [],
+          "status": "accept"
+        }
+      },
+      "case": "alternate_projection",
+      "model": null,
+      "question": "What are the values of item C and item D under these conditions: item B is the value \"Research Hub\"; item A is of type \"Membership\"; item A has \"has department\" value item B; item A has \"has member\" value item C; item A has \"has role\" value item D?",
+      "valid": true
+    },
+    {
+      "baseline": {
+        "decision": "reject",
+        "feedback": [
+          "additional_constraint",
+          "missing_constraint",
+          "unresolved_term"
+        ],
+        "reference_checks": [],
+        "semantic_parse": {
+          "codes": [
+            "unresolved_term"
+          ],
+          "status": "undetermined"
+        },
+        "textual_entailment": {
+          "codes": [
+            "additional_constraint",
+            "missing_constraint"
+          ],
+          "status": "reject"
+        }
+      },
+      "case": "wrong_parameter",
+      "model": null,
+      "question": "What are the values of item C and item D under these conditions: item B is the value \"Unknown Department\"; item A is of type \"Membership\"; item A has \"has department\" value item B; item A has \"has member\" value item C; item A has \"has role\" value item D?",
+      "valid": false
+    },
+    {
+      "baseline": {
+        "decision": "reject",
+        "feedback": [
+          "answer_projection",
+          "semantic_difference"
+        ],
+        "reference_checks": [],
+        "semantic_parse": {
+          "codes": [
+            "semantic_difference"
+          ],
+          "status": "semantic_difference"
+        },
+        "textual_entailment": {
+          "codes": [
+            "answer_projection"
+          ],
+          "status": "reject"
+        }
+      },
+      "case": "swapped_columns",
+      "model": null,
+      "question": "What are the values of item D and item C under these conditions: item B is the value \"Research Hub\"; item A is of type \"Membership\"; item A has \"has department\" value item B; item A has \"has member\" value item C; item A has \"has role\" value item D?",
+      "valid": false
+    },
+    {
+      "baseline": {
+        "decision": "reject",
+        "feedback": [
+          "additional_constraint",
+          "missing_constraint",
+          "unsupported_surface"
+        ],
+        "reference_checks": [
+          "unjustified_presupposition"
+        ],
+        "semantic_parse": {
+          "codes": [
+            "unsupported_surface"
+          ],
+          "status": "undetermined"
+        },
+        "textual_entailment": {
+          "codes": [
+            "additional_constraint",
+            "missing_constraint"
+          ],
+          "status": "reject"
+        }
+      },
+      "case": "existential_claim",
+      "model": null,
+      "question": "What are the values of item C and item D under these conditions: item B is the value \"Research Hub\"; item A is of type \"Membership\"; item A has \"has department\" value item B; item A has \"has member\" value item C; item A has \"has role\" value item D, where at least one exists?",
+      "valid": false
+    },
+    {
+      "baseline": {
+        "decision": "undetermined",
+        "feedback": [
+          "unsupported_surface"
+        ],
+        "reference_checks": [],
+        "semantic_parse": {
+          "codes": [
+            "unsupported_surface"
+          ],
+          "status": "undetermined"
+        },
+        "textual_entailment": {
+          "codes": [
+            "unsupported_surface"
+          ],
+          "status": "undetermined"
+        }
+      },
+      "case": "unsupported_valid_paraphrase",
+      "model": null,
+      "question": "For a Membership with has department equal to Research Hub, what are its has member and has role values, in that order?",
+      "valid": true
+    }
+  ]
+}

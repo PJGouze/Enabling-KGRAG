@@ -1,0 +1,5 @@
+# Note ESWC — Transfert formel et dépendance au lexique
+
+Le même corpus formel apparié permet d’attribuer l’écart observé à un changement de ressources lexicales sous une procédure de validation inchangée. À partir de 61 instances distinctes sélectionnées sur trois snapshots, la couverture contrôlée passe de 25 à 50 instances acceptées. Pour Wikidata, l’alignement déclaratif de l’IRI directe vers l’entité de propriété officielle résout les treize prédicats manquants de la cohorte. Il préserve les IRI dans les contrats et permet une comparaison formelle indépendante après génération. L’index bibliographique enrichi récupère trois instances OpenCitations, avec des citations opaques encore indéterminées.
+
+Ces résultats soutiennent la séparation architecturale entre graphe factuel et ressources lexicales, ainsi qu’un audit explicite de la provenance des libellés, des ambiguïtés et de l’attrition. Le diagnostic reste borné aux références de 16-A et au langage contrôlé. La qualité perçue des formulations, l’aptitude en langue libre et les effets sur des systèmes KGQA restent à mesurer séparément. [Résultats](resultats.json)

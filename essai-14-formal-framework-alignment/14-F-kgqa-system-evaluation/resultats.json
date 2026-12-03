@@ -1,0 +1,1247 @@
+{
+  "configuration": {
+    "bootstrap_seed": 14,
+    "budget_seconds": 3,
+    "depth": 3,
+    "full_contexts": true,
+    "max_join_steps": 100000,
+    "ollama_model": "gemma3:4b"
+  },
+  "dataset_sha256": {
+    "evaluation.jsonl": "444ae3c36a29afde7696f2fad3cbd31d3a35cabe3c7a230a41c113018cf34fc9",
+    "supervision.jsonl": "cf3b1135add63185a53ddc2440383dc0a285ac6ef807da1838fe8b9e4777d6e9"
+  },
+  "el": {
+    "exact": {
+      "instances_defined": 108,
+      "records_defined": 432,
+      "value": 0.7037037037037037
+    },
+    "extra_role_rows": 128,
+    "instances": 108,
+    "missing_role_rows": 128,
+    "positive_quadrants": {},
+    "records": 432,
+    "roles.f1": {
+      "instances_defined": 106,
+      "records_defined": 424,
+      "value": 0.6981132075471698
+    },
+    "roles.precision": {
+      "instances_defined": 106,
+      "records_defined": 424,
+      "value": 0.6981132075471698
+    },
+    "roles.recall": {
+      "instances_defined": 106,
+      "records_defined": 424,
+      "value": 0.6981132075471698
+    },
+    "status_rates": {
+      "abstained": 0,
+      "answered": 1,
+      "blocked": 0,
+      "error": 0,
+      "timeout": 0
+    },
+    "statuses": {
+      "answered": 432
+    },
+    "support_statuses": {
+      "not_run": 432
+    },
+    "terms.f1": {
+      "instances_defined": 106,
+      "records_defined": 424,
+      "value": 1.0
+    },
+    "terms.precision": {
+      "instances_defined": 106,
+      "records_defined": 424,
+      "value": 1.0
+    },
+    "terms.recall": {
+      "instances_defined": 106,
+      "records_defined": 424,
+      "value": 1.0
+    },
+    "triples_micro": {
+      "eligible_records": 0,
+      "f1": null,
+      "overlap": 0,
+      "precision": null,
+      "predicted": 0,
+      "recall": null,
+      "reference": 0
+    },
+    "tuples_micro": {
+      "eligible_records": 0,
+      "f1": null,
+      "overlap": 0,
+      "precision": null,
+      "predicted": 0,
+      "recall": null,
+      "reference": 0
+    },
+    "wrong_role_rows": 0
+  },
+  "instances": 108,
+  "ollama": {
+    "reason": "<urlopen error [Errno 1] Operation not permitted>",
+    "status": "not_configured"
+  },
+  "overall": [
+    {
+      "answerability_correct": {
+        "instances_defined": 108,
+        "records_defined": 622,
+        "value": 1
+      },
+      "cardinality_error": {
+        "instances_defined": 108,
+        "records_defined": 622,
+        "value": 0
+      },
+      "correct_grounded_precision": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "dimension": "all",
+      "exact_match": {
+        "instances_defined": 108,
+        "records_defined": 648,
+        "value": 0.9598765432098766
+      },
+      "exhaustive": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1
+      },
+      "grounded_answer_precision": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "instances": 108,
+      "invalid_triples": {
+        "instances_defined": 108,
+        "records_defined": 622,
+        "value": 0
+      },
+      "joint_evidence_recall": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "mode": "end_to_end",
+      "negative_false_answer": {
+        "instances_defined": 41,
+        "records_defined": 228,
+        "value": 0
+      },
+      "positive_quadrants": {
+        "exact_sufficient": 394
+      },
+      "prediction_seconds": {
+        "instances_defined": 108,
+        "records_defined": 648,
+        "value": 0.00874956312038143
+      },
+      "records": 648,
+      "scoring_seconds": {
+        "instances_defined": 108,
+        "records_defined": 648,
+        "value": 0.006431047280878734
+      },
+      "source_validity": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "status_rates": {
+        "abstained": 0.040123456790123455,
+        "answered": 0.9598765432098766,
+        "blocked": 0,
+        "error": 0,
+        "timeout": 0
+      },
+      "statuses": {
+        "abstained": 26,
+        "answered": 622
+      },
+      "sufficient": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1
+      },
+      "support_statuses": {
+        "not_run": 26,
+        "verified": 622
+      },
+      "system": "lexical-neighborhood",
+      "triples.f1": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "triples.precision": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "triples.recall": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "triples_micro": {
+        "eligible_records": 394,
+        "f1": 1.0,
+        "overlap": 12684,
+        "precision": 1.0,
+        "predicted": 12684,
+        "recall": 1.0,
+        "reference": 12684
+      },
+      "tuples.f1": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "tuples.precision": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "tuples.recall": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "tuples_micro": {
+        "eligible_records": 622,
+        "f1": 1.0,
+        "overlap": 3138,
+        "precision": 1.0,
+        "predicted": 3138,
+        "recall": 1.0,
+        "reference": 3138
+      },
+      "value": "all"
+    },
+    {
+      "answerability_correct": {
+        "instances_defined": 95,
+        "records_defined": 190,
+        "value": 1
+      },
+      "cardinality_error": {
+        "instances_defined": 95,
+        "records_defined": 190,
+        "value": 0
+      },
+      "correct_grounded_precision": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "dimension": "context",
+      "exact_match": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0.8796296296296297
+      },
+      "exhaustive": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1
+      },
+      "grounded_answer_precision": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "instances": 108,
+      "invalid_triples": {
+        "instances_defined": 95,
+        "records_defined": 190,
+        "value": 0
+      },
+      "joint_evidence_recall": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "mode": "end_to_end",
+      "negative_false_answer": {
+        "instances_defined": 32,
+        "records_defined": 64,
+        "value": 0
+      },
+      "positive_quadrants": {
+        "exact_sufficient": 126
+      },
+      "prediction_seconds": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0.0006496537500205941
+      },
+      "records": 216,
+      "scoring_seconds": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0.003043406967599872
+      },
+      "source_validity": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "status_rates": {
+        "abstained": 0.12037037037037036,
+        "answered": 0.8796296296296297,
+        "blocked": 0,
+        "error": 0,
+        "timeout": 0
+      },
+      "statuses": {
+        "abstained": 26,
+        "answered": 190
+      },
+      "sufficient": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1
+      },
+      "support_statuses": {
+        "not_run": 26,
+        "verified": 190
+      },
+      "system": "lexical-neighborhood",
+      "triples.f1": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "triples.precision": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "triples.recall": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "triples_micro": {
+        "eligible_records": 126,
+        "f1": 1.0,
+        "overlap": 4164,
+        "precision": 1.0,
+        "predicted": 4164,
+        "recall": 1.0,
+        "reference": 4164
+      },
+      "tuples.f1": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "tuples.precision": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "tuples.recall": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "tuples_micro": {
+        "eligible_records": 190,
+        "f1": 1.0,
+        "overlap": 1030,
+        "precision": 1.0,
+        "predicted": 1030,
+        "recall": 1.0,
+        "reference": 1030
+      },
+      "value": "context-0"
+    },
+    {
+      "answerability_correct": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 1
+      },
+      "cardinality_error": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0
+      },
+      "correct_grounded_precision": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "dimension": "context",
+      "exact_match": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 1
+      },
+      "exhaustive": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1
+      },
+      "grounded_answer_precision": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "instances": 108,
+      "invalid_triples": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0
+      },
+      "joint_evidence_recall": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "mode": "end_to_end",
+      "negative_false_answer": {
+        "instances_defined": 41,
+        "records_defined": 82,
+        "value": 0
+      },
+      "positive_quadrants": {
+        "exact_sufficient": 134
+      },
+      "prediction_seconds": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0.0008818337407563848
+      },
+      "records": 216,
+      "scoring_seconds": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0.007929057634277746
+      },
+      "source_validity": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "status_rates": {
+        "abstained": 0,
+        "answered": 1,
+        "blocked": 0,
+        "error": 0,
+        "timeout": 0
+      },
+      "statuses": {
+        "answered": 216
+      },
+      "sufficient": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1
+      },
+      "support_statuses": {
+        "verified": 216
+      },
+      "system": "lexical-neighborhood",
+      "triples.f1": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "triples.precision": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "triples.recall": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "triples_micro": {
+        "eligible_records": 134,
+        "f1": 1.0,
+        "overlap": 4260,
+        "precision": 1.0,
+        "predicted": 4260,
+        "recall": 1.0,
+        "reference": 4260
+      },
+      "tuples.f1": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "tuples.precision": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "tuples.recall": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "tuples_micro": {
+        "eligible_records": 216,
+        "f1": 1.0,
+        "overlap": 1054,
+        "precision": 1.0,
+        "predicted": 1054,
+        "recall": 1.0,
+        "reference": 1054
+      },
+      "value": "context-1"
+    },
+    {
+      "answerability_correct": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 1
+      },
+      "cardinality_error": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0
+      },
+      "correct_grounded_precision": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "dimension": "context",
+      "exact_match": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 1
+      },
+      "exhaustive": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1
+      },
+      "grounded_answer_precision": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "instances": 108,
+      "invalid_triples": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0
+      },
+      "joint_evidence_recall": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "mode": "end_to_end",
+      "negative_false_answer": {
+        "instances_defined": 41,
+        "records_defined": 82,
+        "value": 0
+      },
+      "positive_quadrants": {
+        "exact_sufficient": 134
+      },
+      "prediction_seconds": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0.024717201870367314
+      },
+      "records": 216,
+      "scoring_seconds": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0.008320677240758582
+      },
+      "source_validity": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "status_rates": {
+        "abstained": 0,
+        "answered": 1,
+        "blocked": 0,
+        "error": 0,
+        "timeout": 0
+      },
+      "statuses": {
+        "answered": 216
+      },
+      "sufficient": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1
+      },
+      "support_statuses": {
+        "verified": 216
+      },
+      "system": "lexical-neighborhood",
+      "triples.f1": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "triples.precision": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "triples.recall": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "triples_micro": {
+        "eligible_records": 134,
+        "f1": 1.0,
+        "overlap": 4260,
+        "precision": 1.0,
+        "predicted": 4260,
+        "recall": 1.0,
+        "reference": 4260
+      },
+      "tuples.f1": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "tuples.precision": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "tuples.recall": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "tuples_micro": {
+        "eligible_records": 216,
+        "f1": 1.0,
+        "overlap": 1054,
+        "precision": 1.0,
+        "predicted": 1054,
+        "recall": 1.0,
+        "reference": 1054
+      },
+      "value": "full"
+    },
+    {
+      "answerability_correct": {
+        "instances_defined": 108,
+        "records_defined": 622,
+        "value": 1
+      },
+      "cardinality_error": {
+        "instances_defined": 108,
+        "records_defined": 622,
+        "value": 0
+      },
+      "correct_grounded_precision": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "dimension": "all",
+      "exact_match": {
+        "instances_defined": 108,
+        "records_defined": 648,
+        "value": 0.9598765432098766
+      },
+      "exhaustive": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1
+      },
+      "grounded_answer_precision": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "instances": 108,
+      "invalid_triples": {
+        "instances_defined": 108,
+        "records_defined": 622,
+        "value": 0
+      },
+      "joint_evidence_recall": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "mode": "oracle",
+      "negative_false_answer": {
+        "instances_defined": 41,
+        "records_defined": 228,
+        "value": 0
+      },
+      "positive_quadrants": {
+        "exact_sufficient": 394
+      },
+      "prediction_seconds": {
+        "instances_defined": 108,
+        "records_defined": 648,
+        "value": 0.005167841981494382
+      },
+      "records": 648,
+      "scoring_seconds": {
+        "instances_defined": 108,
+        "records_defined": 648,
+        "value": 0.0089202354583188
+      },
+      "source_validity": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "status_rates": {
+        "abstained": 0.040123456790123455,
+        "answered": 0.9598765432098766,
+        "blocked": 0,
+        "error": 0,
+        "timeout": 0
+      },
+      "statuses": {
+        "abstained": 26,
+        "answered": 622
+      },
+      "sufficient": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1
+      },
+      "support_statuses": {
+        "not_run": 26,
+        "verified": 622
+      },
+      "system": "lexical-neighborhood",
+      "triples.f1": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "triples.precision": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "triples.recall": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "triples_micro": {
+        "eligible_records": 394,
+        "f1": 1.0,
+        "overlap": 12684,
+        "precision": 1.0,
+        "predicted": 12684,
+        "recall": 1.0,
+        "reference": 12684
+      },
+      "tuples.f1": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "tuples.precision": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "tuples.recall": {
+        "instances_defined": 67,
+        "records_defined": 394,
+        "value": 1.0
+      },
+      "tuples_micro": {
+        "eligible_records": 622,
+        "f1": 1.0,
+        "overlap": 3138,
+        "precision": 1.0,
+        "predicted": 3138,
+        "recall": 1.0,
+        "reference": 3138
+      },
+      "value": "all"
+    },
+    {
+      "answerability_correct": {
+        "instances_defined": 95,
+        "records_defined": 190,
+        "value": 1
+      },
+      "cardinality_error": {
+        "instances_defined": 95,
+        "records_defined": 190,
+        "value": 0
+      },
+      "correct_grounded_precision": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "dimension": "context",
+      "exact_match": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0.8796296296296297
+      },
+      "exhaustive": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1
+      },
+      "grounded_answer_precision": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "instances": 108,
+      "invalid_triples": {
+        "instances_defined": 95,
+        "records_defined": 190,
+        "value": 0
+      },
+      "joint_evidence_recall": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "mode": "oracle",
+      "negative_false_answer": {
+        "instances_defined": 32,
+        "records_defined": 64,
+        "value": 0
+      },
+      "positive_quadrants": {
+        "exact_sufficient": 126
+      },
+      "prediction_seconds": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0.005426909861112277
+      },
+      "records": 216,
+      "scoring_seconds": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0.015320687462955599
+      },
+      "source_validity": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "status_rates": {
+        "abstained": 0.12037037037037036,
+        "answered": 0.8796296296296297,
+        "blocked": 0,
+        "error": 0,
+        "timeout": 0
+      },
+      "statuses": {
+        "abstained": 26,
+        "answered": 190
+      },
+      "sufficient": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1
+      },
+      "support_statuses": {
+        "not_run": 26,
+        "verified": 190
+      },
+      "system": "lexical-neighborhood",
+      "triples.f1": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "triples.precision": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "triples.recall": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "triples_micro": {
+        "eligible_records": 126,
+        "f1": 1.0,
+        "overlap": 4164,
+        "precision": 1.0,
+        "predicted": 4164,
+        "recall": 1.0,
+        "reference": 4164
+      },
+      "tuples.f1": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "tuples.precision": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "tuples.recall": {
+        "instances_defined": 63,
+        "records_defined": 126,
+        "value": 1.0
+      },
+      "tuples_micro": {
+        "eligible_records": 190,
+        "f1": 1.0,
+        "overlap": 1030,
+        "precision": 1.0,
+        "predicted": 1030,
+        "recall": 1.0,
+        "reference": 1030
+      },
+      "value": "context-0"
+    },
+    {
+      "answerability_correct": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 1
+      },
+      "cardinality_error": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0
+      },
+      "correct_grounded_precision": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "dimension": "context",
+      "exact_match": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 1
+      },
+      "exhaustive": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1
+      },
+      "grounded_answer_precision": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "instances": 108,
+      "invalid_triples": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0
+      },
+      "joint_evidence_recall": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "mode": "oracle",
+      "negative_false_answer": {
+        "instances_defined": 41,
+        "records_defined": 82,
+        "value": 0
+      },
+      "positive_quadrants": {
+        "exact_sufficient": 134
+      },
+      "prediction_seconds": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0.0024328821852021873
+      },
+      "records": 216,
+      "scoring_seconds": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0.003381906152770642
+      },
+      "source_validity": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "status_rates": {
+        "abstained": 0,
+        "answered": 1,
+        "blocked": 0,
+        "error": 0,
+        "timeout": 0
+      },
+      "statuses": {
+        "answered": 216
+      },
+      "sufficient": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1
+      },
+      "support_statuses": {
+        "verified": 216
+      },
+      "system": "lexical-neighborhood",
+      "triples.f1": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "triples.precision": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "triples.recall": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "triples_micro": {
+        "eligible_records": 134,
+        "f1": 1.0,
+        "overlap": 4260,
+        "precision": 1.0,
+        "predicted": 4260,
+        "recall": 1.0,
+        "reference": 4260
+      },
+      "tuples.f1": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "tuples.precision": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "tuples.recall": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "tuples_micro": {
+        "eligible_records": 216,
+        "f1": 1.0,
+        "overlap": 1054,
+        "precision": 1.0,
+        "predicted": 1054,
+        "recall": 1.0,
+        "reference": 1054
+      },
+      "value": "context-1"
+    },
+    {
+      "answerability_correct": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 1
+      },
+      "cardinality_error": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0
+      },
+      "correct_grounded_precision": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "dimension": "context",
+      "exact_match": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 1
+      },
+      "exhaustive": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1
+      },
+      "grounded_answer_precision": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "instances": 108,
+      "invalid_triples": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0
+      },
+      "joint_evidence_recall": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "mode": "oracle",
+      "negative_false_answer": {
+        "instances_defined": 41,
+        "records_defined": 82,
+        "value": 0
+      },
+      "positive_quadrants": {
+        "exact_sufficient": 134
+      },
+      "prediction_seconds": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0.007643733898168682
+      },
+      "records": 216,
+      "scoring_seconds": {
+        "instances_defined": 108,
+        "records_defined": 216,
+        "value": 0.008058112759230155
+      },
+      "source_validity": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "status_rates": {
+        "abstained": 0,
+        "answered": 1,
+        "blocked": 0,
+        "error": 0,
+        "timeout": 0
+      },
+      "statuses": {
+        "answered": 216
+      },
+      "sufficient": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1
+      },
+      "support_statuses": {
+        "verified": 216
+      },
+      "system": "lexical-neighborhood",
+      "triples.f1": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "triples.precision": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "triples.recall": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "triples_micro": {
+        "eligible_records": 134,
+        "f1": 1.0,
+        "overlap": 4260,
+        "precision": 1.0,
+        "predicted": 4260,
+        "recall": 1.0,
+        "reference": 4260
+      },
+      "tuples.f1": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "tuples.precision": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "tuples.recall": {
+        "instances_defined": 67,
+        "records_defined": 134,
+        "value": 1.0
+      },
+      "tuples_micro": {
+        "eligible_records": 216,
+        "f1": 1.0,
+        "overlap": 1054,
+        "precision": 1.0,
+        "predicted": 1054,
+        "recall": 1.0,
+        "reference": 1054
+      },
+      "value": "full"
+    }
+  ],
+  "paired": {
+    "EL": {
+      "bootstrap_95": [
+        0,
+        0
+      ],
+      "degraded": 0,
+      "direction": [
+        "oracle",
+        "end_to_end"
+      ],
+      "improved": 0,
+      "instances": 108,
+      "mean_delta_exact_match": 0
+    },
+    "full": {
+      "bootstrap_95": [
+        0,
+        0
+      ],
+      "degraded": 0,
+      "direction": [
+        "context-1",
+        "full"
+      ],
+      "improved": 0,
+      "instances": 108,
+      "mean_delta_exact_match": 0
+    },
+    "progressive": {
+      "bootstrap_95": [
+        0.05555555555555555,
+        0.18518518518518517
+      ],
+      "degraded": 0,
+      "direction": [
+        "context-0",
+        "context-1"
+      ],
+      "improved": 13,
+      "instances": 108,
+      "mean_delta_exact_match": 0.12037037037037036
+    }
+  },
+  "process_peak_rss_bytes": 377151488,
+  "reference_records": 432,
+  "runs": 1296,
+  "seconds": 23.758606790000158
+}

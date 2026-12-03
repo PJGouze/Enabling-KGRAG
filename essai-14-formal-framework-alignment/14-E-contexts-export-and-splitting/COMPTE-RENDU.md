@@ -1,0 +1,11 @@
+# Essai 14-E — Contextes d'exploration, export et partitionnement
+
+Le dataset local contient **312 quintuplets** pour **78 instances formelles**, **156 formulations automatiquement acceptées** et **130 textes distincts**. Les deux tailles de contexte sont testées sur chacune des formulations. Les références couvrent 48 positifs et 30 négatifs vérifiés. ORG, ORG-negative et Nobel-small passent les contrôles d'inclusion, d'exhaustivité de Ga et de conservation des tuples. [Résultats](resultats.json) · [Manifest](manifest.json)
+
+Le 14-D bis de ce checkout fournit 78 instances acceptées. La cible de 108 instances et 216 formulations reste à 30 instances et 60 formulations de distance. Nobel-full manque localement et ses 31 instances historiques sont signalées comme indisponibles pour le rejeu, sans leur attribuer de décision linguistique. Le pilote accepte le snapshot et les rapports 14-D bis correspondants. [Tableau](TABLEAU.md)
+
+Les formats JSON, JSONL et RDF N-Triples sont validés à la lecture. Les sorties de supervision et d'évaluation sont construites séparément. La projection d'évaluation fournit le texte, les paramètres, une empreinte de snapshot, un identifiant opaque et le contexte non annoté. Les sorties restent locales. [Schéma](DATASET-SCHEMA.md) · [Exports locaux](dataset/manifest.json)
+
+Les politiques A et B atteignent les tailles expérimentales 192/60/60. C, D et les trois niveaux d'E sont incompatibles avec ces tailles exactes. Les allocations par composantes entières et les déficits sont conservés avec les résultats. [Partitionnement](SPLIT-PROTOCOL.md) · [Audit](LEAKAGE-AUDIT.md)
+
+Cinq nouveaux contrôles passent, dont la parité API/CLI. Le Dataset Composer expose aussi la construction via la même API. Son test interactif reste bloqué par l'absence de Streamlit. Le rejeu a recensé 174 contrôles antérieurs (170 de 14-D et 4 de 14-D bis, contre 173 annoncés). **164 passent**, dont 151 sur le code courant et 13 sur l'archive `5563e16`. Sept contrôles Streamlit et un contrôle de capture Nobel sont sautés. Deux contrôles rencontrent l'absence de Nobel-full. Le rejeu intégral 12-D, compté séparément, dépend aussi de l'ontologie locale Nobel. [Régression](outputs/regression-summary.json) · [Tests 14-D bis](outputs/14d-bis.log) · [Tests 14-E](outputs/dataset-tests.log)

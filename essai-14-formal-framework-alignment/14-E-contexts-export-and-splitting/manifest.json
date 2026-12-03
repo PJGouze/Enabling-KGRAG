@@ -1,0 +1,129 @@
+{
+  "archived_controls": 13,
+  "base_commit": "649779b36cd9761a2295b6b045239afed9eb6b43",
+  "code_sha256": {
+    "src/enabling_kgrag/cli.py": "1fb8cde7a414d14bc15166545de68d3b2e48d3dce24ea8c6f0ee19eb270398d1",
+    "src/enabling_kgrag/dataset/__init__.py": "009822a7fe5bb80a7d56c6b01610f8bbe487d986d0c56f48e03d84aba917b352",
+    "src/enabling_kgrag/dataset/contexts.py": "46e57fb4f10455d0364a66b8b3da41bf72190313b544631365ecb03cbd07b02e",
+    "src/enabling_kgrag/dataset/formats.py": "5b26c88bcabb2b73dfcbc8ed5c850255c7adf83599b42dd5266382eb13635716",
+    "src/enabling_kgrag/dataset/partition.py": "7cd417a234e3e3afe3f94af29863d48235a3230f8333ea984342c4b75fa5018b",
+    "src/enabling_kgrag/dataset/records.py": "e817b95df6499f010d804dd7db48db830acda4622c832bd29ba6b68b1e7a68ce",
+    "src/enabling_kgrag/dataset/schema.json": "0aa40c0eea8c687380e4175881e4cd7c74a83d8c63c3951a22f01513cdcb5844",
+    "src/enabling_kgrag/explorer/composer.py": "b73d4cf2c6297eae92d8870b1c77d8a97272343f1218ac4fcb487632ed7ceba6",
+    "src/enabling_kgrag/explorer/dataset_export.py": "16fff02429f8529e83c9ad55f4c75fd5619fa10e47b35aeb32159fe3526f4b28"
+  },
+  "configuration": {
+    "contexts": {
+      "depth": 1,
+      "min_distractor_fraction": 0,
+      "seed": 14,
+      "sizes": [
+        32,
+        112
+      ],
+      "weights": {
+        "join": 1,
+        "neighborhood": 1,
+        "random": 1,
+        "semantic": 1
+      }
+    },
+    "scope": "local_snapshot_only"
+  },
+  "current_controls_passed": 151,
+  "deliverable_sha256": {
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/COMPTE-RENDU.md": "a1665a5a9bbf5d265f96c329446b363fe9a66f65d168eb1150f770965ab31099",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/DATASET-SCHEMA.md": "861666cdaa36a7e28f919f76d87070e8a11910aa55b7fe32dc98bb9e24912f38",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/EXPLORATION-GRAPH-SPECIFICATION.md": "5b8b8a75139bc8418e499104f907245ff67dc31af3cffa2a21b51d14dadd0a26",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/IMPLEMENTATION-MATRIX-v7.csv": "600a36c6e889bcb4449357d848788cb0ebf3e93c5a49568e6f2a4771883696ff",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/IMPLEMENTATION-MATRIX-v7.json": "376a8c2f7a021d7785491e90ebbb25a7844fcef166df0a3d8fbd16673bc2c015",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/LEAKAGE-AUDIT.md": "abf1dc3b7ccacd36e5464abdf42d3433f77ed789d209af227e53c3479cfe9480",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/NOTE-ESWC.md": "eecba1441c1b7fe17c50ae0dffd425dbf2a87dc79fbe3b35f1a801e0abd04272",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/SPLIT-PROTOCOL.md": "04e29ccb24a20a4bf3db32be656a61cc6c0354e11f412cd6b986883b07ca00d8",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/TABLEAU.md": "fa3ef2e604f017feac19ecc6250735f389bc494828e9bda34aaaa4edf781a817",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/controles/manifest.py": "b17076917839d6d49681d107df613722e0fc6ba6b352ee282efbf11e386de174",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/controles/replay_prior.py": "9bbca407049efd1e1de06ee6a6ea7c60301e1b8018f62468039a5a03be3fe9b3",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/controles/study.py": "84433a905386c2c2ef484e283279f26f6dbdb886d3558eeeb1e4b44b1b4cdde2",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/controles/test_dataset.py": "250cf77c66ea0a44f28ee340491fdfafb91457c7a4ce86173361cc563f70783d",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/dataset/.gitignore": "5041868455aaf1fd3ea8fcf06137e061c49142057a72d6176e56988336f6f82d",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/dataset/archive-incomplete.jsonl": "0278479ae7a1344d8fa69a988059d8adc180137fe8455ec3b609aaa1757633db",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/dataset/archive-rejected.jsonl": "9faa2e206e9c959017526be016c4e35d522e10d1f9456be3d12a1d985b408c06",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/dataset/archive-undetermined.jsonl": "9e584604f6ed83fe3ff6877d4853791ee1fba4de3031392834d5f96d8b411b2a",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/dataset/evaluation.json": "62a24a2bcc1f2b4335fa9caa5dec01d8b17432a91527c5c57c24e31741ff2a1c",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/dataset/evaluation.jsonl": "d7239d3adee7745067954553d8722707c4e2ff820f14b822e57f7f6f6da576ce",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/dataset/evaluation.nt": "ecf323c4106d86e37f79143ee8b4d7092a5d0bc0f9e870ef77dc01d097a677b1",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/dataset/manifest.json": "ba97aaae6db15ef4aade0d68dd3d2271c5a238a5e3d9ce96f474ac809893c44d",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/dataset/partitions.json": "3eadc4f91ede2f2ac83f3d15d6b135371ce48e42d96e744ca178266ffc63a5c9",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/dataset/supervision.json": "1a9844029ece3402ac9c356f0eab9def4943b481b359aeeef9352d2662351fcc",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/dataset/supervision.jsonl": "83d379abd928a3041e7aadad3d7018623094927a6fd7a11cb6c3bd1bb2a8bc10",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/dataset/supervision.nt": "cb8255e9f673adcc64f544b3c1662bafbf133aa06c3d8e13451a2abe39a850f3",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/12d-replay.log": "b41931d6f4db7b4e0989b6e532889d2abdc5f84699a79dea63751df2882a546d",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/12d.log": "f10b6e4c204955dda8222821547029d3a034d25eb0e7482a7ae9e50cfe784cc6",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/14a-without-gui.log": "3dd917ebe680ba8bc30e2f1cfbd8259701a26ba5aa7186ecc58acd0209d7636f",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/14a.log": "1f2ce8c8f31dccf0c4b841ab7c84690fda62c1526ef8a750413b708c5a3f8b81",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/14b.log": "2a79faefc294f28a18f5ba8f36a27050c279cebd4b9c7415eadbc49485428da3",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/14c-without-gui.log": "ec95417f4b86a0289c8bd3f831dc179b8615f749bc1043b282666cf9b9074781",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/14c.log": "661ac165a6bc313d4b0f10ebfc44b9b988df007769cff64c7e8f97456dd3656f",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/14d-bis.log": "cd46f5043a6b3250a1a1c252eeec40f263315101ca2fdcd32b07bafa11a0bcd7",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/14d-without-gui.log": "38565d07988a041d1b137f0a8968b0d06a13ba4dcf235d1e14c6f1afcf156cad",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/14d.log": "c823f163f94988668212233a6af67fb5cd9e25f82ba9d45e9f01041616d7eb08",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/additional-replay-commands.json": "f28c9acb75a87d966eae80890f00c68e5e847189d2c5ad49afdd005fdb6ab0ce",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/bis-a.log": "b3afe478b4379f4c47181c02b2cdc262b9947603f8e96634b8ae50b9b25c30ba",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/bis-c-without-gui.log": "2ab4b0bd26e38f9a57d478edf5af387965c90a4147375f81d1ee7fe696f69e5c",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/bis-c.log": "b4a11f5eb176633d3f0367be9e6bdf1e00eb72ba83e8c91b9a1d1c5f86591208",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/build.log": "7ae74777c462c3765548041656f977dfaa57e1c8eed8532268022b25adcc6519",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/characteristic-sets.log": "0b5ea75d0ec35c55ec914802356c03bba814d99167b93d5dacd5ffcb0e020432",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/dataset-tests.log": "800680f7eccaacd64dbc01bf70f8e146cae6c6defd19f5879cb103694bb975eb",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/historical.log": "98ecef623d043ce019bf2766008dd03cecfea29d6368e4fce81ca64755f7094a",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/lock.log": "a2428ed4ae02d9dbfff2895449321f5a297182c3fd189cddfe630c6e0fa76747",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/multicentres.log": "bcc842fb4f95e241000c22cf35769c3973b4fe3707eccf152d36c764f4370001",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/nobel.log": "412c22954bc0ab19bcda443bf1d9bf461a9ff8511fef91c732d5558bfba424a4",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/partition-audits.json": "33258efa0a4718543f417575d67a13687e7f2da511c2903f4917a2bf0959ece1",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/reconstruction-nobel.log": "27c77366ab0a11cbacb290f408aa6d5a9596d7c3d2aa8b43f34775700385e70b",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/regression-summary.json": "1a9eedf1bf428a9ebafb3b81754a0ed98aba3daa19d52e5cf41c3d558e1374c2",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/replay-commands.json": "f2bae6e5fac73043883848341a5492b2a238dbc6c1a34b6f4a8f43c2e97e0e95",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/reproducibility.log": "a22f605546114e13733d62c4ac51503367f53fa60238241f9b23a734c4cb4698",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/shexer.log": "a0d74d73c4f407b8573be7e4a70c3044e6c004198a27b6709c06519a075f7ef9",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/study.log": "281049ff5145afff4b825be9a25a01f1108c383b870f65d1daebfdb56e86b063",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/outputs/tests.log": "3ea4b901b320f27e01dd58c7e9e9eb102d2916a812492484ef9cfa944532ce76",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/resultats.json": "707aa994965f8bcf86fec987752ea1ace28868ccbdb17eb14b751826e7a223ca"
+  },
+  "environment": {
+    "platform": "Linux",
+    "python": "3.12.3",
+    "rdflib": "7.6.0"
+  },
+  "experiment": "14-E",
+  "formats": [
+    "json",
+    "jsonl",
+    "nt"
+  ],
+  "input_sha256": {
+    "docs/FORMAL-FRAMEWORK.md": "ae2f5192d82b84cbd9f3ea4b17f68de2337ef618cf6477ddc1bc79f5aff48e60",
+    "essai-14-formal-framework-alignment/14-A-identities-and-multivariable-contracts/outputs/instances.jsonl": "b6dfea5dcc16d8a0dd2ea39f18930a3b1ed49fc56f52f15a1f73faee8c75bfe6",
+    "essai-14-formal-framework-alignment/14-C-capacity-and-composition/outputs/study.json.gz": "8950149604e89e3163a266868a53358871ec88beac1de261032760890fc1a0f7",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/IMPLEMENTATION-MATRIX-v6.json": "99ae7d3b0bd045a36626504bf8ce5f6913025868c47bf964c8259714f28cb0b0",
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/controlled-replay.json": "c0dc9136a38084c158b9d380490f106c790e82afe37ea70647e3f020f30b6c6f",
+    "essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/controles/experiment.py": "b9fdc286475929a17efe3f993fe39f5749bcc4bdadd7dfbd2e13f0a134382c4a",
+    "essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/reject.jsonl": "b401ba5490be41641fba46468ae3bf25389664479d5ecb7db67c39948a238ee3",
+    "essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/undetermined.jsonl": "f8c47c4ced95dc6a64468f06535f80482d8ee788483bb5c82d1b949c6827741d"
+  },
+  "prior_controls_expected": 174,
+  "public_release": false,
+  "schema_version": "1.0.0",
+  "snapshots": [
+    "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+    "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+    "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd"
+  ],
+  "split": {
+    "seed": 14,
+    "sizes": {
+      "test": 60,
+      "train": 192,
+      "validation": 60
+    },
+    "strategy": "B"
+  }
+}

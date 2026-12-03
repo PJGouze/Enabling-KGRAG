@@ -1,0 +1,82 @@
+{
+  "artifact_sha256": {
+    "essai-16-final-experiments/C-natural-language-generation/.gitignore": "8eaa85083c24dc507f7932301d5e485ed9db15e3a6cb84f22efa9f92b5a35a49",
+    "essai-16-final-experiments/C-natural-language-generation/COMPTE-RENDU.md": "71f73aceb5b8885d9baba18edb6ed7fa6e139eb6f4cb99d88aaeead56e9203d4",
+    "essai-16-final-experiments/C-natural-language-generation/DISTRIBUTION-ATTRITION.md": "b48b3ff7679a3056a62b1cd522ef4e0d8f0c5d68ac468711a964c3a7b3e66117",
+    "essai-16-final-experiments/C-natural-language-generation/ENTAILMENT-EVALUATION.md": "fac44bd1e5f44c348736722bf72fe5cbbb807d0caa9a44aceba966a7e86d2956",
+    "essai-16-final-experiments/C-natural-language-generation/FAILURE-ANALYSIS.md": "250deb70549ab478ff53a1cef3552bb20ee73b1f95eb2deb6a633f71375b8060",
+    "essai-16-final-experiments/C-natural-language-generation/GENERATION-SPECIFICATION.md": "8cd91aab9adf8c653ec5034e46eb84392e2cc3df8ff47532a43fd67f85039da3",
+    "essai-16-final-experiments/C-natural-language-generation/HUMAN-ANNOTATION.csv": "ba4207a0b437bb888b0c105c09421a531041fe6ca9c8142f3c79ced042b0dcee",
+    "essai-16-final-experiments/C-natural-language-generation/MODEL-COMPARISON.md": "28a16a8b3915906e8688e389612454958ab0b130cec4dfcf7ad366a94dce4b96",
+    "essai-16-final-experiments/C-natural-language-generation/NOTE-ESWC.md": "15951200e4e145e5fcd94ca92b1cb2c69124e48e3bc9fd165907fc205453c07f",
+    "essai-16-final-experiments/C-natural-language-generation/SEMANTIC-PARSING-EVALUATION.md": "1f8b85a46c655d078827817b92da368a49c7175a86ca1fded30e3639b9ba45e9",
+    "essai-16-final-experiments/C-natural-language-generation/TABLEAU.md": "6f57005946aa7a6eee1a171ed51eb2ca7bc9e5fce3a4b07d0d4ce6c2786e7b44",
+    "essai-16-final-experiments/C-natural-language-generation/controles/annotation_metrics.py": "c987a5a11b2c951d8eb302ed251d92f74427e481cc65a997f57bc1ec05291ad8",
+    "essai-16-final-experiments/C-natural-language-generation/controles/controls.py": "be7e0b6e8728365273a0ef38b4bd2b4706baa568851cc0600ee3375c7861ee29",
+    "essai-16-final-experiments/C-natural-language-generation/controles/manifest.py": "f36f0405426228177d062e22ad8cbfae19bb96bb5b7952a5c50f0f1f1d96ee5e",
+    "essai-16-final-experiments/C-natural-language-generation/controles/model_run.py": "e2b3f262cd3aedc664120da5d03f70cbd9442fa72ce0ad4266529113d4bfda17",
+    "essai-16-final-experiments/C-natural-language-generation/controles/study.py": "961447b32e79d10b5d8382f3c2cc9769a3cc8aebec8fc12f7cf211ef46f4c16c",
+    "essai-16-final-experiments/C-natural-language-generation/controles/test_boundaries.py": "c7a225a8cdf594b23eb9920c18158e4b2c7f4b4a175c2f84afae8c497a70e70a",
+    "essai-16-final-experiments/C-natural-language-generation/outputs/M0-index.json": "a937eb1991700a19dd04749ee5f75e76f7b6c9b20a668eea6ff25c160fa1ec56",
+    "essai-16-final-experiments/C-natural-language-generation/outputs/authored-controls.json": "c170c7fd7925ad30a77b28325f0c97077537a27ef16b3707f7b30cbc171c7d02",
+    "essai-16-final-experiments/C-natural-language-generation/outputs/boundary-tests.log": "71cb3c28abd3142ce1ace023f280089c1d8f66a34b9b414873c118f8871088a8",
+    "essai-16-final-experiments/C-natural-language-generation/outputs/model-input-check.log": "cc785e44bfece19412054b54dd612857d3f3ef64bb52d7ad02ed983406e844dc",
+    "essai-16-final-experiments/C-natural-language-generation/outputs/ollama.json": "681b78914f9affb5be89ed4cc68b2c7e221f1ac5f6837b12c1950a272dc2acfd",
+    "essai-16-final-experiments/C-natural-language-generation/outputs/private/annotation-key.json": "34a21d0935609cdc5d02d2dca548cf9011839d93ac07953011122e52204d721a",
+    "essai-16-final-experiments/C-natural-language-generation/outputs/private/phase-2-obligations.json": "33b84d04c568d01f1a2f7df3c8f1e45319684f035d7659334949c559ecd43d38",
+    "essai-16-final-experiments/C-natural-language-generation/resultats.json": "c873b5c2c898ef83842266ce138b2b1cf2f56655a039f37ea4c213763b609d59"
+  },
+  "base_commit": "649779b36cd9761a2295b6b045239afed9eb6b43",
+  "cohort": {
+    "lexically_blocked": 11,
+    "multivariable_pilot": 6,
+    "original_l2": 61,
+    "size": 67
+  },
+  "date": "2026-12-03",
+  "environment": {
+    "os": "Linux",
+    "python": "3.12.3"
+  },
+  "evaluation": {
+    "boundary_tests_passed": 4,
+    "historical_controls": 16,
+    "llm_attempts": 0,
+    "native_model_inputs_verified": 56,
+    "new_controls": 16
+  },
+  "experiment": "16-C",
+  "human_annotations_collected": 0,
+  "input_sha256": {
+    "essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/validator-cases.json": "445dedc9cfca71666c3ee496ccc16d2a0761509898d72ed6292f7d3274dd0938",
+    "essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/reject.jsonl": "b401ba5490be41641fba46468ae3bf25389664479d5ecb7db67c39948a238ee3",
+    "essai-14-formal-framework-alignment/14-D-verbalisation-and-validation/outputs/undetermined.jsonl": "f8c47c4ced95dc6a64468f06535f80482d8ee788483bb5c82d1b949c6827741d",
+    "essai-14-formal-framework-alignment/14-E-contexts-export-and-splitting/suivi-linux/rejeu-14d-bis/merged-controlled-replay.json": "b3d9ff5567ccbc83a786e5494696e3940e6465090e14cb67b22dc7b911052306",
+    "essai-16-final-experiments/A-bis-generic-lexicalisation/captures/opencitations/capture.json": "2156f344663a1ac7670f31c4d7dab84007af293bf67f6aa827564751aa2654f2",
+    "essai-16-final-experiments/A-bis-generic-lexicalisation/captures/wikidata/capture.json": "da67336efc6f2bfa8c16cb1c81975191ef3818cc45b0f451bdd2e986e4230664",
+    "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/nobel-L2.json": "63798f43200b748c0906158a145a475bf17399aff2456932175837895d1eb005",
+    "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/opencitations-L2.json": "751a8b1604e260b9e5d2cc68575f6f3d3de2f5d164de3998a975831f951668da",
+    "essai-16-final-experiments/A-bis-generic-lexicalisation/exports/wikidata-L2.json": "2142bd1b301729f68a33b1a74291091eb7c455e7456d6d78ae490941327204d7",
+    "essai-16-final-experiments/A-bis-generic-lexicalisation/manifest.json": "721522010b320e9ef75273d905590fc5e304f6af96d0aea0430da86825dbd519",
+    "essai-16-final-experiments/A-bis-generic-lexicalisation/resultats.json": "13346d93cb6566f8df49267e3fe06f6731690cc45848f13de1f23f49751b3e09",
+    "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/capacity.json": "a50204d2c8e18ab2e5fe69107897c6fb8137f6136c886cd1a9ac2742d2ada902",
+    "essai-16-final-experiments/A-cross-domain-generation/exports/nobel/result.json": "4f87c5edef9d42feb87334e02c4c871711ecbd48795740cf8427bd8bddb09738",
+    "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/capacity.json": "8a35ddbf6a653f72e0f4b0693ed6077779ca76defbf28dba102dbbe94f51b831",
+    "essai-16-final-experiments/A-cross-domain-generation/exports/opencitations/result.json": "29fbd0fd3b31174168d0c2dc42daff5f579c800e02f71b7ceedc072e80856f0b",
+    "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/capacity.json": "3bd40fc73967c6d0d9e23ee54ce804c58c938e663aa74657e0240c7dac7abfd4",
+    "essai-16-final-experiments/A-cross-domain-generation/exports/wikidata/result.json": "f9433ed257e2add032ba4cfc51424e4993360320071ea6dd4a082f7364eb62c7",
+    "essai-16-final-experiments/A-cross-domain-generation/manifest.json": "6e168057a12006ed062fd05be18be069be6430a9fc21057c538e24759c53689a",
+    "essai-16-final-experiments/C-natural-language-generation/preparation/COMPTE-RENDU.md": "b8074bd561c6d5b6efb2580f7072ed6ab55dd7cc84ec0fb7eb6d1e12c35f0cd7",
+    "essai-16-final-experiments/C-natural-language-generation/preparation/CORPUS-INVENTORY.json": "3b743527ab160a78b870858667e7e7116c189bf3488d07b330cd5bb540812401",
+    "essai-16-final-experiments/C-natural-language-generation/preparation/SEMANTIC-CONTROLS.md": "964b520f73303a676b414419840fc0ddde3756045bcb4b883d0797b68d3264d6"
+  },
+  "ollama": {
+    "binary_on_path": false,
+    "default_model_store": false,
+    "models": [],
+    "reason": "<urlopen error [Errno 111] Connection refused>",
+    "status": "blocked"
+  },
+  "private_exports": "local_only",
+  "seed": 16
+}

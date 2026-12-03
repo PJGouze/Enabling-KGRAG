@@ -109,8 +109,16 @@ def main(argv=None):
     explore.add_argument("--port", type=int, default=8501)
     explore.add_argument("--kg", type=Path, help="Local RDF file to open at startup")
     explore.add_argument("--catalogue", type=Path, help="Local JSON or JSON.gz catalogue to open at startup")
+    from .dataset import register_cli
+
+    register_cli(commands)
     args = parser.parse_args(argv)
     try:
+        if args.command in ("dataset-build", "dataset-validate"):
+            from .dataset import run_cli
+
+            run_cli(args)
+            return 0
         if args.command in ("validate-questions", "review-questions"):
             from .verbalisation.workflow import cli_run
 

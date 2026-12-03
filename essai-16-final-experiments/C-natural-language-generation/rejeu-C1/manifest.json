@@ -1,0 +1,14 @@
+{
+  "sha256": {
+    "../../../src/enabling_kgrag/verbalisation/free_form.py": "a6a83423e6b831109963b8810e12a450329db7e90d9ab30398b73dfd0dfc5572",
+    "../controles/model_run.py": "e2b3f262cd3aedc664120da5d03f70cbd9442fa72ce0ad4266529113d4bfda17",
+    "../manifest.json": "b8f701e0bcd3e1e0912a02706864ced507963a988ba67025fa4c15f68495ab85",
+    "COMPTE-RENDU.md": "ce07ed5e4e8f4835b9a7467fc20d717c5d47ff931205bd0668b6c8fe4b1ef490",
+    "HUMAN-ANNOTATION-COMPLEMENT.csv": "7c8fdcfbd771b4145cdffbe6e5aaee0976e9c3cdea4bd86dd62970171a8c70f6",
+    "controles.json": "16fc4286765a29d30ef50b3a2d1d67dc35b5e3fca92aa7eca63b9094bdaea24c",
+    "ollama-probe.json": "12971dc76a9d9b596dcffd315b7b9c52d88c7c6834df4e563367a58e1699e566",
+    "pilote.json": "96187d4fa2fdb0e17b206b37a334fccfa876042358123f6041705d0d1901b4e7",
+    "replay.py": "bd691057803968099c62ef3d0535d4ca6e320ba9298f9674761aaf66896757b4",
+    "resultats.json": "6522425f44efbe022cd178551173bb023030126f3e45c1c9dc99d12ad7c92266"
+  }
+}

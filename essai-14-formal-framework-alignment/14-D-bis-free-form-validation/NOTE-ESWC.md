@@ -1,0 +1,5 @@
+# Note ESWC
+
+Sur un lot gelé de KGQA multi-variable, une collision d'Entity Linking peut donner l'apparence d'une faiblesse de verbalisation et éliminer systématiquement des négatifs. Un alias qualifié par espace de noms, résolu indépendamment, a récupéré les 32 échecs lexicaux du sous-ensemble disponible, dont 26 négatifs. Deux formulations par instance donnent 156 identifiants pour 130 textes exacts. L'audit attribue les 26 groupes de textes répétés à des contrats de même signature ancrée.
+
+La population historique comprend 109 références. La mesure appariée couvre 78 instances, puisque Nobel-full est absent localement. Les validateurs assistés sont expérimentaux, les modèles locaux indisponibles lors du rejeu et les jugements humains restent à collecter. La distribution des alias est liée au type de question dans ce lot. Ces limites bornent l'interprétation de la couverture et empêchent de conclure à une généralisation du langage libre. [Mesures](resultats.json) · [Distribution des alias](FAILURE-ANALYSIS.md)

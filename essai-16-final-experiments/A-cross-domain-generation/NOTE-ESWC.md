@@ -1,0 +1,7 @@
+# Note ESWC — Transférabilité formelle et couverture lexicale
+
+Sur un extrait Nobel préexistant, un extrait Wikidata et un extrait bibliographique OpenCitations, le même moteur a extrait des motifs, émis des templates et vérifié des références positives et négatives avec des Ga exhaustifs. Les neuf demandes de composition ont été remplies sur leurs pools formels vérifiés, y compris les trois contraintes croisées de structure, de taille de Ga et de répondabilité. Le résultat établit un transfert observable sur ces trois extraits, sous les budgets déclarés.
+
+La réalisation de questions est un autre goulot d’étranglement. L’anglais contrôlé conserve 12/12 instances Nobel, 6/12 OpenCitations et 0/12 Wikidata dans le bras multidimensionnel. Les diagnostics isolent principalement des prédicats Wikidata sans libellé exploitable dans l’extrait et des entités bibliographiques sans libellé exploitable. Le protocole montre l’intérêt d’évaluer la couverture du lexique séparément de la capacité des patrons et de la vérification des preuves.
+
+L’acquisition borne les graphes de manière différente selon leur distribution officielle. Les chiffres caractérisent ces extraits, le choix des templates et le lexique actuel. Les affirmations sur la généralité de la verbalisation ou l’effet propre du domaine requièrent une intervention contrôlée sur la disponibilité des labels et un protocole apparié. [Résultats](resultats.json) · [Sources](KG-SELECTION.md)

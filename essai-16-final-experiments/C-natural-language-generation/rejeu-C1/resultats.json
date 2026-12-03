@@ -1,0 +1,44 @@
+{
+  "M0": {
+    "accepted_formulations": 112,
+    "accepted_instances": 56,
+    "blocked_instances": 11,
+    "generated_instances": 56,
+    "new_attempts": 0,
+    "status": "archived_reuse"
+  },
+  "M1_M3": {
+    "metrics": null,
+    "requests": 0,
+    "status": "not_run"
+  },
+  "annotation": {
+    "human_observations": null,
+    "new_formulations": 0
+  },
+  "model_inventory": null,
+  "offline_verification": {
+    "boundary_tests_passed": 4,
+    "frozen_source_hashes": 14,
+    "historical_manifest_entries": 25,
+    "historical_manifest_mismatches": [],
+    "native_eligible_contracts": 56,
+    "prompt_projections": 168
+  },
+  "pilote": {
+    "control_calls": 0,
+    "executed": 0,
+    "planned": 6,
+    "technical_gate": "not_evaluated"
+  },
+  "population": {
+    "blocked_by_snapshot": {
+      "nobel": 1,
+      "opencitations": 10
+    },
+    "eligible": 56,
+    "formal": 67,
+    "lexically_blocked": 11
+  },
+  "status": "blocked_local_ollama_unavailable"
+}

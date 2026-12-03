@@ -1,0 +1,40 @@
+{
+  "development": [
+    "intact",
+    "reordered",
+    "branch_omission",
+    "broken_join",
+    "reversed_relation",
+    "extra_constraint_same_answers",
+    "wrong_type",
+    "incomplete_projection",
+    "ambiguous_entity",
+    "answer_leak",
+    "negative_cue"
+  ],
+  "evaluation_14D_bis": [
+    "alternate_projection",
+    "wrong_parameter",
+    "swapped_columns",
+    "existential_claim",
+    "unsupported_valid_paraphrase"
+  ],
+  "evaluation_16C": [
+    "anchored_pair_valid",
+    "parameter_to_answer",
+    "parameter_to_existential",
+    "swap_bound_parameter_values",
+    "guard_omission",
+    "literal_language_change",
+    "free_valid",
+    "free_wrong_attachment",
+    "free_ambiguous_attachment",
+    "negative_faithful",
+    "negative_existence_claim",
+    "opaque_alias_negative_faithful",
+    "literal_anchor_faithful",
+    "literal_anchor_language_changed",
+    "ternary_cycle_negative_faithful",
+    "ternary_cycle_drop_third_column"
+  ]
+}

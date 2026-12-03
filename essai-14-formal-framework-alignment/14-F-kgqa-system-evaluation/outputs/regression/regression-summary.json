@@ -1,0 +1,91 @@
+{
+  "current": {
+    "14a": {
+      "expected": 8,
+      "passed": 7,
+      "skipped": 1,
+      "not_run": 0,
+      "log": "14a-without-gui.log"
+    },
+    "14b": {
+      "expected": 9,
+      "passed": 9,
+      "not_run": 0,
+      "log": "14b.log"
+    },
+    "14c": {
+      "expected": 8,
+      "passed": 7,
+      "skipped": 1,
+      "not_run": 0,
+      "log": "14c-without-gui.log"
+    },
+    "14d": {
+      "expected": 9,
+      "passed": 8,
+      "skipped": 1,
+      "not_run": 0,
+      "log": "14d-without-gui.log"
+    },
+    "bis-a": {
+      "expected": 7,
+      "passed": 7,
+      "not_run": 0,
+      "log": "bis-a.log"
+    },
+    "bis-c": {
+      "expected": 3,
+      "passed": 2,
+      "skipped": 1,
+      "not_run": 0,
+      "log": "bis-c-without-gui.log"
+    },
+    "12d": {
+      "expected": 7,
+      "passed": 7,
+      "not_run": 0,
+      "log": "12d.log"
+    },
+    "nobel": {
+      "expected": 4,
+      "passed": 4,
+      "not_run": 0,
+      "log": "nobel.log"
+    },
+    "reconstruction-nobel": {
+      "expected": 10,
+      "passed": 10,
+      "not_run": 0,
+      "log": "reconstruction-nobel.log"
+    },
+    "shexer": {
+      "expected": 7,
+      "passed": 7,
+      "not_run": 0,
+      "log": "shexer.log"
+    },
+    "characteristic-sets": {
+      "expected": 9,
+      "passed": 9,
+      "not_run": 0,
+      "log": "characteristic-sets.log"
+    },
+    "multicentres": {
+      "expected": 11,
+      "passed": 11,
+      "not_run": 0,
+      "log": "multicentres.log"
+    },
+    "tests": {
+      "expected": 65,
+      "passed": 62,
+      "skipped": 3,
+      "not_run": 0,
+      "log": "tests.log"
+    }
+  },
+  "current_passed": 150,
+  "archive_5563e16_passed": 13,
+  "archive_expected": 13,
+  "expected_total": 170
+}

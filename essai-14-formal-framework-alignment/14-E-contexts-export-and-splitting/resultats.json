@@ -1,0 +1,816 @@
+{
+  "archives": {
+    "incomplete": 31,
+    "rejected": 52,
+    "undetermined": 30
+  },
+  "context_configuration": {
+    "depth": 1,
+    "min_distractor_fraction": 0,
+    "seed": 14,
+    "sizes": [
+      32,
+      112
+    ],
+    "weights": {
+      "join": 1,
+      "neighborhood": 1,
+      "random": 1,
+      "semantic": 1
+    }
+  },
+  "distractor_attributions": {
+    "join": 3810,
+    "negative_anchor": 120,
+    "neighborhood": 3612,
+    "random": 5360,
+    "semantic": 5130
+  },
+  "file_bytes": {
+    "archive-incomplete.jsonl": 6572,
+    "archive-rejected.jsonl": 334867,
+    "archive-undetermined.jsonl": 42679,
+    "evaluation.json": 4506108,
+    "evaluation.jsonl": 4506106,
+    "evaluation.nt": 13679981,
+    "manifest.json": 2254,
+    "partitions.json": 14846,
+    "supervision.json": 10921368,
+    "supervision.jsonl": 10921366,
+    "supervision.nt": 21415646
+  },
+  "fixtures": {
+    "nobel-full": {
+      "archived_instances": 31,
+      "graph_exists": false,
+      "reports": 0,
+      "status": "blocked"
+    },
+    "nobel-small": {
+      "records": 192,
+      "references": 48,
+      "snapshot": "6707ea812e1b46acfe4586ed49346514f022f663705ed4a39435465e31e3613d",
+      "source_sha256": "0a655318c7ef8a0f4441f4a9dd5bbf11392059cfa122d82eeb992a46837c0ea0",
+      "status": "verified"
+    },
+    "org": {
+      "records": 68,
+      "references": 17,
+      "snapshot": "f9e2ec3c496e8789e425e736ede028fad5e1e94d78e7e130430fb6f537f9ecdd",
+      "source_sha256": "011030d318ee20e5b98be3c6c4a95f8ddd8219f91d6e6008f37d03cb2f936297",
+      "status": "verified"
+    },
+    "org-negative": {
+      "records": 52,
+      "references": 13,
+      "snapshot": "82bc9abc1e162d73dc8c98e833e18dd78bba0c6ce5cc54c60fb2661301ade1ca",
+      "source_sha256": "1eb439b495de31d19be5ca5860aca40ed993c6806b4763183649e0a2c92be6c2",
+      "status": "verified"
+    }
+  },
+  "formulations": 156,
+  "global_collision_audit": {
+    "alias_collision_count": 1,
+    "pairs": [],
+    "question_contract_collision_count": 0
+  },
+  "input_sha256": {
+    "linguistic_reports": "c0dc9136a38084c158b9d380490f106c790e82afe37ea70647e3f020f30b6c6f"
+  },
+  "instances": 78,
+  "process_peak_rss_bytes": 340234240,
+  "rdflib_term_warnings": 774,
+  "records": 312,
+  "requested_formulations": 216,
+  "requested_instances": 108,
+  "seconds": {
+    "nobel-small": 5.695488691999799,
+    "org": 0.7655662289998872,
+    "org-negative": 0.5209491770001478,
+    "serialize_validate": 12.023781365000104,
+    "total": 19.72582089699972
+  },
+  "sizes_by_status": [
+    {
+      "achieved": 112,
+      "answerability": "positive",
+      "records": 44,
+      "requested": 112
+    },
+    {
+      "achieved": 71,
+      "answerability": "positive",
+      "records": 26,
+      "requested": 112
+    },
+    {
+      "achieved": 75,
+      "answerability": "positive",
+      "records": 26,
+      "requested": 112
+    },
+    {
+      "achieved": 32,
+      "answerability": "positive",
+      "records": 90,
+      "requested": 32
+    },
+    {
+      "achieved": 60,
+      "answerability": "positive",
+      "records": 4,
+      "requested": 32
+    },
+    {
+      "achieved": 96,
+      "answerability": "positive",
+      "records": 2,
+      "requested": 32
+    },
+    {
+      "achieved": 112,
+      "answerability": "verified_negative",
+      "records": 52,
+      "requested": 112
+    },
+    {
+      "achieved": 71,
+      "answerability": "verified_negative",
+      "records": 8,
+      "requested": 112
+    },
+    {
+      "achieved": 32,
+      "answerability": "verified_negative",
+      "records": 60,
+      "requested": 32
+    }
+  ],
+  "splits": {
+    "A": {
+      "exact": {
+        "component_sizes": [
+          104,
+          24,
+          12,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "deficits": {
+          "test": 0,
+          "train": 0,
+          "validation": 0
+        },
+        "status": "exact",
+        "unassigned": 0
+      },
+      "whole_component_allocation": {
+        "component_sizes": [
+          104,
+          24,
+          12,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          8,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "deficits": {
+          "test": 0,
+          "train": 0,
+          "validation": 0
+        },
+        "status": "exact",
+        "unassigned": 0
+      }
+    },
+    "A-robustness": {
+      "exact": {
+        "component_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "deficits": {
+          "test": 0,
+          "train": 0,
+          "validation": 0
+        },
+        "status": "exact",
+        "unassigned": 0
+      },
+      "whole_component_allocation": {
+        "component_sizes": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "deficits": {
+          "test": 0,
+          "train": 0,
+          "validation": 0
+        },
+        "status": "exact",
+        "unassigned": 0
+      }
+    },
+    "B": {
+      "exact": {
+        "component_sizes": [
+          104,
+          16,
+          8,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "deficits": {
+          "test": 0,
+          "train": 0,
+          "validation": 0
+        },
+        "status": "exact",
+        "unassigned": 0
+      },
+      "whole_component_allocation": {
+        "component_sizes": [
+          104,
+          16,
+          8,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "deficits": {
+          "test": 0,
+          "train": 0,
+          "validation": 0
+        },
+        "status": "exact",
+        "unassigned": 0
+      }
+    },
+    "C": {
+      "exact": {
+        "component_sizes": [
+          104,
+          48,
+          48,
+          32,
+          32,
+          24,
+          16,
+          8
+        ],
+        "deficits": {
+          "test": 60,
+          "train": 192,
+          "validation": 60
+        },
+        "status": "infeasible",
+        "unassigned": 312
+      },
+      "whole_component_allocation": {
+        "component_sizes": [
+          104,
+          48,
+          48,
+          32,
+          32,
+          24,
+          16,
+          8
+        ],
+        "deficits": {
+          "test": -4,
+          "train": 0,
+          "validation": 4
+        },
+        "status": "approximate",
+        "unassigned": 0
+      }
+    },
+    "D": {
+      "exact": {
+        "component_sizes": [
+          128,
+          120,
+          32,
+          32
+        ],
+        "deficits": {
+          "test": 60,
+          "train": 192,
+          "validation": 60
+        },
+        "status": "infeasible",
+        "unassigned": 312
+      },
+      "whole_component_allocation": {
+        "component_sizes": [
+          128,
+          120,
+          32,
+          32
+        ],
+        "deficits": {
+          "test": 28,
+          "train": -56,
+          "validation": 28
+        },
+        "status": "approximate",
+        "unassigned": 0
+      }
+    },
+    "E-directed_topology": {
+      "exact": {
+        "component_sizes": [
+          248,
+          32,
+          32
+        ],
+        "deficits": {
+          "test": 60,
+          "train": 192,
+          "validation": 60
+        },
+        "status": "infeasible",
+        "unassigned": 312
+      },
+      "whole_component_allocation": {
+        "component_sizes": [
+          248,
+          32,
+          32
+        ],
+        "deficits": {
+          "test": 28,
+          "train": -56,
+          "validation": 28
+        },
+        "status": "approximate",
+        "unassigned": 0
+      }
+    },
+    "E-family": {
+      "exact": {
+        "component_sizes": [
+          248,
+          32,
+          32
+        ],
+        "deficits": {
+          "test": 60,
+          "train": 192,
+          "validation": 60
+        },
+        "status": "infeasible",
+        "unassigned": 312
+      },
+      "whole_component_allocation": {
+        "component_sizes": [
+          248,
+          32,
+          32
+        ],
+        "deficits": {
+          "test": 28,
+          "train": -56,
+          "validation": 28
+        },
+        "status": "approximate",
+        "unassigned": 0
+      }
+    },
+    "E-undirected_topology": {
+      "exact": {
+        "component_sizes": [
+          248,
+          32,
+          32
+        ],
+        "deficits": {
+          "test": 60,
+          "train": 192,
+          "validation": 60
+        },
+        "status": "infeasible",
+        "unassigned": 312
+      },
+      "whole_component_allocation": {
+        "component_sizes": [
+          248,
+          32,
+          32
+        ],
+        "deficits": {
+          "test": 28,
+          "train": -56,
+          "validation": 28
+        },
+        "status": "approximate",
+        "unassigned": 0
+      }
+    }
+  },
+  "unique_questions": 130
+}

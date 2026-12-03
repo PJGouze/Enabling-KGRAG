@@ -39,3 +39,11 @@ node_modules/
 
 # Nobel DCAT response kept locally pending redistribution review
 /essai-08-macos-nobel/nobel/sources/graphe-7.json
+
+# Local linguistic supervision and blind annotation material
+/essai-14-formal-framework-alignment/14-D-bis-free-form-validation/HUMAN-ANNOTATION.csv
+/essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/annotation-key.json
+/essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/model-attempts.json
+/essai-14-formal-framework-alignment/14-D-bis-free-form-validation/outputs/controlled-replay.json
+/essai-16-final-experiments/C-natural-language-generation/HUMAN-ANNOTATION.csv
+/essai-16-final-experiments/C-natural-language-generation/outputs/M0-index.json

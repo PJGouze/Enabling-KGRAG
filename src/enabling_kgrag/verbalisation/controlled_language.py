@@ -13,6 +13,8 @@ QUOTED = r'"(?:\\.|[^"\\])*"'
 ENTITY = rf'(?:{ITEM}|{QUOTED})'
 HEADS = ("Which values for ", "Which results for ")
 TAIL = " satisfy these conditions: "
+CONDITIONAL_HEAD = "What are the values of "
+CONDITIONAL_TAIL = " under these conditions: "
 PATTERNS = (
     ("parameter", re.compile(rf"({ITEM}) is the value ({QUOTED})", re.I)),
     ("type", re.compile(rf"({ENTITY}) is of type ({QUOTED})", re.I)),
@@ -65,10 +67,11 @@ def render(frame, lexical, *, variant=0):
 
 def _segments(question):
     question = question.strip()
-    head = next((h for h in HEADS if question.casefold().startswith(h.casefold())), None)
+    head = next((h for h in (*HEADS, CONDITIONAL_HEAD) if question.casefold().startswith(h.casefold())), None)
     if not head or not question.endswith("?"):
         raise ParseIssue("unsupported_surface")
-    pieces = re.split(re.escape(TAIL), question[len(head):-1], maxsplit=1, flags=re.I)
+    tail = CONDITIONAL_TAIL if head == CONDITIONAL_HEAD else TAIL
+    pieces = re.split(re.escape(tail), question[len(head):-1], maxsplit=1, flags=re.I)
     if len(pieces) != 2:
         raise ParseIssue("unsupported_surface")
     raw_columns = re.split(r" and ", pieces[0], flags=re.I)
